@@ -1,0 +1,105 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.game.input.mapping *)
+(* jclass MotionInputMappingEventListener extends Object implements InputMappingEventListenerInterface *)
+val MotionInputMappingEventListener__sinit : jl ref = ref 0w0
+fun MotionInputMappingEventListener__clinit () : jl =
+  let
+  in
+    (
+      if ((!MotionInputMappingEventListener__sinit) <> 0w0) then (
+        0w0
+      ) else (
+        MotionInputMappingEventListener__sinit := 0w1;
+        ignore (Object__clinit ());
+        0w0
+      )
+    )
+  end
+fun MotionInputMappingEventListener__initFields (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      0w0
+    )
+  end
+fun MotionInputMappingEventListener__init_0 (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      ignore (Object__init_0 (!this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (MotionInputMappingEventListener__initFields (!this))
+      )
+    )
+  end
+fun MotionInputMappingEventListener__new_0 () : jl =
+  let
+  in
+    (
+      ignore (MotionInputMappingEventListener__clinit ());
+      let val this = ref (jnew (jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener)) in
+      ignore (MotionInputMappingEventListener__init_0 (!this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (!this)
+      )
+      end
+    )
+  end
+fun MotionInputMappingEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+  let
+    val this = ref this
+    val p_eventObject = ref p_eventObject
+  in
+    (
+      let val l_eventObject = ref (!p_eventObject) in
+      ignore (ForcedLogUtil__s_log_2__hSO (jgetf_PERFORMANCE_MESSAGE (EventStrings__s_getInstance_0 ()), !this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+      end
+    )
+  end
+fun MotionInputMappingEventListener__m_onInputMappingEvent_1__pO (this : jl, p_inputMappingEvent : jl) : jl =
+  let
+    val this = ref this
+    val p_inputMappingEvent = ref p_inputMappingEvent
+  in
+    (
+      let val l_inputMappingEvent = ref (!p_inputMappingEvent) in
+      ignore (jm_updateAll_0 (GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0 ()));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (jm_updateAll_1__hU (BasicTouchInputFactory__s_getInstance_0 (), jm_getInputToGameKeyMapping_0 (!l_inputMappingEvent)));
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+      end
+    )
+  end
+

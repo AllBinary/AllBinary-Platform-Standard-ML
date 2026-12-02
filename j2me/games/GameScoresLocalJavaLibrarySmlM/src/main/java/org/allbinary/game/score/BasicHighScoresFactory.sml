@@ -1,0 +1,183 @@
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.game.score *)
+(* jclass BasicHighScoresFactory extends HighScoresBase *)
+(* jfield BasicHighScoresFactory logUtil abeClientInformation highScoresArray TOP SCORES PERSONAL_HIGH_SCORES FETCH *)
+val BasicHighScoresFactory__sinit : jl ref = ref 0w0
+fun BasicHighScoresFactory__clinit () : jl =
+  let
+  in
+    (
+      if ((!BasicHighScoresFactory__sinit) <> 0w0) then (
+        0w0
+      ) else (
+        BasicHighScoresFactory__sinit := 0w1;
+        ignore (HighScoresBase__clinit ());
+        0w0
+      )
+    )
+  end
+fun BasicHighScoresFactory__initFields (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      ignore (BasicHighScoresFactory__uset_logUtil (!this, LogUtil__s_getInstance_0 ()));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (BasicHighScoresFactory__uset_highScoresArray (!this, jr_newArray (0w1)));
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          ignore (BasicHighScoresFactory__uset_TOP (!this, jr_str ("Top")));
+          if ((!jexc) <> 0w0) then (
+            0w0
+          ) else (
+            ignore (BasicHighScoresFactory__uset_SCORES (!this, jr_str ("Scores")));
+            if ((!jexc) <> 0w0) then (
+              0w0
+            ) else (
+              ignore (BasicHighScoresFactory__uset_PERSONAL_HIGH_SCORES (!this, jr_str ("Personal Top Scores")));
+              if ((!jexc) <> 0w0) then (
+                0w0
+              ) else (
+                ignore (BasicHighScoresFactory__uset_FETCH (!this, jr_str ("fetchHighScores")));
+                if ((!jexc) <> 0w0) then (
+                  0w0
+                ) else (
+                  0w0
+                )
+              )
+            )
+          )
+        )
+      )
+    )
+  end
+fun BasicHighScoresFactory__init_2 (this : jl, p_abeClientInformation : jl, p_softwareInformation : jl) : jl =
+  let
+    val this = ref this
+    val p_abeClientInformation = ref p_abeClientInformation
+    val p_softwareInformation = ref p_softwareInformation
+  in
+    (
+      let val l_abeClientInformation = ref (!p_abeClientInformation) in
+      let val l_softwareInformation = ref (!p_softwareInformation) in
+      ignore (HighScoresBase__init_0 (!this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (BasicHighScoresFactory__initFields (!this));
+        ignore (BasicHighScoresFactory__uset_abeClientInformation (!this, !l_abeClientInformation));
+        0w0
+      )
+      end end
+    )
+  end
+fun BasicHighScoresFactory__new_2 (p_abeClientInformation : jl, p_softwareInformation : jl) : jl =
+  let
+    val p_abeClientInformation = ref p_abeClientInformation
+    val p_softwareInformation = ref p_softwareInformation
+  in
+    (
+      ignore (BasicHighScoresFactory__clinit ());
+      let val this = ref (jnew (jcid_BasicHighScoresFactory, jsize_BasicHighScoresFactory)) in
+      ignore (BasicHighScoresFactory__init_2 (!this, !p_abeClientInformation, !p_softwareInformation));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (!this)
+      )
+      end
+    )
+  end
+fun BasicHighScoresFactory__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
+  let
+    val this = ref this
+    val p_gameInfo = ref p_gameInfo
+    val p_highScoresResultsListener = ref p_highScoresResultsListener
+  in
+    (
+      let val l_gameInfo = ref (!p_gameInfo) in
+      let val l_highScoresResultsListener = ref (!p_highScoresResultsListener) in
+      ignore (jm_putF_3__hSOS (BasicHighScoresFactory__uget_logUtil (!this), jr_str ("Getting Local HighScores"), !this, BasicHighScoresFactory__uget_FETCH (!this)));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (jm_fetchHighScoresPreload_3__hOOZ (!this, !l_gameInfo, !l_highScoresResultsListener, 0w1));
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+      end end
+    )
+  end
+fun BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl, p_preload : jl) : jl =
+  let
+    val this = ref this
+    val p_gameInfo = ref p_gameInfo
+    val p_highScoresResultsListener = ref p_highScoresResultsListener
+    val p_preload = ref p_preload
+    val jres = ref 0w0
+  in
+    (jres := (
+      let val l_gameInfo = ref (!p_gameInfo) in
+      let val l_highScoresResultsListener = ref (!p_highScoresResultsListener) in
+      let val l_preload = ref (!p_preload) in
+      ((while true do (
+          (
+            ignore (jr_aset (BasicHighScoresFactory__uget_highScoresArray (!this), 0w0, RecordStoreHighScores__s_getInstance_6__hOOSSSO (BasicHighScoresFactory__uget_abeClientInformation (!this), !l_gameInfo, BasicHighScoresFactory__uget_TOP (!this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES (!this), BasicHighScoresFactory__uget_SCORES (!this), ScoreComparator__new_1 (0w1))));
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            ignore (jm_setHighScoresArray_1__hA (!l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray (!this)));
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            raise JBreak
+          )
+        )) handle JBreak => ());
+      (if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
+        let val l_e = ref (!jexc) in
+        jexc := 0w0;
+        ignore (jm_put_4__hSOSU (BasicHighScoresFactory__uget_logUtil (!this), jgetf_EXCEPTION (BasicHighScoresFactory__uget_commonStrings (!this)), !this, BasicHighScoresFactory__uget_FETCH (!this), !l_e));
+        (if ((!jexc) <> 0w0) then (
+          (jres := 0w0; raise JRet)
+        ) else ())
+        end
+      ) else ());
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+      end end end
+    )) handle JRet => ();
+    !jres
+  end
+fun BasicHighScoresFactory__m_createHighScoresHelper_0 (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      (HighScoresHelper2__new_0 ())
+    )
+  end
+fun BasicHighScoresFactory__s_loaded_1__pI (p_index2 : jl) : jl =
+  let
+    val p_index2 = ref p_index2
+  in
+    (
+      ignore (BasicHighScoresFactory__clinit ());
+      let val l_index2 = ref (!p_index2) in
+      if jge (!l_index2, 0w0) then (
+        0w1
+      ) else (
+        0w0
+      )
+      end
+    )
+  end
+

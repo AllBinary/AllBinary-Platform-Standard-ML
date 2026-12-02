@@ -1,0 +1,73 @@
+(* *)
+(* *  *)
+(* * AllBinary Open License Version 1  *)
+(* * Copyright (c) 2025 AllBinary  *)
+(* *   *)
+(* * By agreeing to this license you and any business entity you represent are  *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement.  *)
+(* *   *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from  *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository.  *)
+(* *   *)
+(* * Created By: Travis Berthelot  *)
+(* *    *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.media.audio *)
+(* jclass NullJ2SEControl extends Control *)
+val NullJ2SEControl__sinit : jl ref = ref 0w0
+fun NullJ2SEControl__clinit () : jl =
+  let
+  in
+    (
+      if ((!NullJ2SEControl__sinit) <> 0w0) then (
+        0w0
+      ) else (
+        NullJ2SEControl__sinit := 0w1;
+        ignore (Control__clinit ());
+        0w0
+      )
+    )
+  end
+fun NullJ2SEControl__initFields (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      0w0
+    )
+  end
+fun NullJ2SEControl__init_1 (this : jl, p_type : jl) : jl =
+  let
+    val this = ref this
+    val p_type = ref p_type
+  in
+    (
+      let val l_type = ref (!p_type) in
+      ignore (Control__init_1 (!this, !l_type));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (NullJ2SEControl__initFields (!this));
+        0w0
+      )
+      end
+    )
+  end
+fun NullJ2SEControl__new_1 (p_type : jl) : jl =
+  let
+    val p_type = ref p_type
+  in
+    (
+      ignore (NullJ2SEControl__clinit ());
+      let val this = ref (jnew (jcid_NullJ2SEControl, jsize_NullJ2SEControl)) in
+      ignore (NullJ2SEControl__init_1 (!this, !p_type));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (!this)
+      )
+      end
+    )
+  end
+

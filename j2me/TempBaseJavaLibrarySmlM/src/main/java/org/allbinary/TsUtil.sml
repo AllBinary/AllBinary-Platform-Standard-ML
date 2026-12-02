@@ -1,0 +1,161 @@
+(* *)
+(* *  *)
+(* * AllBinary Open License Version 1  *)
+(* * Copyright (c) 2025 AllBinary  *)
+(* *   *)
+(* * By agreeing to this license you and any business entity you represent are  *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement.  *)
+(* *   *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from  *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository.  *)
+(* *   *)
+(* * Created By: Travis Berthelot  *)
+(* *    *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary *)
+(* jclass TsUtil extends Object *)
+val TsUtil__sinit : jl ref = ref 0w0
+val TsUtil__sv_instance : jl ref = ref 0w0
+fun TsUtil__sget_instance () : jl =
+  let
+  in
+    (
+      ignore (TsUtil__clinit ());
+      (!TsUtil__sv_instance)
+    )
+  end
+fun TsUtil__sset_instance (v : jl) : jl =
+  let
+    val v = ref v
+  in
+    (
+      ignore (TsUtil__clinit ());
+      TsUtil__sv_instance := (!v);
+      (!v)
+    )
+  end
+fun TsUtil__clinit () : jl =
+  let
+  in
+    (
+      if ((!TsUtil__sinit) <> 0w0) then (
+        0w0
+      ) else (
+        TsUtil__sinit := 0w1;
+        ignore (Object__clinit ());
+        TsUtil__sv_instance := (TsUtil__new_0 ());
+        0w0
+      )
+    )
+  end
+fun TsUtil__initFields (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      0w0
+    )
+  end
+fun TsUtil__init_0 (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      ignore (Object__init_0 (!this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (TsUtil__initFields (!this))
+      )
+    )
+  end
+fun TsUtil__new_0 () : jl =
+  let
+  in
+    (
+      ignore (TsUtil__clinit ());
+      let val this = ref (jnew (jcid_TsUtil, jsize_TsUtil)) in
+      ignore (TsUtil__init_0 (!this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (!this)
+      )
+      end
+    )
+  end
+fun TsUtil__s_getInstance_0 () : jl =
+  let
+  in
+    (
+      ignore (TsUtil__clinit ());
+      (TsUtil__sget_instance ())
+    )
+  end
+fun TsUtil__m_longBitsToDouble_1__pL (this : jl, p_bits : jl) : jl =
+  let
+    val this = ref this
+    val p_bits = ref p_bits
+  in
+    (
+      let val l_bits = ref (!p_bits) in
+      (Double__s_longBitsToDouble_1__hL (!l_bits))
+      end
+    )
+  end
+fun TsUtil__m_intBitsToFloat_1__pI (this : jl, p_bits : jl) : jl =
+  let
+    val this = ref this
+    val p_bits = ref p_bits
+  in
+    (
+      let val l_bits = ref (!p_bits) in
+      (Float__s_intBitsToFloat_1__hI (!l_bits))
+      end
+    )
+  end
+fun TsUtil__m_hashCode_1__pO (this : jl, p_anyType : jl) : jl =
+  let
+    val this = ref this
+    val p_anyType = ref p_anyType
+  in
+    (
+      let val l_anyType = ref (!p_anyType) in
+      (jm_hashCode_0 (!l_anyType))
+      end
+    )
+  end
+fun TsUtil__m_waitFor_2__pOL (this : jl, p_any : jl, p_timeoutMillis : jl) : jl =
+  let
+    val this = ref this
+    val p_any = ref p_any
+    val p_timeoutMillis = ref p_timeoutMillis
+  in
+    (
+      let val l_any = ref (!p_any) in
+      let val l_timeoutMillis = ref (!p_timeoutMillis) in
+      let val l_anyType = ref (!l_any) in
+      ignore (jm_wait_1__hL (!l_anyType, !l_timeoutMillis));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+      end end end
+    )
+  end
+fun TsUtil__m_compareTo_2__pSS (this : jl, p_a : jl, p_b : jl) : jl =
+  let
+    val this = ref this
+    val p_a = ref p_a
+    val p_b = ref p_b
+  in
+    (
+      let val l_a = ref (!p_a) in
+      let val l_b = ref (!p_b) in
+      (jm_compareTo_1__hS (!l_a, !l_b))
+      end end
+    )
+  end
+

@@ -1,0 +1,122 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage views.admin.payment.gateways *)
+(* jclass SelectExistingView extends PaymentGatewayViewAbstract *)
+(* jfield SelectExistingView logUtil *)
+val SelectExistingView__sinit : jl ref = ref 0w0
+fun SelectExistingView__clinit () : jl =
+  let
+  in
+    (
+      if ((!SelectExistingView__sinit) <> 0w0) then (
+        0w0
+      ) else (
+        SelectExistingView__sinit := 0w1;
+        ignore (PaymentGatewayViewAbstract__clinit ());
+        0w0
+      )
+    )
+  end
+fun SelectExistingView__initFields (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      ignore (SelectExistingView__uset_logUtil (!this, LogUtil__s_getInstance_0 ()));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+    )
+  end
+fun SelectExistingView__init_1 (this : jl, p_transformInfoInterface : jl) : jl =
+  let
+    val this = ref this
+    val p_transformInfoInterface = ref p_transformInfoInterface
+  in
+    (
+      let val l_transformInfoInterface = ref (!p_transformInfoInterface) in
+      ignore (PaymentGatewayViewAbstract__init_1 (!this, !l_transformInfoInterface));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (SelectExistingView__initFields (!this));
+        0w0
+      )
+      end
+    )
+  end
+fun SelectExistingView__new_1 (p_transformInfoInterface : jl) : jl =
+  let
+    val p_transformInfoInterface = ref p_transformInfoInterface
+  in
+    (
+      ignore (SelectExistingView__clinit ());
+      let val this = ref (jnew (jcid_SelectExistingView, jsize_SelectExistingView)) in
+      ignore (SelectExistingView__init_1 (!this, !p_transformInfoInterface));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (!this)
+      )
+      end
+    )
+  end
+fun SelectExistingView__m_view_0 (this : jl) : jl =
+  let
+    val this = ref this
+    val jres = ref 0w0
+  in
+    (jres := (
+      ((while true do (
+          (
+            let val l_paymentGatewayEntityInterface = ref (PaymentGatewayEntityFactory__s_getInstance_0 ()) in
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            let val l_existingGateways = ref (jm_findPaymentTypeVectorByStore_1__hS (!l_paymentGatewayEntityInterface, jm_getStoreName_0 (jm_getPaymentGatewayPrimaryKey_0 (!this)))) in
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            (jres := (jm_view_0 (PaymentGatewaysView__new_2 (jm_getTransformInfoInterface_0 (!this), !l_existingGateways))); raise JRet)
+            end end
+          )
+        )) handle JBreak => ());
+      (if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
+        let val l_e = ref (!jexc) in
+        jexc := 0w0;
+        (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_VIEWERROR (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+          ignore (jm_put_4__hSOSU (SelectExistingView__uget_logUtil (!this), jgetf_EXCEPTION (SelectExistingView__uget_commonStrings (!this)), !this, jr_str ("view"), !l_e));
+          (if ((!jexc) <> 0w0) then (
+            (jres := 0w0; raise JRet)
+          ) else ())
+        ) else ());
+        ignore (jthrow (!l_e));
+        (if ((!jexc) <> 0w0) then (
+          (jres := 0w0; raise JRet)
+        ) else ())
+        end
+      ) else ());
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+    )) handle JRet => ();
+    !jres
+  end
+

@@ -1,0 +1,265 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage admin.taghelpers *)
+(* jclass StaticPagesHelper extends BasicTable *)
+(* jfield StaticPagesHelper logUtil portion *)
+val StaticPagesHelper__sinit : jl ref = ref 0w0
+fun StaticPagesHelper__clinit () : jl =
+  let
+  in
+    (
+      if ((!StaticPagesHelper__sinit) <> 0w0) then (
+        0w0
+      ) else (
+        StaticPagesHelper__sinit := 0w1;
+        ignore (BasicTable__clinit ());
+        0w0
+      )
+    )
+  end
+fun StaticPagesHelper__initFields (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      ignore (StaticPagesHelper__uset_logUtil (!this, LogUtil__s_getInstance_0 ()));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+    )
+  end
+fun StaticPagesHelper__init_2 (this : jl, p_hashMap : jl, p_pageContext : jl) : jl =
+  let
+    val this = ref this
+    val p_hashMap = ref p_hashMap
+    val p_pageContext = ref p_pageContext
+  in
+    (
+      let val l_hashMap = ref (!p_hashMap) in
+      let val l_pageContext = ref (!p_pageContext) in
+      ignore (BasicTable__init_0 (!this));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (StaticPagesHelper__initFields (!this));
+        ignore (StaticPagesHelper__uset_portion (!this, Portion__new_1 (!l_hashMap)));
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+      end end
+    )
+  end
+fun StaticPagesHelper__new_2 (p_hashMap : jl, p_pageContext : jl) : jl =
+  let
+    val p_hashMap = ref p_hashMap
+    val p_pageContext = ref p_pageContext
+  in
+    (
+      ignore (StaticPagesHelper__clinit ());
+      let val this = ref (jnew (jcid_StaticPagesHelper, jsize_StaticPagesHelper)) in
+      ignore (StaticPagesHelper__init_2 (!this, !p_hashMap, !p_pageContext));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        (!this)
+      )
+      end
+    )
+  end
+fun StaticPagesHelper__m_drop_0 (this : jl) : jl =
+  let
+    val this = ref this
+    val jres = ref 0w0
+  in
+    (jres := (
+      ((while true do (
+          (
+            let val l_success = ref (jm_dropTable_0 (jm_getStaticPagesEntityInstance_0 (StaticPagesEntityFactory__s_getInstance_0 ()))) in
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+              ignore (jm_putF_3__hSOS (StaticPagesHelper__uget_logUtil (!this), !l_success, !this, jgetf_DROP (StaticPagesHelper__uget_commonStrings (!this))));
+              (if ((!jexc) <> 0w0) then (
+                raise JBreak
+              ) else ())
+            ) else ());
+            (jres := (!l_success); raise JRet)
+            end
+          )
+        )) handle JBreak => ());
+      if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
+        let val l_e = ref (!jexc) in
+        jexc := 0w0;
+        let val l_error = ref (jr_str ("Failed to drop staticpages table")) in
+        (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+          ignore (jm_put_4__hSOSU (StaticPagesHelper__uget_logUtil (!this), jgetf_EXCEPTION (StaticPagesHelper__uget_commonStrings (!this)), !this, jgetf_DROP (StaticPagesHelper__uget_commonStrings (!this)), !l_e));
+          (if ((!jexc) <> 0w0) then (
+            (jres := 0w0; raise JRet)
+          ) else ())
+        ) else ());
+        (!l_error)
+        end end
+      ) else (
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+    )) handle JRet => ();
+    !jres
+  end
+fun StaticPagesHelper__m_create_0 (this : jl) : jl =
+  let
+    val this = ref this
+    val jres = ref 0w0
+  in
+    (jres := (
+      ((while true do (
+          (
+            let val l_success = ref (jm_createTable_0 (jm_getStaticPagesEntityInstance_0 (StaticPagesEntityFactory__s_getInstance_0 ()))) in
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+              ignore (jm_putF_3__hSOS (StaticPagesHelper__uget_logUtil (!this), !l_success, !this, jr_str ("create()")));
+              (if ((!jexc) <> 0w0) then (
+                raise JBreak
+              ) else ())
+            ) else ());
+            (jres := (!l_success); raise JRet)
+            end
+          )
+        )) handle JBreak => ());
+      if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
+        let val l_e = ref (!jexc) in
+        jexc := 0w0;
+        let val l_error = ref (jr_str ("Failed to create new staticpage table")) in
+        (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+          ignore (jm_put_4__hSOSU (StaticPagesHelper__uget_logUtil (!this), jgetf_EXCEPTION (StaticPagesHelper__uget_commonStrings (!this)), !this, jr_str ("create()"), !l_e));
+          (if ((!jexc) <> 0w0) then (
+            (jres := 0w0; raise JRet)
+          ) else ())
+        ) else ());
+        (!l_error)
+        end end
+      ) else (
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+    )) handle JRet => ();
+    !jres
+  end
+fun StaticPagesHelper__m_restore_0 (this : jl) : jl =
+  let
+    val this = ref this
+    val jres = ref 0w0
+  in
+    (jres := (
+      ((while true do (
+          (
+            let val l_success = ref (jr_str ("Restore Successful")) in
+            let val l_result = ref (jm_restoreTable_2__hUO (AbSqlTableUtil__s_getInstance_0 (), jm_getStaticPagesEntityInstance_0 (StaticPagesEntityFactory__s_getInstance_0 ()), StaticPagesHelper__uget_portion (!this))) in
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+              ignore (jm_putF_3__hSOS (StaticPagesHelper__uget_logUtil (!this), !l_success, !this, jr_str ("restore()")));
+              (if ((!jexc) <> 0w0) then (
+                raise JBreak
+              ) else ())
+            ) else ());
+            (jres := (!l_result); raise JRet)
+            end end
+          )
+        )) handle JBreak => ());
+      if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
+        let val l_e = ref (!jexc) in
+        jexc := 0w0;
+        let val l_error = ref (jr_str ("Failed to restore backup")) in
+        (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+          ignore (jm_put_4__hSOSU (StaticPagesHelper__uget_logUtil (!this), jgetf_EXCEPTION (StaticPagesHelper__uget_commonStrings (!this)), !this, jr_str ("restore()"), !l_e));
+          (if ((!jexc) <> 0w0) then (
+            (jres := 0w0; raise JRet)
+          ) else ())
+        ) else ());
+        (!l_error)
+        end end
+      ) else (
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+    )) handle JRet => ();
+    !jres
+  end
+fun StaticPagesHelper__m_backup_0 (this : jl) : jl =
+  let
+    val this = ref this
+    val jres = ref 0w0
+  in
+    (jres := (
+      ((while true do (
+          (
+            let val l_success = ref (jr_str ("Restore Successful")) in
+            let val l_result = ref (jm_backupTable_1__hU (AbSqlTableUtil__s_getInstance_0 (), jm_getStaticPagesEntityInstance_0 (StaticPagesEntityFactory__s_getInstance_0 ()))) in
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ());
+            (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGS (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+              ignore (jm_putF_3__hSOS (StaticPagesHelper__uget_logUtil (!this), !l_success, !this, jr_str ("backup()")));
+              (if ((!jexc) <> 0w0) then (
+                raise JBreak
+              ) else ())
+            ) else ());
+            (jres := (!l_result); raise JRet)
+            end end
+          )
+        )) handle JBreak => ());
+      if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
+        let val l_e = ref (!jexc) in
+        jexc := 0w0;
+        let val l_error = ref (jr_str ("Failed to make backup")) in
+        (if (jm_contains_1__hU (LogConfigTypes__sget_LOGGING (), jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0 ())) <> 0w0) then (
+          ignore (jm_put_4__hSOSU (StaticPagesHelper__uget_logUtil (!this), jgetf_EXCEPTION (StaticPagesHelper__uget_commonStrings (!this)), !this, jr_str ("backup()"), !l_e));
+          (if ((!jexc) <> 0w0) then (
+            (jres := 0w0; raise JRet)
+          ) else ())
+        ) else ());
+        (!l_error)
+        end end
+      ) else (
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+    )) handle JRet => ();
+    !jres
+  end
+
