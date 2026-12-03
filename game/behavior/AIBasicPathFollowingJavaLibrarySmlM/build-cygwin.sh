@@ -10,7 +10,9 @@
 # initializer.
 # SML/NJ loads the program (use) through a driver: SML type checks every declaration before it runs it, so a name no file
 # defines, a call with the wrong number or types of arguments and a syntax error fail it; then every static initializer
-# runs, and a Java exception one leaves pending or an uncaught SML exception fails it. No game is started.
+# runs: a Java exception one leaves pending is reported ("SML static initializer X left exception E", every such line is
+# printed) and reset (SML Tier 3, as Terra and V), an uncaught SML exception fails it, and the run must end with
+# "SML static initializers run: N (K left an exception)". No game is started.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The compiler is sml.bat of SML/NJ: the check runs its runtime (bin/.run/run.x86-win32.exe) with the sml heap
@@ -128,9 +130,17 @@ status=$?
 echo "SML time: $(( $(date +%s) - start )) s"
 # SML/NJ reports file:line.col Error: ... with the detail on the next lines
 echo "$output" | grep -A6 -E ' Error: |^SML check failed|uncaught exception|static initializer: ' | head -200
+# Every static initializer that left a Java exception (reported and reset by the program, SML Tier 3), all of them
+echo "$output" | grep -E '^SML static initializer .* left exception '
 echo "$output" | grep -E '^SML (static initializers run|program loaded)' | head -5
 errors="$(echo "$output" | grep -c -E ' Error: |^SML check failed')"
 loaded="$(echo "$output" | grep -c -E '^SML program loaded')"
+# The run of every static initializer must end with its count line (a run that stopped early has none)
+counted="$(echo "$output" | grep -c -E '^SML static initializers run: [0-9]+ \([0-9]+ left an exception\)')"
+if [ "$counted" != "1" ]; then
+    echo "SML static initializers count line missing"
+    errors=$((errors + 1))
+fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have (stubbed) or a function or global defined twice fails the module
 stubbed="$(echo "$generated" | grep -c -E '^Sml (missing class|unresolved|duplicate)')"
