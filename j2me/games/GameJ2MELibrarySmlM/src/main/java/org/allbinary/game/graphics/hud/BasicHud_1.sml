@@ -117,7 +117,7 @@ fun BasicHud_1__init_4 (this : jl, p_location : jl, p_direction : jl, p_bufferZo
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+                ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -155,7 +155,7 @@ fun BasicHud_1__new_4 (p_location : jl, p_direction : jl, p_bufferZone : jl, p_b
       end
     )
   end
-fun BasicHud_1__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun BasicHud_1__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -289,7 +289,7 @@ fun BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII (this : jl, p_width : jl, p_
       end end end end end end end end
     )
   end
-fun BasicHud_1__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -305,7 +305,7 @@ fun BasicHud_1__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun BasicHud_1__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChangeEvent : jl) : jl =
+fun BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEvent = ref p_displayChangeEvent
@@ -410,7 +410,7 @@ fun BasicHud_1__m_setX_1__pI (this : jl, p_x : jl) : jl =
       end
     )
   end
-fun BasicHud_1__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun BasicHud_1__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -450,7 +450,7 @@ fun BasicHud_1__m_getY_0 (this : jl) : jl =
       (BasicHud_1__uget_y (!this))
     )
   end
-fun BasicHud_1__m_paintSSO_4__pOSSI (this : jl, p_graphics : jl, p_string : jl, p_string2 : jl, p_offset : jl) : jl =
+fun BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int (this : jl, p_graphics : jl, p_string : jl, p_string2 : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -463,7 +463,7 @@ fun BasicHud_1__m_paintSSO_4__pOSSI (this : jl, p_graphics : jl, p_string : jl, 
       let val l_string = ref (!p_string) in
       let val l_string2 = ref (!p_string2) in
       let val l_offset = ref (!p_offset) in
-      ignore (jm_process_1__hO (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -487,7 +487,7 @@ fun BasicHud_1__m_paintSSO_4__pOSSI (this : jl, p_graphics : jl, p_string : jl, 
       end end end end
     )
   end
-fun BasicHud_1__m_paintSSOO_5__pOSSII (this : jl, p_graphics : jl, p_string : jl, p_string2 : jl, p_offset : jl, p_offset2 : jl) : jl =
+fun BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int (this : jl, p_graphics : jl, p_string : jl, p_string2 : jl, p_offset : jl, p_offset2 : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -502,7 +502,7 @@ fun BasicHud_1__m_paintSSOO_5__pOSSII (this : jl, p_graphics : jl, p_string : jl
       let val l_string2 = ref (!p_string2) in
       let val l_offset = ref (!p_offset) in
       let val l_offset2 = ref (!p_offset2) in
-      ignore (jm_process_1__hO (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -526,7 +526,7 @@ fun BasicHud_1__m_paintSSOO_5__pOSSII (this : jl, p_graphics : jl, p_string : jl
       end end end end end
     )
   end
-fun BasicHud_1__m_paintDXY_9__pOAIIAIIII (this : jl, p_graphics : jl, p_charArray : jl, p_offset : jl, p_len : jl, p_charArray2 : jl, p_offset2 : jl, p_len2 : jl, p_xOffset : jl, p_xOffset2 : jl) : jl =
+fun BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int (this : jl, p_graphics : jl, p_charArray : jl, p_offset : jl, p_len : jl, p_charArray2 : jl, p_offset2 : jl, p_len2 : jl, p_xOffset : jl, p_xOffset2 : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -549,7 +549,7 @@ fun BasicHud_1__m_paintDXY_9__pOAIIAIIII (this : jl, p_graphics : jl, p_charArra
       let val l_len2 = ref (!p_len2) in
       let val l_xOffset = ref (!p_xOffset) in
       let val l_xOffset2 = ref (!p_xOffset2) in
-      ignore (jm_process_1__hO (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -561,11 +561,11 @@ fun BasicHud_1__m_paintDXY_9__pOAIIAIIII (this : jl, p_graphics : jl, p_charArra
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray, !l_offset, !l_len, ji (((BasicHud_1__uget_x (!this)) + (!l_xOffset))), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
+            ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray, !l_offset, !l_len, ji (((BasicHud_1__uget_x (!this)) + (!l_xOffset))), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray2, !l_offset2, !l_len2, ji (((BasicHud_1__uget_x (!this)) + (!l_xOffset2))), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
+              ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray2, !l_offset2, !l_len2, ji (((BasicHud_1__uget_x (!this)) + (!l_xOffset2))), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -579,7 +579,7 @@ fun BasicHud_1__m_paintDXY_9__pOAIIAIIII (this : jl, p_graphics : jl, p_charArra
       end end end end end end end end end
     )
   end
-fun BasicHud_1__m_paintDX_8__pOAIIAIII (this : jl, p_graphics : jl, p_charArray : jl, p_offset : jl, p_len : jl, p_charArray2 : jl, p_offset2 : jl, p_len2 : jl, p_xOffset : jl) : jl =
+fun BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int (this : jl, p_graphics : jl, p_charArray : jl, p_offset : jl, p_len : jl, p_charArray2 : jl, p_offset2 : jl, p_len2 : jl, p_xOffset : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -600,7 +600,7 @@ fun BasicHud_1__m_paintDX_8__pOAIIAIII (this : jl, p_graphics : jl, p_charArray 
       let val l_offset2 = ref (!p_offset2) in
       let val l_len2 = ref (!p_len2) in
       let val l_xOffset = ref (!p_xOffset) in
-      ignore (jm_process_1__hO (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -612,11 +612,11 @@ fun BasicHud_1__m_paintDX_8__pOAIIAIII (this : jl, p_graphics : jl, p_charArray 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray, !l_offset, !l_len, BasicHud_1__uget_x (!this), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
+            ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray, !l_offset, !l_len, BasicHud_1__uget_x (!this), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray2, !l_offset2, !l_len2, ji (((BasicHud_1__uget_x (!this)) + (!l_xOffset))), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
+              ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray2, !l_offset2, !l_len2, ji (((BasicHud_1__uget_x (!this)) + (!l_xOffset))), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -630,7 +630,7 @@ fun BasicHud_1__m_paintDX_8__pOAIIAIII (this : jl, p_graphics : jl, p_charArray 
       end end end end end end end end
     )
   end
-fun BasicHud_1__m_paintOffsetAndLength_4__pOAII (this : jl, p_graphics : jl, p_charArray : jl, p_offset : jl, p_len : jl) : jl =
+fun BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int (this : jl, p_graphics : jl, p_charArray : jl, p_offset : jl, p_len : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -643,7 +643,7 @@ fun BasicHud_1__m_paintOffsetAndLength_4__pOAII (this : jl, p_graphics : jl, p_c
       let val l_charArray = ref (!p_charArray) in
       let val l_offset = ref (!p_offset) in
       let val l_len = ref (!p_len) in
-      ignore (jm_process_1__hO (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -655,7 +655,7 @@ fun BasicHud_1__m_paintOffsetAndLength_4__pOAII (this : jl, p_graphics : jl, p_c
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray, !l_offset, !l_len, BasicHud_1__uget_x (!this), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
+            ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray, !l_offset, !l_len, BasicHud_1__uget_x (!this), !l_y, jm_getAnchor_0 (BasicHud_1__uget_hudGraphicsPosition (!this))));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -668,7 +668,7 @@ fun BasicHud_1__m_paintOffsetAndLength_4__pOAII (this : jl, p_graphics : jl, p_c
       end end end end
     )
   end
-fun BasicHud_1__m_paintString_2__pOS (this : jl, p_graphics : jl, p_string : jl) : jl =
+fun BasicHud_1__m_paintString_2__pOS__xGraphics_String (this : jl, p_graphics : jl, p_string : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -677,7 +677,7 @@ fun BasicHud_1__m_paintString_2__pOS (this : jl, p_graphics : jl, p_string : jl)
     (
       let val l_graphics = ref (!p_graphics) in
       let val l_string = ref (!p_string) in
-      ignore (jm_process_1__hO (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicHud_1__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

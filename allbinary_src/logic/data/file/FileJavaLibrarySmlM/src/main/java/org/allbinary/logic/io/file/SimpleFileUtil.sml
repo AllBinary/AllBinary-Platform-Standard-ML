@@ -148,7 +148,7 @@ fun SimpleFileUtil__s_nullReader_0 () : jl =
       (NullReader__sget_NULL_READER ())
     )
   end
-fun SimpleFileUtil__m_loadFileAsList_3__pOIA (this : jl, p_inputStream : jl, p_max : jl, p_byteArray1 : jl) : jl =
+fun SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA (this : jl, p_inputStream : jl, p_max : jl, p_byteArray1 : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -159,11 +159,11 @@ fun SimpleFileUtil__m_loadFileAsList_3__pOIA (this : jl, p_inputStream : jl, p_m
       let val l_inputStream = ref (!p_inputStream) in
       let val l_max = ref (!p_max) in
       let val l_byteArray1 = ref (!p_byteArray1) in
-      (jm_loadFileAsListReturnLine_4__hOIAI (!this, !l_inputStream, !l_max, !l_byteArray1, 0w0))
+      (jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int (!this, !l_inputStream, !l_max, !l_byteArray1, 0w0))
       end end end
     )
   end
-fun SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this : jl, p_inputStream : jl, p_max : jl, p_byteArray1 : jl, p_includeReturnLine : jl) : jl =
+fun SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int (this : jl, p_inputStream : jl, p_max : jl, p_byteArray1 : jl, p_includeReturnLine : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -191,11 +191,11 @@ fun SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this : jl, p_inputStrea
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_byteArray := (jm_getByteArray_3__hOOA (SimpleFileUtil__uget_streamUtil (!this), !l_inputStream, !l_outputStream2, !l_byteArray1));
+                l_byteArray := (jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (SimpleFileUtil__uget_streamUtil (!this), !l_inputStream, !l_outputStream2, !l_byteArray1));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_close_1__hO (SimpleFileUtil__uget_streamUtil (!this), !l_inputStream));
+                ignore (jm_close_1__hO__xInputStream (SimpleFileUtil__uget_streamUtil (!this), !l_inputStream));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -206,7 +206,7 @@ fun SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this : jl, p_inputStrea
           (if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
             let val l_e = ref (!jexc) in
             jexc := 0w0;
-            ignore (jm_close_1__hO (SimpleFileUtil__uget_streamUtil (!this), !l_inputStream));
+            ignore (jm_close_1__hO__xInputStream (SimpleFileUtil__uget_streamUtil (!this), !l_inputStream));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -271,7 +271,7 @@ fun SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this : jl, p_inputStrea
     )) handle JRet => ();
     !jres
   end
-fun SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (this : jl, p_stringArray : jl) : jl =
+fun SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA (this : jl, p_stringArray : jl) : jl =
   let
     val this = ref this
     val p_stringArray = ref p_stringArray
@@ -285,13 +285,13 @@ fun SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (this : jl, p_stringA
         let val l_size = ref (jr_alen (!l_stringArray)) in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N71858 = ref true in
+          let val jfirst_N73413 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N71858) then (
+                (if not (!jfirst_N73413) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N71858 := false;
+                jfirst_N73413 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());

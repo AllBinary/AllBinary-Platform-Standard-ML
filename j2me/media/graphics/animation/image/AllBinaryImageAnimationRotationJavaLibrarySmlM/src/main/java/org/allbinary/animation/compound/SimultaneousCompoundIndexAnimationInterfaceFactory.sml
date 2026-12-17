@@ -111,13 +111,13 @@ fun SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI (thi
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (jm_getOrCreate_1__hA (!this, !l_animationInterfaceArray))
+          (jm_getOrCreate_1__hA__xIndexedAnimationA (!this, !l_animationInterfaceArray))
         )
       )
       end end end
     )
   end
-fun SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA (this : jl, p_animationInterfaceArray : jl) : jl =
+fun SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA (this : jl, p_animationInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_animationInterfaceArray = ref p_animationInterfaceArray
@@ -136,7 +136,7 @@ fun SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInter
       (SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray (!this))
     )
   end
-fun SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

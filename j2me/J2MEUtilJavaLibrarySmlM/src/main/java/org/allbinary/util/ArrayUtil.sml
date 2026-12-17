@@ -85,7 +85,7 @@ fun ArrayUtil__s_getInstance_0 () : jl =
       (ArrayUtil__sget_instance ())
     )
   end
-fun ArrayUtil__m_copyOf_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOf_2__pAI__xAnyA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -98,7 +98,7 @@ fun ArrayUtil__m_copyOf_2__pAI (this : jl, p_original : jl, p_newLength : jl) : 
       end end
     )
   end
-fun ArrayUtil__m_copyOfType_3__pAIO (this : jl, p_original : jl, p_newLength : jl, p_newType : jl) : jl =
+fun ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class (this : jl, p_original : jl, p_newLength : jl, p_newType : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -123,7 +123,7 @@ fun ArrayUtil__m_copyOfType_3__pAIO (this : jl, p_original : jl, p_newLength : j
       end end end end
     )
   end
-fun ArrayUtil__m_copyOfbyte_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -146,7 +146,7 @@ fun ArrayUtil__m_copyOfbyte_2__pAI (this : jl, p_original : jl, p_newLength : jl
       end end end
     )
   end
-fun ArrayUtil__m_copyOfshort_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOfshort_2__pAI__xshortA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -169,7 +169,7 @@ fun ArrayUtil__m_copyOfshort_2__pAI (this : jl, p_original : jl, p_newLength : j
       end end end
     )
   end
-fun ArrayUtil__m_copyOfint_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOfint_2__pAI__xintA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -192,7 +192,7 @@ fun ArrayUtil__m_copyOfint_2__pAI (this : jl, p_original : jl, p_newLength : jl)
       end end end
     )
   end
-fun ArrayUtil__m_copyOflong_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOflong_2__pAI__xlongA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -215,7 +215,7 @@ fun ArrayUtil__m_copyOflong_2__pAI (this : jl, p_original : jl, p_newLength : jl
       end end end
     )
   end
-fun ArrayUtil__m_copyOfchar_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOfchar_2__pAI__xcharA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -238,7 +238,7 @@ fun ArrayUtil__m_copyOfchar_2__pAI (this : jl, p_original : jl, p_newLength : jl
       end end end
     )
   end
-fun ArrayUtil__m_copyOffloat_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -261,7 +261,7 @@ fun ArrayUtil__m_copyOffloat_2__pAI (this : jl, p_original : jl, p_newLength : j
       end end end
     )
   end
-fun ArrayUtil__m_copyOfdouble_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -284,7 +284,7 @@ fun ArrayUtil__m_copyOfdouble_2__pAI (this : jl, p_original : jl, p_newLength : 
       end end end
     )
   end
-fun ArrayUtil__m_copyOfboolean_2__pAI (this : jl, p_original : jl, p_newLength : jl) : jl =
+fun ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int (this : jl, p_original : jl, p_newLength : jl) : jl =
   let
     val this = ref this
     val p_original = ref p_original
@@ -307,7 +307,7 @@ fun ArrayUtil__m_copyOfboolean_2__pAI (this : jl, p_original : jl, p_newLength :
       end end end
     )
   end
-fun ArrayUtil__m_reverse_1__pA (this : jl, p_intArray : jl) : jl =
+fun ArrayUtil__m_reverse_1__pA__xintA (this : jl, p_intArray : jl) : jl =
   let
     val this = ref this
     val p_intArray = ref p_intArray
@@ -353,7 +353,7 @@ fun ArrayUtil__m_reverse_1__pA (this : jl, p_intArray : jl) : jl =
       end end end end
     )
   end
-fun ArrayUtil__m_flip_3__pAII (this : jl, p_intArray : jl, p_width : jl, p_height : jl) : jl =
+fun ArrayUtil__m_flip_3__pAII__xintA_int_int (this : jl, p_intArray : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_intArray = ref p_intArray
@@ -425,7 +425,7 @@ fun ArrayUtil__m_flip_3__pAII (this : jl, p_intArray : jl, p_width : jl, p_heigh
       end end end end end end end
     )
   end
-fun ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (this : jl, p_twoDimensionalIntArray : jl) : jl =
+fun ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA (this : jl, p_twoDimensionalIntArray : jl) : jl =
   let
     val this = ref this
     val p_twoDimensionalIntArray = ref p_twoDimensionalIntArray
@@ -513,7 +513,7 @@ fun ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (this : jl, p_twoDimension
       end end
     )
   end
-fun ArrayUtil__m_toStringFromObjectArray_1__pA (this : jl, p_objectArray : jl) : jl =
+fun ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA (this : jl, p_objectArray : jl) : jl =
   let
     val this = ref this
     val p_objectArray = ref p_objectArray
@@ -563,7 +563,7 @@ fun ArrayUtil__m_toStringFromObjectArray_1__pA (this : jl, p_objectArray : jl) :
       end end
     )
   end
-fun ArrayUtil__m_toStringFromByteArray_1__pA (this : jl, p_byteArray : jl) : jl =
+fun ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA (this : jl, p_byteArray : jl) : jl =
   let
     val this = ref this
     val p_byteArray = ref p_byteArray

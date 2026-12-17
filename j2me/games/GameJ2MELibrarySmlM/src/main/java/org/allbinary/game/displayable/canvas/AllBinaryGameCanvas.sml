@@ -391,7 +391,7 @@ fun AllBinaryGameCanvas__init_5 (this : jl, p_commandListener : jl, p_gameLayerM
           0w0
         ) else (
           ignore (AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface (!this, !l_gameInitializationInterfaceFactoryInterface));
-          ignore (jm_init_2__hOZ (!this, !l_gameLayerManager, !l_buffered));
+          ignore (jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean (!this, !l_gameLayerManager, !l_buffered));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -463,7 +463,7 @@ fun AllBinaryGameCanvas__new_5 (p_commandListener : jl, p_gameLayerManager : jl,
       end
     )
   end
-fun AllBinaryGameCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -477,7 +477,7 @@ fun AllBinaryGameCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START (AllBinaryGameCanvas__uget_commonStrings (!this))), jgetf_FD_WIDTH (AllBinaryGameCanvas__uget_canvasStrings (!this))), MyFontProcessor__s_defaultCharWidth_1__hO (!l_font)), jgetf_FD_HEIGHT (AllBinaryGameCanvas__uget_canvasStrings (!this))), jm_getHeight_0 (!l_font))), !this, jgetf_UPDATE_MEASUREMENT (AllBinaryGameCanvas__uget_canvasStrings (!this))));
+            ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START (AllBinaryGameCanvas__uget_commonStrings (!this))), jgetf_FD_WIDTH (AllBinaryGameCanvas__uget_canvasStrings (!this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font)), jgetf_FD_HEIGHT (AllBinaryGameCanvas__uget_canvasStrings (!this))), jm_getHeight_0 (!l_font))), !this, jgetf_UPDATE_MEASUREMENT (AllBinaryGameCanvas__uget_canvasStrings (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -485,7 +485,7 @@ fun AllBinaryGameCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_updateMeasurement_1__hO (AllBinaryGameCanvas__uget_myFormUtil (!this), !l_graphics));
+            ignore (jm_updateMeasurement_1__hO__xGraphics (AllBinaryGameCanvas__uget_myFormUtil (!this), !l_graphics));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -497,7 +497,7 @@ fun AllBinaryGameCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_init_1__hO (!l_basicPopupMenuPaintable, !l_popupMenuRectangle));
+            ignore (jm_init_1__hO__xRectangle (!l_basicPopupMenuPaintable, !l_popupMenuRectangle));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -506,7 +506,7 @@ fun AllBinaryGameCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) 
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_init_1__hO (!l_popupMenuInputProcessor, !l_popupMenuRectangle));
+              ignore (jm_init_1__hO__xRectangle (!l_popupMenuInputProcessor, !l_popupMenuRectangle));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -567,7 +567,7 @@ fun AllBinaryGameCanvas__m_setCurrentThread_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun AllBinaryGameCanvas__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -583,7 +583,7 @@ fun AllBinaryGameCanvas__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChangeEvent : jl) : jl =
+fun AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEvent = ref p_displayChangeEvent
@@ -623,7 +623,7 @@ fun AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChang
     )) handle JRet => ();
     !jres
   end
-fun AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (this : jl, p_displayChangeEvent : jl) : jl =
+fun AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent (this : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEvent = ref p_displayChangeEvent
@@ -639,7 +639,7 @@ fun AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (this : jl, p_displayChange
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_init_2__hOO (AllBinaryGameCanvas__uget_menuForm (!this), !l_rectangle, !l_formType));
+          ignore (jm_init_2__hOO__xRectangle_FormType (AllBinaryGameCanvas__uget_menuForm (!this), !l_rectangle, !l_formType));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -704,11 +704,11 @@ fun AllBinaryGameCanvas__m_initPopupMenu_0 (this : jl) : jl =
           (jres := 0w0; raise JRet)
         ) else ());
         (if (jm_isFeature_1__hU (!l_features, jgetf_TOUCH_ENABLED (AllBinaryGameCanvas__uget_touchFeatureFactory (!this))) <> 0w0) then (
-          ignore (jm_setOpenMenuPaintable_1__hO (!this, BasicPopupMenuPaintable__new_3 (!l_popupMenuRectangle, jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager (!this)), jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager (!this)))));
+          ignore (jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable (!this, BasicPopupMenuPaintable__new_3 (!l_popupMenuRectangle, jm_getBackgroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager (!this)), jm_getForegroundBasicColor_0 (AllBinaryGameCanvas__uget_gameLayerManager (!this)))));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_setPopupMenuInputProcessor_1__hO (!this, PopupMenuInputProcessor__new_4 (BasicArrayListD__new_0 (), 0wxFFFFFFFFFFFFFFFF, !this, !l_popupMenuRectangle)));
+          ignore (jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor (!this, PopupMenuInputProcessor__new_4 (BasicArrayListD__new_0 (), 0wxFFFFFFFFFFFFFFFF, !this, !l_popupMenuRectangle)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -808,7 +808,7 @@ fun AllBinaryGameCanvas__m_initMenu2_0 (this : jl) : jl =
                           0w0
                         ) else (
                           (if ((!l_scrollSelectionForm) <> (ScrollSelectionFormNoneFactory__s_getInstance_0 ())) then (
-                            ignore (jm_setFormPaintable_1__hO (!this, FormPaintable__new_1 (!l_scrollSelectionForm)));
+                            ignore (jm_setFormPaintable_1__hO__xFormPaintable (!this, FormPaintable__new_1 (!l_scrollSelectionForm)));
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ())
@@ -901,13 +901,13 @@ fun AllBinaryGameCanvas__m_updateMenu2_0 (this : jl) : jl =
                 let val l_size = ref (jr_alen (!l_items)) in
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N112075 = ref true in
+                  let val jfirst_N112531 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N112075) then (
+                        (if not (!jfirst_N112531) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N112075 := false;
+                        jfirst_N112531 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());
@@ -930,7 +930,7 @@ fun AllBinaryGameCanvas__m_updateMenu2_0 (this : jl) : jl =
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_init_2__hOO (!l_scrollSelectionForm, !l_rectangle, !l_formType));
+                      ignore (jm_init_2__hOO__xRectangle_FormType (!l_scrollSelectionForm, !l_rectangle, !l_formType));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
@@ -1232,7 +1232,7 @@ fun AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 (this : jl) : jl =
     val this = ref this
   in
     (
-      ignore (jm_setProcessGameProcessor_1__hO (!this, GameProcessor__new_1 (!this)));
+      ignore (jm_setProcessGameProcessor_1__hO__xGameProcessor (!this, GameProcessor__new_1 (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -1253,7 +1253,7 @@ fun AllBinaryGameCanvas__m_initSpecialPaint_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_init_2__pOZ (this : jl, p_gameLayerManager : jl, p_buffered : jl) : jl =
+fun AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (this : jl, p_gameLayerManager : jl, p_buffered : jl) : jl =
   let
     val this = ref this
     val p_gameLayerManager = ref p_gameLayerManager
@@ -1271,7 +1271,7 @@ fun AllBinaryGameCanvas__m_init_2__pOZ (this : jl, p_gameLayerManager : jl, p_bu
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setLayerManager_1__hO (!this, !l_gameLayerManager));
+          ignore (jm_setLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_gameLayerManager));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -1329,7 +1329,7 @@ fun AllBinaryGameCanvas__m_init_2__pOZ (this : jl, p_gameLayerManager : jl, p_bu
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
-                        ignore (jm_setEndGameStatePaintable_1__hO (!this, EndGamePaintable__new_1 (!this)));
+                        ignore (jm_setEndGameStatePaintable_1__hO__xEndGamePaintable (!this, EndGamePaintable__new_1 (!this)));
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
@@ -1409,7 +1409,7 @@ fun AllBinaryGameCanvas__m_mediaInit_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_initConfigurable_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -1499,14 +1499,14 @@ fun AllBinaryGameCanvas__m_initConfigurable_1__pO (this : jl, p_abeClientInforma
     )) handle JRet => ();
     !jres
   end
-fun AllBinaryGameCanvas__m_initApp_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
   in
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
-      ignore (jm_initConfigurable_1__hO (!this, !l_abeClientInformation));
+      ignore (jm_initConfigurable_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -1552,7 +1552,7 @@ fun AllBinaryGameCanvas__m_initTouch_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0 (), !l_gameInitializedEvent));
+            ignore (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0 (), !l_gameInitializedEvent));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -1580,7 +1580,7 @@ fun AllBinaryGameCanvas__m_initTouch_0 (this : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO (this : jl, p_nextTouchInput : jl) : jl =
+fun AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput (this : jl, p_nextTouchInput : jl) : jl =
   let
     val this = ref this
     val p_nextTouchInput = ref p_nextTouchInput
@@ -1659,7 +1659,7 @@ fun AllBinaryGameCanvas__m_postInitTouch_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -1674,7 +1674,7 @@ fun AllBinaryGameCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+          ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -1758,7 +1758,7 @@ fun AllBinaryGameCanvas__m_addCommands_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun AllBinaryGameCanvas__m_itemStateChanged_1__pO (this : jl, p_item : jl) : jl =
+fun AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -1782,12 +1782,12 @@ fun AllBinaryGameCanvas__m_itemStateChanged_1__pO (this : jl, p_item : jl) : jl 
                 raise JBreak
               ) else ());
               (if (jm_isExclusive_1__hS (!l_gameFeatureUtil, !l_itemLabel) <> 0w0) then (
-                ignore (jm_updateExclusiveForChoiceGroup_1__hO (!l_gameFeatureUtil, !l_item));
+                ignore (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup (!l_gameFeatureUtil, !l_item));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
               ) else (
-                ignore (jm_updateMultiple_1__hO (!l_gameFeatureUtil, !l_item));
+                ignore (jm_updateMultiple_1__hO__xChoiceGroup (!l_gameFeatureUtil, !l_item));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -1898,7 +1898,7 @@ fun AllBinaryGameCanvas__m_getLayerManager_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_gameLayerManager (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setLayerManager_1__pO (this : jl, p_layerManager : jl) : jl =
+fun AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -2004,14 +2004,14 @@ fun AllBinaryGameCanvas__m_getGameState_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_gameState (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setGameState_1__pO (this : jl, p_gameState : jl) : jl =
+fun AllBinaryGameCanvas__m_setGameState_1__pO__xGameState (this : jl, p_gameState : jl) : jl =
   let
     val this = ref this
     val p_gameState = ref p_gameState
   in
     (
       let val l_gameState = ref (!p_gameState) in
-      ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings (!this))), jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil (!this), !l_gameState))), !this, jgetf_SET_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings (!this))));
+      ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings (!this))), jm_toString_1__hO__xGameState (AllBinaryGameCanvas__uget_stringUtil (!this), !l_gameState))), !this, jgetf_SET_GAME_STATE (AllBinaryGameCanvas__uget_gameStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2118,13 +2118,13 @@ fun AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (ji (((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList (!this))) - 0w1))) in
-          let val jfirst_N120916 = ref true in
+          let val jfirst_N121372 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N120916) then (
+                (if not (!jfirst_N121372) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N120916 := false;
+                jfirst_N121372 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -2132,7 +2132,7 @@ fun AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_removeKeyInputListener_1__hO (!this, !l_playerGameInput));
+                ignore (jm_removeKeyInputListener_1__hO__xPlayerGameInput (!this, !l_playerGameInput));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -2153,14 +2153,14 @@ fun AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_removeKeyInputListener_1__pO (this : jl, p_playerGameInput : jl) : jl =
+fun AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput (this : jl, p_playerGameInput : jl) : jl =
   let
     val this = ref this
     val p_playerGameInput = ref p_playerGameInput
   in
     (
       let val l_playerGameInput = ref (!p_playerGameInput) in
-      ignore (jm_removeListener_1__hO (AllBinaryGameCanvas__uget_gameKeyEventHandler (!this), !l_playerGameInput));
+      ignore (jm_removeListener_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_gameKeyEventHandler (!this), !l_playerGameInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2253,7 +2253,7 @@ fun AllBinaryGameCanvas__m_cleanupGame_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (this : jl, p_resourceLoadingLevel : jl) : jl =
+fun AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel (this : jl, p_resourceLoadingLevel : jl) : jl =
   let
     val this = ref this
     val p_resourceLoadingLevel = ref p_resourceLoadingLevel
@@ -2264,11 +2264,11 @@ fun AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (this : jl, p_resource
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setResourceLoadingLevel_1__hO (!l_gameInitializedEvent, !l_resourceLoadingLevel));
+        ignore (jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel (!l_gameInitializedEvent, !l_resourceLoadingLevel));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0 (), !l_gameInitializedEvent));
+          ignore (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0 (), !l_gameInitializedEvent));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -2294,7 +2294,7 @@ fun AllBinaryGameCanvas__m_loadResources_1__pI (this : jl, p_level : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_fireEvent_1__hO (GameInitializedEventHandler__s_getInstance_0 (), !l_gameInitializedEvent));
+          ignore (jm_fireEvent_1__hO__xGameInitializedEvent (GameInitializedEventHandler__s_getInstance_0 (), !l_gameInitializedEvent));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -2478,13 +2478,13 @@ fun AllBinaryGameCanvas__m_buildGame2_0 (this : jl) : jl =
         let val l_playerGameInput = ref 0w0 in
         (
           let val l_index = ref (ji (((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList (!this))) - 0w1))) in
-          let val jfirst_N123512 = ref true in
+          let val jfirst_N123968 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N123512) then (
+                (if not (!jfirst_N123968) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N123512 := false;
+                jfirst_N123968 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -2500,7 +2500,7 @@ fun AllBinaryGameCanvas__m_buildGame2_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_addKeyInputListener_1__hO (!this, !l_playerGameInput));
+                ignore (jm_addKeyInputListener_1__hO__xPlayerGameInput (!this, !l_playerGameInput));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -2517,14 +2517,14 @@ fun AllBinaryGameCanvas__m_buildGame2_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_addKeyInputListener_1__pO (this : jl, p_playerGameInput : jl) : jl =
+fun AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput (this : jl, p_playerGameInput : jl) : jl =
   let
     val this = ref this
     val p_playerGameInput = ref p_playerGameInput
   in
     (
       let val l_playerGameInput = ref (!p_playerGameInput) in
-      ignore (jm_addListenerForPlayer_2__hOI (GameKeyEventHandler__s_getInstance_0 (), !l_playerGameInput, jm_getPlayerInputId_0 (!l_playerGameInput)));
+      ignore (jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int (GameKeyEventHandler__s_getInstance_0 (), !l_playerGameInput, jm_getPlayerInputId_0 (!l_playerGameInput)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2533,7 +2533,7 @@ fun AllBinaryGameCanvas__m_addKeyInputListener_1__pO (this : jl, p_playerGameInp
       end
     )
   end
-fun AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO (this : jl, p_gameCanvasStartListener : jl) : jl =
+fun AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface (this : jl, p_gameCanvasStartListener : jl) : jl =
   let
     val this = ref this
     val p_gameCanvasStartListener = ref p_gameCanvasStartListener
@@ -2560,7 +2560,7 @@ fun AllBinaryGameCanvas__m_loadState_0 (this : jl) : jl =
           0w0
         ) else (
           (if (((!l_hashtable) <> 0w0) andalso jgt (jm_size_0 (!l_hashtable), 0w0)) then (
-            let val l_levelAsString = ref (jm_get_1__hO (!l_hashtable, GameInfo__sget_LEVEL_NAME ())) in
+            let val l_levelAsString = ref (jm_get_1__hO__xAny (!l_hashtable, GameInfo__sget_LEVEL_NAME ())) in
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -2598,14 +2598,14 @@ fun AllBinaryGameCanvas__m_getLoadStateHashtable_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO (this : jl, p_hashtable : jl) : jl =
+fun AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
   in
     (
       let val l_hashtable = ref (!p_hashtable) in
-      ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (AllBinaryGameCanvas__uget_commonLabels (!this))), jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil (!this), !l_hashtable))), !this, jr_str ("setLoadStateHashtable")));
+      ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (AllBinaryGameCanvas__uget_commonLabels (!this))), jm_toString_1__hO__xABHashtable (AllBinaryGameCanvas__uget_stringUtil (!this), !l_hashtable))), !this, jr_str ("setLoadStateHashtable")));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2632,7 +2632,7 @@ fun AllBinaryGameCanvas__m_getCurrentStateHashtable_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("End: ")), jm_toString_1__hO (AllBinaryGameCanvas__uget_stringUtil (!this), !l_hashtable))), !this, jr_str ("getCurrentStateHashtable")));
+            ignore (jm_putF_3__hSOS (AllBinaryGameCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("End: ")), jm_toString_1__hO__xABHashtable (AllBinaryGameCanvas__uget_stringUtil (!this), !l_hashtable))), !this, jr_str ("getCurrentStateHashtable")));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -2645,7 +2645,7 @@ fun AllBinaryGameCanvas__m_getCurrentStateHashtable_0 (this : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_paintGameOver_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -2661,14 +2661,14 @@ fun AllBinaryGameCanvas__m_paintGameOver_1__pO (this : jl, p_graphics : jl) : jl
       end
     )
   end
-fun AllBinaryGameCanvas__m_draw_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_draw_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_colorFillPaintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2676,7 +2676,7 @@ fun AllBinaryGameCanvas__m_draw_1__pO (this : jl, p_graphics : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_gameSpecificPaintable (!this), !l_graphics));
+          ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_gameSpecificPaintable (!this), !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -2687,14 +2687,14 @@ fun AllBinaryGameCanvas__m_draw_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_clear_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_clear_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_colorFillPaintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_colorFillPaintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2703,14 +2703,14 @@ fun AllBinaryGameCanvas__m_clear_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (AllBinaryGameCanvas__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (AllBinaryGameCanvas__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -2718,15 +2718,15 @@ fun AllBinaryGameCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_draw_1__hO (!this, !l_graphics));
+          ignore (jm_draw_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_menuPaintable (!this), !l_graphics));
+            ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_menuPaintable (!this), !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_progressPaintable (!this), !l_graphics));
+              ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_progressPaintable (!this), !l_graphics));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -2739,7 +2739,7 @@ fun AllBinaryGameCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -2758,26 +2758,26 @@ fun AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0 (this : jl) : 
       0w0
     )
   end
-fun AllBinaryGameCanvas__m_nonBotPaint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_endGamePaintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_endGamePaintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_intermissionPaintable (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_intermissionPaintable (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paintIntermission_1__hO (!this, !l_graphics));
+          ignore (jm_paintIntermission_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paint_1__hO (AllBinaryGameCanvas__uget_touchPaintable (!this), !l_graphics));
+            ignore (jm_paint_1__hO__xGraphics (AllBinaryGameCanvas__uget_touchPaintable (!this), !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -2789,7 +2789,7 @@ fun AllBinaryGameCanvas__m_nonBotPaint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_paintIntermission_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -3457,7 +3457,7 @@ fun AllBinaryGameCanvas__m_createHighScore_1__pL (this : jl, p_score : jl) : jl 
       end end
     )
   end
-fun AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (this : jl, p_abeClientInformation : jl, p_name : jl, p_score : jl, p_autoSubmit : jl, p_isLast : jl) : jl =
+fun AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (this : jl, p_abeClientInformation : jl, p_name : jl, p_score : jl, p_autoSubmit : jl, p_isLast : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -3481,7 +3481,7 @@ fun AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (this : jl, p_abeClientInforma
       end end end end end
     )
   end
-fun AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (this : jl, p_abeClientInformation : jl, p_name : jl, p_score : jl, p_autoSubmit : jl, p_isLast : jl) : jl =
+fun AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (this : jl, p_abeClientInformation : jl, p_name : jl, p_score : jl, p_autoSubmit : jl, p_isLast : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -3512,7 +3512,7 @@ fun AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (this : jl, p_abeClientInform
             ) else ())
           ) else ());
           (if (!l_autoSubmit <> 0w0) then (
-            ignore (jm_runTask_1__hO (SecondaryThreadPool__s_getInstance_0 (), SaveHighScoreRunnable__new_2 (!l_isLast, !l_textBox)));
+            ignore (jm_runTask_1__hO__xSaveHighScoreRunnable (SecondaryThreadPool__s_getInstance_0 (), SaveHighScoreRunnable__new_2 (!l_isLast, !l_textBox)));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -3561,7 +3561,7 @@ fun AllBinaryGameCanvas__m_getSourceId_0 (this : jl) : jl =
       (AllBinaryGameCanvas__sget_id ())
     )
   end
-fun AllBinaryGameCanvas__m_setProgressPaintable_1__pO (this : jl, p_paintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface (this : jl, p_paintable : jl) : jl =
   let
     val this = ref this
     val p_paintable = ref p_paintable
@@ -3589,7 +3589,7 @@ fun AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_endLevelIntermissionInterface (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setTouchPaintableP_1__pO (this : jl, p_paintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable (this : jl, p_paintable : jl) : jl =
   let
     val this = ref this
     val p_paintable = ref p_paintable
@@ -3609,7 +3609,7 @@ fun AllBinaryGameCanvas__m_getTouchPaintableP_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_touchPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setEndGamePaintable_1__pO (this : jl, p_endGamePaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable (this : jl, p_endGamePaintable : jl) : jl =
   let
     val this = ref this
     val p_endGamePaintable = ref p_endGamePaintable
@@ -3629,7 +3629,7 @@ fun AllBinaryGameCanvas__m_getEndGamePaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_endGamePaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO (this : jl, p_intermissionPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable (this : jl, p_intermissionPaintable : jl) : jl =
   let
     val this = ref this
     val p_intermissionPaintable = ref p_intermissionPaintable
@@ -3657,7 +3657,7 @@ fun AllBinaryGameCanvas__m_getEndGameInfoP_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_endGameInfo (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO (this : jl, p_highScoresPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable (this : jl, p_highScoresPaintable : jl) : jl =
   let
     val this = ref this
     val p_highScoresPaintable = ref p_highScoresPaintable
@@ -3693,13 +3693,13 @@ fun AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this : jl) : jl =
       let val l_playerGameInput = ref 0w0 in
       (
         let val l_index = ref (ji (((jm_size_0 (AllBinaryGameCanvas__uget_localPlayerGameInputList (!this))) - 0w1))) in
-        let val jfirst_N132911 = ref true in
+        let val jfirst_N133367 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N132911) then (
+              (if not (!jfirst_N133367) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N132911 := false;
+              jfirst_N133367 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -3707,7 +3707,7 @@ fun AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_removeListener_1__hO (AllBinaryGameCanvas__uget_gameKeyEventHandler (!this), !l_playerGameInput));
+              ignore (jm_removeListener_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_gameKeyEventHandler (!this), !l_playerGameInput));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -3728,14 +3728,14 @@ fun AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this : jl) : jl =
       end
     )
   end
-fun AllBinaryGameCanvas__m_addPlayerGameInput_1__pO (this : jl, p_playerGameInput : jl) : jl =
+fun AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput (this : jl, p_playerGameInput : jl) : jl =
   let
     val this = ref this
     val p_playerGameInput = ref p_playerGameInput
   in
     (
       let val l_playerGameInput = ref (!p_playerGameInput) in
-      ignore (jm_add_1__hO (AllBinaryGameCanvas__uget_localPlayerGameInputList (!this), !l_playerGameInput));
+      ignore (jm_add_1__hO__xPlayerGameInput (AllBinaryGameCanvas__uget_localPlayerGameInputList (!this), !l_playerGameInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -3744,7 +3744,7 @@ fun AllBinaryGameCanvas__m_addPlayerGameInput_1__pO (this : jl, p_playerGameInpu
       end
     )
   end
-fun AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO (this : jl, p_menuInputProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this : jl, p_menuInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_menuInputProcessor = ref p_menuInputProcessor
@@ -3772,7 +3772,7 @@ fun AllBinaryGameCanvas__m_getMenuForm_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_menuForm (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setMenuForm_1__pO (this : jl, p_menuForm : jl) : jl =
+fun AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (this : jl, p_menuForm : jl) : jl =
   let
     val this = ref this
     val p_menuForm = ref p_menuForm
@@ -3804,7 +3804,7 @@ fun AllBinaryGameCanvas__m_setStartLevel_1__pI (this : jl, p_startLevel : jl) : 
       end
     )
   end
-fun AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO (this : jl, p_touchButtonsPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable (this : jl, p_touchButtonsPaintable : jl) : jl =
   let
     val this = ref this
     val p_touchButtonsPaintable = ref p_touchButtonsPaintable
@@ -3824,7 +3824,7 @@ fun AllBinaryGameCanvas__m_getTouchButtonsPaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_touchButtonsPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setGameInputProcessor_1__pO (this : jl, p_gameInputProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor (this : jl, p_gameInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_gameInputProcessor = ref p_gameInputProcessor
@@ -3844,7 +3844,7 @@ fun AllBinaryGameCanvas__m_getGameInputProcessor_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_gameInputProcessor (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setEndGameProcessor_1__pO (this : jl, p_endGameProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor (this : jl, p_endGameProcessor : jl) : jl =
   let
     val this = ref this
     val p_endGameProcessor = ref p_endGameProcessor
@@ -3864,7 +3864,7 @@ fun AllBinaryGameCanvas__m_getEndGameProcessor_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_endGameProcessor (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO (this : jl, p_endGameStatePaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable (this : jl, p_endGameStatePaintable : jl) : jl =
   let
     val this = ref this
     val p_endGameStatePaintable = ref p_endGameStatePaintable
@@ -3884,7 +3884,7 @@ fun AllBinaryGameCanvas__m_getEndGameStatePaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_endGameStatePaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO (this : jl, p_nonBotPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable (this : jl, p_nonBotPaintable : jl) : jl =
   let
     val this = ref this
     val p_nonBotPaintable = ref p_nonBotPaintable
@@ -3904,7 +3904,7 @@ fun AllBinaryGameCanvas__m_getNonBotPaintableP_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_nonBotPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO (this : jl, p_startIntermissionPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable (this : jl, p_startIntermissionPaintable : jl) : jl =
   let
     val this = ref this
     val p_startIntermissionPaintable = ref p_startIntermissionPaintable
@@ -3924,7 +3924,7 @@ fun AllBinaryGameCanvas__m_getStartIntermissionPaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_startIntermissionPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setMainStateProcessor_1__pO (this : jl, p_mainStateProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor (this : jl, p_mainStateProcessor : jl) : jl =
   let
     val this = ref this
     val p_mainStateProcessor = ref p_mainStateProcessor
@@ -3944,7 +3944,7 @@ fun AllBinaryGameCanvas__m_getMainStateProcessor_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_mainStateProcessor (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO (this : jl, p_processGameProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor (this : jl, p_processGameProcessor : jl) : jl =
   let
     val this = ref this
     val p_processGameProcessor = ref p_processGameProcessor
@@ -3964,7 +3964,7 @@ fun AllBinaryGameCanvas__m_getProcessGameProcessor_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_processGameProcessor (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO (this : jl, p_openMenuPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable (this : jl, p_openMenuPaintable : jl) : jl =
   let
     val this = ref this
     val p_openMenuPaintable = ref p_openMenuPaintable
@@ -3984,7 +3984,7 @@ fun AllBinaryGameCanvas__m_getOpenMenuPaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_openMenuPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO (this : jl, p_popupMenuInputProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this : jl, p_popupMenuInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_popupMenuInputProcessor = ref p_popupMenuInputProcessor
@@ -4028,7 +4028,7 @@ fun AllBinaryGameCanvas__m_getRawInputProcessor_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_rawInputProcessor (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setInputProcessor_1__pO (this : jl, p_inputProcessor : jl) : jl =
+fun AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor (this : jl, p_inputProcessor : jl) : jl =
   let
     val this = ref this
     val p_inputProcessor = ref p_inputProcessor
@@ -4048,7 +4048,7 @@ fun AllBinaryGameCanvas__m_getInputProcessor_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_inputProcessor (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setMenuPaintable_1__pO (this : jl, p_menuPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable (this : jl, p_menuPaintable : jl) : jl =
   let
     val this = ref this
     val p_menuPaintable = ref p_menuPaintable
@@ -4068,7 +4068,7 @@ fun AllBinaryGameCanvas__m_getMenuPaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_menuPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setFormPaintable_1__pO (this : jl, p_formPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable (this : jl, p_formPaintable : jl) : jl =
   let
     val this = ref this
     val p_formPaintable = ref p_formPaintable
@@ -4088,7 +4088,7 @@ fun AllBinaryGameCanvas__m_getFormPaintable_0 (this : jl) : jl =
       (AllBinaryGameCanvas__uget_formPaintable (!this))
     )
   end
-fun AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO (this : jl, p_gameSpecificPaintable : jl) : jl =
+fun AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable (this : jl, p_gameSpecificPaintable : jl) : jl =
   let
     val this = ref this
     val p_gameSpecificPaintable = ref p_gameSpecificPaintable

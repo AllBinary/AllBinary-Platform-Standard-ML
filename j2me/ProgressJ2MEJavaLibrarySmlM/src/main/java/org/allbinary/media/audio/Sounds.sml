@@ -124,13 +124,13 @@ fun Sounds__m_init_0 (this : jl) : jl =
                   ) else (
                     (
                       let val l_i = ref 0w0 in
-                      let val jfirst_N82500 = ref true in
+                      let val jfirst_N82586 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N82500) then (
+                            (if not (!jfirst_N82586) then (
                               l_i := (ji (((!l_i) + 0w1)))
                             ) else ());
-                            jfirst_N82500 := false;
+                            jfirst_N82586 := false;
                             (if not (jlt (!l_i, jr_alen (!l_soundInterfaceArray))) then (
                               raise JBreak
                             ) else ());
@@ -234,13 +234,13 @@ fun Sounds__m_stopAll_0 (this : jl) : jl =
             let val l_player = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N83457 = ref true in
+              let val jfirst_N83543 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N83457) then (
+                    (if not (!jfirst_N83543) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N83457 := false;
+                    jfirst_N83543 := false;
                     (if not (jlt (!l_index, jr_alen (!l_soundInterfaceArray))) then (
                       raise JBreak
                     ) else ());
@@ -297,13 +297,13 @@ fun Sounds__m_closeAll_0 (this : jl) : jl =
             let val l_player = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N83962 = ref true in
+              let val jfirst_N84048 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N83962) then (
+                    (if not (!jfirst_N84048) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N83962 := false;
+                    jfirst_N84048 := false;
                     (if not (jlt (!l_index, jr_alen (!l_soundInterfaceArray))) then (
                       raise JBreak
                     ) else ());

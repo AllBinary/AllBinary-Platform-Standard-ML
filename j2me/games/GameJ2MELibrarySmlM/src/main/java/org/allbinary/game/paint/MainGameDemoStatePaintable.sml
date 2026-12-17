@@ -76,18 +76,18 @@ fun MainGameDemoStatePaintable__new_2 (p_ownershipPaintableInterface : jl, p_men
       end
     )
   end
-fun MainGameDemoStatePaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun MainGameDemoStatePaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (MainGameDemoStatePaintable__uget_menuPaintableInterface (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (MainGameDemoStatePaintable__uget_menuPaintableInterface (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (MainGameDemoStatePaintable__uget_ownershipPaintableInterface (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (MainGameDemoStatePaintable__uget_ownershipPaintableInterface (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

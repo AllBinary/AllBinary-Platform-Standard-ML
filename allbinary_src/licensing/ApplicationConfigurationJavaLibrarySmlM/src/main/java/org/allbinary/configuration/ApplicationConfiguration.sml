@@ -330,14 +330,14 @@ fun ApplicationConfiguration__m_write_0 (this : jl) : jl =
         ) else ())
         end
       ) else ());
-      let val jsave_N73076 = ref (!jexc) in
+      let val jsave_N73196 = ref (!jexc) in
       jexc := 0w0;
-      ignore (jm_close_1__hO (StreamUtil__s_getInstance_0 (), !l_closeable));
+      ignore (jm_close_1__hO__xCloseable (StreamUtil__s_getInstance_0 (), !l_closeable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (if ((!jexc) = 0w0) then (
-          jexc := (!jsave_N73076)
+          jexc := (!jsave_N73196)
         ) else ());
         if ((!jexc) <> 0w0) then (
           0w0
@@ -350,7 +350,7 @@ fun ApplicationConfiguration__m_write_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ApplicationConfiguration__m_update_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun ApplicationConfiguration__m_update_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -363,7 +363,7 @@ fun ApplicationConfiguration__m_update_1__pO (this : jl, p_gameFeature : jl) : j
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+        (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
           (if ((jm_isFullscreen_0 (!this)) = 0w0) then (
             ignore (jm_setFullscreen_1__hZ (!this, 0w1));
             (if ((!jexc) <> 0w0) then (

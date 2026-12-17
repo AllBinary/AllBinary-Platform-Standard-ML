@@ -93,7 +93,7 @@ fun AllBinaryRenderer__s_getInstance_0 () : jl =
       (AllBinaryRenderer__sget_instance ())
     )
   end
-fun AllBinaryRenderer__m_setRunnable_1__pO (this : jl, p_runnable : jl) : jl =
+fun AllBinaryRenderer__m_setRunnable_1__pO__xRunnable (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable

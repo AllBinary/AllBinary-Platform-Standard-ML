@@ -65,7 +65,7 @@ fun VectorAnimationFactory__new_0 () : jl =
       end
     )
   end
-fun VectorAnimationFactory__m_getInstance_2__pAO (this : jl, p_points : jl, p_basicColor : jl) : jl =
+fun VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor (this : jl, p_points : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_points = ref p_points

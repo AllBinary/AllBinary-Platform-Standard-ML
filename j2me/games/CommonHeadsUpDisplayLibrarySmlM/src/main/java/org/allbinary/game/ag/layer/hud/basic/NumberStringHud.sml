@@ -112,7 +112,7 @@ fun NumberStringHud__new_6 (p_prependString : jl, p_max : jl, p_location : jl, p
       end
     )
   end
-fun NumberStringHud__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun NumberStringHud__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -123,11 +123,11 @@ fun NumberStringHud__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (NumberStringHud__uset_offset (!this, ji (((jm_stringWidth_1__hS (!l_font, NumberStringHud__uget_prependString (!this))) + (MyFontProcessor__s_defaultCharWidth_1__hO (!l_font))))));
+        ignore (NumberStringHud__uset_offset (!this, ji (((jm_stringWidth_1__hS (!l_font, NumberStringHud__uget_prependString (!this))) + (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (BasicHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+          ignore (BasicHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -203,7 +203,7 @@ fun NumberStringHud__m_reduce_1__pI (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun NumberStringHud__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun NumberStringHud__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -219,7 +219,7 @@ fun NumberStringHud__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun NumberStringHud__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -230,7 +230,7 @@ fun NumberStringHud__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_process_1__hO (NumberStringHud__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (NumberStringHud__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -242,11 +242,11 @@ fun NumberStringHud__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray, 0w0, !l_len, !l_x, !l_y, 0w0));
+          ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray, 0w0, !l_len, !l_x, !l_y, 0w0));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray2, 0w0, !l_len2, ji (((!l_x) - (NumberStringHud__uget_offset (!this)))), !l_y, 0w0));
+            ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray2, 0w0, !l_len2, ji (((!l_x) - (NumberStringHud__uget_offset (!this)))), !l_y, 0w0));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -259,7 +259,7 @@ fun NumberStringHud__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_
       end end end
     )
   end
-fun NumberStringHud__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun NumberStringHud__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

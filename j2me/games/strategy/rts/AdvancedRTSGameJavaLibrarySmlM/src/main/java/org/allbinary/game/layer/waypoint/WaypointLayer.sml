@@ -67,11 +67,11 @@ fun WaypointLayer__init_10 (this : jl, p_remoteInfo : jl, p_parentLayer : jl, p_
         0w0
       ) else (
         ignore (WaypointLayer__initFields (!this));
-        ignore (jm_setCollidableInferface_1__hO (!this, CollidableWaypointBehavior__new_1 (0w1)));
+        ignore (jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior (!this, CollidableWaypointBehavior__new_1 (0w1)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 (!this), Waypoint__new_2 (!this, AttackSound__s_getInstance_0 ())));
+          ignore (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 (!this), Waypoint__new_2 (!this, AttackSound__s_getInstance_0 ())));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -112,7 +112,7 @@ fun WaypointLayer__new_10 (p_remoteInfo : jl, p_parentLayer : jl, p_groupInterfa
       end
     )
   end
-fun WaypointLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
+fun WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -120,7 +120,7 @@ fun WaypointLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl)
     (
       let val l_rtsPlayerLayerInterface = ref (!p_rtsPlayerLayerInterface) in
       ignore (WaypointLayer__uset_percentCompleteP (!this, 0w100));
-      ignore (jm_initVisibility_1__hO (!this, !l_rtsPlayerLayerInterface));
+      ignore (jm_initVisibility_1__hO__xRTSPlayerLayerInterface (!this, !l_rtsPlayerLayerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -129,7 +129,7 @@ fun WaypointLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl)
       end
     )
   end
-fun WaypointLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun WaypointLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -138,7 +138,7 @@ fun WaypointLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
     (jres := (
       let val l_graphics = ref (!p_graphics) in
       (if (jm_isVisible_0 (!this) <> 0w0) then (
-        ignore (AdvancedRTSGameLayer__m_paint_1__hO (!this, !l_graphics));
+        ignore (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics (!this, !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -148,7 +148,7 @@ fun WaypointLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun WaypointLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

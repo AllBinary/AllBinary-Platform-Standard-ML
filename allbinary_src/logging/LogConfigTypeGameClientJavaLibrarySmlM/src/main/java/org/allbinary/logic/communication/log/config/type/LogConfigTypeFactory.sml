@@ -91,7 +91,7 @@ fun LogConfigTypeFactory__init_0 (this : jl) : jl =
         0w0
       ) else (
         ignore (LogConfigTypeFactory__initFields (!this));
-        ignore (jm_add_1__hO (LogConfigTypes__sget_LOGGING (), LogConfigTypeFactory__uget_OS (!this)));
+        ignore (jm_add_1__hO__xLogConfigType (LogConfigTypes__sget_LOGGING (), LogConfigTypeFactory__uget_OS (!this)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

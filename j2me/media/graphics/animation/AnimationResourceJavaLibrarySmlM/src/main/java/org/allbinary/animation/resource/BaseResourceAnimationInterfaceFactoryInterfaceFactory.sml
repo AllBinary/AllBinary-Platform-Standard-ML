@@ -128,7 +128,7 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (this : 
       end end
     )
   end
-fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this : jl, p_imageCache : jl, p_level : jl) : jl =
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this : jl, p_imageCache : jl, p_level : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -141,7 +141,7 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__p
       end end
     )
   end
-fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO (this : jl, p_resource : jl, p_animationInterfaceFactoryInterface : jl) : jl =
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface (this : jl, p_resource : jl, p_animationInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource
@@ -151,13 +151,13 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO (this : 
     (jres := (
       let val l_resource = ref (!p_resource) in
       let val l_animationInterfaceFactoryInterface = ref (!p_animationInterfaceFactoryInterface) in
-      (if (jm_containsKey_1__hO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable (!this), !l_resource) <> 0w0) then (
+      (if (jm_containsKey_1__hO__xAny (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable (!this), !l_resource) <> 0w0) then (
         ignore (jthrow (Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Resource Already Created: ")), !l_resource)))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
       ) else ());
-      ignore (jm_put_2__hSO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable (!this), !l_resource, !l_animationInterfaceFactoryInterface));
+      ignore (jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable (!this), !l_resource, !l_animationInterfaceFactoryInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -207,7 +207,7 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS 
       end end
     )
   end
-fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO (this : jl, p_resource : jl, p_rectangle : jl) : jl =
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle (this : jl, p_resource : jl, p_rectangle : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource
@@ -216,7 +216,7 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO
     (
       let val l_resource = ref (!p_resource) in
       let val l_rectangle = ref (!p_rectangle) in
-      ignore (jm_put_2__hSO (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable (!this), !l_resource, !l_rectangle));
+      ignore (jm_put_2__hSO__xString_Rectangle (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable (!this), !l_resource, !l_rectangle));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -247,7 +247,7 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOf
       end end
     )
   end
-fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA (this : jl, p_resource : jl, p_rectangleArrayOfArrays : jl) : jl =
+fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA (this : jl, p_resource : jl, p_rectangleArrayOfArrays : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource
@@ -256,7 +256,7 @@ fun BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOf
     (
       let val l_resource = ref (!p_resource) in
       let val l_rectangleArrayOfArrays = ref (!p_rectangleArrayOfArrays) in
-      ignore (jm_put_2__hSA (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable (!this), !l_resource, !l_rectangleArrayOfArrays));
+      ignore (jm_put_2__hSA__xString_RectangleAA (BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable (!this), !l_resource, !l_rectangleArrayOfArrays));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

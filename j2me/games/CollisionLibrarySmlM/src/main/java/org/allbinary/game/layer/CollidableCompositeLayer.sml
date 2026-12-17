@@ -150,7 +150,7 @@ fun CollidableCompositeLayer__m_getCollidableInferface_0 (this : jl) : jl =
       (CollidableCompositeLayer__uget_collidableInferface (!this))
     )
   end
-fun CollidableCompositeLayer__m_setCollidableInferface_1__pO (this : jl, p_collidableInferface : jl) : jl =
+fun CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (this : jl, p_collidableInferface : jl) : jl =
   let
     val this = ref this
     val p_collidableInferface = ref p_collidableInferface
@@ -170,7 +170,7 @@ fun CollidableCompositeLayer__m_implmentsCollidableInterface_0 (this : jl) : jl 
       0w1
     )
   end
-fun CollidableCompositeLayer__m_toStringAppend_1__pO (this : jl, p_stringBuffer : jl) : jl =
+fun CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker (this : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_stringBuffer = ref p_stringBuffer
@@ -181,7 +181,7 @@ fun CollidableCompositeLayer__m_toStringAppend_1__pO (this : jl, p_stringBuffer 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (AllBinaryGameLayer__m_toStringAppend_1__hO (!this, !l_stringBuffer));
+        ignore (AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker (!this, !l_stringBuffer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -210,7 +210,7 @@ fun CollidableCompositeLayer__m_toString_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_toStringAppend_1__hO (!this, !l_stringBuffer));
+        ignore (jm_toStringAppend_1__hO__xStringMaker (!this, !l_stringBuffer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

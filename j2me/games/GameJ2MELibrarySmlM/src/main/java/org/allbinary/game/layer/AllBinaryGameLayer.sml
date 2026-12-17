@@ -114,7 +114,7 @@ fun AllBinaryGameLayer__new_3 (p_name : jl, p_layerInfo : jl, p_viewPosition : j
       end
     )
   end
-fun AllBinaryGameLayer__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun AllBinaryGameLayer__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -146,7 +146,7 @@ fun AllBinaryGameLayer__m_getGameKeyEventList_0 (this : jl) : jl =
       (AllBinaryGameLayer__uget_gameKeyEventList (!this))
     )
   end
-fun AllBinaryGameLayer__m_processInput_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -162,7 +162,7 @@ fun AllBinaryGameLayer__m_processInput_1__pO (this : jl, p_allBinaryLayerManager
       end
     )
   end
-fun AllBinaryGameLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -178,7 +178,7 @@ fun AllBinaryGameLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager 
       end
     )
   end
-fun AllBinaryGameLayer__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -207,7 +207,7 @@ fun AllBinaryGameLayer__m_onViewPositionChangeEvent_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryGameLayer__m_onChangeEvent_1__pO (this : jl, p_layerManagerEvent : jl) : jl =
+fun AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent (this : jl, p_layerManagerEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEvent = ref p_layerManagerEvent
@@ -231,14 +231,14 @@ fun AllBinaryGameLayer__m_onChangeEvent_1__pO (this : jl, p_layerManagerEvent : 
     )) handle JRet => ();
     !jres
   end
-fun AllBinaryGameLayer__m_paintFirst_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (AllBinaryGameLayer__uget_paintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (AllBinaryGameLayer__uget_paintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -247,7 +247,7 @@ fun AllBinaryGameLayer__m_paintFirst_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryGameLayer__m_paintDebug_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

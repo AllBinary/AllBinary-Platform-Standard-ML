@@ -103,7 +103,7 @@ fun WaypointBehaviorBase__m_isRunning_0 (this : jl) : jl =
       0w0
     )
   end
-fun WaypointBehaviorBase__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -130,7 +130,7 @@ fun WaypointBehaviorBase__m_getWaypoint_0 (this : jl) : jl =
       (WaypointBehaviorBase__uget_waypoint (!this))
     )
   end
-fun WaypointBehaviorBase__m_setWaypoint_1__pO (this : jl, p_waypoint : jl) : jl =
+fun WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase (this : jl, p_waypoint : jl) : jl =
   let
     val this = ref this
     val p_waypoint = ref p_waypoint
@@ -176,7 +176,7 @@ fun WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 (this : jl) : jl 
       )
     )
   end
-fun WaypointBehaviorBase__m_isInSensorRange_2__pOI (this : jl, p_layerInterface : jl, p_targetDistance : jl) : jl =
+fun WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (this : jl, p_layerInterface : jl, p_targetDistance : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -293,7 +293,7 @@ fun WaypointBehaviorBase__m_needToMove_0 (this : jl) : jl =
       )
     )
   end
-fun WaypointBehaviorBase__m_setWaypointPathsList_1__pO (this : jl, p_waypointPathsList : jl) : jl =
+fun WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList (this : jl, p_waypointPathsList : jl) : jl =
   let
     val this = ref this
     val p_waypointPathsList = ref p_waypointPathsList
@@ -322,7 +322,7 @@ fun WaypointBehaviorBase__m_getWaypointPathsList_0 (this : jl) : jl =
       )
     )
   end
-fun WaypointBehaviorBase__m_setTarget_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -338,7 +338,7 @@ fun WaypointBehaviorBase__m_setTarget_1__pO (this : jl, p_layerInterface : jl) :
       end
     )
   end
-fun WaypointBehaviorBase__m_setTargetWithDistance_2__pOI (this : jl, p_layerInterface : jl, p_anotherTargetDistance : jl) : jl =
+fun WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int (this : jl, p_layerInterface : jl, p_anotherTargetDistance : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

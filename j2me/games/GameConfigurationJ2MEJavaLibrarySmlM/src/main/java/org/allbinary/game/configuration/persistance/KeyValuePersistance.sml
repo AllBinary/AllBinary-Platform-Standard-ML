@@ -76,14 +76,14 @@ fun KeyValuePersistance__new_1 (p_recordId : jl) : jl =
       end
     )
   end
-fun KeyValuePersistance__m_loadAll_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
   in
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
-      ignore (jm_loadAllSize_2__hOI (!this, !l_abeClientInformation, 0w1));
+      ignore (jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int (!this, !l_abeClientInformation, 0w1));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -92,7 +92,7 @@ fun KeyValuePersistance__m_loadAll_1__pO (this : jl, p_abeClientInformation : jl
       end
     )
   end
-fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation : jl, p_size : jl) : jl =
+fun KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int (this : jl, p_abeClientInformation : jl, p_size : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -105,7 +105,7 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
       let val l_recordStore = ref (NullRecordStore__sget_NULL_RECORD_STORE ()) in
       ((while true do (
           (
-            l_recordStore := (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO (!this, !l_abeClientInformation), 0w1));
+            l_recordStore := (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation), 0w1));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -141,7 +141,7 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  l_recordAsBytes := (jm_getRecord_2__hOI (KeyValuePersistance__uget_tsUtil (!this), !l_recordStore, !l_id));
+                  l_recordAsBytes := (jm_getRecord_2__hOI__xRecordStore_int (KeyValuePersistance__uget_tsUtil (!this), !l_recordStore, !l_id));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -160,13 +160,13 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
                     ) else ());
                     (
                       let val l_index = ref 0w0 in
-                      let val jfirst_N72829 = ref true in
+                      let val jfirst_N72872 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N72829) then (
+                            (if not (!jfirst_N72872) then (
                               l_index := (ji (((!l_index) + 0w1)))
                             ) else ());
-                            jfirst_N72829 := false;
+                            jfirst_N72872 := false;
                             (if not (jlt (!l_index, !l_size)) then (
                               raise JBreak
                             ) else ());
@@ -193,7 +193,7 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_add_1__hO (KeyValuePersistance__uget_valueList (!this), !l_hashtable));
+                    ignore (jm_add_1__hO__xABHashtable (KeyValuePersistance__uget_valueList (!this), !l_hashtable));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -221,7 +221,7 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
         ) else ())
         end
       ) else ());
-      let val jsave_N71857 = ref (!jexc) in
+      let val jsave_N71900 = ref (!jexc) in
       jexc := 0w0;
       (if ((!l_recordStore) <> 0w0) then (
         ignore (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings (!this)), !this, jgetf_LOAD_ALL (KeyValuePersistance__uget_persistanceStrings (!this))));
@@ -234,7 +234,7 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
         ) else ())
       ) else ());
       (if ((!jexc) = 0w0) then (
-        jexc := (!jsave_N71857)
+        jexc := (!jsave_N71900)
       ) else ());
       if ((!jexc) <> 0w0) then (
         0w0
@@ -246,7 +246,7 @@ fun KeyValuePersistance__m_loadAllSize_2__pOI (this : jl, p_abeClientInformation
     )) handle JRet => ();
     !jres
   end
-fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, p_hashtable : jl) : jl =
+fun KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (this : jl, p_abeClientInformation : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -259,11 +259,11 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
       let val l_recordStore = ref (NullRecordStore__sget_NULL_RECORD_STORE ()) in
       ((while true do (
           (
-            ignore (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_SAVING (KeyValuePersistance__uget_persistanceStrings (!this))), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jgetf_SAVE (KeyValuePersistance__uget_commonStrings (!this))));
+            ignore (jm_putF_3__hSOS (KeyValuePersistance__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_SAVING (KeyValuePersistance__uget_persistanceStrings (!this))), jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jgetf_SAVE (KeyValuePersistance__uget_commonStrings (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            l_recordStore := (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO (!this, !l_abeClientInformation), 0w1));
+            l_recordStore := (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation), 0w1));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -280,7 +280,7 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_objectArray = ref (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
+            let val l_objectArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -288,17 +288,17 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
             let val l_size = ref (jr_alen (!l_objectArray)) in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N73961 = ref true in
+              let val jfirst_N74004 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N73961) then (
+                    (if not (!jfirst_N74004) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N73961 := false;
+                    jfirst_N74004 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_writeUTF_1__hO (!l_outputStream, jr_aget (!l_objectArray, !l_index)));
+                    ignore (jm_writeUTF_1__hO__xString (!l_outputStream, jr_aget (!l_objectArray, !l_index)));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -310,7 +310,7 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    l_value := (jm_get_1__hO (!l_hashtable, !l_anyType));
+                    l_value := (jm_get_1__hO__xAny (!l_hashtable, !l_anyType));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -333,7 +333,7 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_addRecord_3__hAII (!l_recordStore, !l_savedGameBytes, 0w0, jr_alen (!l_savedGameBytes)));
+            ignore (jm_addRecord_3__hAII__xbyteA_int_int (!l_recordStore, !l_savedGameBytes, 0w0, jr_alen (!l_savedGameBytes)));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -350,7 +350,7 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
         ) else ())
         end
       ) else ());
-      let val jsave_N73302 = ref (!jexc) in
+      let val jsave_N73345 = ref (!jexc) in
       jexc := 0w0;
       (if ((!l_recordStore) <> 0w0) then (
         ignore (PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (KeyValuePersistance__uget_persistanceStrings (!this)), !this, jgetf_SAVE (KeyValuePersistance__uget_commonStrings (!this))));
@@ -363,7 +363,7 @@ fun KeyValuePersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, 
         ) else ())
       ) else ());
       (if ((!jexc) = 0w0) then (
-        jexc := (!jsave_N73302)
+        jexc := (!jsave_N73345)
       ) else ());
       if ((!jexc) <> 0w0) then (
         0w0

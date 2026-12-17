@@ -104,7 +104,7 @@ fun TopViewGameLayerBehavior__m_gravity_0 (this : jl) : jl =
       0w0
     )
   end
-fun TopViewGameLayerBehavior__m_land_1__pO (this : jl, p_velocityProperties : jl) : jl =
+fun TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties (this : jl, p_velocityProperties : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -137,7 +137,7 @@ fun TopViewGameLayerBehavior__m_landReset_0 (this : jl) : jl =
       0w0
     )
   end
-fun TopViewGameLayerBehavior__m_up_4__pOOOI (this : jl, p_velocityProperties : jl, p_acceleration : jl, p_jumpBehavior : jl, p_accelerationMultiplier : jl) : jl =
+fun TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int (this : jl, p_velocityProperties : jl, p_acceleration : jl, p_jumpBehavior : jl, p_accelerationMultiplier : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -185,7 +185,7 @@ fun TopViewGameLayerBehavior__m_up_4__pOOOI (this : jl, p_velocityProperties : j
     )) handle JRet => ();
     !jres
   end
-fun TopViewGameLayerBehavior__m_inputFrames_1__pO (this : jl, p_velocityProperties : jl) : jl =
+fun TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties (this : jl, p_velocityProperties : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties

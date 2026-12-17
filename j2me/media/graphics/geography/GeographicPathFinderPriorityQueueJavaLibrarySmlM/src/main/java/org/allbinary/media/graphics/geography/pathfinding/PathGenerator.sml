@@ -94,7 +94,7 @@ fun PathGenerator__new_0 () : jl =
       end
     )
   end
-fun PathGenerator__m_init_2__pOI (this : jl, p_geographicMapInterface : jl, p_totalPaths : jl) : jl =
+fun PathGenerator__m_init_2__pOI__xAny_int (this : jl, p_geographicMapInterface : jl, p_totalPaths : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -107,7 +107,7 @@ fun PathGenerator__m_init_2__pOI (this : jl, p_geographicMapInterface : jl, p_to
       end end
     )
   end
-fun PathGenerator__m_getInstanceNoCache_3__pOOI (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_totalPaths : jl) : jl =
+fun PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_totalPaths : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -118,7 +118,7 @@ fun PathGenerator__m_getInstanceNoCache_3__pOOI (this : jl, p_geographicMapInter
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
       let val l_pathFindingInfo = ref (!p_pathFindingInfo) in
       let val l_totalPaths = ref (!p_totalPaths) in
-      let val l_geographicMapCellPositionBasicArrayList = ref (jm_create_3__hOOI (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_totalPaths)) in
+      let val l_geographicMapCellPositionBasicArrayList = ref (jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_totalPaths)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -127,7 +127,7 @@ fun PathGenerator__m_getInstanceNoCache_3__pOOI (this : jl, p_geographicMapInter
       end end end end
     )
   end
-fun PathGenerator__m_createList_4__pOOOI (this : jl, p_geographicMapInterface : jl, p_geographicMapCellHistory : jl, p_pathFindingInfo : jl, p_totalPaths : jl) : jl =
+fun PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int (this : jl, p_geographicMapInterface : jl, p_geographicMapCellHistory : jl, p_pathFindingInfo : jl, p_totalPaths : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -149,7 +149,7 @@ fun PathGenerator__m_createList_4__pOOOI (this : jl, p_geographicMapInterface : 
       end end end end
     )
   end
-fun PathGenerator__m_create_3__pOOI (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_totalPaths : jl) : jl =
+fun PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_totalPaths : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -172,7 +172,7 @@ fun PathGenerator__m_create_3__pOOI (this : jl, p_geographicMapInterface : jl, p
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            let val l_geographicMapCellPositionBasicArrayList = ref (jm_searchTotalPath_3__hOOI (!l_geographicPathFinderInterface, !l_startPathFindingNodeList, !l_endPathFindingNodeList, !l_totalPaths)) in
+            let val l_geographicMapCellPositionBasicArrayList = ref (jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int (!l_geographicPathFinderInterface, !l_startPathFindingNodeList, !l_endPathFindingNodeList, !l_totalPaths)) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -187,7 +187,7 @@ fun PathGenerator__m_create_3__pOOI (this : jl, p_geographicMapInterface : jl, p
       end end end end
     )
   end
-fun PathGenerator__m_createN_4__pOOIO (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_totalPaths : jl, p_multipassState : jl) : jl =
+fun PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_totalPaths : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -212,7 +212,7 @@ fun PathGenerator__m_createN_4__pOOIO (this : jl, p_geographicMapInterface : jl,
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            let val l_geographicMapCellPositionBasicArrayList = ref (jm_searchTotalPathN_4__hOOIO (!l_geographicPathFinderInterface, !l_startPathFindingNodeList, !l_endPathFindingNodeList, !l_totalPaths, !l_multipassState)) in
+            let val l_geographicMapCellPositionBasicArrayList = ref (jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (!l_geographicPathFinderInterface, !l_startPathFindingNodeList, !l_endPathFindingNodeList, !l_totalPaths, !l_multipassState)) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -227,7 +227,7 @@ fun PathGenerator__m_createN_4__pOOIO (this : jl, p_geographicMapInterface : jl,
       end end end end end
     )
   end
-fun PathGenerator__m_isValid_2__pOO (this : jl, p_pathList : jl, p_geographicMapCellHistory : jl) : jl =
+fun PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory (this : jl, p_pathList : jl, p_geographicMapCellHistory : jl) : jl =
   let
     val this = ref this
     val p_pathList = ref p_pathList

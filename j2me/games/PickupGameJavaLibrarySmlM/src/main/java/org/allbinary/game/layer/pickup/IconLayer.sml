@@ -98,7 +98,7 @@ fun IconLayer__new_3 (p_animationInterface : jl, p_width : jl, p_height : jl) : 
       end
     )
   end
-fun IconLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun IconLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -114,7 +114,7 @@ fun IconLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun IconLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun IconLayer__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

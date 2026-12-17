@@ -87,14 +87,14 @@ fun CustomTextBoxIndexedAnimation__new_1 (p_customTextBox : jl) : jl =
       end
     )
   end
-fun CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
   in
     (
       let val l_basicColor = ref (!p_basicColor) in
-      ignore (jm_setForegroundBasicColorP_1__hO (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox (!this)), !l_basicColor));
+      ignore (jm_setForegroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox (!this)), !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -103,14 +103,14 @@ fun CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO (this : jl, p_basicCol
       end
     )
   end
-fun CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
   in
     (
       let val l_basicColor = ref (!p_basicColor) in
-      ignore (jm_setBackgroundBasicColorP_1__hO (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox (!this)), !l_basicColor));
+      ignore (jm_setBackgroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox (!this)), !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -119,7 +119,7 @@ fun CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO (this : jl, 
       end
     )
   end
-fun CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO (this : jl, p_text : jl, p_textChangeListener : jl) : jl =
+fun CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this : jl, p_text : jl, p_textChangeListener : jl) : jl =
   let
     val this = ref this
     val p_text = ref p_text
@@ -138,7 +138,7 @@ fun CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO (this : jl, p_t
       end end
     )
   end
-fun CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -221,7 +221,7 @@ fun CustomTextBoxIndexedAnimation__m_getFontHeight_0 (this : jl) : jl =
       (jm_getFontHeight_0 (jm_getTextFieldItem_0 (CustomTextBoxIndexedAnimation__uget_customTextBox (!this))))
     )
   end
-fun CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -232,7 +232,7 @@ fun CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (CustomTextBoxIndexedAnimation__uget_customTextBox (!this), !l_graphics, !l_x, !l_y));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (CustomTextBoxIndexedAnimation__uget_customTextBox (!this), !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -241,7 +241,7 @@ fun CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl
       end end end
     )
   end
-fun CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

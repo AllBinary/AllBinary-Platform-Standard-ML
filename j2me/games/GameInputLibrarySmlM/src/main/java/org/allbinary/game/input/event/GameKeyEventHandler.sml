@@ -142,7 +142,7 @@ fun GameKeyEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun GameKeyEventHandler__m_addListenerForPlayer_2__pOI (this : jl, p_eventListenerInterface : jl, p_playerInputId : jl) : jl =
+fun GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int (this : jl, p_eventListenerInterface : jl, p_playerInputId : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -155,15 +155,15 @@ fun GameKeyEventHandler__m_addListenerForPlayer_2__pOI (this : jl, p_eventListen
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler (!this), !l_eventListenerInterface));
+        ignore (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler (!this), !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addListenerSingleThreaded_1__hO (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_upGameKeyEventHandler (!this), !l_playerInputId), !l_eventListenerInterface));
+          ignore (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_upGameKeyEventHandler (!this), !l_playerInputId), !l_eventListenerInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_addListenerSingleThreaded_1__hO (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_downGameKeyEventHandler (!this), !l_playerInputId), !l_eventListenerInterface));
+            ignore (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (jm_getInstanceForPlayer_1__hI (GameKeyEventHandler__uget_downGameKeyEventHandler (!this), !l_playerInputId), !l_eventListenerInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -175,7 +175,7 @@ fun GameKeyEventHandler__m_addListenerForPlayer_2__pOI (this : jl, p_eventListen
       end end
     )
   end
-fun GameKeyEventHandler__m_addListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -186,15 +186,15 @@ fun GameKeyEventHandler__m_addListener_1__pO (this : jl, p_eventListenerInterfac
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler (!this), !l_eventListenerInterface));
+        ignore (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler (!this), !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_upGameKeyEventHandler (!this), !l_eventListenerInterface));
+          ignore (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_upGameKeyEventHandler (!this), !l_eventListenerInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_addListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_downGameKeyEventHandler (!this), !l_eventListenerInterface));
+            ignore (jm_addListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_downGameKeyEventHandler (!this), !l_eventListenerInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -206,7 +206,7 @@ fun GameKeyEventHandler__m_addListener_1__pO (this : jl, p_eventListenerInterfac
       end
     )
   end
-fun GameKeyEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -217,15 +217,15 @@ fun GameKeyEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInter
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_pressGameKeyEventHandler (!this), !l_eventListenerInterface));
+        ignore (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_pressGameKeyEventHandler (!this), !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_upGameKeyEventHandler (!this), !l_eventListenerInterface));
+          ignore (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_upGameKeyEventHandler (!this), !l_eventListenerInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_removeListenerSingleThreaded_1__hO (GameKeyEventHandler__uget_downGameKeyEventHandler (!this), !l_eventListenerInterface));
+            ignore (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (GameKeyEventHandler__uget_downGameKeyEventHandler (!this), !l_eventListenerInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

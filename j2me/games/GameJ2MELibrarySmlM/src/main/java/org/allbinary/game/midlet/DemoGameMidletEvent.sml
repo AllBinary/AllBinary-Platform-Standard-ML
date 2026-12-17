@@ -75,14 +75,14 @@ fun DemoGameMidletEvent__new_2 (p_anyType : jl, p_demoGameMidletState : jl) : jl
       end
     )
   end
-fun DemoGameMidletEvent__m_init_1__pO (this : jl, p_anyType : jl) : jl =
+fun DemoGameMidletEvent__m_init_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
   in
     (
       let val l_anyType = ref (!p_anyType) in
-      ignore (jm_setSource_1__hO (!this, !l_anyType));
+      ignore (jm_setSource_1__hO__xAny (!this, !l_anyType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -91,7 +91,7 @@ fun DemoGameMidletEvent__m_init_1__pO (this : jl, p_anyType : jl) : jl =
       end
     )
   end
-fun DemoGameMidletEvent__m_setDemoGameMidletState_1__pO (this : jl, p_demoGameMidletState : jl) : jl =
+fun DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState (this : jl, p_demoGameMidletState : jl) : jl =
   let
     val this = ref this
     val p_demoGameMidletState = ref p_demoGameMidletState

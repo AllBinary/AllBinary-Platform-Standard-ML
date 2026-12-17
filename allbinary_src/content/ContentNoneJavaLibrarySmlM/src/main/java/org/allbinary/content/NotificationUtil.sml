@@ -93,7 +93,7 @@ fun NotificationUtil__s_getInstance_0 () : jl =
       (NotificationUtil__sget_SINGLETON ())
     )
   end
-fun NotificationUtil__m_notify_3__pOSS (this : jl, p_command : jl, p_resource : jl, p_message : jl) : jl =
+fun NotificationUtil__m_notify_3__pOSS__xCommand_String_String (this : jl, p_command : jl, p_resource : jl, p_message : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command

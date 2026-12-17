@@ -95,7 +95,7 @@ fun WeaponLayer__init_8 (this : jl, p_name : jl, p_remoteInfo : jl, p_multiPlaye
       ) else (
         ignore (WeaponLayer__initFields (!this));
         ignore (WeaponLayer__uset_initAnimationInterface (!this, !l_animationInterface));
-        ignore (jm_setAnimationInterface_1__hO (!this, !l_animationInterface));
+        ignore (jm_setAnimationInterface_1__hO__xAnimation (!this, !l_animationInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -131,14 +131,14 @@ fun WeaponLayer__new_8 (p_name : jl, p_remoteInfo : jl, p_multiPlayerType : jl, 
       end
     )
   end
-fun WeaponLayer__m_setCollidableInferface_1__pO (this : jl, p_collidableInferface : jl) : jl =
+fun WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (this : jl, p_collidableInferface : jl) : jl =
   let
     val this = ref this
     val p_collidableInferface = ref p_collidableInferface
   in
     (
       let val l_collidableInferface = ref (!p_collidableInferface) in
-      ignore (MultiPlayerGameLayer__m_setCollidableInferface_1__hO (!this, !l_collidableInferface));
+      ignore (MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior (!this, !l_collidableInferface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -170,7 +170,7 @@ fun WeaponLayer__m_initXYZ_3__pIII (this : jl, p_x : jl, p_y : jl, p_z : jl) : j
       end end end
     )
   end
-fun WeaponLayer__m_init_5__pOIIOO (this : jl, p_sourceLayerInterface : jl, p_angle : jl, p_otherAngle : jl, p_weaponProperties : jl, p_scoreable : jl) : jl =
+fun WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface (this : jl, p_sourceLayerInterface : jl, p_angle : jl, p_otherAngle : jl, p_weaponProperties : jl, p_scoreable : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
@@ -185,7 +185,7 @@ fun WeaponLayer__m_init_5__pOIIOO (this : jl, p_sourceLayerInterface : jl, p_ang
       let val l_otherAngle = ref (!p_otherAngle) in
       let val l_weaponProperties = ref (!p_weaponProperties) in
       let val l_scoreable = ref (!p_scoreable) in
-      ignore (jm_setWeaponPropertiesP_1__hO (!this, !l_weaponProperties));
+      ignore (jm_setWeaponPropertiesP_1__hO__xWeaponProperties (!this, !l_weaponProperties));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -197,11 +197,11 @@ fun WeaponLayer__m_init_5__pOIIOO (this : jl, p_sourceLayerInterface : jl, p_ang
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setOwnerLayerInterface_1__hO (!this, !l_sourceLayerInterface));
+            ignore (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer (!this, !l_sourceLayerInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_init_1__hO (WeaponLayer__uget_collidableWeaponBehavior (!this), !l_sourceLayerInterface));
+              ignore (jm_init_1__hO__xAllBinaryLayer (WeaponLayer__uget_collidableWeaponBehavior (!this), !l_sourceLayerInterface));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -265,7 +265,7 @@ fun WeaponLayer__m_setGroupInterfaces_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun WeaponLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -445,7 +445,7 @@ fun WeaponLayer__m_getInitDamage_0 (this : jl) : jl =
       (WeaponLayer__uget_initDamage (!this))
     )
   end
-fun WeaponLayer__m_setAnimationInterface_1__pO (this : jl, p_animationInterface : jl) : jl =
+fun WeaponLayer__m_setAnimationInterface_1__pO__xAnimation (this : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_animationInterface = ref p_animationInterface
@@ -473,7 +473,7 @@ fun WeaponLayer__m_getInitAnimationInterfaceP_0 (this : jl) : jl =
       (WeaponLayer__uget_initAnimationInterface (!this))
     )
   end
-fun WeaponLayer__m_setInitAnimationInterfaceP_1__pO (this : jl, p_initAnimationInterface : jl) : jl =
+fun WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation (this : jl, p_initAnimationInterface : jl) : jl =
   let
     val this = ref this
     val p_initAnimationInterface = ref p_initAnimationInterface
@@ -501,7 +501,7 @@ fun WeaponLayer__m_getOwnerLayerInterface_0 (this : jl) : jl =
       (WeaponLayer__uget_sourceLayerInterface (!this))
     )
   end
-fun WeaponLayer__m_setOwnerLayerInterface_1__pO (this : jl, p_sourceLayerInterface : jl) : jl =
+fun WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this : jl, p_sourceLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
@@ -513,7 +513,7 @@ fun WeaponLayer__m_setOwnerLayerInterface_1__pO (this : jl, p_sourceLayerInterfa
       end
     )
   end
-fun WeaponLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun WeaponLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -524,7 +524,7 @@ fun WeaponLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintXY_3__hOII (WeaponLayer__uget_animationInterface (!this), !l_graphics, ji (((jm_getX_0 (!l_viewPosition)) - (jm_getHalfWidth_0 (!this)))), ji (((jm_getY_0 (!l_viewPosition)) - (jm_getHalfHeight_0 (!this))))));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (WeaponLayer__uget_animationInterface (!this), !l_graphics, ji (((jm_getX_0 (!l_viewPosition)) - (jm_getHalfWidth_0 (!this)))), ji (((jm_getY_0 (!l_viewPosition)) - (jm_getHalfHeight_0 (!this))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -534,7 +534,7 @@ fun WeaponLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end end
     )
   end
-fun WeaponLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun WeaponLayer__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -545,7 +545,7 @@ fun WeaponLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintThreedXYZ_4__hOIII (WeaponLayer__uget_animationInterface (!this), !l_graphics, ji (((jm_getX_0 (!l_viewPosition)) - (jm_getHalfWidth_0 (!this)))), ji (((jm_getY_0 (!l_viewPosition)) - (jm_getHalfHeight_0 (!this)))), ji (((jm_getZ_0 (!l_viewPosition)) - (jm_getHalfDepth_0 (!this))))));
+        ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (WeaponLayer__uget_animationInterface (!this), !l_graphics, ji (((jm_getX_0 (!l_viewPosition)) - (jm_getHalfWidth_0 (!this)))), ji (((jm_getY_0 (!l_viewPosition)) - (jm_getHalfHeight_0 (!this)))), ji (((jm_getZ_0 (!l_viewPosition)) - (jm_getHalfDepth_0 (!this))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -563,7 +563,7 @@ fun WeaponLayer__m_getMovement_0 (this : jl) : jl =
       (WeaponLayer__uget_movement (!this))
     )
   end
-fun WeaponLayer__m_setMovement_1__pO (this : jl, p_movement : jl) : jl =
+fun WeaponLayer__m_setMovement_1__pO__xMovement (this : jl, p_movement : jl) : jl =
   let
     val this = ref this
     val p_movement = ref p_movement
@@ -599,7 +599,7 @@ fun WeaponLayer__m_getMultiPlayerType_0 (this : jl) : jl =
       (WeaponLayer__uget_multiPlayerType (!this))
     )
   end
-fun WeaponLayer__m_setWeaponPropertiesP_1__pO (this : jl, p_weaponProperties : jl) : jl =
+fun WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties (this : jl, p_weaponProperties : jl) : jl =
   let
     val this = ref this
     val p_weaponProperties = ref p_weaponProperties
@@ -627,14 +627,14 @@ fun WeaponLayer__m_implmentsTickableInterface_0 (this : jl) : jl =
       0w1
     )
   end
-fun WeaponLayer__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun WeaponLayer__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
   in
     (
       let val l_gl = ref (!p_gl) in
-      ignore (jm_set_1__hO (WeaponLayer__uget_initAnimationInterface (!this), !l_gl));
+      ignore (jm_set_1__hO__xGL (WeaponLayer__uget_initAnimationInterface (!this), !l_gl));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

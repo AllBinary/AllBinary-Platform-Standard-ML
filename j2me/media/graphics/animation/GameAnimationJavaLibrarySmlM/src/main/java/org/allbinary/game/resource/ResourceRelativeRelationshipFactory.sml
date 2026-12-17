@@ -112,7 +112,7 @@ fun ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1
       end end
     )
   end
-fun ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO (this : jl, p_resource : jl, p_hardPoint : jl) : jl =
+fun ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship (this : jl, p_resource : jl, p_hardPoint : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource
@@ -132,11 +132,11 @@ fun ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pS
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        ignore (jm_add_1__hO (!l_list, !l_hardPoint));
+        ignore (jm_add_1__hO__xRelativeRelationship (!l_list, !l_hardPoint));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_put_2__hSO (ResourceRelativeRelationshipFactory__uget_hashtable (!this), !l_resource, !l_list));
+          ignore (jm_put_2__hSO__xString_BasicArrayList (ResourceRelativeRelationshipFactory__uget_hashtable (!this), !l_resource, !l_list));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

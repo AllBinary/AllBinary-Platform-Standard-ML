@@ -118,7 +118,7 @@ fun TestingInputSingleton__m_initInputProcessors_0 (this : jl) : jl =
       0w0
     )
   end
-fun TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO (this : jl, p_aTestInputInterface : jl) : jl =
+fun TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface (this : jl, p_aTestInputInterface : jl) : jl =
   let
     val this = ref this
     val p_aTestInputInterface = ref p_aTestInputInterface
@@ -166,7 +166,7 @@ fun TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO (this : jl, p
       end end
     )
   end
-fun TestingInputSingleton__m_processInputList_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_list : jl) : jl =
+fun TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList (this : jl, p_allbinaryLayerManager : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -183,13 +183,13 @@ fun TestingInputSingleton__m_processInputList_2__pOO (this : jl, p_allbinaryLaye
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N79115 = ref true in
+          let val jfirst_N79235 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N79115) then (
+                (if not (!jfirst_N79235) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N79115 := false;
+                jfirst_N79235 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -218,7 +218,7 @@ fun TestingInputSingleton__m_processInputList_2__pOO (this : jl, p_allbinaryLaye
       end end end end end
     )
   end
-fun TestingInputSingleton__m_processInput_1__pO (this : jl, p_allbinaryLayerManager : jl) : jl =
+fun TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_allbinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -239,14 +239,14 @@ fun TestingInputSingleton__m_processInput_1__pO (this : jl, p_allbinaryLayerMana
       end
     )
   end
-fun TestingInputSingleton__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun TestingInputSingleton__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (TestingInputSingleton__uget_testInputPaintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (TestingInputSingleton__uget_testInputPaintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -304,7 +304,7 @@ fun TestingInputSingleton_1__new_2 (p_jouter : jl, p_c_testInputInterface : jl) 
       end
     )
   end
-fun TestingInputSingleton_1__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -363,7 +363,7 @@ fun TestingInputSingleton_2__new_2 (p_jouter : jl, p_c_testInputInterface : jl) 
       end
     )
   end
-fun TestingInputSingleton_2__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -422,7 +422,7 @@ fun TestingInputSingleton_3__new_2 (p_jouter : jl, p_c_testInputInterface : jl) 
       end
     )
   end
-fun TestingInputSingleton_3__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -481,7 +481,7 @@ fun TestingInputSingleton_4__new_2 (p_jouter : jl, p_c_testInputInterface : jl) 
       end
     )
   end
-fun TestingInputSingleton_4__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -540,7 +540,7 @@ fun TestingInputSingleton_5__new_2 (p_jouter : jl, p_c_testInputInterface : jl) 
       end
     )
   end
-fun TestingInputSingleton_5__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -599,7 +599,7 @@ fun TestingInputSingleton_6__new_2 (p_jouter : jl, p_c_testInputInterface : jl) 
       end
     )
   end
-fun TestingInputSingleton_6__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

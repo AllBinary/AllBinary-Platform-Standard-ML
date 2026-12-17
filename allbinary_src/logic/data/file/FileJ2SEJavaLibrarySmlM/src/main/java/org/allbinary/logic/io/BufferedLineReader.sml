@@ -50,7 +50,7 @@ fun BufferedLineReader__init_1 (this : jl, p_file : jl) : jl =
         0w0
       ) else (
         ignore (BufferedLineReader__initFields (!this));
-        ignore (BufferedLineReader__uset_tmpIn (!this, BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO (!l_file)))));
+        ignore (BufferedLineReader__uset_tmpIn (!this, BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (!l_file)))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

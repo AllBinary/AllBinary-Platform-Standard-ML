@@ -93,7 +93,7 @@ fun TechEventHandler__s_getInstance_0 () : jl =
       (TechEventHandler__sget_eventHandler ())
     )
   end
-fun TechEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -103,7 +103,7 @@ fun TechEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventLi
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_techEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onTechEvent_1__hO (!l_techEventListenerInterface, !l_eventObject));
+      ignore (jm_onTechEvent_1__hO__xAllBinaryEventObject (!l_techEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

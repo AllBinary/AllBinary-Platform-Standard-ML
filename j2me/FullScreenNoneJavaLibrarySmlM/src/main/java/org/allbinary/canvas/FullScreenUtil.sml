@@ -93,7 +93,7 @@ fun FullScreenUtil__s_getInstance_0 () : jl =
       (FullScreenUtil__sget_instance ())
     )
   end
-fun FullScreenUtil__m_initOnRun_2__pOO (this : jl, p_fullScreenInterface : jl, p_commandListener : jl) : jl =
+fun FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener (this : jl, p_fullScreenInterface : jl, p_commandListener : jl) : jl =
   let
     val this = ref this
     val p_fullScreenInterface = ref p_fullScreenInterface
@@ -104,7 +104,7 @@ fun FullScreenUtil__m_initOnRun_2__pOO (this : jl, p_fullScreenInterface : jl, p
       let val l_fullScreenInterface = ref (!p_fullScreenInterface) in
       let val l_commandListener = ref (!p_commandListener) in
       (if ((!l_commandListener) <> 0w0) then (
-        ignore (jm_init_1__hO (!this, !l_fullScreenInterface));
+        ignore (jm_init_1__hO__xCanvas (!this, !l_fullScreenInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -114,7 +114,7 @@ fun FullScreenUtil__m_initOnRun_2__pOO (this : jl, p_fullScreenInterface : jl, p
     )) handle JRet => ();
     !jres
   end
-fun FullScreenUtil__m_init_1__pO (this : jl, p_fullScreenInterface : jl) : jl =
+fun FullScreenUtil__m_init_1__pO__xCanvas (this : jl, p_fullScreenInterface : jl) : jl =
   let
     val this = ref this
     val p_fullScreenInterface = ref p_fullScreenInterface
@@ -151,7 +151,7 @@ fun FullScreenUtil__m_isScreenChange_1__pZ (this : jl, p_isFullScreen : jl) : jl
       end end
     )
   end
-fun FullScreenUtil__m_isScreenChangeCanvas_1__pO (this : jl, p_fullScreenInterface : jl) : jl =
+fun FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas (this : jl, p_fullScreenInterface : jl) : jl =
   let
     val this = ref this
     val p_fullScreenInterface = ref p_fullScreenInterface

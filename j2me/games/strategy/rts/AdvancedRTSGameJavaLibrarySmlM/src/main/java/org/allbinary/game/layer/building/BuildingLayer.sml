@@ -107,11 +107,11 @@ fun BuildingLayer__init_17 (this : jl, p_remoteInfo : jl, p_buildingPropertiesFa
         0w0
       ) else (
         ignore (BuildingLayer__initFields (!this));
-        ignore (jm_setCollidableInferface_1__hO (!this, CollidableRTSBehavior__new_1 (0w1)));
+        ignore (jm_setCollidableInferface_1__hO__xCollidableRTSBehavior (!this, CollidableRTSBehavior__new_1 (0w1)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 (!this), Waypoint__new_2 (!this, SelectSound__s_getInstance_0 ())));
+          ignore (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 (!this), Waypoint__new_2 (!this, SelectSound__s_getInstance_0 ())));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -201,7 +201,7 @@ fun BuildingLayer__new_17 (p_remoteInfo : jl, p_buildingPropertiesFactory : jl, 
       end
     )
   end
-fun BuildingLayer__m_initVisibility_1__pO (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
+fun BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -219,7 +219,7 @@ fun BuildingLayer__m_initVisibility_1__pO (this : jl, p_rtsPlayerLayerInterface 
       ) else (
         ignore (BuildingLayer__uset_local (!this, 0w0))
       ));
-      ignore (AdvancedRTSGameLayer__m_initVisibility_1__hO (!this, !l_rtsPlayerLayerInterface));
+      ignore (AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface (!this, !l_rtsPlayerLayerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -229,14 +229,14 @@ fun BuildingLayer__m_initVisibility_1__pO (this : jl, p_rtsPlayerLayerInterface 
     )) handle JRet => ();
     !jres
   end
-fun BuildingLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
+fun BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
   in
     (
       let val l_rtsPlayerLayerInterface = ref (!p_rtsPlayerLayerInterface) in
-      ignore (AdvancedRTSGameLayer__m_construct_1__hO (!this, !l_rtsPlayerLayerInterface));
+      ignore (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface (!this, !l_rtsPlayerLayerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -250,7 +250,7 @@ fun BuildingLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl)
       end
     )
   end
-fun BuildingLayer__m_onMovement_1__pO (this : jl, p_trackingEvent : jl) : jl =
+fun BuildingLayer__m_onMovement_1__pO__xTrackingEvent (this : jl, p_trackingEvent : jl) : jl =
   let
     val this = ref this
     val p_trackingEvent = ref p_trackingEvent
@@ -292,7 +292,7 @@ fun BuildingLayer__m_onMovement_1__pO (this : jl, p_trackingEvent : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BuildingLayer__m_processBuiltTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -357,7 +357,7 @@ fun BuildingLayer__m_processBuiltTick_1__pO (this : jl, p_allBinaryLayerManager 
           ) else ())
         ))
       ) else (
-        ignore (AdvancedRTSGameLayer__m_processBuiltTick_1__hO (!this, !l_allBinaryLayerManager));
+        ignore (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -570,13 +570,13 @@ fun BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this : jl) : jl =
               let val l_list = ref 0w0 in
               (
                 let val l_index2 = ref (ji (((jm_size_0 (!l_occupyList)) - 0w1))) in
-                let val jfirst_N90315 = ref true in
+                let val jfirst_N91561 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N90315) then (
+                      (if not (!jfirst_N91561) then (
                         l_index2 := (ji (((!l_index2) - 0w1)))
                       ) else ());
-                      jfirst_N90315 := false;
+                      jfirst_N91561 := false;
                       (if not (jge (!l_index2, 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -590,13 +590,13 @@ fun BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this : jl) : jl =
                       ) else ());
                       (
                         let val l_index = ref (ji (((jm_size_0 (!l_surroundList)) - 0w1))) in
-                        let val jfirst_N90408 = ref true in
+                        let val jfirst_N91654 = ref true in
                         ((while true do (
                             (
-                              (if not (!jfirst_N90408) then (
+                              (if not (!jfirst_N91654) then (
                                 l_index := (ji (((!l_index) - 0w1)))
                               ) else ());
-                              jfirst_N90408 := false;
+                              jfirst_N91654 := false;
                               (if not (jge (!l_index, 0w0)) then (
                                 raise JBreak
                               ) else ());
@@ -604,16 +604,16 @@ fun BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this : jl) : jl =
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
-                              (if ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO (!l_geographicMapDirectionUtil, !l_surroundGeographicMapCellPosition, !l_occupyGeographicMapCellPosition)) <> (!l_NO_DIRECTION)) then (
+                              (if ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (!l_geographicMapDirectionUtil, !l_surroundGeographicMapCellPosition, !l_occupyGeographicMapCellPosition)) <> (!l_NO_DIRECTION)) then (
                                 l_list := (BasicArrayListS__new_1 (0w1));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
-                                ignore (jm_add_1__hO (!l_list, !l_surroundGeographicMapCellPosition));
+                                ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_list, !l_surroundGeographicMapCellPosition));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
-                                ignore (jm_add_1__hO (!l_pathsList, !l_list));
+                                ignore (jm_add_1__hO__xBasicArrayList (!l_pathsList, !l_list));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ())
@@ -625,7 +625,7 @@ fun BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this : jl) : jl =
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_put_2__hOO (BuildingLayer__uget_pathsHashtable (!this), !l_occupyGeographicMapCellPosition, !l_pathsList));
+                      ignore (jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList (BuildingLayer__uget_pathsHashtable (!this), !l_occupyGeographicMapCellPosition, !l_pathsList));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
@@ -649,14 +649,14 @@ fun BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 (this : jl) : jl =
       end
     )
   end
-fun BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
   in
     (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      let val l_pathsList = ref (jm_get_1__hO (BuildingLayer__uget_pathsHashtable (!this), !l_geographicMapCellPosition)) in
+      let val l_pathsList = ref (jm_get_1__hO__xGeographicMapCellPosition (BuildingLayer__uget_pathsHashtable (!this), !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -681,7 +681,7 @@ fun BuildingLayer__m_shouldHandleStartSameAsEnd_0 (this : jl) : jl =
       0w0
     )
   end
-fun BuildingLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun BuildingLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -690,15 +690,15 @@ fun BuildingLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
     (jres := (
       let val l_graphics = ref (!p_graphics) in
       (if (jm_isVisible_0 (!this) <> 0w0) then (
-        ignore (AdvancedRTSGameLayer__m_paint_1__hO (!this, !l_graphics));
+        ignore (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics (!this, !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_paint_1__hO (BuildingLayer__uget_damageFloatersPaintableInterface (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (BuildingLayer__uget_damageFloatersPaintableInterface (!this), !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_paint_1__hO (BuildingLayer__uget_healthBar (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (BuildingLayer__uget_healthBar (!this), !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -760,7 +760,7 @@ fun BuildingLayer__m_addVisibility_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_occupyList));
+        ignore (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_occupyList));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -768,7 +768,7 @@ fun BuildingLayer__m_addVisibility_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_addStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_surroundList));
+            ignore (jm_addStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_surroundList));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -790,7 +790,7 @@ fun BuildingLayer__m_removeVisibility_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_occupyList));
+        ignore (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_occupyList));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -798,7 +798,7 @@ fun BuildingLayer__m_removeVisibility_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_removeStationaryCellPositions_1__hO (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_surroundList));
+            ignore (jm_removeStationaryCellPositions_1__hO__xBasicArrayList (VisibleCellPositionsSingleton__s_getInstance_0 (), !l_surroundList));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

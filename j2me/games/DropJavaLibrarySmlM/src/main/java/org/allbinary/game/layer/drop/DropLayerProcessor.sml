@@ -94,7 +94,7 @@ fun DropLayerProcessor__s_getInstance_0 () : jl =
       (DropLayerProcessor__sget_LAYER_PROCESSOR ())
     )
   end
-fun DropLayerProcessor__m_process_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -113,13 +113,13 @@ fun DropLayerProcessor__m_process_1__pO (this : jl, p_allBinaryLayerManager : jl
           let val l_dropLayerInterface = ref 0w0 in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N70131 = ref true in
+            let val jfirst_N70146 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N70131) then (
+                  (if not (!jfirst_N70146) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N70131 := false;
+                  jfirst_N70146 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());

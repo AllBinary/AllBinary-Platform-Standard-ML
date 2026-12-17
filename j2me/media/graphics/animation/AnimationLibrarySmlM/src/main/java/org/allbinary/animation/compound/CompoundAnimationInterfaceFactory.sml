@@ -111,7 +111,7 @@ fun CompoundAnimationInterfaceFactory__m_getInstance_1__pI (this : jl, p_instanc
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (jm_createAnimation_1__hA (!this, !l_animationInterfaceArray))
+          (jm_createAnimation_1__hA__xAnimationA (!this, !l_animationInterfaceArray))
         )
       )
       end end end
@@ -128,7 +128,7 @@ fun CompoundAnimationInterfaceFactory__m_createArray_1__pI (this : jl, p_size : 
       end
     )
   end
-fun CompoundAnimationInterfaceFactory__m_createAnimation_1__pA (this : jl, p_animationInterfaceArray : jl) : jl =
+fun CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this : jl, p_animationInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_animationInterfaceArray = ref p_animationInterfaceArray
@@ -147,7 +147,7 @@ fun CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterf
       (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP (!this))
     )
   end
-fun CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties
@@ -167,7 +167,7 @@ fun CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO (this : jl, p_sca
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_setInitialScale_1__hO (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP (!this), !l_index), !l_scaleProperties));
+              ignore (jm_setInitialScale_1__hO__xScaleProperties (jr_aget (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP (!this), !l_index), !l_scaleProperties));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

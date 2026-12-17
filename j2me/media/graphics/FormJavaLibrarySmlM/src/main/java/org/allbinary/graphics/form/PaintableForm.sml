@@ -122,7 +122,7 @@ fun PaintableForm__new_4 (p_title : jl, p_items : jl, p_backgroundBasicColor : j
       end
     )
   end
-fun PaintableForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_formType : jl) : jl =
+fun PaintableForm__m_init_2__pOO__xRectangle_FormType (this : jl, p_rectangle : jl, p_formType : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle

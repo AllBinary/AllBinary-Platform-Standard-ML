@@ -132,7 +132,7 @@ fun TrueTypeFontUtil__m_getCellSize_1__pI (this : jl, p_cellSize : jl) : jl =
       end
     )
   end
-fun TrueTypeFontUtil__m_getFontBitmap_4__pSIIO (this : jl, p_filename : jl, p_fontSize : jl, p_cellSize : jl, p_basicColor : jl) : jl =
+fun TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor (this : jl, p_filename : jl, p_fontSize : jl, p_cellSize : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_filename = ref p_filename
@@ -162,7 +162,7 @@ fun TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this : jl) : jl =
       0w0
     )
   end
-fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this : jl, p_gl : jl, p_filename : jl, p_cellSize : jl, p_basicColor : jl) : jl =
+fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (this : jl, p_gl : jl, p_filename : jl, p_cellSize : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

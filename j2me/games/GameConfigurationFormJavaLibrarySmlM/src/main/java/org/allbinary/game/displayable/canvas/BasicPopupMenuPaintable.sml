@@ -104,7 +104,7 @@ fun BasicPopupMenuPaintable__init_3 (this : jl, p_rectangle : jl, p_backgroundBa
             (jres := 0w0; raise JRet)
           ) else ())
         ));
-        ignore (jm_init_1__hO (!this, !l_rectangle));
+        ignore (jm_init_1__hO__xRectangle (!this, !l_rectangle));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -133,7 +133,7 @@ fun BasicPopupMenuPaintable__new_3 (p_rectangle : jl, p_backgroundBasicColor : j
       end
     )
   end
-fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -153,24 +153,24 @@ fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_updateMeasurement_2__hOS (BasicPopupMenuPaintable__uget_drawStringUtil (!this), !l_graphics, BasicPopupMenuPaintable__uget_label (!this)));
+            ignore (jm_updateMeasurement_2__hOS__xGraphics_String (BasicPopupMenuPaintable__uget_drawStringUtil (!this), !l_graphics, BasicPopupMenuPaintable__uget_label (!this)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
               let val l_BORDER = ref 0w0 in
               (if ((J2MEUtil__s_isHTML_0 () <> 0w0) orelse (!l_isOpenGL <> 0w0)) then (
-                l_BORDER := (jidiv (MyFontProcessor__s_defaultCharWidth_1__hO (!l_font), 0w2));
+                l_BORDER := (jidiv (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font), 0w2));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
               ) else (
                 (if (((AndroidUtil__s_isAndroid_0 () <> 0w0) orelse (J2MEUtil__s_isJ2SE_0 () <> 0w0)) orelse (SWTUtil__sget_isSWT () <> 0w0)) then (
-                  l_BORDER := (MyFontProcessor__s_defaultCharWidth_1__hO (!l_font));
+                  l_BORDER := (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else (
-                  l_BORDER := (ji (((MyFontProcessor__s_defaultCharWidth_1__hO (!l_font)) * 0w2)));
+                  l_BORDER := (ji (((MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font)) * 0w2)));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
@@ -221,7 +221,7 @@ fun BasicPopupMenuPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : 
     )) handle JRet => ();
     !jres
   end
-fun BasicPopupMenuPaintable__m_init_1__pO (this : jl, p_rectangle : jl) : jl =
+fun BasicPopupMenuPaintable__m_init_1__pO__xRectangle (this : jl, p_rectangle : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle
@@ -260,14 +260,14 @@ fun BasicPopupMenuPaintable__m_init_1__pO (this : jl, p_rectangle : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicPopupMenuPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun BasicPopupMenuPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (BasicPopupMenuPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (BasicPopupMenuPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -291,7 +291,7 @@ fun BasicPopupMenuPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_paintXY_3__hOII (BasicPopupMenuPaintable__uget_animationInterface (!this), !l_graphics, !l_x, !l_y));
+                  ignore (jm_paintXY_3__hOII__xGraphics_int_int (BasicPopupMenuPaintable__uget_animationInterface (!this), !l_graphics, !l_x, !l_y));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -299,7 +299,7 @@ fun BasicPopupMenuPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_paintVerticle_5__hOSIII (BasicPopupMenuPaintable__uget_drawStringUtil (!this), !l_graphics, BasicPopupMenuPaintable__uget_label (!this), ji (((!l_x) + (BasicPopupMenuPaintable__uget_BORDER (!this)))), ji (((!l_y) + (BasicPopupMenuPaintable__uget_offset (!this)))), 0w0));
+                      ignore (jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int (BasicPopupMenuPaintable__uget_drawStringUtil (!this), !l_graphics, BasicPopupMenuPaintable__uget_label (!this), ji (((!l_x) + (BasicPopupMenuPaintable__uget_BORDER (!this)))), ji (((!l_y) + (BasicPopupMenuPaintable__uget_offset (!this)))), 0w0));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (

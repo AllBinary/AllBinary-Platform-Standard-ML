@@ -111,7 +111,7 @@ fun RTSLayerCostAnimation__new_2 (p_image : jl, p_layerInterfaceFactoryInterface
       end
     )
   end
-fun RTSLayerCostAnimation__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -142,7 +142,7 @@ fun RTSLayerCostAnimation__m_updateMeasurement_1__pO (this : jl, p_graphics : jl
       end end
     )
   end
-fun RTSLayerCostAnimation__m_onEvent_1__pO (this : jl, p_event : jl) : jl =
+fun RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -158,7 +158,7 @@ fun RTSLayerCostAnimation__m_onEvent_1__pO (this : jl, p_event : jl) : jl =
       end
     )
   end
-fun RTSLayerCostAnimation__m_onTechEvent_1__pO (this : jl, p_event : jl) : jl =
+fun RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -216,7 +216,7 @@ fun RTSLayerCostAnimation__m_update_0 (this : jl) : jl =
       )
     )
   end
-fun RTSLayerCostAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -227,11 +227,11 @@ fun RTSLayerCostAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : 
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_process_1__hO (RTSLayerCostAnimation__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (RTSLayerCostAnimation__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (Animation__m_paintXY_3__hOII (!this, !l_graphics, !l_x, !l_y));
+        ignore (Animation__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

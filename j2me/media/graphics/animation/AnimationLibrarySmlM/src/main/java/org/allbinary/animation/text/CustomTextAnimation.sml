@@ -98,7 +98,7 @@ fun CustomTextAnimation__new_3 (p_text : jl, p_fontSize : jl, p_animationBehavio
       end
     )
   end
-fun CustomTextAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -109,7 +109,7 @@ fun CustomTextAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_process_1__hO (CustomTextAnimation__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (CustomTextAnimation__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -121,11 +121,11 @@ fun CustomTextAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (TextAnimation__m_paintXYNoUpdate_3__hOII (!this, !l_graphics, !l_x, !l_y));
+            ignore (TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setFont_2__hOO (CustomTextAnimation__uget_fontDebugFactory (!this), !l_existingFont, !l_graphics));
+              ignore (jm_setFont_2__hOO__xFont_Graphics (CustomTextAnimation__uget_fontDebugFactory (!this), !l_existingFont, !l_graphics));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -166,7 +166,7 @@ fun CustomTextAnimation__m_setScale_2__pDD (this : jl, p_scaleX : jl, p_scaleY :
     )) handle JRet => ();
     !jres
   end
-fun CustomTextAnimation__m_setTextWithOnMeasure_2__pSO (this : jl, p_text : jl, p_textChangeListener : jl) : jl =
+fun CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this : jl, p_text : jl, p_textChangeListener : jl) : jl =
   let
     val this = ref this
     val p_text = ref p_text
@@ -175,7 +175,7 @@ fun CustomTextAnimation__m_setTextWithOnMeasure_2__pSO (this : jl, p_text : jl, 
     (
       let val l_text = ref (!p_text) in
       let val l_textChangeListener = ref (!p_textChangeListener) in
-      ignore (TextAnimation__m_setTextWithOnMeasure_2__hSO (!this, !l_text, !l_textChangeListener));
+      ignore (TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener (!this, !l_text, !l_textChangeListener));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

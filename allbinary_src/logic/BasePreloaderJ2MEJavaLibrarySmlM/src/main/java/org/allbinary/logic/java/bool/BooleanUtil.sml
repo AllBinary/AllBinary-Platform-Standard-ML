@@ -171,7 +171,7 @@ fun BooleanUtil__m_isStringBoolean_1__pS (this : jl, p_booleanString : jl) : jl 
       end end
     )
   end
-fun BooleanUtil__m_toStringFromBooleanArray_1__pA (this : jl, p_booleanArray : jl) : jl =
+fun BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA (this : jl, p_booleanArray : jl) : jl =
   let
     val this = ref this
     val p_booleanArray = ref p_booleanArray

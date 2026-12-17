@@ -92,7 +92,7 @@ fun RaceTrackPickupLayer__new_0 () : jl =
       end
     )
   end
-fun RaceTrackPickupLayer__m_setTiledLayer_1__pO (this : jl, p_tiledLayer : jl) : jl =
+fun RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (this : jl, p_tiledLayer : jl) : jl =
   let
     val this = ref this
     val p_tiledLayer = ref p_tiledLayer
@@ -103,11 +103,11 @@ fun RaceTrackPickupLayer__m_setTiledLayer_1__pO (this : jl, p_tiledLayer : jl) :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setTiledLayer_1__hO (!l_viewPosition, !l_tiledLayer));
+        ignore (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (!l_viewPosition, !l_tiledLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addListener_1__hO (RaceTrackPickupLayer__uget_viewPositionEventHandler (!this), !this));
+          ignore (jm_addListener_1__hO__xAllBinaryLayer (RaceTrackPickupLayer__uget_viewPositionEventHandler (!this), !this));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

@@ -93,14 +93,14 @@ fun DataOutputStreamFactory__s_getInstance_0 () : jl =
       (DataOutputStreamFactory__sget_instance ())
     )
   end
-fun DataOutputStreamFactory__m_getInstanceForAbFile_1__pO (this : jl, p_file : jl) : jl =
+fun DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile (this : jl, p_file : jl) : jl =
   let
     val this = ref this
     val p_file = ref p_file
   in
     (
       let val l_file = ref (!p_file) in
-      let val l_idFileOutputStream = ref (AbFileOutputStream__s_createFromAbFile_1__hO (!l_file)) in
+      let val l_idFileOutputStream = ref (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile (!l_file)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

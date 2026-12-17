@@ -66,7 +66,7 @@ fun OptimizedTickableLayerProcessor__new_0 () : jl =
       end
     )
   end
-fun OptimizedTickableLayerProcessor__m_processAt_3__pOOI (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_index : jl) : jl =
+fun OptimizedTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -78,7 +78,7 @@ fun OptimizedTickableLayerProcessor__m_processAt_3__pOOI (this : jl, p_allBinary
       let val l_layerInterface = ref (!p_layerInterface) in
       let val l_index = ref (!p_index) in
       let val l_tickableInterface = ref (!l_layerInterface) in
-      ignore (jm_processTick_1__hO (!l_tickableInterface, !l_allBinaryLayerManager));
+      ignore (jm_processTick_1__hO__xAllBinaryLayerManager (!l_tickableInterface, !l_allBinaryLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -87,7 +87,7 @@ fun OptimizedTickableLayerProcessor__m_processAt_3__pOOI (this : jl, p_allBinary
       end end end end
     )
   end
-fun OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

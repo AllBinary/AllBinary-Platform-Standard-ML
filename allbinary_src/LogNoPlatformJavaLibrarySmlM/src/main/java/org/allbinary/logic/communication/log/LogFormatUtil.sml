@@ -94,7 +94,7 @@ fun LogFormatUtil__new_0 () : jl =
       end
     )
   end
-fun LogFormatUtil__m_get_4__pSSSO (this : jl, p_className : jl, p_functionName : jl, p_specialMessage : jl, p_exception : jl) : jl =
+fun LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (this : jl, p_className : jl, p_functionName : jl, p_specialMessage : jl, p_exception : jl) : jl =
   let
     val this = ref this
     val p_className = ref p_className
@@ -136,7 +136,7 @@ fun LogFormatUtil__m_getS_3__pSSS (this : jl, p_className : jl, p_functionName :
       end end end
     )
   end
-fun LogFormatUtil__m_getO_1__pO (this : jl, p_exception : jl) : jl =
+fun LogFormatUtil__m_getO_1__pO__xAny (this : jl, p_exception : jl) : jl =
   let
     val this = ref this
     val p_exception = ref p_exception

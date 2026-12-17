@@ -88,14 +88,14 @@ fun HighScoresCanvasInputProcessor__m_close_0 (this : jl) : jl =
       0w0
     )
   end
-fun HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (PlayerGameInput__m_onPressGameKeyEvent_1__hO (!this, !l_gameKeyEvent));
+      ignore (PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -109,14 +109,14 @@ fun HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO (this : jl, p_ga
       end
     )
   end
-fun HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (PlayerGameInput__m_onDownGameKeyEvent_1__hO (!this, !l_gameKeyEvent));
+      ignore (PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -130,14 +130,14 @@ fun HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p_gam
       end
     )
   end
-fun HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (PlayerGameInput__m_onUpGameKeyEvent_1__hO (!this, !l_gameKeyEvent));
+      ignore (PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -151,7 +151,7 @@ fun HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_gameK
       end
     )
   end
-fun HighScoresCanvasInputProcessor__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

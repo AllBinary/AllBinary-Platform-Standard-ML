@@ -115,11 +115,11 @@ fun FileStreamFactory__m_getFileInputStreamInstance_2__pSS (this : jl, p_path : 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_file = ref (AbFile__s_createAbFileFromAbPath_1__hO (!l_FILEABPATH)) in
+        let val l_file = ref (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (!l_FILEABPATH)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (AbFileInputStream__s_createFromAbFile_1__hO (!l_file))
+          (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile (!l_file))
         )
         end
       )
@@ -140,7 +140,7 @@ fun FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this : jl, p_path :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_file = ref (AbFile__s_createAbFileFromAbPath_1__hO (!l_FILEABPATH)) in
+        let val l_file = ref (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (!l_FILEABPATH)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -154,7 +154,7 @@ fun FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this : jl, p_path :
               (jres := 0w0; raise JRet)
             ) else ())
           ) else ());
-          (AbFileOutputStream__s_createFromAbFile_1__hO (!l_file))
+          (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile (!l_file))
         )
         end
       )
@@ -175,7 +175,7 @@ fun FileStreamFactory__m_delete_2__pSS (this : jl, p_path : jl, p_fileName : jl)
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_file = ref (AbFile__s_createAbFileFromAbPath_1__hO (!l_FILEABPATH)) in
+        let val l_file = ref (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath (!l_FILEABPATH)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

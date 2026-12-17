@@ -91,7 +91,7 @@ fun BasicHighScoresFactory__new_2 (p_abeClientInformation : jl, p_softwareInform
       end
     )
   end
-fun BasicHighScoresFactory__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
+fun BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo
@@ -104,7 +104,7 @@ fun BasicHighScoresFactory__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_fetchHighScoresPreload_3__hOOZ (!this, !l_gameInfo, !l_highScoresResultsListener, 0w1));
+        ignore (jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean (!this, !l_gameInfo, !l_highScoresResultsListener, 0w1));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -114,7 +114,7 @@ fun BasicHighScoresFactory__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl
       end end
     )
   end
-fun BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl, p_preload : jl) : jl =
+fun BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl, p_preload : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo

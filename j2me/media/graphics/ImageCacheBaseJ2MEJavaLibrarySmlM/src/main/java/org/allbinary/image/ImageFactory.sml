@@ -119,7 +119,7 @@ fun ImageFactory__m_createImage_3__pSII (this : jl, p_caller : jl, p_width : jl,
       end end end
     )
   end
-fun ImageFactory__m_createImageFromInputStream_2__pOO (this : jl, p_key : jl, p_inputStream : jl) : jl =
+fun ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream (this : jl, p_key : jl, p_inputStream : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -128,7 +128,7 @@ fun ImageFactory__m_createImageFromInputStream_2__pOO (this : jl, p_key : jl, p_
     (
       let val l_key = ref (!p_key) in
       let val l_inputStream = ref (!p_inputStream) in
-      let val l_image = ref (jm_createImageFromInputStream_1__hO (MIDPUtil__s_getInstance_0 (), !l_inputStream)) in
+      let val l_image = ref (jm_createImageFromInputStream_1__hO__xInputStream (MIDPUtil__s_getInstance_0 (), !l_inputStream)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -137,14 +137,14 @@ fun ImageFactory__m_createImageFromInputStream_2__pOO (this : jl, p_key : jl, p_
       end end end
     )
   end
-fun ImageFactory__m_createImageFromInputStream_1__pO (this : jl, p_inputStream : jl) : jl =
+fun ImageFactory__m_createImageFromInputStream_1__pO__xInputStream (this : jl, p_inputStream : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
   in
     (
       let val l_inputStream = ref (!p_inputStream) in
-      (jm_createImageFromInputStream_1__hO (MIDPUtil__s_getInstance_0 (), !l_inputStream))
+      (jm_createImageFromInputStream_1__hO__xInputStream (MIDPUtil__s_getInstance_0 (), !l_inputStream))
       end
     )
   end

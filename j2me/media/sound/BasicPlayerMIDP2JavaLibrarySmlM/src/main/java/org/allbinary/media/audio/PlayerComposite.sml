@@ -96,14 +96,14 @@ fun PlayerComposite__new_2 (p_player : jl, p_repeatTime : jl) : jl =
       end
     )
   end
-fun PlayerComposite__m_addPlayerListener_1__pO (this : jl, p_playerListener : jl) : jl =
+fun PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener (this : jl, p_playerListener : jl) : jl =
   let
     val this = ref this
     val p_playerListener = ref p_playerListener
   in
     (
       let val l_playerListener = ref (!p_playerListener) in
-      ignore (jm_addPlayerListener_1__hO (PlayerComposite__uget_player (!this), !l_playerListener));
+      ignore (jm_addPlayerListener_1__hO__xPlayerListener (PlayerComposite__uget_player (!this), !l_playerListener));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -112,14 +112,14 @@ fun PlayerComposite__m_addPlayerListener_1__pO (this : jl, p_playerListener : jl
       end
     )
   end
-fun PlayerComposite__m_removePlayerListener_1__pO (this : jl, p_playerListener : jl) : jl =
+fun PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener (this : jl, p_playerListener : jl) : jl =
   let
     val this = ref this
     val p_playerListener = ref p_playerListener
   in
     (
       let val l_playerListener = ref (!p_playerListener) in
-      ignore (jm_removePlayerListener_1__hO (PlayerComposite__uget_player (!this), !l_playerListener));
+      ignore (jm_removePlayerListener_1__hO__xPlayerListener (PlayerComposite__uget_player (!this), !l_playerListener));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -186,14 +186,14 @@ fun PlayerComposite__m_getTimeBase_0 (this : jl) : jl =
       (jm_getTimeBase_0 (PlayerComposite__uget_player (!this)))
     )
   end
-fun PlayerComposite__m_setTimeBase_1__pO (this : jl, p_timeBase : jl) : jl =
+fun PlayerComposite__m_setTimeBase_1__pO__xTimeBase (this : jl, p_timeBase : jl) : jl =
   let
     val this = ref this
     val p_timeBase = ref p_timeBase
   in
     (
       let val l_timeBase = ref (!p_timeBase) in
-      ignore (jm_setTimeBase_1__hO (PlayerComposite__uget_player (!this), !l_timeBase));
+      ignore (jm_setTimeBase_1__hO__xTimeBase (PlayerComposite__uget_player (!this), !l_timeBase));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

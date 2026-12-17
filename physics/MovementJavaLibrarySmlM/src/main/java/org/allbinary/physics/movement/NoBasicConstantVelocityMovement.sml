@@ -66,7 +66,7 @@ fun NoBasicConstantVelocityMovement__new_0 () : jl =
       end
     )
   end
-fun NoBasicConstantVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer

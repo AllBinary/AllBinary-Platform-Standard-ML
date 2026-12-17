@@ -168,7 +168,7 @@ fun AdjustedCircleAnimation__m_init_1__pI (this : jl, p_innerWidth : jl) : jl =
       end
     )
   end
-fun AdjustedCircleAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

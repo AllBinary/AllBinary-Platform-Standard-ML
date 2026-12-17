@@ -93,7 +93,7 @@ fun AnimationFrameToImageUtil__s_getInstance_0 () : jl =
       (AnimationFrameToImageUtil__sget_instance ())
     )
   end
-fun AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this : jl, p_width : jl, p_height : jl, p_animationInterface : jl) : jl =
+fun AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation (this : jl, p_width : jl, p_height : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_width = ref p_width
@@ -118,7 +118,7 @@ fun AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this : jl, p_widt
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paintXY_3__hOII (!l_animationInterface, !l_graphics, 0w0, 0w0));
+            ignore (jm_paintXY_3__hOII__xGraphics_int_int (!l_animationInterface, !l_graphics, 0w0, 0w0));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -137,7 +137,7 @@ fun AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this : jl, p_widt
       end end end end
     )
   end
-fun AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (this : jl, p_width : jl, p_height : jl, p_animationInterface : jl) : jl =
+fun AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation (this : jl, p_width : jl, p_height : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_width = ref p_width
@@ -156,7 +156,7 @@ fun AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (this : jl, p_width : jl,
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paintXY_3__hOII (!l_animationInterface, !l_graphics, 0w0, 0w0));
+          ignore (jm_paintXY_3__hOII__xGraphics_int_int (!l_animationInterface, !l_graphics, 0w0, 0w0));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

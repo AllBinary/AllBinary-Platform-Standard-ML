@@ -139,7 +139,7 @@ fun CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0 () : jl =
       (CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC ())
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO (this : jl, p_append : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput (this : jl, p_append : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_append = ref p_append
@@ -239,14 +239,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0 (this : jl
       )
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (jm_appendTouchButtonInput_2__hSO (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED (!this), !l_touchButtonInput));
+      ignore (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED (!this), !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -255,14 +255,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO (this : j
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (jm_appendTouchButtonInput_2__hSO (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 (!this), !l_touchButtonInput));
+      ignore (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 (!this), !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -271,14 +271,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO (this : 
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (jm_appendTouchButtonInput_2__hSO (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED (!this), !l_touchButtonInput));
+      ignore (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED (!this), !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -287,14 +287,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (jm_appendTouchButtonInput_2__hSO (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED (!this), !l_touchButtonInput));
+      ignore (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED (!this), !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -303,14 +303,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO (this : j
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (jm_appendTouchButtonInput_2__hSO (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED (!this), !l_touchButtonInput));
+      ignore (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput (!this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED (!this), !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -345,14 +345,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI (this : jl, p_in
       end end
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      let val l_isRemoved = ref (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO (!this, !l_touchButtonInput)) in
+      let val l_isRemoved = ref (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput (!this, !l_touchButtonInput)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -371,14 +371,14 @@ fun CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (this : jl, p_touc
       end end
     )
   end
-fun CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (CurrentlyPressedTouchButtonSingleton__m_add_1__hO (!this, !l_touchButtonInput));
+      ignore (CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput (!this, !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

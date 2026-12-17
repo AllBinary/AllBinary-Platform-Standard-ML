@@ -57,7 +57,7 @@ fun RaceTrackGeographicMap__init_7 (this : jl, p_raceTrackInfo : jl, p_raceTrack
       let val l_geographicMapCellPositionBaseFactory = ref (!p_geographicMapCellPositionBaseFactory) in
       let val l_geographicMapCellTypeFactory = ref (!p_geographicMapCellTypeFactory) in
       let val l_customMapGeneratorBaseFactory = ref (!p_customMapGeneratorBaseFactory) in
-      ignore (BaseRaceTrackGeographicMap__init_7 (!this, !l_raceTrackInfo, !l_raceTrackData, jm_getInstance_2__hOO (!l_tiledLayerFactoryInterface, !l_raceTrackInfo, !l_raceTrackData), jm_getInstance_5__hOOOOO (BasicGeographicMapFactory__new_0 (), !l_raceTrackInfo, !l_raceTrackData, !l_tiledLayerFactoryInterface, !l_geographicMapCellPositionFactoryInterface, !l_geographicMapCellTypeFactory), !l_geographicMapCellPositionFactoryInterface, !l_geographicMapCellPositionBaseFactory, !l_geographicMapCellTypeFactory));
+      ignore (BaseRaceTrackGeographicMap__init_7 (!this, !l_raceTrackInfo, !l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData (!l_tiledLayerFactoryInterface, !l_raceTrackInfo, !l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (BasicGeographicMapFactory__new_0 (), !l_raceTrackInfo, !l_raceTrackData, !l_tiledLayerFactoryInterface, !l_geographicMapCellPositionFactoryInterface, !l_geographicMapCellTypeFactory), !l_geographicMapCellPositionFactoryInterface, !l_geographicMapCellPositionBaseFactory, !l_geographicMapCellTypeFactory));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -102,7 +102,7 @@ fun RaceTrackGeographicMap__m_getCustomMapGenerator_0 (this : jl) : jl =
       (RaceTrackGeographicMap__uget_customMapGenerator (!this))
     )
   end
-fun RaceTrackGeographicMap__m_isValid_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition

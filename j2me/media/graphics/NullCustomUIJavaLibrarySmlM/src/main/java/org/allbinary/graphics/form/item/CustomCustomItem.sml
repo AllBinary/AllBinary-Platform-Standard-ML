@@ -73,7 +73,7 @@ fun CustomCustomItem__new_3 (p_label : jl, p_backgroundBasicColor : jl, p_foregr
       end
     )
   end
-fun CustomCustomItem__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun CustomCustomItem__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

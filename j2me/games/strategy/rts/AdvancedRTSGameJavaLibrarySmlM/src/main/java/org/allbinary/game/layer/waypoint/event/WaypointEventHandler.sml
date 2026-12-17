@@ -65,7 +65,7 @@ fun WaypointEventHandler__new_0 () : jl =
       end
     )
   end
-fun WaypointEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun WaypointEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -75,7 +75,7 @@ fun WaypointEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eve
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_waypointEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onWaypointEvent_1__hO (!l_waypointEventListenerInterface, !l_eventObject));
+      ignore (jm_onWaypointEvent_1__hO__xRTSLayerEvent (!l_waypointEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

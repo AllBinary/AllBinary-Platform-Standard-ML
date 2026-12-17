@@ -113,7 +113,7 @@ fun CompositeShaderUpdater__new_4 (p_uniformBlockArray : jl, p_uniformArray : jl
       end
     )
   end
-fun CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (this : jl, p_gl : jl, p_eglConfig : jl, p_programHandle : jl) : jl =
+fun CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int (this : jl, p_gl : jl, p_eglConfig : jl, p_programHandle : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -128,7 +128,7 @@ fun CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (this : jl, p_gl : jl, p_
       end end end
     )
   end
-fun CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO (this : jl, p_gl : jl) : jl =
+fun CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

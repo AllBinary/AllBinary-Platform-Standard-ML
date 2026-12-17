@@ -93,18 +93,18 @@ fun LayerManager__new_1 (p_layerManagerLogging : jl) : jl =
       end
     )
   end
-fun LayerManager__m_contains_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManager__m_contains_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
   in
     (
       let val l_layerInterface = ref (!p_layerInterface) in
-      (jm_contains_1__hO (LayerManager__uget_list (!this), !l_layerInterface))
+      (jm_contains_1__hO__xAllBinaryLayer (LayerManager__uget_list (!this), !l_layerInterface))
       end
     )
   end
-fun LayerManager__m_update_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManager__m_update_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -112,7 +112,7 @@ fun LayerManager__m_update_1__pO (this : jl, p_layerInterface : jl) : jl =
   in
     (jres := (
       let val l_layerInterface = ref (!p_layerInterface) in
-      let val l_had = ref (jm_remove_1__hO (LayerManager__uget_list (!this), !l_layerInterface)) in
+      let val l_had = ref (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_list (!this), !l_layerInterface)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -124,13 +124,13 @@ fun LayerManager__m_update_1__pO (this : jl, p_layerInterface : jl) : jl =
           ) else ());
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N71513 = ref true in
+            let val jfirst_N71528 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N71513) then (
+                  (if not (!jfirst_N71528) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N71513 := false;
+                  jfirst_N71528 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -139,7 +139,7 @@ fun LayerManager__m_update_1__pO (this : jl, p_layerInterface : jl) : jl =
                     raise JBreak
                   ) else ());
                   (if jgt (jm_getZP_0 (!l_layerInterface), jm_getZP_0 (!l_nextLayerInterface)) then (
-                    ignore (jm_addAt_2__hIO (LayerManager__uget_list (!this), !l_index, !l_layerInterface));
+                    ignore (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list (!this), !l_index, !l_layerInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -152,7 +152,7 @@ fun LayerManager__m_update_1__pO (this : jl, p_layerInterface : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_add_1__hO (LayerManager__uget_list (!this), !l_layerInterface));
+          ignore (jm_add_1__hO__xAllBinaryLayer (LayerManager__uget_list (!this), !l_layerInterface));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -164,7 +164,7 @@ fun LayerManager__m_update_1__pO (this : jl, p_layerInterface : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun LayerManager__m_insert_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManager__m_insert_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -178,13 +178,13 @@ fun LayerManager__m_insert_1__pO (this : jl, p_layerInterface : jl) : jl =
         0w0
       ) else (
         let val l_index = ref 0w0 in
-        let val jfirst_N71915 = ref true in
+        let val jfirst_N71930 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N71915) then (
+              (if not (!jfirst_N71930) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N71915 := false;
+              jfirst_N71930 := false;
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
@@ -193,7 +193,7 @@ fun LayerManager__m_insert_1__pO (this : jl, p_layerInterface : jl) : jl =
                 raise JBreak
               ) else ());
               (if jgt (jm_getZP_0 (!l_layerInterface), jm_getZP_0 (!l_nextLayerInterface)) then (
-                ignore (jm_appendAt_2__hOI (!this, !l_layerInterface, !l_index));
+                ignore (jm_appendAt_2__hOI__xAllBinaryLayer_int (!this, !l_layerInterface, !l_index));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -204,7 +204,7 @@ fun LayerManager__m_insert_1__pO (this : jl, p_layerInterface : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_append_1__hO (!this, !l_layerInterface));
+          ignore (jm_append_1__hO__xAllBinaryLayer (!this, !l_layerInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -217,18 +217,18 @@ fun LayerManager__m_insert_1__pO (this : jl, p_layerInterface : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun LayerManager__m_append_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManager__m_append_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
   in
     (
       let val l_layerInterface = ref (!p_layerInterface) in
-      ignore (jm_append_1__hO (LayerManager__uget_layerManagerLogging (!this), !l_layerInterface));
+      ignore (jm_append_1__hO__xAllBinaryLayer (LayerManager__uget_layerManagerLogging (!this), !l_layerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (LayerManager__uget_list (!this), !l_layerInterface));
+        ignore (jm_add_1__hO__xAllBinaryLayer (LayerManager__uget_list (!this), !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -238,7 +238,7 @@ fun LayerManager__m_append_1__pO (this : jl, p_layerInterface : jl) : jl =
       end
     )
   end
-fun LayerManager__m_appendAt_2__pOI (this : jl, p_layerInterface : jl, p_index : jl) : jl =
+fun LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int (this : jl, p_layerInterface : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -247,11 +247,11 @@ fun LayerManager__m_appendAt_2__pOI (this : jl, p_layerInterface : jl, p_index :
     (
       let val l_layerInterface = ref (!p_layerInterface) in
       let val l_index = ref (!p_index) in
-      ignore (jm_appendAt_2__hOI (LayerManager__uget_layerManagerLogging (!this), !l_layerInterface, !l_index));
+      ignore (jm_appendAt_2__hOI__xAllBinaryLayer_int (LayerManager__uget_layerManagerLogging (!this), !l_layerInterface, !l_index));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addAt_2__hIO (LayerManager__uget_list (!this), !l_index, !l_layerInterface));
+        ignore (jm_addAt_2__hIO__xint_AllBinaryLayer (LayerManager__uget_list (!this), !l_index, !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -261,18 +261,18 @@ fun LayerManager__m_appendAt_2__pOI (this : jl, p_layerInterface : jl, p_index :
       end end
     )
   end
-fun LayerManager__m_remove_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManager__m_remove_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
   in
     (
       let val l_layerInterface = ref (!p_layerInterface) in
-      ignore (jm_remove_1__hO (LayerManager__uget_layerManagerLogging (!this), !l_layerInterface));
+      ignore (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_layerManagerLogging (!this), !l_layerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_result = ref (jm_remove_1__hO (LayerManager__uget_list (!this), !l_layerInterface)) in
+        let val l_result = ref (jm_remove_1__hO__xAllBinaryLayer (LayerManager__uget_list (!this), !l_layerInterface)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -335,7 +335,7 @@ fun LayerManager__m_cleanup_0 (this : jl) : jl =
       )
     )
   end
-fun LayerManager__m_paint_3__pOII (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
+fun LayerManager__m_paint_3__pOII__xGraphics_int_int (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
@@ -349,10 +349,10 @@ fun LayerManager__m_paint_3__pOII (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl
       let val l_comp = ref 0w0 in
       (
         let val l_index = ref (jm_size_0 (LayerManager__uget_list (!this))) in
-        let val jfirst_N73086 = ref true in
+        let val jfirst_N73101 = ref true in
         ((while true do (
             (
-              jfirst_N73086 := false;
+              jfirst_N73101 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -361,7 +361,7 @@ fun LayerManager__m_paint_3__pOII (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl
                 raise JBreak
               ) else ());
               (if (((!l_comp) <> 0w0) andalso (jm_isVisible_0 (!l_comp) <> 0w0)) then (
-                ignore (jm_paint_1__hO (!l_comp, !l_g));
+                ignore (jm_paint_1__hO__xGraphics (!l_comp, !l_g));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

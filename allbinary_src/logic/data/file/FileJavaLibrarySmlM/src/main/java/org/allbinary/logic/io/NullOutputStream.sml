@@ -96,7 +96,7 @@ fun NullOutputStream__m_write_1__pI (this : jl, p_b : jl) : jl =
       end
     )
   end
-fun NullOutputStream__m_write_3__pAII (this : jl, p_b : jl, p_off : jl, p_len : jl) : jl =
+fun NullOutputStream__m_write_3__pAII__xbyteA_int_int (this : jl, p_b : jl, p_off : jl, p_len : jl) : jl =
   let
     val this = ref this
     val p_b = ref p_b

@@ -181,7 +181,7 @@ fun BuildingInfoHudPaintable__new_0 () : jl =
       end
     )
   end
-fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -196,7 +196,7 @@ fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics :
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setX_1__hU (BuildingInfoHudPaintable__uget_maxHealthHud (!this), ji (((BuildingInfoHudPaintable__uget_textX (!this)) + (MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, !l_totalLength))))));
+          ignore (jm_setX_1__hU (BuildingInfoHudPaintable__uget_maxHealthHud (!this), ji (((BuildingInfoHudPaintable__uget_textX (!this)) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, !l_totalLength))))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -213,30 +213,30 @@ fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics :
       end end
     )
   end
-fun BuildingInfoHudPaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
   in
     (
       let val l_basicColor = ref (!p_basicColor) in
-      ignore (SelectionHudPaintable__m_setBasicColorP_1__hO (!this, !l_basicColor));
+      ignore (SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_productivityHud (!this), !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_productivityHud (!this), !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_efficiencyHud (!this), !l_basicColor));
+          ignore (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_efficiencyHud (!this), !l_basicColor));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_healthHud (!this), !l_basicColor));
+            ignore (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_healthHud (!this), !l_basicColor));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setBasicColorP_1__hO (BuildingInfoHudPaintable__uget_maxHealthHud (!this), !l_basicColor));
+              ignore (jm_setBasicColorP_1__hO__xBasicColor (BuildingInfoHudPaintable__uget_maxHealthHud (!this), !l_basicColor));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -249,34 +249,34 @@ fun BuildingInfoHudPaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : 
       end
     )
   end
-fun BuildingInfoHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun BuildingInfoHudPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_paint_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_process_1__hO (BuildingInfoHudPaintable__uget_myFontProcessor (!this), !l_graphics));
+        ignore (jm_process_1__hO__xGraphics (BuildingInfoHudPaintable__uget_myFontProcessor (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paint_1__hO (BuildingInfoHudPaintable__uget_productivityHud (!this), !l_graphics));
+          ignore (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_productivityHud (!this), !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paint_1__hO (BuildingInfoHudPaintable__uget_efficiencyHud (!this), !l_graphics));
+            ignore (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_efficiencyHud (!this), !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_paint_1__hO (BuildingInfoHudPaintable__uget_healthHud (!this), !l_graphics));
+              ignore (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_healthHud (!this), !l_graphics));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_paint_1__hO (BuildingInfoHudPaintable__uget_maxHealthHud (!this), !l_graphics));
+                ignore (jm_paint_1__hO__xGraphics (BuildingInfoHudPaintable__uget_maxHealthHud (!this), !l_graphics));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -341,7 +341,7 @@ fun BuildingInfoHudPaintable__m_updateSelectionInfo_0 (this : jl) : jl =
       end
     )
   end
-fun BuildingInfoHudPaintable__m_setRtsLayer_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -353,7 +353,7 @@ fun BuildingInfoHudPaintable__m_setRtsLayer_1__pO (this : jl, p_rtsLayer : jl) :
       end
     )
   end
-(* jclass BuildingNumberHud extends SelectionHudPaintable *)
+(* jclass BuildingNumberHud extends NumberStringHud *)
 (* jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement *)
 (* jouter BuildingNumberHud BuildingInfoHudPaintable *)
 val BuildingNumberHud__sinit : jl ref = ref 0w0
@@ -365,7 +365,7 @@ fun BuildingNumberHud__clinit () : jl =
         0w0
       ) else (
         BuildingNumberHud__sinit := 0w1;
-        ignore (SelectionHudPaintable__clinit ());
+        ignore (NumberStringHud__clinit ());
         0w0
       )
     )
@@ -378,7 +378,7 @@ fun BuildingNumberHud__initFields (this : jl) : jl =
       0w0
     )
   end
-fun BuildingInfoHudPaintable__init_9 (this : jl, p_label : jl, p_maximum : jl, p_basicHudFactory : jl, p_basicColor : jl, p_baseTextX : jl, p_baseY : jl, p_row : jl, p_prefixLength : jl, p_positionBeforeMeasurement : jl) : jl =
+fun BuildingNumberHud__init_9 (this : jl, p_label : jl, p_maximum : jl, p_basicHudFactory : jl, p_basicColor : jl, p_baseTextX : jl, p_baseY : jl, p_row : jl, p_prefixLength : jl, p_positionBeforeMeasurement : jl) : jl =
   let
     val this = ref this
     val p_label = ref p_label
@@ -401,22 +401,22 @@ fun BuildingInfoHudPaintable__init_9 (this : jl, p_label : jl, p_maximum : jl, p
       let val l_row = ref (!p_row) in
       let val l_prefixLength = ref (!p_prefixLength) in
       let val l_positionBeforeMeasurement = ref (!p_positionBeforeMeasurement) in
-      ignore (SelectionHudPaintable__init_6 (!this, !l_label, !l_maximum, jgetf_ABSOLUTE (!l_basicHudFactory), jgetf_HORIZONTAL (!l_basicHudFactory), 0w0, !l_basicColor));
+      ignore (NumberStringHud__init_6 (!this, !l_label, !l_maximum, jgetf_ABSOLUTE (!l_basicHudFactory), jgetf_HORIZONTAL (!l_basicHudFactory), 0w0, !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BuildingInfoHudPaintable__initFields (!this));
-        ignore (BuildingInfoHudPaintable__uset_baseTextX (!this, !l_baseTextX));
-        ignore (BuildingInfoHudPaintable__uset_baseY (!this, !l_baseY));
-        ignore (BuildingInfoHudPaintable__uset_row (!this, !l_row));
-        ignore (BuildingInfoHudPaintable__uset_prefixLength (!this, !l_prefixLength));
-        ignore (BuildingInfoHudPaintable__uset_positionBeforeMeasurement (!this, !l_positionBeforeMeasurement));
+        ignore (BuildingNumberHud__initFields (!this));
+        ignore (BuildingNumberHud__uset_baseTextX (!this, !l_baseTextX));
+        ignore (BuildingNumberHud__uset_baseY (!this, !l_baseY));
+        ignore (BuildingNumberHud__uset_row (!this, !l_row));
+        ignore (BuildingNumberHud__uset_prefixLength (!this, !l_prefixLength));
+        ignore (BuildingNumberHud__uset_positionBeforeMeasurement (!this, !l_positionBeforeMeasurement));
         0w0
       )
       end end end end end end end end end
     )
   end
-fun BuildingInfoHudPaintable__new_9 (p_label : jl, p_maximum : jl, p_basicHudFactory : jl, p_basicColor : jl, p_baseTextX : jl, p_baseY : jl, p_row : jl, p_prefixLength : jl, p_positionBeforeMeasurement : jl) : jl =
+fun BuildingNumberHud__new_9 (p_label : jl, p_maximum : jl, p_basicHudFactory : jl, p_basicColor : jl, p_baseTextX : jl, p_baseY : jl, p_row : jl, p_prefixLength : jl, p_positionBeforeMeasurement : jl) : jl =
   let
     val p_label = ref p_label
     val p_maximum = ref p_maximum
@@ -429,9 +429,9 @@ fun BuildingInfoHudPaintable__new_9 (p_label : jl, p_maximum : jl, p_basicHudFac
     val p_positionBeforeMeasurement = ref p_positionBeforeMeasurement
   in
     (
-      ignore (BuildingInfoHudPaintable__clinit ());
-      let val this = ref (jnew (jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable)) in
-      ignore (BuildingInfoHudPaintable__init_9 (!this, !p_label, !p_maximum, !p_basicHudFactory, !p_basicColor, !p_baseTextX, !p_baseY, !p_row, !p_prefixLength, !p_positionBeforeMeasurement));
+      ignore (BuildingNumberHud__clinit ());
+      let val this = ref (jnew (jcid_BuildingNumberHud, jsize_BuildingNumberHud)) in
+      ignore (BuildingNumberHud__init_9 (!this, !p_label, !p_maximum, !p_basicHudFactory, !p_basicColor, !p_baseTextX, !p_baseY, !p_row, !p_prefixLength, !p_positionBeforeMeasurement));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -440,7 +440,7 @@ fun BuildingInfoHudPaintable__new_9 (p_label : jl, p_maximum : jl, p_basicHudFac
       end
     )
   end
-fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -448,8 +448,8 @@ fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics :
   in
     (jres := (
       let val l_graphics = ref (!p_graphics) in
-      (if ((BuildingInfoHudPaintable__uget_positionBeforeMeasurement (!this)) = 0w0) then (
-        ignore (SelectionHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+      (if ((BuildingNumberHud__uget_positionBeforeMeasurement (!this)) = 0w0) then (
+        ignore (NumberStringHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -458,16 +458,16 @@ fun BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BuildingInfoHudPaintable__uset_updateMaxWidth (!this, ji (((BuildingInfoHudPaintable__uget_baseTextX (!this)) + (ji (((BuildingInfoHudPaintable__uget_prefixLength (!this)) * (jm_getHeight_0 (!l_font)))))))));
+        ignore (BuildingNumberHud__uset_updateMaxWidth (!this, ji (((BuildingNumberHud__uget_baseTextX (!this)) + (ji (((BuildingNumberHud__uget_prefixLength (!this)) * (jm_getHeight_0 (!l_font)))))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (BuildingInfoHudPaintable__uset_updateMaxHeight (!this, ji (((BuildingInfoHudPaintable__uget_baseY (!this)) + (ji (((BuildingInfoHudPaintable__uget_row (!this)) * (jm_getHeight_0 (!l_font)))))))));
+          ignore (BuildingNumberHud__uset_updateMaxHeight (!this, ji (((BuildingNumberHud__uget_baseY (!this)) + (ji (((BuildingNumberHud__uget_row (!this)) * (jm_getHeight_0 (!l_font)))))))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            (if (BuildingInfoHudPaintable__uget_positionBeforeMeasurement (!this) <> 0w0) then (
-              ignore (SelectionHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+            (if (BuildingNumberHud__uget_positionBeforeMeasurement (!this) <> 0w0) then (
+              ignore (NumberStringHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())

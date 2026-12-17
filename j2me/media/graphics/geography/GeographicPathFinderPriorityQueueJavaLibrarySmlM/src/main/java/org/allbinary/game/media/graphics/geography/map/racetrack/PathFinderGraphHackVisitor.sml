@@ -79,7 +79,7 @@ fun PathFinderGraphHackVisitor__new_4 (p_geographicMapInterface : jl, p_edgeMini
       end
     )
   end
-fun PathFinderGraphHackVisitor__m_visit_3__pOOO (this : jl, p_graph : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl) : jl =
+fun PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (this : jl, p_graph : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl) : jl =
   let
     val this = ref this
     val p_graph = ref p_graph
@@ -90,15 +90,15 @@ fun PathFinderGraphHackVisitor__m_visit_3__pOOO (this : jl, p_graph : jl, p_star
       let val l_graph = ref (!p_graph) in
       let val l_startPathFindingNodeList = ref (!p_startPathFindingNodeList) in
       let val l_endPathFindingNodeList = ref (!p_endPathFindingNodeList) in
-      ignore (jm_fixStart_2__hOO (!this, !l_graph, !l_startPathFindingNodeList));
+      ignore (jm_fixStart_2__hOO__xAny_BasicArrayList (!this, !l_graph, !l_startPathFindingNodeList));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_fixEnd_2__hOO (!this, !l_graph, !l_endPathFindingNodeList));
+        ignore (jm_fixEnd_2__hOO__xAny_BasicArrayList (!this, !l_graph, !l_endPathFindingNodeList));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_fixOverPassEdges_1__hO (!this, !l_graph));
+          ignore (jm_fixOverPassEdges_1__hO__xAny (!this, !l_graph));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -109,7 +109,7 @@ fun PathFinderGraphHackVisitor__m_visit_3__pOOO (this : jl, p_graph : jl, p_star
       end end end
     )
   end
-fun PathFinderGraphHackVisitor__m_fixStart_2__pOO (this : jl, p_graph : jl, p_startPathFindingNodeList : jl) : jl =
+fun PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList (this : jl, p_graph : jl, p_startPathFindingNodeList : jl) : jl =
   let
     val this = ref this
     val p_graph = ref p_graph
@@ -122,7 +122,7 @@ fun PathFinderGraphHackVisitor__m_fixStart_2__pOO (this : jl, p_graph : jl, p_st
       end end
     )
   end
-fun PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this : jl, p_graph : jl, p_endPathFindingNodeList : jl) : jl =
+fun PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList (this : jl, p_graph : jl, p_endPathFindingNodeList : jl) : jl =
   let
     val this = ref this
     val p_graph = ref p_graph
@@ -135,7 +135,7 @@ fun PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this : jl, p_graph : jl, p_endP
       end end
     )
   end
-fun PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this : jl, p_graph : jl) : jl =
+fun PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny (this : jl, p_graph : jl) : jl =
   let
     val this = ref this
     val p_graph = ref p_graph
@@ -146,7 +146,7 @@ fun PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this : jl, p_graph : j
       end
     )
   end
-fun PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_pathList : jl) : jl =
+fun PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_pathList : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNodeList = ref p_startPathFindingNodeList
@@ -161,7 +161,7 @@ fun PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this : jl, p_startPathFinding
       end end end
     )
   end
-fun PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this : jl, p_pathList : jl) : jl =
+fun PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList (this : jl, p_pathList : jl) : jl =
   let
     val this = ref this
     val p_pathList = ref p_pathList
@@ -172,7 +172,7 @@ fun PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this : jl, p_pathLi
       end
     )
   end
-fun PathFinderGraphHackVisitor__m_isValid_1__pO (this : jl, p_graphPath : jl) : jl =
+fun PathFinderGraphHackVisitor__m_isValid_1__pO__xAny (this : jl, p_graphPath : jl) : jl =
   let
     val this = ref this
     val p_graphPath = ref p_graphPath

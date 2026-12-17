@@ -158,7 +158,7 @@ fun RawKeyEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun RawKeyEventHandler__m_addListeners_1__pO (this : jl, p_vector : jl) : jl =
+fun RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList (this : jl, p_vector : jl) : jl =
   let
     val this = ref this
     val p_vector = ref p_vector
@@ -186,7 +186,7 @@ fun RawKeyEventHandler__m_addListeners_1__pO (this : jl, p_vector : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_addListener_1__hO (!this, !l_eventListenerInterface));
+                ignore (jm_addListener_1__hO__xRawKeyEventListener (!this, !l_eventListenerInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -203,7 +203,7 @@ fun RawKeyEventHandler__m_addListeners_1__pO (this : jl, p_vector : jl) : jl =
       end end end
     )
   end
-fun RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -211,8 +211,8 @@ fun RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (this : jl, p_eventLis
   in
     (jres := (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      (if ((jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      (if ((jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -222,7 +222,7 @@ fun RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (this : jl, p_eventLis
     )) handle JRet => ();
     !jres
   end
-fun RawKeyEventHandler__m_addListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -230,8 +230,8 @@ fun RawKeyEventHandler__m_addListener_1__pO (this : jl, p_eventListenerInterface
   in
     (jres := (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      (if ((jm_contains_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      (if ((jm_contains_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -241,14 +241,14 @@ fun RawKeyEventHandler__m_addListener_1__pO (this : jl, p_eventListenerInterface
     )) handle JRet => ();
     !jres
   end
-fun RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -257,14 +257,14 @@ fun RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_event
       end
     )
   end
-fun RawKeyEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xRawKeyEventListener (RawKeyEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -294,7 +294,7 @@ fun RawKeyEventHandler__m_fireEvent_3__pIIZ (this : jl, p_keyCode : jl, p_device
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_process_4__hIIZO (!this, !l_keyCode, !l_deviceId, !l_repeated, !l_eventListenerInterface));
+                  ignore (jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener (!this, !l_keyCode, !l_deviceId, !l_repeated, !l_eventListenerInterface));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -328,7 +328,7 @@ fun RawKeyEventHandler__m_fireEvent_3__pIIZ (this : jl, p_keyCode : jl, p_device
       end end end end end
     )
   end
-fun RawKeyEventHandler__m_process_4__pIIZO (this : jl, p_keyCode : jl, p_deviceId : jl, p_repeated : jl, p_eventListenerInterface : jl) : jl =
+fun RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener (this : jl, p_keyCode : jl, p_deviceId : jl, p_repeated : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_keyCode = ref p_keyCode

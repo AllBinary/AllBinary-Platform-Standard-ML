@@ -128,7 +128,7 @@ fun Features__new_0 () : jl =
       end
     )
   end
-fun Features__m_addDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_addDefault_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -136,12 +136,12 @@ fun Features__m_addDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
   in
     (jres := (
       let val l_gameFeature = ref (!p_gameFeature) in
-      ignore (jm_add_1__hO (!this, !l_gameFeature));
+      ignore (jm_add_1__hO__xFeature (!this, !l_gameFeature));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (if ((jm_contains_1__hO (Features__uget_defaultList (!this), !l_gameFeature)) = 0w0) then (
-          ignore (jm_add_1__hO (Features__uget_defaultList (!this), !l_gameFeature));
+        (if ((jm_contains_1__hO__xFeature (Features__uget_defaultList (!this), !l_gameFeature)) = 0w0) then (
+          ignore (jm_add_1__hO__xFeature (Features__uget_defaultList (!this), !l_gameFeature));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -152,7 +152,7 @@ fun Features__m_addDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun Features__m_add_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_add_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -160,16 +160,16 @@ fun Features__m_add_1__pO (this : jl, p_gameFeature : jl) : jl =
   in
     (jres := (
       let val l_gameFeature = ref (!p_gameFeature) in
-      (if ((jm_contains_1__hO (Features__uget_list (!this), !l_gameFeature)) = 0w0) then (
+      (if ((jm_contains_1__hO__xFeature (Features__uget_list (!this), !l_gameFeature)) = 0w0) then (
         ignore (jm_putF_3__hSOS (Features__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jm_toString_0 (!l_gameFeature))), !this, jgetf_ADD (Features__uget_commonStrings (!this))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (Features__uget_list (!this), !l_gameFeature));
+        ignore (jm_add_1__hO__xFeature (Features__uget_list (!this), !l_gameFeature));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0 (), GameFeatureEvent__new_2 (!l_gameFeature, jm_toString_0 (!l_gameFeature))));
+        ignore (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0 (), GameFeatureEvent__new_2 (!l_gameFeature, jm_toString_0 (!l_gameFeature))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -179,7 +179,7 @@ fun Features__m_add_1__pO (this : jl, p_gameFeature : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun Features__m_removeDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_removeDefault_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -190,11 +190,11 @@ fun Features__m_removeDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_remove_1__hO (!this, !l_gameFeature));
+        ignore (jm_remove_1__hO__xFeature (!this, !l_gameFeature));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_remove_1__hO (Features__uget_defaultList (!this), !l_gameFeature));
+          ignore (jm_remove_1__hO__xFeature (Features__uget_defaultList (!this), !l_gameFeature));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -205,7 +205,7 @@ fun Features__m_removeDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
       end
     )
   end
-fun Features__m_remove_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_remove_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -213,16 +213,16 @@ fun Features__m_remove_1__pO (this : jl, p_gameFeature : jl) : jl =
   in
     (jres := (
       let val l_gameFeature = ref (!p_gameFeature) in
-      (if (jm_contains_1__hO (Features__uget_list (!this), !l_gameFeature) <> 0w0) then (
+      (if (jm_contains_1__hO__xFeature (Features__uget_list (!this), !l_gameFeature) <> 0w0) then (
         ignore (jm_putF_3__hSOS (Features__uget_logUtil (!this), jgetf_START (Features__uget_commonStrings (!this)), !this, jgetf_REMOVE (Features__uget_commonStrings (!this))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_remove_1__hO (Features__uget_list (!this), !l_gameFeature));
+        ignore (jm_remove_1__hO__xFeature (Features__uget_list (!this), !l_gameFeature));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0 (), GameFeatureEvent__new_2 (!l_gameFeature, jm_toString_0 (!l_gameFeature))));
+        ignore (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0 (), GameFeatureEvent__new_2 (!l_gameFeature, jm_toString_0 (!l_gameFeature))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -344,29 +344,29 @@ fun Features__m_init_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun Features__m_isDefault_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_isDefault_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
   in
     (
       let val l_gameFeature = ref (!p_gameFeature) in
-      (jm_contains_1__hO (Features__uget_defaultList (!this), !l_gameFeature))
+      (jm_contains_1__hO__xFeature (Features__uget_defaultList (!this), !l_gameFeature))
       end
     )
   end
-fun Features__m_isFeature_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_isFeature_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
   in
     (
       let val l_gameFeature = ref (!p_gameFeature) in
-      (jm_contains_1__hO (Features__uget_list (!this), !l_gameFeature))
+      (jm_contains_1__hO__xFeature (Features__uget_list (!this), !l_gameFeature))
       end
     )
   end
-fun Features__m_toggle_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun Features__m_toggle_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -374,13 +374,13 @@ fun Features__m_toggle_1__pO (this : jl, p_gameFeature : jl) : jl =
   in
     (jres := (
       let val l_gameFeature = ref (!p_gameFeature) in
-      (if (jm_isFeature_1__hO (!this, !l_gameFeature) <> 0w0) then (
-        ignore (jm_remove_1__hO (!this, !l_gameFeature));
+      (if (jm_isFeature_1__hO__xFeature (!this, !l_gameFeature) <> 0w0) then (
+        ignore (jm_remove_1__hO__xFeature (!this, !l_gameFeature));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
       ) else (
-        ignore (jm_add_1__hO (!this, !l_gameFeature));
+        ignore (jm_add_1__hO__xFeature (!this, !l_gameFeature));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

@@ -108,13 +108,13 @@ fun WaypointEventHandlerFactory__s_removeAll_0 () : jl =
       ignore (WaypointEventHandlerFactory__clinit ());
       (
         let val l_index = ref (ji (((jr_alen (WaypointEventHandlerFactory__sget_eventHandlerArray ())) - 0w1))) in
-        let val jfirst_N67895 = ref true in
+        let val jfirst_N69105 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N67895) then (
+              (if not (!jfirst_N69105) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N67895 := false;
+              jfirst_N69105 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());

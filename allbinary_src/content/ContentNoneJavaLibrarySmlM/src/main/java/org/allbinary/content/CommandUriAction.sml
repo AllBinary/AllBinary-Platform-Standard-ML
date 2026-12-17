@@ -99,7 +99,7 @@ fun CommandUriAction__s_getInstance_0 () : jl =
       (CommandUriAction__sget_instance ())
     )
   end
-fun CommandUriAction__m_add_2__pOS (this : jl, p_command : jl, p_url : jl) : jl =
+fun CommandUriAction__m_add_2__pOS__xCommand_String (this : jl, p_command : jl, p_url : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -112,7 +112,7 @@ fun CommandUriAction__m_add_2__pOS (this : jl, p_command : jl, p_url : jl) : jl 
       end end
     )
   end
-fun CommandUriAction__m_process_1__pO (this : jl, p_command : jl) : jl =
+fun CommandUriAction__m_process_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command

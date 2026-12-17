@@ -164,7 +164,7 @@ fun DiveAndDirectionalTrackingAI__new_4 (p_ownerLayerInterface : jl, p_artificia
       end
     )
   end
-fun DiveAndDirectionalTrackingAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -183,7 +183,7 @@ fun DiveAndDirectionalTrackingAI__m_processAI_1__pO (this : jl, p_allBinaryLayer
         ) else ())
       ) else ());
       (if ((DiveAndDirectionalTrackingAI__uget_diveP (!this)) = 0w0) then (
-        ignore (jm_target_1__hO (!this, !l_allBinaryLayerManager));
+        ignore (jm_target_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -226,7 +226,7 @@ fun DiveAndDirectionalTrackingAI__m_init_0 (this : jl) : jl =
       )
     )
   end
-fun DiveAndDirectionalTrackingAI__m_target_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -317,7 +317,7 @@ fun DiveAndDirectionalTrackingAI__m_target_1__pO (this : jl, p_allBinaryLayerMan
                                       (jres := 0w0; raise JRet)
                                     ) else ())
                                   ) else (
-                                    ignore (jm_processAI_1__hO (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface (!this), !l_allBinaryLayerManager));
+                                    ignore (jm_processAI_1__hO__xAllBinaryLayerManager (DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface (!this), !l_allBinaryLayerManager));
                                     (if ((!jexc) <> 0w0) then (
                                       (jres := 0w0; raise JRet)
                                     ) else ())
@@ -621,7 +621,7 @@ fun DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 (this : jl) : jl =
       )
     )
   end
-fun DiveAndDirectionalTrackingAI__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -637,14 +637,14 @@ fun DiveAndDirectionalTrackingAI__m_onEvent_1__pO (this : jl, p_eventObject : jl
       end
     )
   end
-fun DiveAndDirectionalTrackingAI__m_onMovement_1__pO (this : jl, p_trackingEvent : jl) : jl =
+fun DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent (this : jl, p_trackingEvent : jl) : jl =
   let
     val this = ref this
     val p_trackingEvent = ref p_trackingEvent
   in
     (
       let val l_trackingEvent = ref (!p_trackingEvent) in
-      ignore (jm_add_1__hO (DiveAndDirectionalTrackingAI__uget_list (!this), !l_trackingEvent));
+      ignore (jm_add_1__hO__xTrackingEvent (DiveAndDirectionalTrackingAI__uget_list (!this), !l_trackingEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -653,7 +653,7 @@ fun DiveAndDirectionalTrackingAI__m_onMovement_1__pO (this : jl, p_trackingEvent
       end
     )
   end
-fun DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (this : jl, p_destroyedEvent : jl) : jl =
+fun DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent (this : jl, p_destroyedEvent : jl) : jl =
   let
     val this = ref this
     val p_destroyedEvent = ref p_destroyedEvent
@@ -676,7 +676,7 @@ fun DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (this : jl, p_destroyedEve
     )) handle JRet => ();
     !jres
   end
-fun DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO (this : jl, p_lastDirection : jl) : jl =
+fun DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection (this : jl, p_lastDirection : jl) : jl =
   let
     val this = ref this
     val p_lastDirection = ref p_lastDirection

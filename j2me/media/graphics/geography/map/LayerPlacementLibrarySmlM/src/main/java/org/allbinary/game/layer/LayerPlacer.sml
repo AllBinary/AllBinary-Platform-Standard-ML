@@ -81,7 +81,7 @@ fun LayerPlacer__new_2 (p_layerInterfaceVisitor : jl, p_dimension : jl) : jl =
       end
     )
   end
-fun LayerPlacer__m_processList_1__pO (this : jl, p_list : jl) : jl =
+fun LayerPlacer__m_processList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -95,13 +95,13 @@ fun LayerPlacer__m_processList_1__pO (this : jl, p_list : jl) : jl =
         let val l_layerPlacementInterface = ref 0w0 in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N70008 = ref true in
+          let val jfirst_N70066 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N70008) then (
+                (if not (!jfirst_N70066) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N70008 := false;
+                jfirst_N70066 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -109,7 +109,7 @@ fun LayerPlacer__m_processList_1__pO (this : jl, p_list : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_process_1__hO (!this, !l_layerPlacementInterface));
+                ignore (jm_process_1__hO__xLayerPlacementInterface (!this, !l_layerPlacementInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -127,14 +127,14 @@ fun LayerPlacer__m_processList_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun LayerPlacer__m_process_1__pO (this : jl, p_layerPlacementInterface : jl) : jl =
+fun LayerPlacer__m_process_1__pO__xLayerPlacementInterface (this : jl, p_layerPlacementInterface : jl) : jl =
   let
     val this = ref this
     val p_layerPlacementInterface = ref p_layerPlacementInterface
   in
     (
       let val l_layerPlacementInterface = ref (!p_layerPlacementInterface) in
-      let val l_relativePoint = ref (jm_getPoint_1__hO (!this, !l_layerPlacementInterface)) in
+      let val l_relativePoint = ref (jm_getPoint_1__hO__xLayerPlacementInterface (!this, !l_layerPlacementInterface)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -156,13 +156,13 @@ fun LayerPlacer__m_process_1__pO (this : jl, p_layerPlacementInterface : jl) : j
               let val l_y = ref 0w0 in
               let val l_z = ref 0w0 in
               let val l_layerInterface = ref 0w0 in
-              ((while (jm_hasMoreElements_1__hO (LayerPlacer__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+              ((while (jm_hasMoreElements_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
                   (
-                    l_point := (jm_nextElement_1__hO (LayerPlacer__uget_enumerationUtil (!this), !l_enumeration));
+                    l_point := (jm_nextElement_1__hO__xEnumeration (LayerPlacer__uget_enumerationUtil (!this), !l_enumeration));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    l_layerHashtable := (jm_get_1__hO (!l_hashtable, !l_point));
+                    l_layerHashtable := (jm_get_1__hO__xGPoint (!l_hashtable, !l_point));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -178,11 +178,11 @@ fun LayerPlacer__m_process_1__pO (this : jl, p_layerPlacementInterface : jl) : j
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    l_layerInterface := (jm_getNexInstance_4__hOIII (!l_layerInterfaceFactory, !l_layerHashtable, !l_x, !l_y, !l_z));
+                    l_layerInterface := (jm_getNexInstance_4__hOIII__xABHashtable_int_int_int (!l_layerInterfaceFactory, !l_layerHashtable, !l_x, !l_y, !l_z));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_visit_1__hO (LayerPlacer__uget_layerInterfaceVisitor (!this), !l_layerInterface));
+                    ignore (jm_visit_1__hO__xAllBinaryLayer (LayerPlacer__uget_layerInterfaceVisitor (!this), !l_layerInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -204,7 +204,7 @@ fun LayerPlacer__m_process_1__pO (this : jl, p_layerPlacementInterface : jl) : j
       end end
     )
   end
-fun LayerPlacer__m_getPoint_1__pO (this : jl, p_layerPlacementInterface : jl) : jl =
+fun LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface (this : jl, p_layerPlacementInterface : jl) : jl =
   let
     val this = ref this
     val p_layerPlacementInterface = ref p_layerPlacementInterface

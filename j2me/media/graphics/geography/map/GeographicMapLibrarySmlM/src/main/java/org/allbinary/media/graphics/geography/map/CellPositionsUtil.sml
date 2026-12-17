@@ -104,7 +104,7 @@ fun CellPositionsUtil__s_getInstance_0 () : jl =
       (CellPositionsUtil__sget_instance ())
     )
   end
-fun CellPositionsUtil__m_getAll_5__pOOIIO (this : jl, p_geographicMapInterface : jl, p_topRightGeographicMapCellPosition : jl, p_columns : jl, p_rows : jl, p_reusableList : jl) : jl =
+fun CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_topRightGeographicMapCellPosition : jl, p_columns : jl, p_rows : jl, p_reusableList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -166,7 +166,7 @@ fun CellPositionsUtil__m_getAll_5__pOOIIO (this : jl, p_geographicMapInterface :
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
-                                ignore (jm_add_1__hO (!l_reusableList, !l_geographicMapCellPosition));
+                                ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_geographicMapCellPosition));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ())
@@ -198,7 +198,7 @@ fun CellPositionsUtil__m_getAll_5__pOOIIO (this : jl, p_geographicMapInterface :
       end end end end end
     )
   end
-fun CellPositionsUtil__m_getAllSurrounding_3__pOOO (this : jl, p_geographicMapInterface : jl, p_occupyList : jl, p_reusableList : jl) : jl =
+fun CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_occupyList : jl, p_reusableList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -249,8 +249,8 @@ fun CellPositionsUtil__m_getAllSurrounding_3__pOOO (this : jl, p_geographicMapIn
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        (if (((jm_contains_1__hO (!l_reusableList, !l_geographicMapCellPosition)) = 0w0) andalso ((jm_contains_1__hO (!l_occupyList, !l_geographicMapCellPosition)) = 0w0)) then (
-                          ignore (jm_add_1__hO (!l_reusableList, !l_geographicMapCellPosition));
+                        (if (((jm_contains_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_geographicMapCellPosition)) = 0w0) andalso ((jm_contains_1__hO__xGeographicMapCellPosition (!l_occupyList, !l_geographicMapCellPosition)) = 0w0)) then (
+                          ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_geographicMapCellPosition));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
                           ) else ())
@@ -277,7 +277,7 @@ fun CellPositionsUtil__m_getAllSurrounding_3__pOOO (this : jl, p_geographicMapIn
       end end end
     )
   end
-fun CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (this : jl, p_geographicMapInterface : jl, p_layerGeographicMapCellPosition : jl, p_reusableSurroundingList : jl) : jl =
+fun CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_layerGeographicMapCellPosition : jl, p_reusableSurroundingList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -327,7 +327,7 @@ fun CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (this : jl, p_geographicMap
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_add_1__hO (!l_reusableSurroundingList, !l_geographicMapCellPosition));
+                      ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableSurroundingList, !l_geographicMapCellPosition));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())

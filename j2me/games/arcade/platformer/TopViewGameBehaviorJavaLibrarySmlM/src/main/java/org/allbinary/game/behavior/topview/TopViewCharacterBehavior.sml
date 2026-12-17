@@ -65,7 +65,7 @@ fun TopViewCharacterBehavior__new_0 () : jl =
       end
     )
   end
-fun TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this : jl, p_layer : jl, p_direction : jl, p_x : jl, p_y : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellPosition : jl) : jl =
+fun TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition (this : jl, p_layer : jl, p_direction : jl, p_x : jl, p_y : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -86,7 +86,7 @@ fun TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this : jl, p_layer : jl
       end end end end end end
     )
   end
-fun TopViewCharacterBehavior__m_terrainMove_4__pOAII (this : jl, p_layer : jl, p_geographicMapInterfaceArray : jl, p_x : jl, p_y : jl) : jl =
+fun TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (this : jl, p_layer : jl, p_geographicMapInterfaceArray : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -103,7 +103,7 @@ fun TopViewCharacterBehavior__m_terrainMove_4__pOAII (this : jl, p_layer : jl, p
       end end end end
     )
   end
-fun TopViewCharacterBehavior__m_hasSolidBlock_2__pAA (this : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellTypeArray : jl) : jl =
+fun TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA (this : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellTypeArray : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray
@@ -116,13 +116,13 @@ fun TopViewCharacterBehavior__m_hasSolidBlock_2__pAA (this : jl, p_geographicMap
       let val l_size = ref (jr_alen (!l_geographicMapInterfaceArray)) in
       let val l_basicTopViewGeographicMapCellTypeFactory = ref 0w0 in
       let val l_index = ref 0w0 in
-      let val jfirst_N70375 = ref true in
+      let val jfirst_N70390 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N70375) then (
+            (if not (!jfirst_N70390) then (
               l_index := (ji (((!l_index) + 0w1)))
             ) else ());
-            jfirst_N70375 := false;
+            jfirst_N70390 := false;
             (if not (jlt (!l_index, !l_size)) then (
               raise JBreak
             ) else ());

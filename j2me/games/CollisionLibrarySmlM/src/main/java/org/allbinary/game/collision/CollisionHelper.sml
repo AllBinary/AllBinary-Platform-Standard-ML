@@ -72,7 +72,7 @@ fun CollisionHelper__new_1 (p_sourceLayerInterface : jl) : jl =
       end
     )
   end
-fun CollisionHelper__m_isCollidable_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -91,7 +91,7 @@ fun CollisionHelper__m_getOwnerLayerInterface_0 (this : jl) : jl =
       (CollisionHelper__uget_sourceLayerInterface (!this))
     )
   end
-fun CollisionHelper__m_setOwnerLayerInterface_1__pO (this : jl, p_sourceLayerInterface : jl) : jl =
+fun CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this : jl, p_sourceLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface

@@ -79,7 +79,7 @@ fun XYOscillateVelocityMovement__new_3 (p_speedBasicDecimal : jl, p_oscillateMin
       end
     )
   end
-fun XYOscillateVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -87,7 +87,7 @@ fun XYOscillateVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl 
   in
     (jres := (
       let val l_layer = ref (!p_layer) in
-      ignore (BasicConstantVelocityMovement__m_process_1__hO (!this, !l_layer));
+      ignore (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer (!this, !l_layer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -92,7 +92,7 @@ fun RTSLayerCompositePaintable__new_1 (p_upgradableRTSLayerHudPaintable : jl) : 
       end
     )
   end
-fun RTSLayerCompositePaintable__m_update_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -127,7 +127,7 @@ fun RTSLayerCompositePaintable__m_update_1__pO (this : jl, p_rtsLayer : jl) : jl
     )) handle JRet => ();
     !jres
   end
-fun RTSLayerCompositePaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun RTSLayerCompositePaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

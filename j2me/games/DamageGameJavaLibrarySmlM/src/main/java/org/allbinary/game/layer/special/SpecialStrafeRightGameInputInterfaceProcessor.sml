@@ -70,7 +70,7 @@ fun SpecialStrafeRightGameInputInterfaceProcessor__new_1 (p_collidableDestroyabl
       end
     )
   end
-fun SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

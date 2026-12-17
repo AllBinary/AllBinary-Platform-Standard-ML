@@ -91,7 +91,7 @@ fun GameInput__new_2 (p_gameKeyEventList : jl, p_removalGameKeyEventList : jl) :
       end
     )
   end
-fun GameInput__m_add_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun GameInput__m_add_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -99,11 +99,11 @@ fun GameInput__m_add_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
   in
     (jres := (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      if ((GameInput__uget_isRemoveDuplicateKeyPresses (!this) <> 0w0) andalso (jm_contains_1__hO (GameInput__uget_gameKeyEventList (!this), !l_gameKeyEvent) <> 0w0)) then (
+      if ((GameInput__uget_isRemoveDuplicateKeyPresses (!this) <> 0w0) andalso (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList (!this), !l_gameKeyEvent) <> 0w0)) then (
         0w0
       ) else (
         (if ((!l_gameKeyEvent) <> 0w0) then (
-          ignore (jm_add_1__hO (GameInput__uget_gameKeyEventList (!this), !l_gameKeyEvent));
+          ignore (jm_add_1__hO__xGameKeyEvent (GameInput__uget_gameKeyEventList (!this), !l_gameKeyEvent));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -119,14 +119,14 @@ fun GameInput__m_add_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameInput__m_addForRemoval_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun GameInput__m_addForRemoval_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_add_1__hO (GameInput__uget_removalGameKeyEventList (!this), !l_gameKeyEvent));
+      ignore (jm_add_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList (!this), !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -135,14 +135,14 @@ fun GameInput__m_addForRemoval_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
       end
     )
   end
-fun GameInput__m_isForRemoval_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun GameInput__m_isForRemoval_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      (jm_contains_1__hO (GameInput__uget_removalGameKeyEventList (!this), !l_gameKeyEvent))
+      (jm_contains_1__hO__xGameKeyEvent (GameInput__uget_removalGameKeyEventList (!this), !l_gameKeyEvent))
       end
     )
   end

@@ -65,7 +65,7 @@ fun VelocityBehaviorBase__new_0 () : jl =
       end
     )
   end
-fun VelocityBehaviorBase__m_reduce_3__pOII (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
+fun VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -80,7 +80,7 @@ fun VelocityBehaviorBase__m_reduce_3__pOII (this : jl, p_velocityProperties : jl
       end end end
     )
   end
-fun VelocityBehaviorBase__m_reduceX_3__pOII (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
+fun VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -95,7 +95,7 @@ fun VelocityBehaviorBase__m_reduceX_3__pOII (this : jl, p_velocityProperties : j
       end end end
     )
   end
-fun VelocityBehaviorBase__m_reduceY_3__pOII (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
+fun VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties

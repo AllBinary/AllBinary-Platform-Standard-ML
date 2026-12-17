@@ -93,7 +93,7 @@ fun ImageCompleteUtil__s_getInstance_0 () : jl =
       (ImageCompleteUtil__sget_instance ())
     )
   end
-fun ImageCompleteUtil__m_waitForImage_2__pOS (this : jl, p_image : jl, p_name : jl) : jl =
+fun ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String (this : jl, p_image : jl, p_name : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

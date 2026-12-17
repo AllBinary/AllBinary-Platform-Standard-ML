@@ -93,7 +93,7 @@ fun TsUtil__s_getInstance_0 () : jl =
       (TsUtil__sget_instance ())
     )
   end
-fun TsUtil__m_hashCode_1__pO (this : jl, p_anyType : jl) : jl =
+fun TsUtil__m_hashCode_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -104,7 +104,7 @@ fun TsUtil__m_hashCode_1__pO (this : jl, p_anyType : jl) : jl =
       end
     )
   end
-fun TsUtil__m_waitFor_2__pOL (this : jl, p_any : jl, p_timeoutMillis : jl) : jl =
+fun TsUtil__m_waitFor_2__pOL__xAny_long (this : jl, p_any : jl, p_timeoutMillis : jl) : jl =
   let
     val this = ref this
     val p_any = ref p_any
@@ -123,7 +123,7 @@ fun TsUtil__m_waitFor_2__pOL (this : jl, p_any : jl, p_timeoutMillis : jl) : jl 
       end end end
     )
   end
-fun TsUtil__m_getRecord_2__pOI (this : jl, p_anyType : jl, p_recordId : jl) : jl =
+fun TsUtil__m_getRecord_2__pOI__xAny_int (this : jl, p_anyType : jl, p_recordId : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -162,7 +162,7 @@ fun TsUtil__m_equalIgnoreCase_2__pSS (this : jl, p_a : jl, p_b : jl) : jl =
       end end
     )
   end
-fun TsUtil__m_equalsNotstring_2__pOO (this : jl, p_anyType : jl, p_object2 : jl) : jl =
+fun TsUtil__m_equalsNotstring_2__pOO__xAny_Any (this : jl, p_anyType : jl, p_object2 : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -171,7 +171,7 @@ fun TsUtil__m_equalsNotstring_2__pOO (this : jl, p_anyType : jl, p_object2 : jl)
     (
       let val l_anyType = ref (!p_anyType) in
       let val l_object2 = ref (!p_object2) in
-      (jm_equals_1__hO (!l_anyType, !l_object2))
+      (jm_equals_1__hO__xAny (!l_anyType, !l_object2))
       end end
     )
   end
@@ -208,7 +208,7 @@ fun TsUtil__m_getByteArray_1__pS (this : jl, p_string : jl) : jl =
       end
     )
   end
-fun TsUtil__m_isItemListener_1__pO (this : jl, p_owner : jl) : jl =
+fun TsUtil__m_isItemListener_1__pO__xAny (this : jl, p_owner : jl) : jl =
   let
     val this = ref this
     val p_owner = ref p_owner
@@ -219,7 +219,7 @@ fun TsUtil__m_isItemListener_1__pO (this : jl, p_owner : jl) : jl =
       end
     )
   end
-fun TsUtil__m_printAvailableMethods_1__pO (this : jl, p_anyType : jl) : jl =
+fun TsUtil__m_printAvailableMethods_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType

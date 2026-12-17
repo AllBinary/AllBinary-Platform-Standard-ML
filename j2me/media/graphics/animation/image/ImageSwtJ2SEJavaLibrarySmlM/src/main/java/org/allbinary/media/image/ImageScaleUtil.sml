@@ -125,7 +125,7 @@ fun ImageScaleUtil__new_0 () : jl =
       end
     )
   end
-fun ImageScaleUtil__m_createImage2_7__pOODDDDZ (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl) : jl =
+fun ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -144,11 +144,11 @@ fun ImageScaleUtil__m_createImage2_7__pOODDDDZ (this : jl, p_imageCache : jl, p_
       let val l_scaleNominatorY = ref (!p_scaleNominatorY) in
       let val l_scaleDenominatorY = ref (!p_scaleDenominatorY) in
       let val l_cached = ref (!p_cached) in
-      (jm_createImage3_8__hOODDDDZZ (!this, !l_imageCache, !l_originalImage, !l_scaleNominatorX, !l_scaleDenominatorX, !l_scaleNominatorY, !l_scaleDenominatorY, !l_cached, 0w1))
+      (jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (!this, !l_imageCache, !l_originalImage, !l_scaleNominatorX, !l_scaleDenominatorX, !l_scaleNominatorY, !l_scaleDenominatorY, !l_cached, 0w1))
       end end end end end end end
     )
   end
-fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl, p_mutable : jl) : jl =
+fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl, p_mutable : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -187,7 +187,7 @@ fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this : jl, p_imageCache : jl, p
           ) else (
             let val l_scaleX = ref (jd2f (jd (((jf (!l_scaleNominatorX)) / (jf (!l_scaleDenominatorX)))))) in
             let val l_scaleY = ref (jd2f (jd (((jf (!l_scaleNominatorY)) / (jf (!l_scaleDenominatorY)))))) in
-            let val l_scaledImage = ref (jm_createImageWH_4__hOIIZ (ImageScaleUtil__uget_imageCopyUtil (!this), !l_originalImage, jr_d2i (jd2f (jd (((jf (!l_scaleX)) * (jf (jd2f (jl2d (!l_width)))))))), jr_d2i (jd2f (jd (((jf (!l_scaleY)) * (jf (jd2f (jl2d (!l_height)))))))), !l_mutable)) in
+            let val l_scaledImage = ref (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageScaleUtil__uget_imageCopyUtil (!this), !l_originalImage, jr_d2i (jd2f (jd (((jf (!l_scaleX)) * (jf (jd2f (jl2d (!l_width)))))))), jr_d2i (jd2f (jd (((jf (!l_scaleY)) * (jf (jd2f (jl2d (!l_height)))))))), !l_mutable)) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -202,7 +202,7 @@ fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this : jl, p_imageCache : jl, p
       end end end end end end end end
     )
   end
-fun ImageScaleUtil__m_scale2_8__pOAAIDDDD (this : jl, p_originalImage : jl, p_originalImageArray : jl, p_ximageToShowArray : jl, p_unused : jl, p_scaleX : jl, p_scaleY : jl, p_maxScaleX : jl, p_maxScaleY : jl) : jl =
+fun ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (this : jl, p_originalImage : jl, p_originalImageArray : jl, p_ximageToShowArray : jl, p_unused : jl, p_scaleX : jl, p_scaleY : jl, p_maxScaleX : jl, p_maxScaleY : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -223,7 +223,7 @@ fun ImageScaleUtil__m_scale2_8__pOAAIDDDD (this : jl, p_originalImage : jl, p_or
       let val l_scaleY = ref (!p_scaleY) in
       let val l_maxScaleX = ref (!p_maxScaleX) in
       let val l_maxScaleY = ref (!p_maxScaleY) in
-      ignore (jm_scale_9__hOAAIDDDDZ (!this, !l_originalImage, !l_originalImageArray, !l_ximageToShowArray, !l_unused, !l_scaleX, !l_scaleY, !l_maxScaleX, !l_maxScaleY, 0w1));
+      ignore (jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean (!this, !l_originalImage, !l_originalImageArray, !l_ximageToShowArray, !l_unused, !l_scaleX, !l_scaleY, !l_maxScaleX, !l_maxScaleY, 0w1));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -232,7 +232,7 @@ fun ImageScaleUtil__m_scale2_8__pOAAIDDDD (this : jl, p_originalImage : jl, p_or
       end end end end end end end end
     )
   end
-fun ImageScaleUtil__m_scale_9__pOAAIDDDDZ (this : jl, p_originalImage : jl, p_originalImageArray : jl, p_ximageToShowArray : jl, p_unused : jl, p_scaleX : jl, p_scaleY : jl, p_maxScaleX : jl, p_maxScaleY : jl, p_mutable : jl) : jl =
+fun ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean (this : jl, p_originalImage : jl, p_originalImageArray : jl, p_ximageToShowArray : jl, p_unused : jl, p_scaleX : jl, p_scaleY : jl, p_maxScaleX : jl, p_maxScaleY : jl, p_mutable : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -263,7 +263,7 @@ fun ImageScaleUtil__m_scale_9__pOAAIDDDDZ (this : jl, p_originalImage : jl, p_or
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_scaledImage = ref (jm_createImageWH_4__hOIIZ (ImageScaleUtil__uget_imageCopyUtil (!this), !l_originalImage, jr_d2i (jd2f (jd (((jf (!l_scaleX)) * (jf (jd2f (jl2d (!l_width)))))))), jr_d2i (jd2f (jd (((jf (!l_scaleY)) * (jf (jd2f (jl2d (!l_height)))))))), !l_mutable)) in
+          let val l_scaledImage = ref (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (ImageScaleUtil__uget_imageCopyUtil (!this), !l_originalImage, jr_d2i (jd2f (jd (((jf (!l_scaleX)) * (jf (jd2f (jl2d (!l_width)))))))), jr_d2i (jd2f (jd (((jf (!l_scaleY)) * (jf (jd2f (jl2d (!l_height)))))))), !l_mutable)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

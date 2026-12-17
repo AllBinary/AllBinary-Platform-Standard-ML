@@ -120,7 +120,7 @@ fun ExceptionUtil__new_0 () : jl =
       end
     )
   end
-fun ExceptionUtil__m_getStackTrace_1__pO (this : jl, p_e : jl) : jl =
+fun ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this : jl, p_e : jl) : jl =
   let
     val this = ref this
     val p_e = ref p_e

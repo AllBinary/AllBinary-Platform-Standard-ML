@@ -106,7 +106,7 @@ fun MIDPUtil__m_createImageWH_2__pII (this : jl, p_width : jl, p_height : jl) : 
       end end
     )
   end
-fun MIDPUtil__m_createImageFromByteArray_3__pAII (this : jl, p_imageData : jl, p_imageOffset : jl, p_imageLength : jl) : jl =
+fun MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int (this : jl, p_imageData : jl, p_imageOffset : jl, p_imageLength : jl) : jl =
   let
     val this = ref this
     val p_imageData = ref p_imageData
@@ -121,7 +121,7 @@ fun MIDPUtil__m_createImageFromByteArray_3__pAII (this : jl, p_imageData : jl, p
       end end end
     )
   end
-fun MIDPUtil__m_createImageFromInputStream_1__pO (this : jl, p_inputStream : jl) : jl =
+fun MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream (this : jl, p_inputStream : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -132,7 +132,7 @@ fun MIDPUtil__m_createImageFromInputStream_1__pO (this : jl, p_inputStream : jl)
       end
     )
   end
-fun MIDPUtil__m_createPlayerFromInputStream_2__pOS (this : jl, p_inputStream : jl, p_type : jl) : jl =
+fun MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String (this : jl, p_inputStream : jl, p_type : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -145,7 +145,7 @@ fun MIDPUtil__m_createPlayerFromInputStream_2__pOS (this : jl, p_inputStream : j
       end end
     )
   end
-fun MIDPUtil__m_appendItem_2__pOO (this : jl, p_form : jl, p_item : jl) : jl =
+fun MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem (this : jl, p_form : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_form = ref p_form

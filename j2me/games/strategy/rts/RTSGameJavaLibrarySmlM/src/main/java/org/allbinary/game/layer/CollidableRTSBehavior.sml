@@ -70,7 +70,7 @@ fun CollidableRTSBehavior__new_1 (p_collidable : jl) : jl =
       end
     )
   end
-fun CollidableRTSBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -83,7 +83,7 @@ fun CollidableRTSBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_collisionType = ref (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_ownerLayer)) in
+        let val l_collisionType = ref (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_ownerLayer)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -91,7 +91,7 @@ fun CollidableRTSBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p
             0w0
           ) else (
             if ((!l_collisionType) = (jgetf_COLLISION (!l_collisionTypeFactory))) then (
-              (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface))
+              (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface))
             ) else (
               if (((jle (jm_getX2_0 (!l_collidableInterfaceCompositeInterface), jm_getXP_0 (!l_ownerLayer)) orelse jle (jm_getY2_0 (!l_collidableInterfaceCompositeInterface), jm_getYP_0 (!l_ownerLayer))) orelse jge (jm_getYP_0 (!l_collidableInterfaceCompositeInterface), jm_getY2_0 (!l_ownerLayer))) orelse jge (jm_getXP_0 (!l_collidableInterfaceCompositeInterface), jm_getX2_0 (!l_ownerLayer))) then (
                 0w0
@@ -106,7 +106,7 @@ fun CollidableRTSBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p
       end end end
     )
   end
-fun CollidableRTSBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -120,7 +120,7 @@ fun CollidableRTSBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_col
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_collisionType = ref (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_ownerLayer)) in
+        let val l_collisionType = ref (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_ownerLayer)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -128,12 +128,12 @@ fun CollidableRTSBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_col
             ()
           ) else (
             (if ((!l_collisionType) = (jgetf_COLLISION (!l_collisionTypeFactory))) then (
-              ignore (CollidableDestroyableDamageableBehavior__m_collide_2__hOO (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
+              ignore (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
             ) else (
-              ignore (jm_collideNone_2__hOO (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
+              ignore (jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -147,7 +147,7 @@ fun CollidableRTSBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_col
     )) handle JRet => ();
     !jres
   end
-fun CollidableRTSBehavior__m_collideNone_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterface : jl) : jl =
+fun CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer

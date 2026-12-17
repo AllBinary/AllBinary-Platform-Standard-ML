@@ -94,7 +94,7 @@ fun SelectAdvancedRTSLayerVisitorFactory__new_0 () : jl =
       end
     )
   end
-fun SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO (this : jl, p_selectedRTSLayersPlayerGameInput : jl) : jl =
+fun SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput (this : jl, p_selectedRTSLayersPlayerGameInput : jl) : jl =
   let
     val this = ref this
     val p_selectedRTSLayersPlayerGameInput = ref p_selectedRTSLayersPlayerGameInput

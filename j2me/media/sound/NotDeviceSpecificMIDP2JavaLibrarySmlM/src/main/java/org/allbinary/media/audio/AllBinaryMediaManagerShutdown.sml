@@ -100,11 +100,11 @@ fun AllBinaryMediaManagerShutdown__s_shutdown_1__pO (p_soundsFactoryInterface : 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_putF_3__hSOS (!l_logUtil, jgetf_START (!l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance (0w0), jr_str ("shutdown")));
+          ignore (jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String (!l_logUtil, jgetf_START (!l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance (0w0), jr_str ("shutdown")));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (AllBinaryMediaManager__s_shutdown_1__hO (!l_soundsFactoryInterface));
+            ignore (AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface (!l_soundsFactoryInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

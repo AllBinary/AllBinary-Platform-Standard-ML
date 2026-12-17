@@ -122,13 +122,13 @@ fun GroupLayerManagerListener__m_clear_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (ji (((!l_size) - 0w1))) in
-          let val jfirst_N71357 = ref true in
+          let val jfirst_N72567 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N71357) then (
+                (if not (!jfirst_N72567) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N71357 := false;
+                jfirst_N72567 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -153,7 +153,7 @@ fun GroupLayerManagerListener__m_clear_0 (this : jl) : jl =
       end end
     )
   end
-fun GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (this : jl, p_groupInterfaceCompositeInterface : jl) : jl =
+fun GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface (this : jl, p_groupInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_groupInterfaceCompositeInterface = ref p_groupInterfaceCompositeInterface
@@ -169,7 +169,7 @@ fun GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (this : jl, p_g
       end end
     )
   end
-fun GroupLayerManagerListener__m_getGroupSize_1__pO (this : jl, p_groupInterface : jl) : jl =
+fun GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup (this : jl, p_groupInterface : jl) : jl =
   let
     val this = ref this
     val p_groupInterface = ref p_groupInterface
@@ -185,7 +185,7 @@ fun GroupLayerManagerListener__m_getGroupSize_1__pO (this : jl, p_groupInterface
       end end
     )
   end
-fun GroupLayerManagerListener__m_getList_1__pO (this : jl, p_groupInterface : jl) : jl =
+fun GroupLayerManagerListener__m_getList_1__pO__xGroup (this : jl, p_groupInterface : jl) : jl =
   let
     val this = ref this
     val p_groupInterface = ref p_groupInterface
@@ -239,7 +239,7 @@ fun GroupLayerManagerListener__m_getGroupSizeById_1__pI (this : jl, p_groupId : 
       end end
     )
   end
-fun GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this : jl, p_groupInterface : jl) : jl =
+fun GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup (this : jl, p_groupInterface : jl) : jl =
   let
     val this = ref this
     val p_groupInterface = ref p_groupInterface
@@ -256,13 +256,13 @@ fun GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this : jl, p_grou
           0w0
         ) else (
           let val l_index = ref (ji (((!l_size) - 0w1))) in
-          let val jfirst_N72390 = ref true in
+          let val jfirst_N73600 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N72390) then (
+                (if not (!jfirst_N73600) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N72390 := false;
+                jfirst_N73600 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -295,7 +295,7 @@ fun GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this : jl, p_grou
     )) handle JRet => ();
     !jres
   end
-fun GroupLayerManagerListener__m_isIdInList_2__pIO (this : jl, p_id : jl, p_excludeGroupList : jl) : jl =
+fun GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList (this : jl, p_id : jl, p_excludeGroupList : jl) : jl =
   let
     val this = ref this
     val p_id = ref p_id
@@ -313,13 +313,13 @@ fun GroupLayerManagerListener__m_isIdInList_2__pIO (this : jl, p_id : jl, p_excl
         let val l_groupInterface = ref 0w0 in
         let val l_groupId = ref 0w0 in
         let val l_index = ref (ji (((!l_size) - 0w1))) in
-        let val jfirst_N72862 = ref true in
+        let val jfirst_N74072 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N72862) then (
+              (if not (!jfirst_N74072) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N72862 := false;
+              jfirst_N74072 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -330,13 +330,13 @@ fun GroupLayerManagerListener__m_isIdInList_2__pIO (this : jl, p_id : jl, p_excl
               let val l_size2 = ref (jr_alen (!l_groupInterfaceArray)) in
               (
                 let val l_index2 = ref 0w0 in
-                let val jfirst_N72978 = ref true in
+                let val jfirst_N74188 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N72978) then (
+                      (if not (!jfirst_N74188) then (
                         l_index2 := (ji (((!l_index2) + 0w1)))
                       ) else ());
-                      jfirst_N72978 := false;
+                      jfirst_N74188 := false;
                       (if not (jlt (!l_index2, !l_size2)) then (
                         raise JBreak
                       ) else ());
@@ -373,7 +373,7 @@ fun GroupLayerManagerListener__m_isIdInList_2__pIO (this : jl, p_id : jl, p_excl
     )) handle JRet => ();
     !jres
   end
-fun GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (this : jl, p_excludeGroupList : jl, p_maxSize : jl) : jl =
+fun GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int (this : jl, p_excludeGroupList : jl, p_maxSize : jl) : jl =
   let
     val this = ref this
     val p_excludeGroupList = ref p_excludeGroupList
@@ -388,17 +388,17 @@ fun GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (this : jl, p_
         0w0
       ) else (
         let val l_index = ref (ji (((!l_size) - 0w1))) in
-        let val jfirst_N73379 = ref true in
+        let val jfirst_N74589 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N73379) then (
+              (if not (!jfirst_N74589) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N73379 := false;
+              jfirst_N74589 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
-              (if ((jm_isIdInList_2__hIO (!this, !l_index, !l_excludeGroupList)) = 0w0) then (
+              (if ((jm_isIdInList_2__hIO__xint_BasicArrayList (!this, !l_index, !l_excludeGroupList)) = 0w0) then (
                 let val l_groupSize = ref (jm_getGroupSizeById_1__hI (!this, !l_index)) in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
@@ -430,7 +430,7 @@ fun GroupLayerManagerListener__m_init_1__pI (this : jl, p_total : jl) : jl =
       let val l_total = ref (!p_total) in
       ((while jle (jm_size_0 (GroupLayerManagerListener__uget_list (!this)), ji (((!l_total) + 0w1))) do (
           (
-            ignore (jm_add_1__hO (GroupLayerManagerListener__uget_list (!this), BasicArrayListD__new_0 ()));
+            ignore (jm_add_1__hO__xBasicArrayListD (GroupLayerManagerListener__uget_list (!this), BasicArrayListD__new_0 ()));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ())
@@ -444,7 +444,7 @@ fun GroupLayerManagerListener__m_init_1__pI (this : jl, p_total : jl) : jl =
       end
     )
   end
-fun GroupLayerManagerListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -460,7 +460,7 @@ fun GroupLayerManagerListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) :
       end
     )
   end
-fun GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this : jl, p_layerManagerEvent : jl) : jl =
+fun GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (this : jl, p_layerManagerEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEvent = ref p_layerManagerEvent
@@ -480,13 +480,13 @@ fun GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this : jl, p_l
           let val l_groupList = ref 0w0 in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N74131 = ref true in
+            let val jfirst_N75341 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N74131) then (
+                  (if not (!jfirst_N75341) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N74131 := false;
+                  jfirst_N75341 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -504,8 +504,8 @@ fun GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this : jl, p_l
                       raise JBreak
                     ) else ())
                   ) else ());
-                  (if ((jm_contains_1__hO (!l_groupList, !l_layerInterface)) = 0w0) then (
-                    ignore (jm_add_1__hO (!l_groupList, !l_layerInterface));
+                  (if ((jm_contains_1__hO__xAllBinaryLayer (!l_groupList, !l_layerInterface)) = 0w0) then (
+                    ignore (jm_add_1__hO__xAllBinaryLayer (!l_groupList, !l_layerInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -528,7 +528,7 @@ fun GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this : jl, p_l
       end end
     )
   end
-fun GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this : jl, p_layerManagerEvent : jl) : jl =
+fun GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (this : jl, p_layerManagerEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEvent = ref p_layerManagerEvent
@@ -548,13 +548,13 @@ fun GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this : jl, p_l
           let val l_groupList = ref 0w0 in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N74796 = ref true in
+            let val jfirst_N76006 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N74796) then (
+                  (if not (!jfirst_N76006) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N74796 := false;
+                  jfirst_N76006 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -566,7 +566,7 @@ fun GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this : jl, p_l
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_remove_1__hO (!l_groupList, !l_layerInterface));
+                  ignore (jm_remove_1__hO__xAllBinaryLayer (!l_groupList, !l_layerInterface));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -610,13 +610,13 @@ fun GroupLayerManagerListener__m_log_0 (this : jl) : jl =
             ) else (
               (
                 let val l_index = ref (ji (((!l_size) - 0w1))) in
-                let val jfirst_N75334 = ref true in
+                let val jfirst_N76544 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N75334) then (
+                      (if not (!jfirst_N76544) then (
                         l_index := (ji (((!l_index) - 0w1)))
                       ) else ());
-                      jfirst_N75334 := false;
+                      jfirst_N76544 := false;
                       (if not (jge (!l_index, 0w0)) then (
                         raise JBreak
                       ) else ());

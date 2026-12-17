@@ -164,7 +164,7 @@ fun GameInputMappingInstructionsCanvas__new_2 (p_commandListener : jl, p_allBina
       end
     )
   end
-fun GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -179,7 +179,7 @@ fun GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this : jl, p_cmdLi
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+          ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -190,18 +190,18 @@ fun GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this : jl, p_cmdLi
       end
     )
   end
-fun GameInputMappingInstructionsCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (GameInputMappingInstructionsCanvas__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (GameInputMappingInstructionsCanvas__uget_colorFillPaintable (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (GameInputMappingInstructionsCanvas__uget_colorFillPaintable (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -225,7 +225,7 @@ fun GameInputMappingInstructionsCanvas__m_paint_1__pO (this : jl, p_graphics : j
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (GameCommandCanvas__m_paint_1__hO (!this, !l_graphics));
+                    ignore (GameCommandCanvas__m_paint_1__hO__xGraphics (!this, !l_graphics));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (

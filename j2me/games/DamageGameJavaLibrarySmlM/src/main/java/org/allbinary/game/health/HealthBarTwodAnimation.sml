@@ -73,7 +73,7 @@ fun HealthBarTwodAnimation__new_2 (p_layerInterface : jl, p_location : jl) : jl 
       end
     )
   end
-fun HealthBarTwodAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

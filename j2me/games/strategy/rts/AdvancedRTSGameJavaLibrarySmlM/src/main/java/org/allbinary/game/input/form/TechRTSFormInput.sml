@@ -87,14 +87,14 @@ fun TechRTSFormInput__new_1 (p_groupInterface : jl) : jl =
       end
     )
   end
-fun TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -115,7 +115,7 @@ fun TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBina
       end
     )
   end
-fun TechRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
+fun TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_associatedRtsLayer = ref p_associatedRtsLayer
@@ -131,7 +131,7 @@ fun TechRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRt
       let val l_layerManager = ref (!p_layerManager) in
       let val l_item = ref (!p_item) in
       let val l_itemIndex = ref (!p_itemIndex) in
-      ignore (RTSFormInput__m_process_1__hO (!this, !l_layerManager));
+      ignore (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager (!this, !l_layerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

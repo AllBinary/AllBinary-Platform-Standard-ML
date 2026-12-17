@@ -162,12 +162,12 @@ fun AbFileSystem__m_readAsString_1__pS (this : jl, p_fileName : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_readAsString_2__hSA (!this, !l_fileName, !l_bytes))
+        (jm_readAsString_2__hSA__xString_byteA (!this, !l_fileName, !l_bytes))
       )
       end end
     )
   end
-fun AbFileSystem__m_readAsString_2__pSA (this : jl, p_fileName : jl, p_bytes : jl) : jl =
+fun AbFileSystem__m_readAsString_2__pSA__xString_byteA (this : jl, p_fileName : jl, p_bytes : jl) : jl =
   let
     val this = ref this
     val p_fileName = ref p_fileName
@@ -188,7 +188,7 @@ fun AbFileSystem__m_readAsString_2__pSA (this : jl, p_fileName : jl, p_bytes : j
                 raise JBreak
               ) else ());
               l_closeable := (!l_idFile);
-              let val l_size = ref (jm_read_1__hA (!l_idFile, !l_bytes)) in
+              let val l_size = ref (jm_read_1__hA__xbyteA (!l_idFile, !l_bytes)) in
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -210,7 +210,7 @@ fun AbFileSystem__m_readAsString_2__pSA (this : jl, p_fileName : jl, p_bytes : j
         ) else ());
         let val jsave_N70261 = ref (!jexc) in
         jexc := 0w0;
-        ignore (jm_close_1__hO (!this, !l_closeable));
+        ignore (jm_close_1__hO__xAny (!this, !l_closeable));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -229,7 +229,7 @@ fun AbFileSystem__m_readAsString_2__pSA (this : jl, p_fileName : jl, p_bytes : j
     )) handle JRet => ();
     !jres
   end
-fun AbFileSystem__m_close_1__pO (this : jl, p_closeable : jl) : jl =
+fun AbFileSystem__m_close_1__pO__xAny (this : jl, p_closeable : jl) : jl =
   let
     val this = ref this
     val p_closeable = ref p_closeable

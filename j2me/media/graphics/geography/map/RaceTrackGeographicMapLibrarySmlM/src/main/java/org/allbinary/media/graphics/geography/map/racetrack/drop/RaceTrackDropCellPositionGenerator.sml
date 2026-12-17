@@ -110,14 +110,14 @@ fun RaceTrackDropCellPositionGenerator__m_init_0 (this : jl) : jl =
       )
     )
   end
-fun RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
   in
     (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      let val l_raceTrackGeographicMapCellType = ref (jm_getCellTypeAt_1__hO (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap (!this), !l_geographicMapCellPosition)) in
+      let val l_raceTrackGeographicMapCellType = ref (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap (!this), !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -132,7 +132,7 @@ fun RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this : jl, p_ge
       end end
     )
   end
-fun RaceTrackDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryGameLayerManager : jl, p_geographicMapInterface : jl) : jl =
+fun RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this : jl, p_allBinaryGameLayerManager : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -184,11 +184,11 @@ fun RaceTrackDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryG
                         ) else ());
                         l_total := 0w0;
                         l_ahead := (!l_index);
-                        ((while (jm_isDropAllowedAt_1__hO (!this, jm_get_1__hI (!l_trackedList, !l_ahead)) <> 0w0) do (
+                        ((while (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition (!this, jm_get_1__hI (!l_trackedList, !l_ahead)) <> 0w0) do (
                             (
                               l_total := (ji (((!l_total) + 0w1)));
                               (if jgt (!l_total, RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY (!this)) then (
-                                ignore (jm_add_1__hO (RaceTrackDropCellPositionGenerator__uget_list (!this), !l_geographicMapCellPosition));
+                                ignore (jm_add_1__hO__xGeographicMapCellPosition (RaceTrackDropCellPositionGenerator__uget_list (!this), !l_geographicMapCellPosition));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
@@ -226,7 +226,7 @@ fun RaceTrackDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryG
                             (if not (jge (!l_index, 0w0)) then (
                               raise JBreak
                             ) else ());
-                            ignore (jm_drop_2__hOI (!this, !l_allBinaryGameLayerManager, !l_index));
+                            ignore (jm_drop_2__hOI__xAllBinaryGameLayerManager_int (!this, !l_allBinaryGameLayerManager, !l_index));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ())
@@ -255,7 +255,7 @@ fun RaceTrackDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryG
       end end
     )
   end
-fun RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -268,7 +268,7 @@ fun RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this : jl, p_allBin
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_drop_2__hOI (!this, !l_allBinaryLayerManager, !l_index));
+        ignore (jm_drop_2__hOI__xAllBinaryLayerManager_int (!this, !l_allBinaryLayerManager, !l_index));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -279,7 +279,7 @@ fun RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this : jl, p_allBin
     )) handle JRet => ();
     !jres
   end
-fun RaceTrackDropCellPositionGenerator__m_drop_2__pOI (this : jl, p_allBinaryLayerManager : jl, p_index : jl) : jl =
+fun RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this : jl, p_allBinaryLayerManager : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

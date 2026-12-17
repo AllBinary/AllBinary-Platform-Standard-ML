@@ -65,7 +65,7 @@ fun ArtificialIntelligenceFactory__new_0 () : jl =
       end
     )
   end
-fun ArtificialIntelligenceFactory__m_getInstance_1__pO (this : jl, p_anyType : jl) : jl =
+fun ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType

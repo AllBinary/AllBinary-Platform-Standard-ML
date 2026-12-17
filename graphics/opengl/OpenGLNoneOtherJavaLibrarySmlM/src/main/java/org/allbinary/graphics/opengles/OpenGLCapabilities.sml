@@ -163,7 +163,7 @@ fun OpenGLCapabilities__m_isInitialized_0 (this : jl) : jl =
       0w1
     )
   end
-fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLCapabilities__m_initCapabilities_1__pO__xAny (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

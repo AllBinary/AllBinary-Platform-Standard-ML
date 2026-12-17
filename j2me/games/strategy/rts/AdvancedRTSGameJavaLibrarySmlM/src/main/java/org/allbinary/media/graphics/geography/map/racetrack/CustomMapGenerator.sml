@@ -122,25 +122,25 @@ fun CustomMapGenerator__m_copyMapIntoCustomMap_0 (this : jl) : jl =
         ) else (
           (
             let val l_index = ref (ji (((jr_alen (!l_mapArray)) - 0w1))) in
-            let val jfirst_N77438 = ref true in
+            let val jfirst_N77453 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N77438) then (
+                  (if not (!jfirst_N77453) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N77438 := false;
+                  jfirst_N77453 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
                   (
                     let val l_index2 = ref (!l_startIndex2) in
-                    let val jfirst_N77446 = ref true in
+                    let val jfirst_N77461 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N77446) then (
+                          (if not (!jfirst_N77461) then (
                             l_index2 := (ji (((!l_index2) - 0w1)))
                           ) else ());
-                          jfirst_N77446 := false;
+                          jfirst_N77461 := false;
                           (if not (jge (!l_index2, 0w0)) then (
                             raise JBreak
                           ) else ());
@@ -194,8 +194,8 @@ fun CustomMapGenerator__m_getCustomType_3__pIII (this : jl, p_column : jl, p_row
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            (if (jm_isCellPositionWithDrop_1__hO (CustomMapGenerator__uget_dropCellPositionHistory (!this), !l_cellPosition) <> 0w0) then (
-              let val l_layer = ref (jm_getLayerInterface_1__hO (CustomMapGenerator__uget_dropCellPositionHistory (!this), !l_cellPosition)) in
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory (!this), !l_cellPosition) <> 0w0) then (
+              let val l_layer = ref (jm_getLayerInterface_1__hO__xCellPosition (CustomMapGenerator__uget_dropCellPositionHistory (!this), !l_cellPosition)) in
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());

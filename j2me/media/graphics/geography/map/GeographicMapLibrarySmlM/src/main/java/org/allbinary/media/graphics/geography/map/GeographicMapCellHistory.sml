@@ -142,7 +142,7 @@ fun GeographicMapCellHistory__new_0 () : jl =
       end
     )
   end
-fun GeographicMapCellHistory__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -192,7 +192,7 @@ fun GeographicMapCellHistory__m_getSize_0 (this : jl) : jl =
       (jm_size_0 (GeographicMapCellHistory__uget_list (!this)))
     )
   end
-fun GeographicMapCellHistory__m_trackAll_1__pO (this : jl, p_list : jl) : jl =
+fun GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -228,7 +228,7 @@ fun GeographicMapCellHistory__m_trackAll_1__pO (this : jl, p_list : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_track_1__hO (!this, !l_geographicMapCellPosition));
+                    ignore (jm_track_1__hO__xGeographicMapCellPosition (!this, !l_geographicMapCellPosition));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -248,7 +248,7 @@ fun GeographicMapCellHistory__m_trackAll_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun GeographicMapCellHistory__m_track_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -256,8 +256,8 @@ fun GeographicMapCellHistory__m_track_1__pO (this : jl, p_geographicMapCellPosit
   in
     (jres := (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      (if ((jm_contains_1__hO (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition)) = 0w0) then (
-        ignore (jm_add_1__hO (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition));
+      (if ((jm_contains_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition)) = 0w0) then (
+        ignore (jm_add_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -287,7 +287,7 @@ fun GeographicMapCellHistory__m_getVisited_0 (this : jl) : jl =
       (GeographicMapCellHistory__uget_visitedList (!this))
     )
   end
-fun GeographicMapCellHistory__m_getAfterIfNotLast_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -295,7 +295,7 @@ fun GeographicMapCellHistory__m_getAfterIfNotLast_1__pO (this : jl, p_geographic
     (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
       let val l_localList = ref (GeographicMapCellHistory__uget_list (!this)) in
-      let val l_index = ref (jm_indexOf_1__hO (!l_localList, !l_geographicMapCellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xGeographicMapCellPosition (!l_localList, !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -397,7 +397,7 @@ fun GeographicMapCellHistory__m_getFirstUnvisitedIndex_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this : jl, p_pathList : jl) : jl =
+fun GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList (this : jl, p_pathList : jl) : jl =
   let
     val this = ref this
     val p_pathList = ref p_pathList
@@ -430,8 +430,8 @@ fun GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this : jl, p_pathL
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  (if ((jm_contains_1__hO (!l_localList, !l_geographicMapCellPosition)) = 0w0) then (
-                    ignore (jm_add_1__hO (!l_inPathButNotTrackedList, !l_geographicMapCellPosition));
+                  (if ((jm_contains_1__hO__xGeographicMapCellPosition (!l_localList, !l_geographicMapCellPosition)) = 0w0) then (
+                    ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_inPathButNotTrackedList, !l_geographicMapCellPosition));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -452,7 +452,7 @@ fun GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this : jl, p_pathL
       end end
     )
   end
-fun GeographicMapCellHistory__m_isVisited_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -460,7 +460,7 @@ fun GeographicMapCellHistory__m_isVisited_1__pO (this : jl, p_geographicMapCellP
   in
     (jres := (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      let val l_index = ref (jm_indexOf_1__hO (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -482,7 +482,7 @@ fun GeographicMapCellHistory__m_isVisited_1__pO (this : jl, p_geographicMapCellP
     )) handle JRet => ();
     !jres
   end
-fun GeographicMapCellHistory__m_visit_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -490,7 +490,7 @@ fun GeographicMapCellHistory__m_visit_1__pO (this : jl, p_geographicMapCellPosit
   in
     (jres := (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      let val l_index = ref (jm_indexOf_1__hO (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xGeographicMapCellPosition (GeographicMapCellHistory__uget_list (!this), !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -502,7 +502,7 @@ fun GeographicMapCellHistory__m_visit_1__pO (this : jl, p_geographicMapCellPosit
           ) else ());
           let val l_TRUE = ref (jgetf_TRUE (GeographicMapCellHistory__uget_booleanFactory (!this))) in
           (if ((!l_value) <> (!l_TRUE)) then (
-            ignore (jm_set_2__hIO (GeographicMapCellHistory__uget_visitedList (!this), !l_index, !l_TRUE));
+            ignore (jm_set_2__hIO__xint_Boolean (GeographicMapCellHistory__uget_visitedList (!this), !l_index, !l_TRUE));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -544,7 +544,7 @@ fun GeographicMapCellHistory__m_isAllVisited2_0 (this : jl) : jl =
       )
     )
   end
-fun GeographicMapCellHistory__m_isPortionVisited_1__pO (this : jl, p_basicDecimal : jl) : jl =
+fun GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal (this : jl, p_basicDecimal : jl) : jl =
   let
     val this = ref this
     val p_basicDecimal = ref p_basicDecimal
@@ -599,7 +599,7 @@ fun GeographicMapCellHistory__m_reset_0 (this : jl) : jl =
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_set_2__hIO (!l_localVisitedList, !l_index, !l_localFalseBoolean));
+                ignore (jm_set_2__hIO__xint_Boolean (!l_localVisitedList, !l_index, !l_localFalseBoolean));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -617,7 +617,7 @@ fun GeographicMapCellHistory__m_reset_0 (this : jl) : jl =
       end end end
     )
   end
-fun GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this : jl, p_graphics : jl, p_tiledLayer : jl, p_point : jl) : jl =
+fun GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint (this : jl, p_graphics : jl, p_tiledLayer : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -644,7 +644,7 @@ fun GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this : j
             ) else ())
           ) else ());
           let val l_height = ref (ji ((0w2 * (GeographicMapCellHistory__uget_fontHeight (!this))))) in
-          ignore (jm_paintXY_3__hOII (GeographicMapCellHistory__uget_animation (!this), !l_graphics, ji (((!l_x) + (GeographicMapCellHistory__uget_halfWidth (!this)))), ji (((!l_y) + (!l_height)))));
+          ignore (jm_paintXY_3__hOII__xGraphics_int_int (GeographicMapCellHistory__uget_animation (!this), !l_graphics, ji (((!l_x) + (GeographicMapCellHistory__uget_halfWidth (!this)))), ji (((!l_y) + (!l_height)))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -658,7 +658,7 @@ fun GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this : j
     )) handle JRet => ();
     !jres
   end
-fun GeographicMapCellHistory__m_paintNotVisited_2__pOO (this : jl, p_graphics : jl, p_geographicMapInterface : jl) : jl =
+fun GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap (this : jl, p_graphics : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -670,7 +670,7 @@ fun GeographicMapCellHistory__m_paintNotVisited_2__pOO (this : jl, p_graphics : 
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
       ((while true do (
           (
-            ignore (jm_process_1__hO (GeographicMapCellHistory__uget_myFontProcessor (!this), !l_graphics));
+            ignore (jm_process_1__hO__xGraphics (GeographicMapCellHistory__uget_myFontProcessor (!this), !l_graphics));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

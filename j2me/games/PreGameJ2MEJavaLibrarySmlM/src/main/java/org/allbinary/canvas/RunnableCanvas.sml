@@ -164,7 +164,7 @@ fun RunnableCanvas__init_3 (this : jl, p_commandListener : jl, p_childNameList :
             0w0
           ) else (
             (if ((!l_commandListener) <> 0w0) then (
-              ignore (jm_initCommands_1__hO (!this, !l_commandListener));
+              ignore (jm_initCommands_1__hO__xCommandListener (!this, !l_commandListener));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -202,7 +202,7 @@ fun RunnableCanvas__new_3 (p_commandListener : jl, p_childNameList : jl, p_hasPa
       end
     )
   end
-fun RunnableCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun RunnableCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -230,7 +230,7 @@ fun RunnableCanvas__m_isMainCanvas_0 (this : jl) : jl =
       )
     )
   end
-fun RunnableCanvas__m_setThread_1__pO (this : jl, p_thread : jl) : jl =
+fun RunnableCanvas__m_setThread_1__pO__xThread (this : jl, p_thread : jl) : jl =
   let
     val this = ref this
     val p_thread = ref p_thread

@@ -85,7 +85,7 @@ fun NullClip__new_0 () : jl =
       end
     )
   end
-fun NullClip__m_open_4__pOAII (this : jl, p_format : jl, p_data : jl, p_offset : jl, p_bufferSize : jl) : jl =
+fun NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int (this : jl, p_format : jl, p_data : jl, p_offset : jl, p_bufferSize : jl) : jl =
   let
     val this = ref this
     val p_format = ref p_format
@@ -102,7 +102,7 @@ fun NullClip__m_open_4__pOAII (this : jl, p_format : jl, p_data : jl, p_offset :
       end end end end
     )
   end
-fun NullClip__m_open_1__pO (this : jl, p_stream : jl) : jl =
+fun NullClip__m_open_1__pO__xAudioInputStream (this : jl, p_stream : jl) : jl =
   let
     val this = ref this
     val p_stream = ref p_stream
@@ -319,7 +319,7 @@ fun NullClip__m_getControls_0 (this : jl) : jl =
       (jr_newArray (0w0))
     )
   end
-fun NullClip__m_isControlSupported_1__pO (this : jl, p_control : jl) : jl =
+fun NullClip__m_isControlSupported_1__pO__xType (this : jl, p_control : jl) : jl =
   let
     val this = ref this
     val p_control = ref p_control
@@ -330,7 +330,7 @@ fun NullClip__m_isControlSupported_1__pO (this : jl, p_control : jl) : jl =
       end
     )
   end
-fun NullClip__m_getControl_1__pO (this : jl, p_control : jl) : jl =
+fun NullClip__m_getControl_1__pO__xType (this : jl, p_control : jl) : jl =
   let
     val this = ref this
     val p_control = ref p_control
@@ -341,7 +341,7 @@ fun NullClip__m_getControl_1__pO (this : jl, p_control : jl) : jl =
       end
     )
   end
-fun NullClip__m_addLineListener_1__pO (this : jl, p_listener : jl) : jl =
+fun NullClip__m_addLineListener_1__pO__xLineListener (this : jl, p_listener : jl) : jl =
   let
     val this = ref this
     val p_listener = ref p_listener
@@ -352,7 +352,7 @@ fun NullClip__m_addLineListener_1__pO (this : jl, p_listener : jl) : jl =
       end
     )
   end
-fun NullClip__m_removeLineListener_1__pO (this : jl, p_listener : jl) : jl =
+fun NullClip__m_removeLineListener_1__pO__xLineListener (this : jl, p_listener : jl) : jl =
   let
     val this = ref this
     val p_listener = ref p_listener

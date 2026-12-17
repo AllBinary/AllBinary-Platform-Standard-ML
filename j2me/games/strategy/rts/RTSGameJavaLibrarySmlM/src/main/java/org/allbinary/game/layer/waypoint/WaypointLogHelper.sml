@@ -93,7 +93,7 @@ fun WaypointLogHelper__s_getInstance_0 () : jl =
       (WaypointLogHelper__sget_instance ())
     )
   end
-fun WaypointLogHelper__m_onWaypointEvent_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
+fun WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -106,7 +106,7 @@ fun WaypointLogHelper__m_onWaypointEvent_2__pOO (this : jl, p_associatedAdvanced
       end end
     )
   end
-fun WaypointLogHelper__m_addWaypointFromBuilding_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
+fun WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -119,7 +119,7 @@ fun WaypointLogHelper__m_addWaypointFromBuilding_2__pOO (this : jl, p_associated
       end end
     )
   end
-fun WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl, p_list : jl) : jl =
+fun WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -134,7 +134,7 @@ fun WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO (this : jl, p_assoc
       end end end
     )
   end
-fun WaypointLogHelper__m_insertWaypoint_4__pOIOS (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl) : jl =
+fun WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -151,7 +151,7 @@ fun WaypointLogHelper__m_insertWaypoint_4__pOIOS (this : jl, p_associatedAdvance
       end end end end
     )
   end
-fun WaypointLogHelper__m_insertWaypointList_5__pOIOSO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl, p_list : jl) : jl =
+fun WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -170,7 +170,7 @@ fun WaypointLogHelper__m_insertWaypointList_5__pOIOSO (this : jl, p_associatedAd
       end end end end end
     )
   end
-fun WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_pathsList : jl) : jl =
+fun WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_pathsList : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -183,7 +183,7 @@ fun WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (this : jl
       end end
     )
   end
-fun WaypointLogHelper__m_moveAwayFromBuilding_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -194,7 +194,7 @@ fun WaypointLogHelper__m_moveAwayFromBuilding_1__pO (this : jl, p_associatedAdva
       end
     )
   end
-fun WaypointLogHelper__m_needToMove_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_unitWaypointBehavior : jl) : jl =
+fun WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_unitWaypointBehavior : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -207,7 +207,7 @@ fun WaypointLogHelper__m_needToMove_2__pOO (this : jl, p_associatedAdvancedRTSGa
       end end
     )
   end
-fun WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -218,7 +218,7 @@ fun WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this : jl, p_a
       end
     )
   end
-fun WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingCurrentPathGeographicMapCellPosition : jl, p_currentPathGeographicMapCellPosition : jl) : jl =
+fun WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingCurrentPathGeographicMapCellPosition : jl, p_currentPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -233,7 +233,7 @@ fun WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO (this :
       end end end
     )
   end
-fun WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingNextUnvisitedPathGeographicMapCellPosition : jl, p_nextUnvisitedPathGeographicMapCellPosition : jl) : jl =
+fun WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingNextUnvisitedPathGeographicMapCellPosition : jl, p_nextUnvisitedPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer

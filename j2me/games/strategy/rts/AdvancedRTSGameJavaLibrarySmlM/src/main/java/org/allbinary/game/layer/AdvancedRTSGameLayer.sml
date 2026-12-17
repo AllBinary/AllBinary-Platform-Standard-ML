@@ -118,14 +118,14 @@ fun AdvancedRTSGameLayer__init_18 (this : jl, p_remoteInfo : jl, p_parentLayer :
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setWaypointBehavior_1__hO (!this, WaypointBehaviorBase__new_0 ()));
+          ignore (jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase (!this, WaypointBehaviorBase__new_0 ()));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
             ignore (AdvancedRTSGameLayer__uset_shakeListener (!this, jgetf_shakeListener (!l_advancedRTSProperties)));
             ignore (AdvancedRTSGameLayer__uset_vibration (!this, jgetf_vibration (!l_advancedRTSProperties)));
             ignore (AdvancedRTSGameLayer__uset_duration (!this, jgetf_duration (!l_advancedRTSProperties)));
-            ignore (jm_setParentLayer_1__hO (!this, !l_parentLayer));
+            ignore (jm_setParentLayer_1__hO__xPathFindingLayerInterface (!this, !l_parentLayer));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -170,14 +170,14 @@ fun AdvancedRTSGameLayer__new_18 (p_remoteInfo : jl, p_parentLayer : jl, p_advan
       end
     )
   end
-fun AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (this : jl, p_geographicMapInterface : jl) : jl =
+fun AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
   in
     (
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
-      ignore (RTSLayer__m_updateWaypointBehavior_1__hO (!this, !l_geographicMapInterface));
+      ignore (RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap (!this, !l_geographicMapInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -191,7 +191,7 @@ fun AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (this : jl, p_geographi
       end
     )
   end
-fun AdvancedRTSGameLayer__m_initVisibility_1__pO (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
+fun AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -216,18 +216,18 @@ fun AdvancedRTSGameLayer__m_initVisibility_1__pO (this : jl, p_rtsPlayerLayerInt
     )) handle JRet => ();
     !jres
   end
-fun AdvancedRTSGameLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
+fun AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
   in
     (
       let val l_rtsPlayerLayerInterface = ref (!p_rtsPlayerLayerInterface) in
-      ignore (RTSLayer__m_construct_1__hO (!this, !l_rtsPlayerLayerInterface));
+      ignore (RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface (!this, !l_rtsPlayerLayerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_initVisibility_1__hO (!this, !l_rtsPlayerLayerInterface));
+        ignore (jm_initVisibility_1__hO__xRTSPlayerLayerInterface (!this, !l_rtsPlayerLayerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -286,7 +286,7 @@ fun AdvancedRTSGameLayer__m_getParentLayer_0 (this : jl) : jl =
       (AdvancedRTSGameLayer__uget_parentLayer (!this))
     )
   end
-fun AdvancedRTSGameLayer__m_setParentLayer_1__pO (this : jl, p_parentLayer : jl) : jl =
+fun AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface (this : jl, p_parentLayer : jl) : jl =
   let
     val this = ref this
     val p_parentLayer = ref p_parentLayer
@@ -306,7 +306,7 @@ fun AdvancedRTSGameLayer__m_getWaypointBehavior_0 (this : jl) : jl =
       (AdvancedRTSGameLayer__uget_waypointBehaviorBase (!this))
     )
   end
-fun AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO (this : jl, p_unitWaypointHelper : jl) : jl =
+fun AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase (this : jl, p_unitWaypointHelper : jl) : jl =
   let
     val this = ref this
     val p_unitWaypointHelper = ref p_unitWaypointHelper
@@ -371,7 +371,7 @@ fun AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0 (this : jl) : jl 
       )
     )
   end
-fun AdvancedRTSGameLayer__m_buildingChase_2__pOO (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
+fun AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer
@@ -385,7 +385,7 @@ fun AdvancedRTSGameLayer__m_buildingChase_2__pOO (this : jl, p_allbinaryLayer : 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_buildingDirection = ref (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (GeographicMapDirectionUtil__s_getInstance_0 (), !l_geographicMapCellPosition, !l_cellPosition)) in
+        let val l_buildingDirection = ref (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (GeographicMapDirectionUtil__s_getInstance_0 (), !l_geographicMapCellPosition, !l_cellPosition)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -554,7 +554,7 @@ fun AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 (this 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_update_1__hO (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase (!this), !l_geographicMapInterface));
+        ignore (jm_update_1__hO__xBasicGeographicMap (AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase (!this), !l_geographicMapInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -611,7 +611,7 @@ fun AdvancedRTSGameLayer__m_setSelected_1__pZ (this : jl, p_selected : jl) : jl 
     )) handle JRet => ();
     !jres
   end
-fun AdvancedRTSGameLayer__m_onDestroyed_1__pO (this : jl, p_destroyedEvent : jl) : jl =
+fun AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent (this : jl, p_destroyedEvent : jl) : jl =
   let
     val this = ref this
     val p_destroyedEvent = ref p_destroyedEvent

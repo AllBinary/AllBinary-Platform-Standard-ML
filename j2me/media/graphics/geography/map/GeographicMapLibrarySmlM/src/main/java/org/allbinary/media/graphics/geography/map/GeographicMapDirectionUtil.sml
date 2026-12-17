@@ -110,7 +110,7 @@ fun GeographicMapDirectionUtil__new_0 () : jl =
       end
     )
   end
-fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
+fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_fromGeographicMapCellPosition = ref p_fromGeographicMapCellPosition
@@ -180,7 +180,7 @@ fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosi
     )) handle JRet => ();
     !jres
   end
-fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
+fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_fromGeographicMapCellPosition = ref p_fromGeographicMapCellPosition
@@ -270,7 +270,7 @@ fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCel
     )) handle JRet => ();
     !jres
   end
-fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
+fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_fromGeographicMapCellPosition = ref p_fromGeographicMapCellPosition
@@ -315,7 +315,7 @@ fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
-                          let val l_string = ref (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, CellPosition__s_toStringCellPosition_1__hO (!l_fromGeographicMapCellPosition)), jr_str (" == ")), CellPosition__s_toStringCellPosition_1__hO (!l_toGeographicMapCellPosition)))) in
+                          let val l_string = ref (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (!l_fromGeographicMapCellPosition)), jr_str (" == ")), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (!l_toGeographicMapCellPosition)))) in
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
@@ -350,7 +350,7 @@ fun GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__
       end end end
     )
   end
-fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
+fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_fromGeographicMapCellPosition = ref p_fromGeographicMapCellPosition
@@ -428,7 +428,7 @@ fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPositio
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_append_1__hS (!l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO (!l_fromGeographicMapCellPosition)));
+                      ignore (jm_append_1__hS (!l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (!l_fromGeographicMapCellPosition)));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
@@ -436,7 +436,7 @@ fun GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPositio
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
-                          ignore (jm_append_1__hS (!l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO (!l_toGeographicMapCellPosition)));
+                          ignore (jm_append_1__hS (!l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition (!l_toGeographicMapCellPosition)));
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (

@@ -138,7 +138,7 @@ fun GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII (this : jl, 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_processPressedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+            ignore (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -175,7 +175,7 @@ fun GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII (this : jl, p_
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_processReleasedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+            ignore (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -212,7 +212,7 @@ fun GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII (this : jl
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_processDraggedMotionEvent_3__hOII (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+            ignore (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (GestureOnlyMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

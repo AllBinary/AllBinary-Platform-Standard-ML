@@ -92,7 +92,7 @@ fun HighScoresPaintable__new_0 () : jl =
       end
     )
   end
-fun HighScoresPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -118,7 +118,7 @@ fun HighScoresPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) 
       end end
     )
   end
-fun HighScoresPaintable__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -135,14 +135,14 @@ fun HighScoresPaintable__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end end
     )
   end
-fun HighScoresPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HighScoresPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (HighScoresPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (HighScoresPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -270,7 +270,7 @@ fun HighScoresPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun HighScoresPaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -290,7 +290,7 @@ fun HighScoresPaintable__m_getBasicColorP_0 (this : jl) : jl =
       (HighScoresPaintable__uget_basicColor (!this))
     )
   end
-fun HighScoresPaintable__m_setHighScores_1__pO (this : jl, p_highScores : jl) : jl =
+fun HighScoresPaintable__m_setHighScores_1__pO__xHighScores (this : jl, p_highScores : jl) : jl =
   let
     val this = ref this
     val p_highScores = ref p_highScores

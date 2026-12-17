@@ -109,7 +109,7 @@ fun NullCanvas__m_getCommandStack_0 (this : jl) : jl =
       )
     )
   end
-fun NullCanvas__m_isCommand_1__pO (this : jl, p_command : jl) : jl =
+fun NullCanvas__m_isCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -125,7 +125,7 @@ fun NullCanvas__m_isCommand_1__pO (this : jl, p_command : jl) : jl =
       end
     )
   end
-fun NullCanvas__m_addCommand_1__pO (this : jl, p_command : jl) : jl =
+fun NullCanvas__m_addCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -136,7 +136,7 @@ fun NullCanvas__m_addCommand_1__pO (this : jl, p_command : jl) : jl =
       end
     )
   end
-fun NullCanvas__m_removeCommand_1__pO (this : jl, p_command : jl) : jl =
+fun NullCanvas__m_removeCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -155,7 +155,7 @@ fun NullCanvas__m_removeAllCommands_0 (this : jl) : jl =
       0w0
     )
   end
-fun NullCanvas__m_setCommandListener_1__pO (this : jl, p_l : jl) : jl =
+fun NullCanvas__m_setCommandListener_1__pO__xCommandListener (this : jl, p_l : jl) : jl =
   let
     val this = ref this
     val p_l = ref p_l
@@ -224,7 +224,7 @@ fun NullCanvas__m_process_0 (this : jl) : jl =
       0w0
     )
   end
-fun NullCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun NullCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

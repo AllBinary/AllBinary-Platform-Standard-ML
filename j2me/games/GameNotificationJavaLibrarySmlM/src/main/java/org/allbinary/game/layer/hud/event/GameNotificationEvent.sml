@@ -73,7 +73,7 @@ fun GameNotificationEvent__init_5 (this : jl, p_anyType : jl, p_string : jl, p_s
           0w0
         ) else (
           ignore (GameNotificationEvent__uset_seconds (!this, !l_seconds));
-          ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+          ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -149,7 +149,7 @@ fun GameNotificationEvent__m_setString_1__pS (this : jl, p_string : jl) : jl =
       end
     )
   end
-fun GameNotificationEvent__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

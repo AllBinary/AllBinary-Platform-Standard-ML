@@ -587,7 +587,7 @@ fun GameMidlet__m_startApp_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable : jl) : jl =
+fun GameMidlet__m_commandAction_2__pOO__xCommand_Displayable (this : jl, p_command : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -625,7 +625,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
             let val l_gameCanvasRunnableInterface = ref (!l_allbinaryGameCanvasRunnableInterface) in
             (if ((!l_command) = (jgetf_SHOW_GAME_CANVAS (!l_gameCommandsFactory))) then (
               (if (((jm_getCurrent_0 (jm_getDisplay_0 (!this))) <> (!l_gameCanvasRunnableInterface)) andalso ((jm_getType_0 (!l_allbinaryGameCanvasRunnableInterface)) <> (jm_getType_0 (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE ())))) then (
-                ignore (jm_setDisplay_1__hO (!this, !l_gameCanvasRunnableInterface));
+                ignore (jm_setDisplay_1__hO__xDisplayable (!this, !l_gameCanvasRunnableInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -641,7 +641,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_setDisplay_1__hO (!this, !l_gameCanvasRunnableInterface));
+                ignore (jm_setDisplay_1__hO__xDisplayable (!this, !l_gameCanvasRunnableInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -658,7 +658,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                       raise JBreak
                     ) else ())
                   ) else ());
-                  ignore (jm_fireEvent_1__hO (GameMidletEventHandler__s_getInstance_0 (), DemoGameMidletEvent__new_2 (!this, jgetf_NONE (DemoGameMidletStateFactory__s_getInstance_0 ()))));
+                  ignore (jm_fireEvent_1__hO__xDemoGameMidletEvent (GameMidletEventHandler__s_getInstance_0 (), DemoGameMidletEvent__new_2 (!this, jgetf_NONE (DemoGameMidletStateFactory__s_getInstance_0 ()))));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -714,8 +714,8 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        (if (jgt (jm_size_0 (!l_list), 0w0) andalso ((jm_isPurchased_1__hO (!l_inApplicationPurchaseFactory, !l_lockableFeature)) = 0w0)) then (
-                          ignore (jm_purchase_1__hO (!l_inApplicationPurchaseFactory, !l_lockableFeature));
+                        (if (jgt (jm_size_0 (!l_list), 0w0) andalso ((jm_isPurchased_1__hO__xLockableFeature (!l_inApplicationPurchaseFactory, !l_lockableFeature)) = 0w0)) then (
+                          ignore (jm_purchase_1__hO__xLockableFeature (!l_inApplicationPurchaseFactory, !l_lockableFeature));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
                           ) else ())
@@ -768,7 +768,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
-                                ignore (jm_setDisplay_1__hO (!this, !l_displayable));
+                                ignore (jm_setDisplay_1__hO__xDisplayable (!this, !l_displayable));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ())
@@ -783,7 +783,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                   (if ((!jexc) <> 0w0) then (
                                     raise JBreak
                                   ) else ());
-                                  ignore (jm_setDisplay_1__hO (!this, !l_displayable));
+                                  ignore (jm_setDisplay_1__hO__xDisplayable (!this, !l_displayable));
                                   (if ((!jexc) <> 0w0) then (
                                     raise JBreak
                                   ) else ())
@@ -832,7 +832,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                       (if ((!l_command) = (jgetf_DEFAULT_OPTIONS (!l_gameCommandsFactory))) then (
                                         let val l_tempDisplayable = ref (!l_displayable) in
                                         (if jisa (jclass (!l_tempDisplayable), jcid_GameOptionsForm) then (
-                                          ignore (jm_setDefault_1__hO (GameFeatureFormUtil__s_getInstance_0 (), !l_tempDisplayable));
+                                          ignore (jm_setDefault_1__hO__xCommandForm (GameFeatureFormUtil__s_getInstance_0 (), !l_tempDisplayable));
                                           (if ((!jexc) <> 0w0) then (
                                             raise JBreak
                                           ) else ())
@@ -855,11 +855,11 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                           ) else ())
                                           end
                                         ) else (
-                                          (if (jm_isHighScoreCommand_1__hO (HighScoreCommandsFactory__s_getInstance_0 (), !l_command) <> 0w0) then (
+                                          (if (jm_isHighScoreCommand_1__hO__xCommand (HighScoreCommandsFactory__s_getInstance_0 (), !l_command) <> 0w0) then (
                                             let val l_tempDisplayable = ref (!l_displayable) in
                                             (if jisa (jclass (!l_tempDisplayable), jcid_HighScoresCanvas) then (
                                               let val l_highScoresCanvas = ref (!l_tempDisplayable) in
-                                              ignore (jm_updateCommand_1__hO (!l_highScoresCanvas, !l_command));
+                                              ignore (jm_updateCommand_1__hO__xCommand (!l_highScoresCanvas, !l_command));
                                               (if ((!jexc) <> 0w0) then (
                                                 raise JBreak
                                               ) else ())
@@ -938,7 +938,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                                       (if ((!jexc) <> 0w0) then (
                                                         raise JBreak
                                                       ) else ());
-                                                      ignore (jm_setItemStateListener_1__hO (!l_inGameOptionsForm, !l_allbinaryGameCanvasRunnableInterface));
+                                                      ignore (jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface (!l_inGameOptionsForm, !l_allbinaryGameCanvasRunnableInterface));
                                                       (if ((!jexc) <> 0w0) then (
                                                         raise JBreak
                                                       ) else ());
@@ -953,7 +953,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                                         (if ((!jexc) <> 0w0) then (
                                                           raise JBreak
                                                         ) else ());
-                                                        ignore (jm_setDefault_1__hO (GameFeatureFormUtil__s_getInstance_0 (), !l_inGameOptionsForm));
+                                                        ignore (jm_setDefault_1__hO__xInGameOptionsForm (GameFeatureFormUtil__s_getInstance_0 (), !l_inGameOptionsForm));
                                                         (if ((!jexc) <> 0w0) then (
                                                           raise JBreak
                                                         ) else ())
@@ -1061,7 +1061,7 @@ fun GameMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable
                                                                 (if ((!jexc) <> 0w0) then (
                                                                   raise JBreak
                                                                 ) else ());
-                                                                ignore (jm_setLoadGameForm_1__hO (!this, LoadGameForm__new_4 (!this, jr_str ("Load Game"), jm_getBackgroundBasicColor_0 (!l_layerManager), jm_getForegroundBasicColor_0 (!l_layerManager))));
+                                                                ignore (jm_setLoadGameForm_1__hO__xLoadGameForm (!this, LoadGameForm__new_4 (!this, jr_str ("Load Game"), jm_getBackgroundBasicColor_0 (!l_layerManager), jm_getForegroundBasicColor_0 (!l_layerManager))));
                                                                 (if ((!jexc) <> 0w0) then (
                                                                   raise JBreak
                                                                 ) else ())
@@ -1337,7 +1337,7 @@ fun GameMidlet__m_updateFullScreen_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameMidlet__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -1519,7 +1519,7 @@ fun GameMidlet__m_getGameCanvasRunnableInterface_0 (this : jl) : jl =
       (GameMidlet__uget_allbinaryGameCanvasRunnableInterface (!this))
     )
   end
-fun GameMidlet__m_setGameCanvasRunnableInterface_1__pO (this : jl, p_gameCanvasRunnableInterface : jl) : jl =
+fun GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface (this : jl, p_gameCanvasRunnableInterface : jl) : jl =
   let
     val this = ref this
     val p_gameCanvasRunnableInterface = ref p_gameCanvasRunnableInterface
@@ -1607,13 +1607,13 @@ fun GameMidlet__m_getCurrentStateHashtable_0 (this : jl) : jl =
               (jres := 0w0; raise JRet)
             ) else ());
             let val l_key = ref 0w0 in
-            ((while (jm_hasMoreElements_1__hO (GameMidlet__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+            ((while (jm_hasMoreElements_1__hO__xEnumeration (GameMidlet__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
                 (
-                  l_key := (jm_nextElement_1__hO (GameMidlet__uget_enumerationUtil (!this), !l_enumeration));
+                  l_key := (jm_nextElement_1__hO__xEnumeration (GameMidlet__uget_enumerationUtil (!this), !l_enumeration));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_put_2__hOU (!l_hashtable, !l_key, jm_get_1__hO (!l_currentHashtable, !l_key)));
+                  ignore (jm_put_2__hOU (!l_hashtable, !l_key, jm_get_1__hO__xAny (!l_currentHashtable, !l_key)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -1631,7 +1631,7 @@ fun GameMidlet__m_getCurrentStateHashtable_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameMidlet__m_setLoadGameForm_1__pO (this : jl, p_loadGameForm : jl) : jl =
+fun GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm (this : jl, p_loadGameForm : jl) : jl =
   let
     val this = ref this
     val p_loadGameForm = ref p_loadGameForm

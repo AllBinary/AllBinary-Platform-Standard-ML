@@ -66,7 +66,7 @@ fun NullRotationAnimation2__new_0 () : jl =
       end
     )
   end
-fun NullRotationAnimation2__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun NullRotationAnimation2__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

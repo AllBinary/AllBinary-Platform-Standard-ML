@@ -77,7 +77,7 @@ fun CommandTextItemArrayFactory__new_1 (p_visitorInterface : jl) : jl =
       end
     )
   end
-fun CommandTextItemArrayFactory__m_getInstance_3__pOOO (this : jl, p_vector : jl, p_backgroundBasicColor : jl, p_foregroundBasicColor : jl) : jl =
+fun CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor (this : jl, p_vector : jl, p_backgroundBasicColor : jl, p_foregroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_vector = ref p_vector
@@ -92,7 +92,7 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO (this : jl, p_vector : jl
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_size = ref (jm_getSize_1__hO (!l_vectorUtil, !l_vector)) in
+        let val l_size = ref (jm_getSize_1__hO__xAny (!l_vectorUtil, !l_vector)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -116,22 +116,22 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO (this : jl, p_vector : jl
                 let val l_command = ref 0w0 in
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N73682 = ref true in
+                  let val jfirst_N73899 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N73682) then (
+                        (if not (!jfirst_N73899) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N73682 := false;
+                        jfirst_N73899 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());
-                        l_command := (jm_elementAt_2__hOI (!l_vectorUtil, !l_vector, !l_index));
+                        l_command := (jm_elementAt_2__hOI__xAny_int (!l_vectorUtil, !l_vector, !l_index));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
                         (if jlt (jm_getPriority_0 (!l_command), !l_priorityLimit) then (
-                          let val l_aBoolean = ref (jm_visit_1__hO (CommandTextItemArrayFactory__uget_visitorInterface (!this), !l_command)) in
+                          let val l_aBoolean = ref (jm_visit_1__hO__xCommand (CommandTextItemArrayFactory__uget_visitorInterface (!this), !l_command)) in
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
                           ) else ());
@@ -140,7 +140,7 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO (this : jl, p_vector : jl
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
-                            ignore (jm_add_1__hO (CommandTextItemArrayFactory__uget_list (!this), !l_textItem));
+                            ignore (jm_add_1__hO__xCommandTextItem (CommandTextItemArrayFactory__uget_list (!this), !l_textItem));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ())
@@ -161,13 +161,13 @@ fun CommandTextItemArrayFactory__m_getInstance_3__pOOO (this : jl, p_vector : jl
                     let val l_size2 = ref (jr_alen (!l_textItemArray)) in
                     (
                       let val l_index = ref 0w0 in
-                      let val jfirst_N74217 = ref true in
+                      let val jfirst_N74434 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N74217) then (
+                            (if not (!jfirst_N74434) then (
                               l_index := (ji (((!l_index) + 0w1)))
                             ) else ());
-                            jfirst_N74217 := false;
+                            jfirst_N74434 := false;
                             (if not (jlt (!l_index, !l_size2)) then (
                               raise JBreak
                             ) else ());

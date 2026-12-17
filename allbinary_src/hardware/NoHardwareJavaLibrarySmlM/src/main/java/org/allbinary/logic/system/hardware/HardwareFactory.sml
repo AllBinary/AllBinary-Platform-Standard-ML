@@ -100,7 +100,7 @@ fun HardwareFactory__new_0 () : jl =
       end
     )
   end
-fun HardwareFactory__m_getInstance_1__pO (this : jl, p_os : jl) : jl =
+fun HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface (this : jl, p_os : jl) : jl =
   let
     val this = ref this
     val p_os = ref p_os

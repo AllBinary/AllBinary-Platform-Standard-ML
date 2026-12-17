@@ -159,14 +159,14 @@ fun MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI (this : jl, p_range : j
       end
     )
   end
-fun MyRandomFactory__m_shuffle_1__pA (this : jl, p_intArray : jl) : jl =
+fun MyRandomFactory__m_shuffle_1__pA__xintA (this : jl, p_intArray : jl) : jl =
   let
     val this = ref this
     val p_intArray = ref p_intArray
   in
     (
       let val l_intArray = ref (!p_intArray) in
-      ignore (jm_shuffleTotal_2__hAI (!this, !l_intArray, ji (((jr_alen (!l_intArray)) * 0w7))));
+      ignore (jm_shuffleTotal_2__hAI__xintA_int (!this, !l_intArray, ji (((jr_alen (!l_intArray)) * 0w7))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -175,7 +175,7 @@ fun MyRandomFactory__m_shuffle_1__pA (this : jl, p_intArray : jl) : jl =
       end
     )
   end
-fun MyRandomFactory__m_shuffleTotal_2__pAI (this : jl, p_intArray : jl, p_shuffleTotal : jl) : jl =
+fun MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int (this : jl, p_intArray : jl, p_shuffleTotal : jl) : jl =
   let
     val this = ref this
     val p_intArray = ref p_intArray
@@ -190,13 +190,13 @@ fun MyRandomFactory__m_shuffleTotal_2__pAI (this : jl, p_intArray : jl, p_shuffl
       let val l_value = ref 0w0 in
       (
         let val l_index = ref 0w0 in
-        let val jfirst_N68052 = ref true in
+        let val jfirst_N68038 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N68052) then (
+              (if not (!jfirst_N68038) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N68052 := false;
+              jfirst_N68038 := false;
               (if not (jlt (!l_index, !l_shuffleTotal)) then (
                 raise JBreak
               ) else ());
@@ -232,7 +232,7 @@ fun MyRandomFactory__m_shuffleTotal_2__pAI (this : jl, p_intArray : jl, p_shuffl
       end end end end end end
     )
   end
-fun MyRandomFactory__m_shuffle2_2__pAA (this : jl, p_intArray : jl, p_intArray2 : jl) : jl =
+fun MyRandomFactory__m_shuffle2_2__pAA__xintA_intA (this : jl, p_intArray : jl, p_intArray2 : jl) : jl =
   let
     val this = ref this
     val p_intArray = ref p_intArray
@@ -241,7 +241,7 @@ fun MyRandomFactory__m_shuffle2_2__pAA (this : jl, p_intArray : jl, p_intArray2 
     (
       let val l_intArray = ref (!p_intArray) in
       let val l_intArray2 = ref (!p_intArray2) in
-      ignore (jm_shuffle2Total_3__hAAI (!this, !l_intArray, !l_intArray2, ji (((jr_alen (!l_intArray)) * 0w7))));
+      ignore (jm_shuffle2Total_3__hAAI__xintA_intA_int (!this, !l_intArray, !l_intArray2, ji (((jr_alen (!l_intArray)) * 0w7))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -250,7 +250,7 @@ fun MyRandomFactory__m_shuffle2_2__pAA (this : jl, p_intArray : jl, p_intArray2 
       end end
     )
   end
-fun MyRandomFactory__m_shuffle2Total_3__pAAI (this : jl, p_intArray : jl, p_intArray2 : jl, p_shuffleTotal : jl) : jl =
+fun MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int (this : jl, p_intArray : jl, p_intArray2 : jl, p_shuffleTotal : jl) : jl =
   let
     val this = ref this
     val p_intArray = ref p_intArray
@@ -268,13 +268,13 @@ fun MyRandomFactory__m_shuffle2Total_3__pAAI (this : jl, p_intArray : jl, p_intA
       let val l_value2 = ref 0w0 in
       (
         let val l_index = ref 0w0 in
-        let val jfirst_N68697 = ref true in
+        let val jfirst_N68683 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N68697) then (
+              (if not (!jfirst_N68683) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N68697 := false;
+              jfirst_N68683 := false;
               (if not (jlt (!l_index, !l_shuffleTotal)) then (
                 raise JBreak
               ) else ());
@@ -344,13 +344,13 @@ fun MyRandomFactory__s_main_1__pA (p_args : jl) : jl =
             let val l_size2 = ref 0w100 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N69384 = ref true in
+              let val jfirst_N69370 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N69384) then (
+                    (if not (!jfirst_N69370) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N69384 := false;
+                    jfirst_N69370 := false;
                     (if not (jlt (!l_index, !l_size2)) then (
                       raise JBreak
                     ) else ());
@@ -384,13 +384,13 @@ fun MyRandomFactory__s_main_1__pA (p_args : jl) : jl =
                       let val l_size = ref (jr_alen (!l_intArray)) in
                       (
                         let val l_index = ref 0w0 in
-                        let val jfirst_N69775 = ref true in
+                        let val jfirst_N69761 = ref true in
                         ((while true do (
                             (
-                              (if not (!jfirst_N69775) then (
+                              (if not (!jfirst_N69761) then (
                                 l_index := (ji (((!l_index) + 0w1)))
                               ) else ());
-                              jfirst_N69775 := false;
+                              jfirst_N69761 := false;
                               (if not (jlt (!l_index, !l_size)) then (
                                 raise JBreak
                               ) else ());
@@ -409,19 +409,19 @@ fun MyRandomFactory__s_main_1__pA (p_args : jl) : jl =
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
-                        ignore (jm_shuffle2_2__hAA (!l_randomFactory, !l_intArray, !l_intArray2));
+                        ignore (jm_shuffle2_2__hAA__xintA_intA (!l_randomFactory, !l_intArray, !l_intArray2));
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
                           (
                             let val l_index = ref 0w0 in
-                            let val jfirst_N69962 = ref true in
+                            let val jfirst_N69948 = ref true in
                             ((while true do (
                                 (
-                                  (if not (!jfirst_N69962) then (
+                                  (if not (!jfirst_N69948) then (
                                     l_index := (ji (((!l_index) + 0w1)))
                                   ) else ());
-                                  jfirst_N69962 := false;
+                                  jfirst_N69948 := false;
                                   (if not (jlt (!l_index, !l_size)) then (
                                     raise JBreak
                                   ) else ());
@@ -446,13 +446,13 @@ fun MyRandomFactory__s_main_1__pA (p_args : jl) : jl =
                               ) else (
                                 (
                                   let val l_index = ref 0w0 in
-                                  let val jfirst_N70196 = ref true in
+                                  let val jfirst_N70182 = ref true in
                                   ((while true do (
                                       (
-                                        (if not (!jfirst_N70196) then (
+                                        (if not (!jfirst_N70182) then (
                                           l_index := (ji (((!l_index) + 0w1)))
                                         ) else ());
-                                        jfirst_N70196 := false;
+                                        jfirst_N70182 := false;
                                         (if not (jlt (!l_index, !l_size)) then (
                                           raise JBreak
                                         ) else ());
@@ -474,26 +474,26 @@ fun MyRandomFactory__s_main_1__pA (p_args : jl) : jl =
                                     let val l_found = ref 0w0 in
                                     (
                                       let val l_index = ref 0w0 in
-                                      let val jfirst_N70414 = ref true in
+                                      let val jfirst_N70400 = ref true in
                                       ((while true do (
                                           (
-                                            (if not (!jfirst_N70414) then (
+                                            (if not (!jfirst_N70400) then (
                                               l_index := (ji (((!l_index) + 0w1)))
                                             ) else ());
-                                            jfirst_N70414 := false;
+                                            jfirst_N70400 := false;
                                             (if not (jlt (!l_index, !l_size)) then (
                                               raise JBreak
                                             ) else ());
                                             l_found := 0w0;
                                             (
                                               let val l_index2 = ref 0w0 in
-                                              let val jfirst_N70443 = ref true in
+                                              let val jfirst_N70429 = ref true in
                                               ((while true do (
                                                   (
-                                                    (if not (!jfirst_N70443) then (
+                                                    (if not (!jfirst_N70429) then (
                                                       l_index2 := (ji (((!l_index2) + 0w1)))
                                                     ) else ());
-                                                    jfirst_N70443 := false;
+                                                    jfirst_N70429 := false;
                                                     (if not (jlt (!l_index2, !l_size)) then (
                                                       raise JBreak
                                                     ) else ());

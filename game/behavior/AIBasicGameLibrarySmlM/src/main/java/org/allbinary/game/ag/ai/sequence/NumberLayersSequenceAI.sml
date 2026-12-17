@@ -81,7 +81,7 @@ fun NumberLayersSequenceAI__new_4 (p_numberOfEnemiesLeft : jl, p_artificialIntel
       end
     )
   end
-fun NumberLayersSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -97,7 +97,7 @@ fun NumberLayersSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManage
           ) else ())
         ) else ())
       ) else ());
-      ignore (SequenceAI__m_processAI_1__hO (!this, !l_allBinaryLayerManager));
+      ignore (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

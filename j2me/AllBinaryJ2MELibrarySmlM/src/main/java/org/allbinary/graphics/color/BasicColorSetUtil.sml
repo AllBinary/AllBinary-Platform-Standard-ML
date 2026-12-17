@@ -94,7 +94,7 @@ fun BasicColorSetUtil__new_0 () : jl =
       end
     )
   end
-fun BasicColorSetUtil__m_setBasicColorP_2__pOO (this : jl, p_graphics : jl, p_basicColor : jl) : jl =
+fun BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor (this : jl, p_graphics : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -112,7 +112,7 @@ fun BasicColorSetUtil__m_setBasicColorP_2__pOO (this : jl, p_graphics : jl, p_ba
       end end
     )
   end
-fun BasicColorSetUtil__m_setBasicColorP3_3__pOOI (this : jl, p_graphics : jl, p_basicColor : jl, p_value : jl) : jl =
+fun BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int (this : jl, p_graphics : jl, p_basicColor : jl, p_value : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

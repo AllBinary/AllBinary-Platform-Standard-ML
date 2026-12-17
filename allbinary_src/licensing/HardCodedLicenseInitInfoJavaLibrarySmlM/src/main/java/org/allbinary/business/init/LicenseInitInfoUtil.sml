@@ -126,7 +126,7 @@ fun LicenseInitInfoUtil__new_0 () : jl =
       end
     )
   end
-fun LicenseInitInfoUtil__m_write_1__pO (this : jl, p_initData : jl) : jl =
+fun LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (this : jl, p_initData : jl) : jl =
   let
     val this = ref this
     val p_initData = ref p_initData

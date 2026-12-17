@@ -55,7 +55,7 @@ fun GameScrollMenuPaintable__init_4 (this : jl, p_mainDemoStatePaintable : jl, p
         0w0
       ) else (
         ignore (GameScrollMenuPaintable__initFields (!this));
-        ignore (jm_setColor_1__hO (!this, !l_basicColor));
+        ignore (jm_setColor_1__hO__xBasicColor (!this, !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -105,7 +105,7 @@ fun GameScrollMenuPaintable__m_setState_1__pI (this : jl, p_state : jl) : jl =
       end
     )
   end
-fun GameScrollMenuPaintable__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -116,7 +116,7 @@ fun GameScrollMenuPaintable__m_onEvent_1__pO (this : jl, p_eventObject : jl) : j
       end
     )
   end
-fun GameScrollMenuPaintable__m_setColor_1__pO (this : jl, p_basicColor : jl) : jl =
+fun GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -135,11 +135,11 @@ fun GameScrollMenuPaintable__m_setColor_1__pO (this : jl, p_basicColor : jl) : j
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setBasicColorP_1__hO (jm_getOwnershipPaintableInterface_0 (!l_mainGameDemoStatePaintable), !l_basicColor));
+            ignore (jm_setBasicColorP_1__hO__xBasicColor (jm_getOwnershipPaintableInterface_0 (!l_mainGameDemoStatePaintable), !l_basicColor));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setButtonBasicColor_1__hO (!l_scrollSelectionForm, !l_basicColor));
+              ignore (jm_setButtonBasicColor_1__hO__xBasicColor (!l_scrollSelectionForm, !l_basicColor));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -147,13 +147,13 @@ fun GameScrollMenuPaintable__m_setColor_1__pO (this : jl, p_basicColor : jl) : j
                 let val l_stringComponent = ref 0w0 in
                 (
                   let val l_index = ref (ji (((jm_size_0 (!l_scrollSelectionForm)) - 0w1))) in
-                  let val jfirst_N74560 = ref true in
+                  let val jfirst_N74595 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N74560) then (
+                        (if not (!jfirst_N74595) then (
                           l_index := (ji (((!l_index) - 0w1)))
                         ) else ());
-                        jfirst_N74560 := false;
+                        jfirst_N74595 := false;
                         (if not (jge (!l_index, 0w0)) then (
                           raise JBreak
                         ) else ());
@@ -166,7 +166,7 @@ fun GameScrollMenuPaintable__m_setColor_1__pO (this : jl, p_basicColor : jl) : j
                           raise JBreak
                         ) else ());
                         (if ((!l_stringComponent) <> 0w0) then (
-                          ignore (jm_setForegroundBasicColor_1__hO (!l_stringComponent, !l_basicColor));
+                          ignore (jm_setForegroundBasicColor_1__hO__xBasicColor (!l_stringComponent, !l_basicColor));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
                           ) else ())

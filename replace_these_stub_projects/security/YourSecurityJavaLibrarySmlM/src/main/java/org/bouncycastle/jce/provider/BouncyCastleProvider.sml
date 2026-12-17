@@ -92,7 +92,7 @@ fun BouncyCastleProvider__new_0 () : jl =
       end
     )
   end
-fun BouncyCastleProvider__m_setParameter_2__pSO (this : jl, p_parameterName : jl, p_parameter : jl) : jl =
+fun BouncyCastleProvider__m_setParameter_2__pSO__xString_Any (this : jl, p_parameterName : jl, p_parameter : jl) : jl =
   let
     val this = ref this
     val p_parameterName = ref p_parameterName

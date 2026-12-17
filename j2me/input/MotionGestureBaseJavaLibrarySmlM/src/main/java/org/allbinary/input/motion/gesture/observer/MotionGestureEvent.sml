@@ -115,7 +115,7 @@ fun MotionGestureEvent__init_3 (this : jl, p_source : jl, p_id : jl, p_motionGes
       ) else (
         ignore (MotionGestureEvent__initFields (!this));
         ignore (MotionGestureEvent__uset_id (!this, !l_id));
-        ignore (jm_setMotionGesture_1__hO (!this, !l_motionGesture));
+        ignore (jm_setMotionGesture_1__hO__xMotionGestureInput (!this, !l_motionGesture));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -151,7 +151,7 @@ fun MotionGestureEvent__m_getMotionGesture_0 (this : jl) : jl =
       (MotionGestureEvent__uget_motionGesture (!this))
     )
   end
-fun MotionGestureEvent__m_setMotionGesture_1__pO (this : jl, p_motionGesture : jl) : jl =
+fun MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput (this : jl, p_motionGesture : jl) : jl =
   let
     val this = ref this
     val p_motionGesture = ref p_motionGesture
@@ -171,7 +171,7 @@ fun MotionGestureEvent__m_getPreviousPoint_0 (this : jl) : jl =
       (MotionGestureEvent__uget_previousPoint (!this))
     )
   end
-fun MotionGestureEvent__m_setPreviousPoint_1__pO (this : jl, p_previousPoint : jl) : jl =
+fun MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint (this : jl, p_previousPoint : jl) : jl =
   let
     val this = ref this
     val p_previousPoint = ref p_previousPoint
@@ -191,7 +191,7 @@ fun MotionGestureEvent__m_getCurrentPoint_0 (this : jl) : jl =
       (MotionGestureEvent__uget_currentPoint (!this))
     )
   end
-fun MotionGestureEvent__m_setCurrentPoint_1__pO (this : jl, p_currentPoint : jl) : jl =
+fun MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint (this : jl, p_currentPoint : jl) : jl =
   let
     val this = ref this
     val p_currentPoint = ref p_currentPoint

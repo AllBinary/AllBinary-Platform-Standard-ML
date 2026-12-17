@@ -144,7 +144,7 @@ fun BasicVelocityProperties__m_getVelocityZBasicDecimalP_0 (this : jl) : jl =
       (BasicVelocityProperties__uget_velocityZBasicDecimal (!this))
     )
   end
-fun BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (this : jl, p_magnitudeBasicDecimal : jl, p_direction : jl, p_otherDirection : jl) : jl =
+fun BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (this : jl, p_magnitudeBasicDecimal : jl, p_direction : jl, p_otherDirection : jl) : jl =
   let
     val this = ref this
     val p_magnitudeBasicDecimal = ref p_magnitudeBasicDecimal
@@ -155,15 +155,15 @@ fun BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (th
       let val l_magnitudeBasicDecimal = ref (!p_magnitudeBasicDecimal) in
       let val l_direction = ref (!p_direction) in
       let val l_otherDirection = ref (!p_otherDirection) in
-      let val l_angle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
+      let val l_angle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_otherAngle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
+        let val l_otherAngle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setVelocityWithBigDecimal_3__hOOO (!this, !l_magnitudeBasicDecimal, !l_angle, !l_otherAngle));
+          ignore (jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle (!this, !l_magnitudeBasicDecimal, !l_angle, !l_otherAngle));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -175,7 +175,7 @@ fun BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (th
       end end end end
     )
   end
-fun BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this : jl, p_magnitude : jl, p_direction : jl, p_otherDirection : jl) : jl =
+fun BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction (this : jl, p_magnitude : jl, p_direction : jl, p_otherDirection : jl) : jl =
   let
     val this = ref this
     val p_magnitude = ref p_magnitude
@@ -186,15 +186,15 @@ fun BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this : jl, p_ma
       let val l_magnitude = ref (!p_magnitude) in
       let val l_direction = ref (!p_direction) in
       let val l_otherDirection = ref (!p_otherDirection) in
-      let val l_angle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
+      let val l_angle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_otherAngle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
+        let val l_otherAngle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setVelocity_3__hLOO (!this, !l_magnitude, !l_angle, !l_otherAngle));
+          ignore (jm_setVelocity_3__hLOO__xlong_Angle_Angle (!this, !l_magnitude, !l_angle, !l_otherAngle));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -206,7 +206,7 @@ fun BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this : jl, p_ma
       end end end end
     )
   end
-fun BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (this : jl, p_magnitudeBasicDecimal : jl, p_direction : jl, p_otherDirection : jl) : jl =
+fun BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (this : jl, p_magnitudeBasicDecimal : jl, p_direction : jl, p_otherDirection : jl) : jl =
   let
     val this = ref this
     val p_magnitudeBasicDecimal = ref p_magnitudeBasicDecimal
@@ -217,15 +217,15 @@ fun BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (th
       let val l_magnitudeBasicDecimal = ref (!p_magnitudeBasicDecimal) in
       let val l_direction = ref (!p_direction) in
       let val l_otherDirection = ref (!p_otherDirection) in
-      let val l_angle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
+      let val l_angle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_otherAngle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
+        let val l_otherAngle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addVelocityWithBigDecimal_3__hOOO (!this, !l_magnitudeBasicDecimal, !l_angle, !l_otherAngle));
+          ignore (jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle (!this, !l_magnitudeBasicDecimal, !l_angle, !l_otherAngle));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -237,7 +237,7 @@ fun BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (th
       end end end end
     )
   end
-fun BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this : jl, p_magnitude : jl, p_direction : jl, p_otherDirection : jl) : jl =
+fun BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction (this : jl, p_magnitude : jl, p_direction : jl, p_otherDirection : jl) : jl =
   let
     val this = ref this
     val p_magnitude = ref p_magnitude
@@ -248,15 +248,15 @@ fun BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this : jl, p_ma
       let val l_magnitude = ref (!p_magnitude) in
       let val l_direction = ref (!p_direction) in
       let val l_otherDirection = ref (!p_otherDirection) in
-      let val l_angle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
+      let val l_angle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_direction)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_otherAngle = ref (jm_getAngle_1__hO (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
+        let val l_otherAngle = ref (jm_getAngle_1__hO__xDirection (BasicVelocityProperties__uget_directionUtil (!this), !l_otherDirection)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addVelocity_3__hLOO (!this, !l_magnitude, !l_angle, !l_otherAngle));
+          ignore (jm_addVelocity_3__hLOO__xlong_Angle_Angle (!this, !l_magnitude, !l_angle, !l_otherAngle));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -268,7 +268,7 @@ fun BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this : jl, p_ma
       end end end end
     )
   end
-fun BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this : jl, p_magnitudeBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (this : jl, p_magnitudeBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_magnitudeBasicDecimal = ref p_magnitudeBasicDecimal
@@ -283,7 +283,7 @@ fun BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this : jl, p_m
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setVelocity_3__hLOO (!this, !l_magnitude, !l_angle, !l_otherAngle));
+        ignore (jm_setVelocity_3__hLOO__xlong_Angle_Angle (!this, !l_magnitude, !l_angle, !l_otherAngle));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -293,7 +293,7 @@ fun BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this : jl, p_m
       end end end end
     )
   end
-fun BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this : jl, p_magnitudeBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (this : jl, p_magnitudeBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_magnitudeBasicDecimal = ref p_magnitudeBasicDecimal
@@ -308,7 +308,7 @@ fun BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this : jl, p_m
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addVelocity_3__hLOO (!this, !l_magnitude, !l_angle, !l_otherAngle));
+        ignore (jm_addVelocity_3__hLOO__xlong_Angle_Angle (!this, !l_magnitude, !l_angle, !l_otherAngle));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -318,7 +318,7 @@ fun BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this : jl, p_m
       end end end end
     )
   end
-fun BasicVelocityProperties__m_setVelocity_3__pLOO (this : jl, p_magnitude : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle (this : jl, p_magnitude : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_magnitude = ref p_magnitude
@@ -338,7 +338,7 @@ fun BasicVelocityProperties__m_setVelocity_3__pLOO (this : jl, p_magnitude : jl,
       end end end
     )
   end
-fun BasicVelocityProperties__m_addVelocity_3__pLOO (this : jl, p_magnitude : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle (this : jl, p_magnitude : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_magnitude = ref p_magnitude

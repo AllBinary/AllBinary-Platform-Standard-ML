@@ -93,7 +93,7 @@ fun RTSLayer2LogHelper__s_getInstance_0 () : jl =
       (RTSLayer2LogHelper__sget_instance ())
     )
   end
-fun RTSLayer2LogHelper__m_steeringUp_1__pO (this : jl, p_pathFindingLayerInterface : jl) : jl =
+fun RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface (this : jl, p_pathFindingLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -104,7 +104,7 @@ fun RTSLayer2LogHelper__m_steeringUp_1__pO (this : jl, p_pathFindingLayerInterfa
       end
     )
   end
-fun RTSLayer2LogHelper__m_steeringFireOrStop_1__pO (this : jl, p_pathFindingLayerInterface : jl) : jl =
+fun RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface (this : jl, p_pathFindingLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -115,7 +115,7 @@ fun RTSLayer2LogHelper__m_steeringFireOrStop_1__pO (this : jl, p_pathFindingLaye
       end
     )
   end
-fun RTSLayer2LogHelper__m_buildingAbove_1__pO (this : jl, p_pathFindingLayerInterface : jl) : jl =
+fun RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface (this : jl, p_pathFindingLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -126,7 +126,7 @@ fun RTSLayer2LogHelper__m_buildingAbove_1__pO (this : jl, p_pathFindingLayerInte
       end
     )
   end
-fun RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
+fun RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -139,7 +139,7 @@ fun RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI (this : jl, p_pathFindingLaye
       end end
     )
   end
-fun RTSLayer2LogHelper__m_buildingChaseRight_2__pOI (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
+fun RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -152,7 +152,7 @@ fun RTSLayer2LogHelper__m_buildingChaseRight_2__pOI (this : jl, p_pathFindingLay
       end end
     )
   end
-fun RTSLayer2LogHelper__m_buildingDown_1__pO (this : jl, p_pathFindingLayerInterface : jl) : jl =
+fun RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface (this : jl, p_pathFindingLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -163,7 +163,7 @@ fun RTSLayer2LogHelper__m_buildingDown_1__pO (this : jl, p_pathFindingLayerInter
       end
     )
   end
-fun RTSLayer2LogHelper__m_buildingChaseDown_2__pOI (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
+fun RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -176,7 +176,7 @@ fun RTSLayer2LogHelper__m_buildingChaseDown_2__pOI (this : jl, p_pathFindingLaye
       end end
     )
   end
-fun RTSLayer2LogHelper__m_buildingChaseUp_2__pOI (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
+fun RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int (this : jl, p_pathFindingLayerInterface : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface

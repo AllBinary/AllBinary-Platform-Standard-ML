@@ -189,7 +189,7 @@ fun CommandFormInputProcessor__m_processCommand_0 (this : jl) : jl =
                   (jres := 0w0; raise JRet)
                 ) else ())
               ) else (
-                ignore (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0 (), CommandRunnable__new_2 (!this, !l_command)));
+                ignore (jm_runTask_1__hO__xCommandRunnable (PrimaryThreadPool__s_getInstance_0 (), CommandRunnable__new_2 (!this, !l_command)));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -233,13 +233,13 @@ fun CommandFormInputProcessor__m_processInputList_0 (this : jl) : jl =
             let val l_gameKeyEvent = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N83522 = ref true in
+              let val jfirst_N83635 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N83522) then (
+                    (if not (!jfirst_N83635) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N83522 := false;
+                    jfirst_N83635 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -311,7 +311,7 @@ fun CommandFormInputProcessor__m_processMotionInputs_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_processMotionInput_1__hO (!this, !l_motionGestureEvent));
+          ignore (jm_processMotionInput_1__hO__xMotionGestureEvent (!this, !l_motionGestureEvent));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -328,7 +328,7 @@ fun CommandFormInputProcessor__m_processMotionInputs_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun CommandFormInputProcessor__m_processMotionInput_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
@@ -349,8 +349,8 @@ fun CommandFormInputProcessor__m_processMotionInput_1__pO (this : jl, p_motionGe
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            (if (jm_isInForm_1__hO (CommandFormInputProcessor__uget_form (!this), !l_point) <> 0w0) then (
-              let val l_index = ref (jm_getSelectedIndexForPoint_1__hO (CommandFormInputProcessor__uget_form (!this), !l_point)) in
+            (if (jm_isInForm_1__hO__xGPoint (CommandFormInputProcessor__uget_form (!this), !l_point) <> 0w0) then (
+              let val l_index = ref (jm_getSelectedIndexForPoint_1__hO__xGPoint (CommandFormInputProcessor__uget_form (!this), !l_point)) in
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());

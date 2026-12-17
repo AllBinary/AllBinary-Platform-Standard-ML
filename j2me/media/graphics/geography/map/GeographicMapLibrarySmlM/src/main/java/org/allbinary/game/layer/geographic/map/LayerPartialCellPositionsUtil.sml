@@ -85,7 +85,7 @@ fun LayerPartialCellPositionsUtil__new_0 () : jl =
       end
     )
   end
-fun LayerPartialCellPositionsUtil__m_getAll_3__pOOO (this : jl, p_geographicMapInterface : jl, p_layerInterface : jl, p_reusableList : jl) : jl =
+fun LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_layerInterface : jl, p_reusableList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -118,25 +118,25 @@ fun LayerPartialCellPositionsUtil__m_getAll_3__pOOO (this : jl, p_geographicMapI
                 0w0
               ) else (
                 (if ((!l_topLeftGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_topLeftGeographicMapCellPosition));
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_topLeftGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else ());
                 (if (((!l_topRightGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((!l_topLeftGeographicMapCellPosition) <> (!l_topRightGeographicMapCellPosition))) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_topRightGeographicMapCellPosition));
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_topRightGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else ());
-                (if (((!l_bottomLeftGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO (!l_reusableList, !l_bottomLeftGeographicMapCellPosition)) = 0w0)) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_bottomLeftGeographicMapCellPosition));
+                (if (((!l_bottomLeftGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomLeftGeographicMapCellPosition)) = 0w0)) then (
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomLeftGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else ());
-                (if (((!l_bottomRightGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO (!l_reusableList, !l_bottomRightGeographicMapCellPosition)) = 0w0)) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_bottomRightGeographicMapCellPosition));
+                (if (((!l_bottomRightGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomRightGeographicMapCellPosition)) = 0w0)) then (
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomRightGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
@@ -155,7 +155,7 @@ fun LayerPartialCellPositionsUtil__m_getAll_3__pOOO (this : jl, p_geographicMapI
     )) handle JRet => ();
     !jres
   end
-fun LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (this : jl, p_geographicMapInterface : jl, p_layerInterface : jl, p_dx : jl, p_dy : jl, p_reusableList : jl) : jl =
+fun LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_layerInterface : jl, p_dx : jl, p_dy : jl, p_reusableList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -192,25 +192,25 @@ fun LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO (this : jl, p_geographi
                 0w0
               ) else (
                 (if ((!l_topLeftGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_topLeftGeographicMapCellPosition));
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_topLeftGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else ());
                 (if (((!l_topRightGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((!l_topLeftGeographicMapCellPosition) <> (!l_topRightGeographicMapCellPosition))) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_topRightGeographicMapCellPosition));
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_topRightGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else ());
-                (if (((!l_bottomLeftGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO (!l_reusableList, !l_bottomLeftGeographicMapCellPosition)) = 0w0)) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_bottomLeftGeographicMapCellPosition));
+                (if (((!l_bottomLeftGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomLeftGeographicMapCellPosition)) = 0w0)) then (
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomLeftGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())
                 ) else ());
-                (if (((!l_bottomRightGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO (!l_reusableList, !l_bottomRightGeographicMapCellPosition)) = 0w0)) then (
-                  ignore (jm_add_1__hO (!l_reusableList, !l_bottomRightGeographicMapCellPosition));
+                (if (((!l_bottomRightGeographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) andalso ((jm_contains_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomRightGeographicMapCellPosition)) = 0w0)) then (
+                  ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_reusableList, !l_bottomRightGeographicMapCellPosition));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())

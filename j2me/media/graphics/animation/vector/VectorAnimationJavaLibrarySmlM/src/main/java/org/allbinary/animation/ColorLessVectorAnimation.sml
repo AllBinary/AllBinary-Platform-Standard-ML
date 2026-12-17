@@ -73,7 +73,7 @@ fun ColorLessVectorAnimation__new_2 (p_currentPoints : jl, p_animationBehavior :
       end
     )
   end
-fun ColorLessVectorAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -84,7 +84,7 @@ fun ColorLessVectorAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintVectors_3__hOII (!this, !l_graphics, !l_x, !l_y));
+      ignore (jm_paintVectors_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

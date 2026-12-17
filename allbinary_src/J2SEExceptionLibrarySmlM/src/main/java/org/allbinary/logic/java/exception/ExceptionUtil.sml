@@ -120,7 +120,7 @@ fun ExceptionUtil__new_0 () : jl =
       end
     )
   end
-fun ExceptionUtil__m_getStackTrace_1__pO (this : jl, p_e : jl) : jl =
+fun ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this : jl, p_e : jl) : jl =
   let
     val this = ref this
     val p_e = ref p_e
@@ -136,7 +136,7 @@ fun ExceptionUtil__m_getStackTrace_1__pO (this : jl, p_e : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_printStackTrace_1__hO (!l_e, !l_printStream));
+            ignore (jm_printStackTrace_1__hO__xPrintStream (!l_e, !l_printStream));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

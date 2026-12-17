@@ -65,7 +65,7 @@ fun HighScoresCanvasChangeLevelInputProcessorFactory__new_0 () : jl =
       end
     )
   end
-fun HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO (this : jl, p_highScoresCanvas : jl) : jl =
+fun HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas (this : jl, p_highScoresCanvas : jl) : jl =
   let
     val this = ref this
     val p_highScoresCanvas = ref p_highScoresCanvas

@@ -422,14 +422,14 @@ fun OpenGLConfiguration__m_write_0 (this : jl) : jl =
         ) else ())
         end
       ) else ());
-      let val jsave_N75077 = ref (!jexc) in
+      let val jsave_N75197 = ref (!jexc) in
       jexc := 0w0;
-      ignore (jm_close_1__hO (StreamUtil__s_getInstance_0 (), !l_closeable));
+      ignore (jm_close_1__hO__xCloseable (StreamUtil__s_getInstance_0 (), !l_closeable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (if ((!jexc) = 0w0) then (
-          jexc := (!jsave_N75077)
+          jexc := (!jsave_N75197)
         ) else ());
         if ((!jexc) <> 0w0) then (
           0w0
@@ -533,7 +533,7 @@ fun OpenGLConfiguration__m_init_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun OpenGLConfiguration__m_update_2__pOZ (this : jl, p_gameFeature : jl, p_colorLocked : jl) : jl =
+fun OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean (this : jl, p_gameFeature : jl, p_colorLocked : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -553,7 +553,7 @@ fun OpenGLConfiguration__m_update_2__pOZ (this : jl, p_gameFeature : jl, p_color
         ) else (
           let val l_modified = ref 0w0 in
           (if ((!l_gameFeature) = (jgetf_OPENGL (!l_openGLFeatureFactory))) then (
-            (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+            (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
               (if ((jm_isOpenGL_0 (!this)) = 0w0) then (
                 ignore (jm_setOpenGL_1__hZ (!this, 0w1));
                 (if ((!jexc) <> 0w0) then (
@@ -572,9 +572,9 @@ fun OpenGLConfiguration__m_update_2__pOZ (this : jl, p_gameFeature : jl, p_color
             ))
           ) else ());
           (if (((!l_gameFeature) = (jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS (!l_openGLFeatureFactory))) orelse ((!l_gameFeature) = (jgetf_OPENGL_AS_GAME_THREAD (!l_openGLFeatureFactory)))) then (
-            (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+            (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
               (if ((!l_gameFeature) <> (jm_getType_0 (!this))) then (
-                ignore (jm_setType_1__hO (!this, !l_gameFeature));
+                ignore (jm_setType_1__hO__xOpenGLFeature (!this, !l_gameFeature));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
@@ -583,9 +583,9 @@ fun OpenGLConfiguration__m_update_2__pOZ (this : jl, p_gameFeature : jl, p_color
             ) else ())
           ) else ());
           (if ((((!l_gameFeature) = (jgetf_IMAGE_COLOR_DEPTH_4444 (!l_openGLFeatureFactory))) orelse ((!l_gameFeature) = (jgetf_IMAGE_COLOR_DEPTH_565 (!l_openGLFeatureFactory)))) orelse ((!l_gameFeature) = (jgetf_IMAGE_COLOR_DEPTH_8888 (!l_openGLFeatureFactory)))) then (
-            (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+            (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
               (if ((jm_getImageColor_0 (!this)) <> (!l_gameFeature)) then (
-                ignore (jm_setImageColor_1__hO (!this, !l_gameFeature));
+                ignore (jm_setImageColor_1__hO__xOpenGLFeature (!this, !l_gameFeature));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
@@ -616,9 +616,9 @@ fun OpenGLConfiguration__m_update_2__pOZ (this : jl, p_gameFeature : jl, p_color
             ) else ())
           ) else ());
           (if ((((!l_gameFeature) = (jgetf_OPENGL_COLOR_DEPTH_4444 (!l_openGLFeatureFactory))) orelse ((!l_gameFeature) = (jgetf_OPENGL_COLOR_DEPTH_565 (!l_openGLFeatureFactory)))) orelse ((!l_gameFeature) = (jgetf_OPENGL_COLOR_DEPTH_8888 (!l_openGLFeatureFactory)))) then (
-            (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+            (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
               (if ((jm_getColor_0 (!this)) <> (!l_gameFeature)) then (
-                ignore (jm_setColor_1__hO (!this, !l_gameFeature));
+                ignore (jm_setColor_1__hO__xOpenGLFeature (!this, !l_gameFeature));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
@@ -627,8 +627,8 @@ fun OpenGLConfiguration__m_update_2__pOZ (this : jl, p_gameFeature : jl, p_color
             ) else ())
           ) else ());
           (if (((!l_gameFeature) = (jgetf_OPENGL_AUTO_SELECT (!l_openGLFeatureFactory))) orelse ((!l_gameFeature) = (jgetf_OPENGL_MINIMUM (!l_openGLFeatureFactory)))) then (
-            (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
-              ignore (jm_setVersionSelector_1__hO (!this, !l_gameFeature));
+            (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
+              ignore (jm_setVersionSelector_1__hO__xOpenGLFeature (!this, !l_gameFeature));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -670,7 +670,7 @@ fun OpenGLConfiguration__m_isOpenGL_0 (this : jl) : jl =
       (OpenGLConfiguration__uget_opengl (!this))
     )
   end
-fun OpenGLConfiguration__m_setImageColor_1__pO (this : jl, p_imageColor : jl) : jl =
+fun OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature (this : jl, p_imageColor : jl) : jl =
   let
     val this = ref this
     val p_imageColor = ref p_imageColor
@@ -690,7 +690,7 @@ fun OpenGLConfiguration__m_getImageColor_0 (this : jl) : jl =
       (OpenGLConfiguration__uget_imageColor (!this))
     )
   end
-fun OpenGLConfiguration__m_setColor_1__pO (this : jl, p_color : jl) : jl =
+fun OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature (this : jl, p_color : jl) : jl =
   let
     val this = ref this
     val p_color = ref p_color
@@ -710,7 +710,7 @@ fun OpenGLConfiguration__m_getColor_0 (this : jl) : jl =
       (OpenGLConfiguration__uget_color (!this))
     )
   end
-fun OpenGLConfiguration__m_setVersionSelector_1__pO (this : jl, p_versionSelector : jl) : jl =
+fun OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature (this : jl, p_versionSelector : jl) : jl =
   let
     val this = ref this
     val p_versionSelector = ref p_versionSelector
@@ -730,7 +730,7 @@ fun OpenGLConfiguration__m_getVersionSelector_0 (this : jl) : jl =
       (OpenGLConfiguration__uget_versionSelector (!this))
     )
   end
-fun OpenGLConfiguration__m_setType_1__pO (this : jl, p_type : jl) : jl =
+fun OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature (this : jl, p_type : jl) : jl =
   let
     val this = ref this
     val p_type = ref p_type

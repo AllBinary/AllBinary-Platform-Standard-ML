@@ -163,7 +163,7 @@ fun WeakCrypt__m_encrypt_1__pS (this : jl, p_value : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            (jres := (DatabaseEncoder__s_encode_1__hA (!l_crypted)); raise JRet)
+            (jres := (DatabaseEncoder__s_encode_1__hA__xbyteA (!l_crypted)); raise JRet)
             end
           )
         )) handle JBreak => ());

@@ -63,7 +63,7 @@ fun VectorExplosionAnimationFactory__init_2 (this : jl, p_basicColor : jl, p_ani
       ) else (
         ignore (VectorExplosionAnimationFactory__initFields (!this));
         ignore (VectorExplosionAnimationFactory__uset_animationBehaviorFactory (!this, !l_animationBehaviorFactory));
-        ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -90,7 +90,7 @@ fun VectorExplosionAnimationFactory__new_2 (p_basicColor : jl, p_animationBehavi
       end
     )
   end
-fun VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (this : jl, p_animationInterface : jl) : jl =
+fun VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_animationInterface = ref p_animationInterface
@@ -119,7 +119,7 @@ fun VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (this : jl, p_
       end end end
     )
   end
-fun VectorExplosionAnimationFactory__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

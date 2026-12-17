@@ -109,7 +109,7 @@ fun HelpPaintable__new_3 (p_title : jl, p_backgroundBasicColor : jl, p_basicColo
       end
     )
   end
-fun HelpPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun HelpPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -166,7 +166,7 @@ fun HelpPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
       end end
     )
   end
-fun HelpPaintable__m_setInputInfoP_1__pA (this : jl, p_inputInfo : jl) : jl =
+fun HelpPaintable__m_setInputInfoP_1__pA__xStringA (this : jl, p_inputInfo : jl) : jl =
   let
     val this = ref this
     val p_inputInfo = ref p_inputInfo
@@ -184,14 +184,14 @@ fun HelpPaintable__m_setInputInfoP_1__pA (this : jl, p_inputInfo : jl) : jl =
       end
     )
   end
-fun HelpPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HelpPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (HelpPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (HelpPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

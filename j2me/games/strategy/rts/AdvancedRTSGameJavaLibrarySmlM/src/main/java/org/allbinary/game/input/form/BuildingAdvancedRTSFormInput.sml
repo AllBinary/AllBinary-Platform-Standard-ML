@@ -89,14 +89,14 @@ fun BuildingAdvancedRTSFormInput__new_2 (p_groupInterface : jl, p_isUnitProducer
       end
     )
   end
-fun BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -129,7 +129,7 @@ fun BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 (this : jl) : jl =
       )
     )
   end
-fun BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rtsPlayerLayerInterface : jl, p_layerInterface : jl) : jl =
+fun BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (this : jl, p_rtsPlayerLayerInterface : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -162,7 +162,7 @@ fun BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rts
               0w0
             )
           ) else (
-            (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO (!this, !l_rtsPlayerLayerInterface, !l_layerInterface))
+            (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer (!this, !l_rtsPlayerLayerInterface, !l_layerInterface))
           )
         )
         end
@@ -171,7 +171,7 @@ fun BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rts
     )) handle JRet => ();
     !jres
   end
-fun BuildingAdvancedRTSFormInput__m_add_3__pOOO (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl) : jl =
+fun BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -183,7 +183,7 @@ fun BuildingAdvancedRTSFormInput__m_add_3__pOOO (this : jl, p_rtsPlayerLayerInte
       let val l_rtsPlayerLayerInterface = ref (!p_rtsPlayerLayerInterface) in
       let val l_layerManager = ref (!p_layerManager) in
       let val l_layerInterface = ref (!p_layerInterface) in
-      ignore (jm_setRtsLayer_1__hO (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT (!this), !l_layerInterface));
+      ignore (jm_setRtsLayer_1__hO__xRTSLayer (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT (!this), !l_layerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -197,7 +197,7 @@ fun BuildingAdvancedRTSFormInput__m_add_3__pOOO (this : jl, p_rtsPlayerLayerInte
               (jres := 0w0; raise JRet)
             ) else ())
           ) else ());
-          ignore (BuildingRTSFormInput__m_add_3__hOOO (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_layerInterface));
+          ignore (BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_layerInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

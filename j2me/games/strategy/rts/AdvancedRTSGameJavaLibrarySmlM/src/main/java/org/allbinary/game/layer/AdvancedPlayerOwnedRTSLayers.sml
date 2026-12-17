@@ -106,18 +106,18 @@ fun AdvancedPlayerOwnedRTSLayers__new_0 () : jl =
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_unitsList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_unitsList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -127,18 +127,18 @@ fun AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO (this : jl, p_rtsLayer : jl) :
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_waypointsList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_waypointsList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -148,22 +148,22 @@ fun AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO (this : jl, p_rtsLayer : j
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_baseList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_baseList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+          ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -174,22 +174,22 @@ fun AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO (this : jl, p_rtsLayer : jl) :
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_garrisonList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_garrisonList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+          ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -200,22 +200,22 @@ fun AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO (this : jl, p_rtsLayer : j
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_houseList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_houseList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+          ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -226,22 +226,22 @@ fun AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO (this : jl, p_rtsLayer : jl) 
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_labList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_labList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+          ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -252,22 +252,22 @@ fun AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO (this : jl, p_rtsLayer : jl) : 
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_factoryList (!this), !l_rtsLayer));
+      ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_factoryList (!this), !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
+        ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
+          ignore (jm_add_1__hO__xRTSLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_rtsLayer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -278,18 +278,18 @@ fun AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO (this : jl, p_rtsLayer : jl
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO (this : jl, p_gameLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer (this : jl, p_gameLayer : jl) : jl =
   let
     val this = ref this
     val p_gameLayer = ref p_gameLayer
   in
     (
       let val l_gameLayer = ref (!p_gameLayer) in
-      ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_unitsList (!this), !l_gameLayer));
+      ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_unitsList (!this), !l_gameLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_gameLayer));
+        ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_gameLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -299,18 +299,18 @@ fun AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO (this : jl, p_gameLayer : j
       end
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO (this : jl, p_gameLayer : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer (this : jl, p_gameLayer : jl) : jl =
   let
     val this = ref this
     val p_gameLayer = ref p_gameLayer
   in
     (
       let val l_gameLayer = ref (!p_gameLayer) in
-      ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_waypointsList (!this), !l_gameLayer));
+      ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_waypointsList (!this), !l_gameLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_gameLayer));
+        ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_gameLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -384,7 +384,7 @@ fun AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0 (this : jl) : jl =
       (ji (((ji (((ji (((ji (((jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_baseList (!this))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_garrisonList (!this)))))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_houseList (!this)))))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_labList (!this)))))) + (jm_size_0 (AdvancedPlayerOwnedRTSLayers__uget_factoryList (!this))))))
     )
   end
-fun AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -392,36 +392,36 @@ fun AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO (this : jl, p_layerInte
   in
     (jres := (
       let val l_layerInterface = ref (!p_layerInterface) in
-      ignore (jm_add_1__hO (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_layerInterface));
+      ignore (jm_add_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_buildingList (!this), !l_layerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (if (jm_remove_1__hO (jm_getBaseList_0 (!this), !l_layerInterface) <> 0w0) then (
-          ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
+        (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getBaseList_0 (!this), !l_layerInterface) <> 0w0) then (
+          ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
-          (if (jm_remove_1__hO (jm_getFactoryList_0 (!this), !l_layerInterface) <> 0w0) then (
-            ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
+          (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getFactoryList_0 (!this), !l_layerInterface) <> 0w0) then (
+            ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
           ) else (
-            (if (jm_remove_1__hO (jm_getGarrisonList_0 (!this), !l_layerInterface) <> 0w0) then (
-              ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
+            (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getGarrisonList_0 (!this), !l_layerInterface) <> 0w0) then (
+              ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
             ) else (
-              (if (jm_remove_1__hO (jm_getLabList_0 (!this), !l_layerInterface) <> 0w0) then (
-                ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
+              (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getLabList_0 (!this), !l_layerInterface) <> 0w0) then (
+                ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
               ) else (
-                (if (jm_remove_1__hO (jm_getHouseList_0 (!this), !l_layerInterface) <> 0w0) then (
-                  ignore (jm_remove_1__hO (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
+                (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getHouseList_0 (!this), !l_layerInterface) <> 0w0) then (
+                  ignore (jm_remove_1__hO__xAllBinaryGameLayer (AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList (!this), !l_layerInterface));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ())

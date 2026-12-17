@@ -76,7 +76,7 @@ fun InGameFeatures__m_init_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_exclusiveOrientationSensorVector = ref (jm_get_1__hO (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()), jgetf_ORIENTATION_SENSOR_INPUT (!l_orientationData))) in
+        let val l_exclusiveOrientationSensorVector = ref (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()), jgetf_ORIENTATION_SENSOR_INPUT (!l_orientationData))) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -85,7 +85,7 @@ fun InGameFeatures__m_init_0 (this : jl) : jl =
             0w0
           ) else (
             (if ((!l_exclusiveOrientationSensorVector) <> 0w0) then (
-              let val l_inGameExclusiveOrientationSensorVectorCanBeNull = ref (jm_get_1__hO (jm_get_0 (!l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT (!l_orientationData))) in
+              let val l_inGameExclusiveOrientationSensorVectorCanBeNull = ref (jm_get_1__hO__xAny (jm_get_0 (!l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT (!l_orientationData))) in
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
@@ -131,7 +131,7 @@ fun InGameFeatures__m_init_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
-                ignore (jm_add_2__hSO (!l_inGameFeatureChoiceGroups, !l_LABEL, !l_exclusiveScreenButtonsVector));
+                ignore (jm_add_2__hSO__xString_BasicArrayList (!l_inGameFeatureChoiceGroups, !l_LABEL, !l_exclusiveScreenButtonsVector));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -170,7 +170,7 @@ fun InGameFeatures__m_addToInGameMenu_0 (this : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_add_2__hSO (InGameFeatureChoiceGroups__s_getExclusiveInstance_0 (), jgetf_ORIENTATION_SENSOR_INPUT (!l_orientationData), !l_inGameExclusiveOrientationSensorVector));
+              ignore (jm_add_2__hSO__xString_BasicArrayList (InGameFeatureChoiceGroups__s_getExclusiveInstance_0 (), jgetf_ORIENTATION_SENSOR_INPUT (!l_orientationData), !l_inGameExclusiveOrientationSensorVector));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -200,7 +200,7 @@ fun InGameFeatures__m_isAny_0 (this : jl) : jl =
           if (((jm_isFeature_1__hU (!l_features, jgetf_SHOW_SCREEN_BUTTONS (!l_touchFeatureFactory)) <> 0w0) orelse (jm_isFeature_1__hU (!l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS (!l_touchFeatureFactory)) <> 0w0)) orelse (jm_isFeature_1__hU (!l_features, jgetf_HIDE_SCREEN_BUTTONS (!l_touchFeatureFactory)) <> 0w0)) then (
             0w1
           ) else (
-            let val l_exclusiveOrientationSensorVector = ref (jm_get_1__hO (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()), jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0 ()))) in
+            let val l_exclusiveOrientationSensorVector = ref (jm_get_1__hO__xAny (jm_get_0 (GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()), jgetf_ORIENTATION_SENSOR_INPUT (OrientationData__s_getInstance_0 ()))) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

@@ -70,7 +70,7 @@ fun MultitouchReleaseHelper__new_1 (p_touchButtonRecognizer : jl) : jl =
       end
     )
   end
-fun MultitouchReleaseHelper__m_release_2__pOI (this : jl, p_touchButtonInput : jl, p_deviceId : jl) : jl =
+fun MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (this : jl, p_touchButtonInput : jl, p_deviceId : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
@@ -79,7 +79,7 @@ fun MultitouchReleaseHelper__m_release_2__pOI (this : jl, p_touchButtonInput : j
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
       let val l_deviceId = ref (!p_deviceId) in
-      let val l_cancelTouchButtonInput = ref (jm_getCancel_1__hO (CancelTouchButtonInputFactory__s_getInstance_0 (), !l_touchButtonInput)) in
+      let val l_cancelTouchButtonInput = ref (jm_getCancel_1__hO__xTouchButtonInput (CancelTouchButtonInputFactory__s_getInstance_0 (), !l_touchButtonInput)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -106,11 +106,11 @@ fun MultitouchReleaseHelper__m_release_2__pOI (this : jl, p_touchButtonInput : j
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer (!this)), !l_gameKeyEvent));
+                  ignore (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer (!this)), !l_gameKeyEvent));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer (!this)), !l_deviceId), !l_gameKeyEvent));
+                  ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (MultitouchReleaseHelper__uget_touchButtonRecognizer (!this)), !l_deviceId), !l_gameKeyEvent));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());

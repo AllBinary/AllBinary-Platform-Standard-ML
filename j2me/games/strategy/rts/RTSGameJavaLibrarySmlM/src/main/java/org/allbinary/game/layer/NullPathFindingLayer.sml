@@ -150,7 +150,7 @@ fun NullPathFindingLayer__m_getHudPaintable_0 (this : jl) : jl =
       )
     )
   end
-fun NullPathFindingLayer__m_handleCost_1__pO (this : jl, p_ownerLayer : jl) : jl =
+fun NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this : jl, p_ownerLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -192,7 +192,7 @@ fun NullPathFindingLayer__m_getRTSLayer2LogHelper_0 (this : jl) : jl =
       )
     )
   end
-fun NullPathFindingLayer__m_setTarget_1__pO (this : jl, p_targetGameLayer : jl) : jl =
+fun NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface (this : jl, p_targetGameLayer : jl) : jl =
   let
     val this = ref this
     val p_targetGameLayer = ref p_targetGameLayer
@@ -208,7 +208,7 @@ fun NullPathFindingLayer__m_setTarget_1__pO (this : jl, p_targetGameLayer : jl) 
       end
     )
   end
-fun NullPathFindingLayer__m_init_2__pOO (this : jl, p_geographicMapCellHistory : jl, p_geographicMapCellPositionBasicArrayList : jl) : jl =
+fun NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this : jl, p_geographicMapCellHistory : jl, p_geographicMapCellPositionBasicArrayList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellHistory = ref p_geographicMapCellHistory
@@ -226,7 +226,7 @@ fun NullPathFindingLayer__m_init_2__pOO (this : jl, p_geographicMapCellHistory :
       end end
     )
   end
-fun NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -242,7 +242,7 @@ fun NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this : jl, p_geogra
       end
     )
   end
-fun NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (this : jl, p_pathsList : jl) : jl =
+fun NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this : jl, p_pathsList : jl) : jl =
   let
     val this = ref this
     val p_pathsList = ref p_pathsList
@@ -258,7 +258,7 @@ fun NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (this : jl,
       end
     )
   end
-fun NullPathFindingLayer__m_teleportTo_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -376,7 +376,7 @@ fun NullPathFindingLayer__m_trackToDXY_2__pII (this : jl, p_dx : jl, p_dy : jl) 
       end end
     )
   end
-fun NullPathFindingLayer__m_buildingChase_2__pOO (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
+fun NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer

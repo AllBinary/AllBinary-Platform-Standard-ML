@@ -109,7 +109,7 @@ fun WaypointSelectedLogHelper__s_getInstance_0 () : jl =
       (WaypointSelectedLogHelper__sget_instanceC ())
     )
   end
-fun WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
+fun WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -159,7 +159,7 @@ fun WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO (this : jl, p_associated
     )) handle JRet => ();
     !jres
   end
-fun WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
+fun WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -209,7 +209,7 @@ fun WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO (this : jl, p_as
     )) handle JRet => ();
     !jres
   end
-fun WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl, p_list : jl) : jl =
+fun WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_advancedRTSGameLayer : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -232,7 +232,7 @@ fun WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO (this : jl,
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_list)));
+            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xBasicArrayList (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_list)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -249,7 +249,7 @@ fun WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO (this : jl,
       end end end end
     )
   end
-fun WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl) : jl =
+fun WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -306,7 +306,7 @@ fun WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS (this : jl, p_associate
       end end end end end
     )
   end
-fun WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl, p_list : jl) : jl =
+fun WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_index : jl, p_rtsLayer : jl, p_waypointName : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -349,7 +349,7 @@ fun WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO (this : jl, p_asso
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_list)));
+                    ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xBasicArrayList (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_list)));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -370,7 +370,7 @@ fun WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO (this : jl, p_asso
       end end end end end end
     )
   end
-fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_pathsList : jl) : jl =
+fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_pathsList : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -407,7 +407,7 @@ fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (t
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_pathsList)));
+                    ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xBasicArrayList (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_pathsList)));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -429,7 +429,7 @@ fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (t
       end end end
     )
   end
-fun WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -445,7 +445,7 @@ fun WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO (this : jl, p_associ
       end
     )
   end
-fun WaypointSelectedLogHelper__m_needToMove_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_unitWaypointBehavior : jl) : jl =
+fun WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_unitWaypointBehavior : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -463,7 +463,7 @@ fun WaypointSelectedLogHelper__m_needToMove_2__pOO (this : jl, p_associatedAdvan
       end end
     )
   end
-fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -479,7 +479,7 @@ fun WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this :
       end
     )
   end
-fun WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingCurrentPathGeographicMapCellPosition : jl, p_currentPathGeographicMapCellPosition : jl) : jl =
+fun WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingCurrentPathGeographicMapCellPosition : jl, p_currentPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -492,7 +492,7 @@ fun WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO
       let val l_existingCurrentPathGeographicMapCellPosition = ref (!p_existingCurrentPathGeographicMapCellPosition) in
       let val l_currentPathGeographicMapCellPosition = ref (!p_currentPathGeographicMapCellPosition) in
       (if ((!l_existingCurrentPathGeographicMapCellPosition) = 0w0) then (
-        ignore (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_getName_0 (!l_associatedAdvancedRTSGameLayer)), jr_str (" currentPathGeographicMapCellPosition: ")), jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_currentPathGeographicMapCellPosition))), !this, jr_str ("setCurrentPathGeographicMapCellPosition")));
+        ignore (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_getName_0 (!l_associatedAdvancedRTSGameLayer)), jr_str (" currentPathGeographicMapCellPosition: ")), jm_toString_1__hO__xGeographicMapCellPosition (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_currentPathGeographicMapCellPosition))), !this, jr_str ("setCurrentPathGeographicMapCellPosition")));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -502,7 +502,7 @@ fun WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO
     )) handle JRet => ();
     !jres
   end
-fun WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingNextUnvisitedPathGeographicMapCellPosition : jl, p_nextUnvisitedPathGeographicMapCellPosition : jl) : jl =
+fun WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_existingNextUnvisitedPathGeographicMapCellPosition : jl, p_nextUnvisitedPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -515,7 +515,7 @@ fun WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3
       let val l_existingNextUnvisitedPathGeographicMapCellPosition = ref (!p_existingNextUnvisitedPathGeographicMapCellPosition) in
       let val l_nextUnvisitedPathGeographicMapCellPosition = ref (!p_nextUnvisitedPathGeographicMapCellPosition) in
       (if ((!l_existingNextUnvisitedPathGeographicMapCellPosition) <> (!l_nextUnvisitedPathGeographicMapCellPosition)) then (
-        ignore (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_getName_0 (!l_associatedAdvancedRTSGameLayer)), jr_str (" nextUnvisitedPathGeographicMapCellPosition: ")), jm_toString_1__hO (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_nextUnvisitedPathGeographicMapCellPosition))), !this, jr_str ("setNextUnvisitedPathGeographicMapCellPosition")));
+        ignore (jm_putF_3__hSOS (WaypointSelectedLogHelper__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_getName_0 (!l_associatedAdvancedRTSGameLayer)), jr_str (" nextUnvisitedPathGeographicMapCellPosition: ")), jm_toString_1__hO__xGeographicMapCellPosition (WaypointSelectedLogHelper__uget_stringUtil (!this), !l_nextUnvisitedPathGeographicMapCellPosition))), !this, jr_str ("setNextUnvisitedPathGeographicMapCellPosition")));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

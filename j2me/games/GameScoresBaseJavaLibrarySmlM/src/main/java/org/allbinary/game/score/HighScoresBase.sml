@@ -72,7 +72,7 @@ fun HighScoresBase__new_0 () : jl =
       end
     )
   end
-fun HighScoresBase__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
+fun HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo
@@ -90,7 +90,7 @@ fun HighScoresBase__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl, p_high
       end end
     )
   end
-fun HighScoresBase__m_fetchHighScoresPreload_3__pOOZ (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl, p_preload : jl) : jl =
+fun HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl, p_preload : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo

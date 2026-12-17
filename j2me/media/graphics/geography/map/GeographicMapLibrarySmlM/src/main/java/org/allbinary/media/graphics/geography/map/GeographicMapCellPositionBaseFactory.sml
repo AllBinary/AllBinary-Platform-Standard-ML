@@ -65,7 +65,7 @@ fun GeographicMapCellPositionBaseFactory__new_0 () : jl =
       end
     )
   end
-fun GeographicMapCellPositionBaseFactory__m_getInstance_1__pO (this : jl, p_geographicMapInterface : jl) : jl =
+fun GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap (this : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface

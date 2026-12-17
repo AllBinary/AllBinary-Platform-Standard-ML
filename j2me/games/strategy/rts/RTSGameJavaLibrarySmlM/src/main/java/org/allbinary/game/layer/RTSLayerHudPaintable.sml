@@ -105,14 +105,14 @@ fun RTSLayerHudPaintable__new_0 () : jl =
       end
     )
   end
-fun RTSLayerHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -163,27 +163,27 @@ fun RTSLayerHudPaintable__m_updateSelectionInfo_0 (this : jl) : jl =
       )
     )
   end
-fun RTSLayerHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun RTSLayerHudPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_paint_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         let val l_size = ref (jr_alen (RTSLayerHudPaintable__uget_weaponProperties (!this))) in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N77858 = ref true in
+          let val jfirst_N77873 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N77858) then (
+                (if not (!jfirst_N77873) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N77858 := false;
+                jfirst_N77873 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -205,7 +205,7 @@ fun RTSLayerHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun RTSLayerHudPaintable__m_setRtsLayer_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer

@@ -72,7 +72,7 @@ fun SelectAdvancedRTSLayerVisitor__new_1 (p_selectedRTSLayersPlayerGameInput : j
       end
     )
   end
-fun SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
+fun SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -95,13 +95,13 @@ fun SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this : jl, p_anyType : jl) : j
         let val l_unitLayer = ref 0w0 in
         (
           let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-          let val jfirst_N78922 = ref true in
+          let val jfirst_N78937 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N78922) then (
+                (if not (!jfirst_N78937) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N78922 := false;
+                jfirst_N78937 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -111,11 +111,11 @@ fun SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this : jl, p_anyType : jl) : j
                 ) else ());
                 (if ((jm_getType_0 (!l_currentRTSLayer)) = (UnitLayer__s_getStaticType_0 ())) then (
                   l_unitLayer := (!l_currentRTSLayer);
-                  ignore (jm_setParentLayer_1__hO (!l_unitLayer, !l_rtsGameLayer));
+                  ignore (jm_setParentLayer_1__hO__xAdvancedRTSGameLayer (!l_unitLayer, !l_rtsGameLayer));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_set_2__hOO (!l_assignWaypointsUtil, !l_unitLayer, !l_rtsGameLayer));
+                  ignore (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (!l_assignWaypointsUtil, !l_unitLayer, !l_rtsGameLayer));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

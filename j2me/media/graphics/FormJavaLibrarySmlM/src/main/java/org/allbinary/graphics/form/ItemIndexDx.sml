@@ -93,7 +93,7 @@ fun ItemIndexDx__s_getInstance_0 () : jl =
       (ItemIndexDx__sget_instance ())
     )
   end
-fun ItemIndexDx__m_getDx_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index

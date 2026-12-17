@@ -101,7 +101,7 @@ fun GameInitializedEvent__m_getLevel_0 (this : jl) : jl =
       (GameInitializedEvent__uget_level (!this))
     )
   end
-fun GameInitializedEvent__m_setResourceLoadingLevel_1__pO (this : jl, p_resourceLoadingLevel : jl) : jl =
+fun GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel (this : jl, p_resourceLoadingLevel : jl) : jl =
   let
     val this = ref this
     val p_resourceLoadingLevel = ref p_resourceLoadingLevel

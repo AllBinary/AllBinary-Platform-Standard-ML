@@ -98,7 +98,7 @@ fun ABCustomItem__new_3 (p_label : jl, p_backgroundBasicColor : jl, p_foreground
       end
     )
   end
-fun ABCustomItem__m_setOwner_1__pO (this : jl, p_owner : jl) : jl =
+fun ABCustomItem__m_setOwner_1__pO__xScreen (this : jl, p_owner : jl) : jl =
   let
     val this = ref this
     val p_owner = ref p_owner
@@ -109,7 +109,7 @@ fun ABCustomItem__m_setOwner_1__pO (this : jl, p_owner : jl) : jl =
       end
     )
   end
-fun ABCustomItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -124,7 +124,7 @@ fun ABCustomItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y :
       end end end
     )
   end
-fun ABCustomItem__m_paintUnselected_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -220,7 +220,7 @@ fun ABCustomItem__m_getMinimumHeight_0 (this : jl) : jl =
       0w0
     )
   end
-fun ABCustomItem__m_preMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun ABCustomItem__m_preMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

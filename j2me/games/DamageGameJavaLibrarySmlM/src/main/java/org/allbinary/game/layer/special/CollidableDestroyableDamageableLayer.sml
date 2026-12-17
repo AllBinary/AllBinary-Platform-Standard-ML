@@ -208,14 +208,14 @@ fun CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII (this : jl, 
       end end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (CollidableCompositeLayer__m_paint_1__hO (!this, !l_graphics));
+      ignore (CollidableCompositeLayer__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -279,7 +279,7 @@ fun CollidableDestroyableDamageableLayer__m_getGroupInterface_0 (this : jl) : jl
       (CollidableDestroyableDamageableLayer__uget_groupInterface (!this))
     )
   end
-fun CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA (this : jl, p_teamInterface : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA (this : jl, p_teamInterface : jl) : jl =
   let
     val this = ref this
     val p_teamInterface = ref p_teamInterface
@@ -291,7 +291,7 @@ fun CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA (this : jl, 
       end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -411,7 +411,7 @@ fun CollidableDestroyableDamageableLayer__m_strafeRight_0 (this : jl) : jl =
       0w0
     )
   end
-fun CollidableDestroyableDamageableLayer__m_fire_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -424,7 +424,7 @@ fun CollidableDestroyableDamageableLayer__m_fire_2__pOO (this : jl, p_layerManag
       end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_special1_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -437,7 +437,7 @@ fun CollidableDestroyableDamageableLayer__m_special1_2__pOO (this : jl, p_layerM
       end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_special2_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -450,7 +450,7 @@ fun CollidableDestroyableDamageableLayer__m_special2_2__pOO (this : jl, p_layerM
       end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_special3_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -463,7 +463,7 @@ fun CollidableDestroyableDamageableLayer__m_special3_2__pOO (this : jl, p_layerM
       end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_special4_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -476,7 +476,7 @@ fun CollidableDestroyableDamageableLayer__m_special4_2__pOO (this : jl, p_layerM
       end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_special5_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -533,7 +533,7 @@ fun CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI (this : jl, p_xAnal
       end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (this : jl, p_layerManager : jl, p_gameKeyEvent : jl, p_xAnalogValue : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this : jl, p_layerManager : jl, p_gameKeyEvent : jl, p_xAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -548,7 +548,7 @@ fun CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (this : jl, p_l
       end end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (this : jl, p_layerManager : jl, p_gameKeyEvent : jl, p_xAnalogValue : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this : jl, p_layerManager : jl, p_gameKeyEvent : jl, p_xAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -563,7 +563,7 @@ fun CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (this : jl, p_la
       end end end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO (this : jl, p_destroyedEvent : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent (this : jl, p_destroyedEvent : jl) : jl =
   let
     val this = ref this
     val p_destroyedEvent = ref p_destroyedEvent
@@ -582,7 +582,7 @@ fun CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 (this : jl) : jl
       (CollidableDestroyableDamageableLayer__uget_pickupBehavior (!this))
     )
   end
-fun CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO (this : jl, p_pickupBehavior : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior (this : jl, p_pickupBehavior : jl) : jl =
   let
     val this = ref this
     val p_pickupBehavior = ref p_pickupBehavior
@@ -594,7 +594,7 @@ fun CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO (this : jl, 
       end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_addPart_1__pO (this : jl, p_pickedUpLayerInterfaceFactoryInterface : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface (this : jl, p_pickedUpLayerInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_pickedUpLayerInterfaceFactoryInterface = ref p_pickedUpLayerInterfaceFactoryInterface
@@ -605,7 +605,7 @@ fun CollidableDestroyableDamageableLayer__m_addPart_1__pO (this : jl, p_pickedUp
       end
     )
   end
-fun CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA (this : jl, p_partInterfaceArray : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA (this : jl, p_partInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_partInterfaceArray = ref p_partInterfaceArray
@@ -625,7 +625,7 @@ fun CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 (this : jl) 
       (CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP (!this))
     )
   end
-fun CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this : jl, p_stringBuffer : jl) : jl =
+fun CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker (this : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_stringBuffer = ref p_stringBuffer
@@ -641,7 +641,7 @@ fun CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this : jl, p_s
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (CollidableCompositeLayer__m_toStringAppend_1__hO (!this, !l_stringBuffer));
+          ignore (CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker (!this, !l_stringBuffer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -656,13 +656,13 @@ fun CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this : jl, p_s
                 let val l_size = ref (jr_alen (!l_groupInterfaceArray)) in
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N81261 = ref true in
+                  let val jfirst_N82082 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N81261) then (
+                        (if not (!jfirst_N82082) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N81261 := false;
+                        jfirst_N82082 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());
@@ -780,7 +780,7 @@ fun CollidableDestroyableDamageableLayer__m_toString_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_toStringAppend_1__hO (!this, !l_stringBuffer));
+        ignore (jm_toStringAppend_1__hO__xStringMaker (!this, !l_stringBuffer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

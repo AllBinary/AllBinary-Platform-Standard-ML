@@ -118,7 +118,7 @@ fun ScrollCurrentSelectionForm__new_8 (p_title : jl, p_items : jl, p_formPaintab
       end
     )
   end
-fun ScrollCurrentSelectionForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_formType : jl) : jl =
+fun ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType (this : jl, p_rectangle : jl, p_formType : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle
@@ -128,7 +128,7 @@ fun ScrollCurrentSelectionForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_fo
     (jres := (
       let val l_rectangle = ref (!p_rectangle) in
       let val l_formType = ref (!p_formType) in
-      ignore (ScrollSelectionForm__m_init_2__hOO (!this, !l_rectangle, !l_formType));
+      ignore (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType (!this, !l_rectangle, !l_formType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -186,7 +186,7 @@ fun ScrollCurrentSelectionForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_fo
     )) handle JRet => ();
     !jres
   end
-fun ScrollCurrentSelectionForm__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -229,13 +229,13 @@ fun ScrollCurrentSelectionForm__m_processHorizontalForm_0 (this : jl) : jl =
         let val l_item = ref 0w0 in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N75084 = ref true in
+          let val jfirst_N75104 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N75084) then (
+                (if not (!jfirst_N75104) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N75084 := false;
+                jfirst_N75104 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -292,13 +292,13 @@ fun ScrollCurrentSelectionForm__m_processVerticalForm_0 (this : jl) : jl =
         let val l_item2 = ref 0w0 in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N75641 = ref true in
+          let val jfirst_N75661 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N75641) then (
+                (if not (!jfirst_N75661) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N75641 := false;
+                jfirst_N75661 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -351,7 +351,7 @@ fun ScrollCurrentSelectionForm__m_processVerticalForm_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -364,11 +364,11 @@ fun ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII (this : jl, p_
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      (jm_getDiffX_1__hO (!this, !l_item))
+      (jm_getDiffX_1__hO__xABCustomItem (!this, !l_item))
       end end end end
     )
   end
-fun ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -385,7 +385,7 @@ fun ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (this : jl, p_inde
       end end end end
     )
   end
-fun ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -398,11 +398,11 @@ fun ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII (this : jl, p_index 
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      (ji (((jm_getDiffX_1__hO (!this, !l_item)) + (ScrollCurrentSelectionForm__uget_halfBorder (!this)))))
+      (ji (((jm_getDiffX_1__hO__xABCustomItem (!this, !l_item)) + (ScrollCurrentSelectionForm__uget_halfBorder (!this)))))
       end end end end
     )
   end
-fun ScrollCurrentSelectionForm__m_getDiffX_1__pO (this : jl, p_item : jl) : jl =
+fun ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -429,7 +429,7 @@ fun ScrollCurrentSelectionForm__m_getDy_0 (this : jl) : jl =
       (ScrollCurrentSelectionForm__uget_dy (!this))
     )
   end
-fun ScrollCurrentSelectionForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -463,13 +463,13 @@ fun ScrollCurrentSelectionForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl 
             let val l_item = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N77097 = ref true in
+              let val jfirst_N77117 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N77097) then (
+                    (if not (!jfirst_N77117) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N77097 := false;
+                    jfirst_N77117 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -477,25 +477,25 @@ fun ScrollCurrentSelectionForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    let val l_diffX = ref (jm_getDx_4__hIOII (ScrollCurrentSelectionForm__uget_preItemIndexDx (!this), !l_index, !l_item, ScrollCurrentSelectionForm__uget_dx (!this), ScrollCurrentSelectionForm__uget_dy (!this))) in
+                    let val l_diffX = ref (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (ScrollCurrentSelectionForm__uget_preItemIndexDx (!this), !l_index, !l_item, ScrollCurrentSelectionForm__uget_dx (!this), ScrollCurrentSelectionForm__uget_dy (!this))) in
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
                     (if ((!l_index) = (jm_getSelectedIndex_0 (!this))) then (
-                      l_delta := (jm_paintItem_5__hOIOII (!this, !l_graphics, !l_index, !l_item, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
+                      l_delta := (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (!this, !l_graphics, !l_index, !l_item, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable (!this), !l_graphics, !l_index, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
+                      ignore (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable (!this), !l_graphics, !l_index, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
                     ) else (
-                      l_delta := (jm_paintUnselectedItem_5__hOIOII (!this, !l_graphics, !l_index, !l_item, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
+                      l_delta := (jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (!this, !l_graphics, !l_index, !l_item, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_paint_4__hOIII (ScrollCurrentSelectionForm__uget_paintable (!this), !l_graphics, !l_index, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
+                      ignore (jm_paint_4__hOIII__xGraphics_int_int_int (ScrollCurrentSelectionForm__uget_paintable (!this), !l_graphics, !l_index, ji (((!l_deltaX) + (!l_diffX))), !l_deltaY));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())

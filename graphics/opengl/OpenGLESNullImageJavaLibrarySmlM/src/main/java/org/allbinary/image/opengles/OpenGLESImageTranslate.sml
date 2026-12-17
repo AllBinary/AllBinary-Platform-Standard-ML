@@ -93,7 +93,7 @@ fun OpenGLESImageTranslate__s_getInstance_0 () : jl =
       (OpenGLESImageTranslate__sget_instance ())
     )
   end
-fun OpenGLESImageTranslate__m_translate_4__pOODD (this : jl, p_gl : jl, p_openGLESImage : jl, p_x : jl, p_y : jl) : jl =
+fun OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (this : jl, p_gl : jl, p_openGLESImage : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -106,7 +106,7 @@ fun OpenGLESImageTranslate__m_translate_4__pOODD (this : jl, p_gl : jl, p_openGL
       let val l_openGLESImage = ref (!p_openGLESImage) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_translate_3__hODD (jgetf_imageProcessor (!l_openGLESImage), !l_gl, !l_x, !l_y));
+      ignore (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor (!l_openGLESImage), !l_gl, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -115,7 +115,7 @@ fun OpenGLESImageTranslate__m_translate_4__pOODD (this : jl, p_gl : jl, p_openGL
       end end end end
     )
   end
-fun OpenGLESImageTranslate__m_translate2_2__pOO (this : jl, p_gl : jl, p_openGLESImage : jl) : jl =
+fun OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (this : jl, p_gl : jl, p_openGLESImage : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

@@ -77,7 +77,7 @@ fun GameFeatureItemCommandListener__new_1 (p_gameOptionsForm : jl) : jl =
       end
     )
   end
-fun GameFeatureItemCommandListener__m_commandAction_2__pOO (this : jl, p_command : jl, p_item : jl) : jl =
+fun GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem (this : jl, p_command : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command

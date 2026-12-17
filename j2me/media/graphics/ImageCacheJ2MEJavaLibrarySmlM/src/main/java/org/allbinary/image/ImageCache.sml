@@ -97,7 +97,7 @@ fun ImageCache__new_0 () : jl =
       end
     )
   end
-fun ImageCache__m_addListener_1__pO (this : jl, p_renderer : jl) : jl =
+fun ImageCache__m_addListener_1__pO__xAny (this : jl, p_renderer : jl) : jl =
   let
     val this = ref this
     val p_renderer = ref p_renderer
@@ -108,7 +108,7 @@ fun ImageCache__m_addListener_1__pO (this : jl, p_renderer : jl) : jl =
       end
     )
   end
-fun ImageCache__m_getIndex_1__pO (this : jl, p_key : jl) : jl =
+fun ImageCache__m_getIndex_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -123,13 +123,13 @@ fun ImageCache__m_getIndex_1__pO (this : jl, p_key : jl) : jl =
         let val l_resourceStringArray = ref (jgetf_resourceStringArray (!l_gdResources)) in
         let val l_size = ref (jr_alen (!l_resourceStringArray)) in
         let val l_index = ref 0w0 in
-        let val jfirst_N75331 = ref true in
+        let val jfirst_N75556 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N75331) then (
+              (if not (!jfirst_N75556) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N75331 := false;
+              jfirst_N75556 := false;
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
@@ -141,7 +141,7 @@ fun ImageCache__m_getIndex_1__pO (this : jl, p_key : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_putF_3__hSOS (ImageCache__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("unable to find key: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_key))), !this, jgetf_RUN (ImageCache__uget_commonStrings (!this))));
+          ignore (jm_putF_3__hSOS (ImageCache__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("unable to find key: ")), jm_toString_1__hO__xAny (StringUtil__s_getInstance_0 (), !l_key))), !this, jgetf_RUN (ImageCache__uget_commonStrings (!this))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -207,7 +207,7 @@ fun ImageCache__m_get_3__pSII (this : jl, p_caller : jl, p_width : jl, p_height 
                 ) else ());
                 ignore (ImageCache__uset_nextIndex (!this, ji (((ImageCache__uget_nextIndex (!this)) + 0w1))))
               ) else ());
-              ignore (jm_add_1__hO (jr_aget (ImageCache__uget_listOfList (!this), !l_foundIndex), !l_image));
+              ignore (jm_add_1__hO__xImage (jr_aget (ImageCache__uget_listOfList (!this), !l_foundIndex), !l_image));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -222,7 +222,7 @@ fun ImageCache__m_get_3__pSII (this : jl, p_caller : jl, p_width : jl, p_height 
     )) handle JRet => ();
     !jres
   end
-fun ImageCache__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
+fun ImageCache__m_getWithKey_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -230,7 +230,7 @@ fun ImageCache__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
   in
     (jres := (
       let val l_key = ref (!p_key) in
-      let val l_image = ref (jm_getImage_1__hO (!this, !l_key)) in
+      let val l_image = ref (jm_getImage_1__hO__xAny (!this, !l_key)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -239,19 +239,19 @@ fun ImageCache__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          let val l_resourceInputStream = ref (jm_getResourceAsStream_1__hO (!l_resourceUtil, !l_key)) in
+          let val l_resourceInputStream = ref (jm_getResourceAsStream_1__hO__xString (!l_resourceUtil, !l_key)) in
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
           (if ((!l_resourceInputStream) = 0w0) then (
-            ignore (jthrow (RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Image resource is not available for key: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_key))))));
+            ignore (jthrow (RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Image resource is not available for key: ")), jm_toString_1__hO__xAny (StringUtil__s_getInstance_0 (), !l_key))))));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
           ) else ());
           ((while true do (
               (
-                l_image := (jm_createImageFromInputStream_2__hOO (!this, !l_key, !l_resourceInputStream));
+                l_image := (jm_createImageFromInputStream_2__hOO__xAny_InputStream (!this, !l_key, !l_resourceInputStream));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -265,7 +265,7 @@ fun ImageCache__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_putF_3__hSOS (ImageCache__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("InputStream: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_resourceInputStream))), !this, jgetf_GET (ImageCache__uget_commonStrings (!this))));
+            ignore (jm_putF_3__hSOS (ImageCache__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("InputStream: ")), jm_toString_1__hO__xInputStream (StringUtil__s_getInstance_0 (), !l_resourceInputStream))), !this, jgetf_GET (ImageCache__uget_commonStrings (!this))));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -285,7 +285,7 @@ fun ImageCache__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            l_image := (jm_createImageFromInputStream_2__hOO (!this, !l_key, !l_resourceInputStream));
+            l_image := (jm_createImageFromInputStream_2__hOO__xAny_InputStream (!this, !l_key, !l_resourceInputStream));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -302,7 +302,7 @@ fun ImageCache__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
               (jres := 0w0; raise JRet)
             ) else ())
           ));
-          ignore (jm_put_2__hOO (ImageCache__uget_hashtable (!this), !l_key, !l_image));
+          ignore (jm_put_2__hOO__xAny_Image (ImageCache__uget_hashtable (!this), !l_key, !l_image));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())

@@ -112,7 +112,7 @@ fun StartIntermissionPaintable__init_4 (this : jl, p_gameCanvas : jl, p_stringAr
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+          ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -153,7 +153,7 @@ fun StartIntermissionPaintable__new_4 (p_gameCanvas : jl, p_stringArray : jl, p_
       end
     )
   end
-fun StartIntermissionPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -179,14 +179,14 @@ fun StartIntermissionPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics
       end end
     )
   end
-fun StartIntermissionPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun StartIntermissionPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (StartIntermissionPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (StartIntermissionPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -209,13 +209,13 @@ fun StartIntermissionPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl 
                 let val l_beginWidth = ref 0w0 in
                 (
                   let val l_index = ref (ji (((jr_alen (StartIntermissionPaintable__uget_lineYOffsetArray (!this))) - 0w1))) in
-                  let val jfirst_N83722 = ref true in
+                  let val jfirst_N83800 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N83722) then (
+                        (if not (!jfirst_N83800) then (
                           l_index := (ji (((!l_index) - 0w1)))
                         ) else ());
-                        jfirst_N83722 := false;
+                        jfirst_N83800 := false;
                         (if not (jge (!l_index, 0w0)) then (
                           raise JBreak
                         ) else ());
@@ -241,7 +241,7 @@ fun StartIntermissionPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl 
                   0w0
                 ) else (
                   ignore (StartIntermissionPaintable__uset_hasChanged (!this, 0w0));
-                  ignore (jm_setFont_2__hOO (StartIntermissionPaintable__uget_fontDebugFactory (!this), !l_existingFont, !l_graphics));
+                  ignore (jm_setFont_2__hOO__xFont_Graphics (StartIntermissionPaintable__uget_fontDebugFactory (!this), !l_existingFont, !l_graphics));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -274,13 +274,13 @@ fun StartIntermissionPaintable__m_update_0 (this : jl) : jl =
         ) else (
           (
             let val l_index = ref (ji (((jr_alen (StartIntermissionPaintable__uget_stringArray (!this))) - 0w1))) in
-            let val jfirst_N84468 = ref true in
+            let val jfirst_N84546 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N84468) then (
+                  (if not (!jfirst_N84546) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N84468 := false;
+                  jfirst_N84546 := false;
                   (if not (jge (!l_index, 0w1)) then (
                     raise JBreak
                   ) else ());
@@ -302,7 +302,7 @@ fun StartIntermissionPaintable__m_update_0 (this : jl) : jl =
       end
     )
   end
-fun StartIntermissionPaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

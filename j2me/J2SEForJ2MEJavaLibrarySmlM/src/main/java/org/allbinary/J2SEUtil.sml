@@ -93,7 +93,7 @@ fun J2SEUtil__s_getInstance_0 () : jl =
       (J2SEUtil__sget_instance ())
     )
   end
-fun J2SEUtil__m_getHashMapAsArray_1__pO (this : jl, p_hashMap : jl) : jl =
+fun J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap (this : jl, p_hashMap : jl) : jl =
   let
     val this = ref this
     val p_hashMap = ref p_hashMap
@@ -109,7 +109,7 @@ fun J2SEUtil__m_getHashMapAsArray_1__pO (this : jl, p_hashMap : jl) : jl =
       end end
     )
   end
-fun J2SEUtil__m_getMapAsArray_1__pO (this : jl, p_map : jl) : jl =
+fun J2SEUtil__m_getMapAsArray_1__pO__xMap (this : jl, p_map : jl) : jl =
   let
     val this = ref this
     val p_map = ref p_map
@@ -125,7 +125,7 @@ fun J2SEUtil__m_getMapAsArray_1__pO (this : jl, p_map : jl) : jl =
       end end
     )
   end
-fun J2SEUtil__m_getSetAsArray_1__pO (this : jl, p_set : jl) : jl =
+fun J2SEUtil__m_getSetAsArray_1__pO__xSet (this : jl, p_set : jl) : jl =
   let
     val this = ref this
     val p_set = ref p_set

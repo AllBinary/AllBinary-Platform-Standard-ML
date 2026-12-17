@@ -93,7 +93,7 @@ fun OpenGLESImageProcessor__s_getInstance_0 () : jl =
       (OpenGLESImageProcessor__sget_instance ())
     )
   end
-fun OpenGLESImageProcessor__m_translate_3__pODD (this : jl, p_gl : jl, p_translateX : jl, p_translateY : jl) : jl =
+fun OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float (this : jl, p_gl : jl, p_translateX : jl, p_translateY : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -108,7 +108,7 @@ fun OpenGLESImageProcessor__m_translate_3__pODD (this : jl, p_gl : jl, p_transla
       end end end
     )
   end
-fun OpenGLESImageProcessor__m_rotate_2__pOD (this : jl, p_gl : jl, p_angle : jl) : jl =
+fun OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float (this : jl, p_gl : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -121,7 +121,7 @@ fun OpenGLESImageProcessor__m_rotate_2__pOD (this : jl, p_gl : jl, p_angle : jl)
       end end
     )
   end
-fun OpenGLESImageProcessor__m_scale_3__pODD (this : jl, p_gl : jl, p_scaleX : jl, p_scaleY : jl) : jl =
+fun OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float (this : jl, p_gl : jl, p_scaleX : jl, p_scaleY : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -136,7 +136,7 @@ fun OpenGLESImageProcessor__m_scale_3__pODD (this : jl, p_gl : jl, p_scaleX : jl
       end end end
     )
   end
-fun OpenGLESImageProcessor__m_colorMask_5__pODDDD (this : jl, p_gl : jl, p_red : jl, p_green : jl, p_blue : jl, p_alpha : jl) : jl =
+fun OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float (this : jl, p_gl : jl, p_red : jl, p_green : jl, p_blue : jl, p_alpha : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

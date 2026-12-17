@@ -185,7 +185,7 @@ fun GameKeyEventFactory__m_init_0 (this : jl) : jl =
       end
     )
   end
-fun GameKeyEventFactory__m_getInstanceForKey_2__pOI (this : jl, p_anyType : jl, p_key : jl) : jl =
+fun GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int (this : jl, p_anyType : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -203,7 +203,7 @@ fun GameKeyEventFactory__m_getInstanceForKey_2__pOI (this : jl, p_anyType : jl, 
       end end end
     )
   end
-fun GameKeyEventFactory__m_getInstanceForInput_2__pOO (this : jl, p_anyType : jl, p_input : jl) : jl =
+fun GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input (this : jl, p_anyType : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType

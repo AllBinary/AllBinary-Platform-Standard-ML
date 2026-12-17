@@ -115,7 +115,7 @@ fun TsUtil__m_intBitsToFloat_1__pI (this : jl, p_bits : jl) : jl =
       end
     )
   end
-fun TsUtil__m_hashCode_1__pO (this : jl, p_anyType : jl) : jl =
+fun TsUtil__m_hashCode_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -126,7 +126,7 @@ fun TsUtil__m_hashCode_1__pO (this : jl, p_anyType : jl) : jl =
       end
     )
   end
-fun TsUtil__m_waitFor_2__pOL (this : jl, p_any : jl, p_timeoutMillis : jl) : jl =
+fun TsUtil__m_waitFor_2__pOL__xAny_long (this : jl, p_any : jl, p_timeoutMillis : jl) : jl =
   let
     val this = ref this
     val p_any = ref p_any

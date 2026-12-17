@@ -102,7 +102,7 @@ fun BasicGameResources__new_0 () : jl =
       end
     )
   end
-fun BasicGameResources__m_init_2__pSA (this : jl, p_ROOT : jl, p_SIZE : jl) : jl =
+fun BasicGameResources__m_init_2__pSA__xString_StringA (this : jl, p_ROOT : jl, p_SIZE : jl) : jl =
   let
     val this = ref this
     val p_ROOT = ref p_ROOT

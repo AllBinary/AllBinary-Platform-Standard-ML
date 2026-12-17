@@ -63,7 +63,7 @@ fun IntPermutationVisitor__new_1 (p_data : jl) : jl =
       end
     )
   end
-fun IntPermutationVisitor__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
+fun IntPermutationVisitor__m_visit_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -84,7 +84,7 @@ fun IntPermutationVisitor__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
       end
     )
   end
-fun IntPermutationVisitor__m_print_1__pA (this : jl, p_data : jl) : jl =
+fun IntPermutationVisitor__m_print_1__pA__xintA (this : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_data = ref p_data
@@ -95,7 +95,7 @@ fun IntPermutationVisitor__m_print_1__pA (this : jl, p_data : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_print_2__hAO (!this, !l_data, !l_stringBuilder));
+        ignore (jm_print_2__hAO__xintA_StringMaker (!this, !l_data, !l_stringBuilder));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -105,7 +105,7 @@ fun IntPermutationVisitor__m_print_1__pA (this : jl, p_data : jl) : jl =
       end end
     )
   end
-fun IntPermutationVisitor__m_print_2__pAO (this : jl, p_data : jl, p_stringBuilder : jl) : jl =
+fun IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker (this : jl, p_data : jl, p_stringBuilder : jl) : jl =
   let
     val this = ref this
     val p_data = ref p_data

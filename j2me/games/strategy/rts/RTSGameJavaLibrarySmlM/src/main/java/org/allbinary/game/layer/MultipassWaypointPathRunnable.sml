@@ -269,7 +269,7 @@ fun MultipassWaypointPathRunnable__m_processFirstRunnable_0 (this : jl) : jl =
                 raise JBreak
               ) else ())
             ) else ());
-            ignore (MultipassWaypointPathRunnable__uset_pathFindingInfo (!this, jm_getPathFindingInfo_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (MultipassWaypointPathRunnable__uget_targetPathFindingLayer (!this))), !l_geographicMapCellPosition)));
+            ignore (MultipassWaypointPathRunnable__uset_pathFindingInfo (!this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (MultipassWaypointPathRunnable__uget_targetPathFindingLayer (!this))), !l_geographicMapCellPosition)));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -429,7 +429,7 @@ fun MultipassWaypointPathRunnable__m_processEndRunnable_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-(* jclass FirstRunnable extends WaypointPathRunnableBase *)
+(* jclass FirstRunnable extends ARunnable *)
 (* jfield FirstRunnable jouter multipassWaypointPathRunnable *)
 (* jouter FirstRunnable MultipassWaypointPathRunnable *)
 val FirstRunnable__sinit : jl ref = ref 0w0
@@ -441,7 +441,7 @@ fun FirstRunnable__clinit () : jl =
         0w0
       ) else (
         FirstRunnable__sinit := 0w1;
-        ignore (WaypointPathRunnableBase__clinit ());
+        ignore (ARunnable__clinit ());
         0w0
       )
     )
@@ -454,32 +454,35 @@ fun FirstRunnable__initFields (this : jl) : jl =
       0w0
     )
   end
-fun MultipassWaypointPathRunnable__init_1 (this : jl, p_multipassWaypointPathRunnable : jl) : jl =
+fun FirstRunnable__init_2 (this : jl, p_jouter : jl, p_multipassWaypointPathRunnable : jl) : jl =
   let
     val this = ref this
+    val p_jouter = ref p_jouter
     val p_multipassWaypointPathRunnable = ref p_multipassWaypointPathRunnable
   in
     (
+      ignore (FirstRunnable__uset_jouter (!this, !p_jouter));
       let val l_multipassWaypointPathRunnable = ref (!p_multipassWaypointPathRunnable) in
-      ignore (WaypointPathRunnableBase__init_0 (!this));
+      ignore (ARunnable__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (MultipassWaypointPathRunnable__initFields (!this));
-        ignore (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable (!this, !l_multipassWaypointPathRunnable));
+        ignore (FirstRunnable__initFields (!this));
+        ignore (FirstRunnable__uset_multipassWaypointPathRunnable (!this, !l_multipassWaypointPathRunnable));
         0w0
       )
       end
     )
   end
-fun MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable : jl) : jl =
+fun FirstRunnable__new_2 (p_jouter : jl, p_multipassWaypointPathRunnable : jl) : jl =
   let
+    val p_jouter = ref p_jouter
     val p_multipassWaypointPathRunnable = ref p_multipassWaypointPathRunnable
   in
     (
-      ignore (MultipassWaypointPathRunnable__clinit ());
-      let val this = ref (jnew (jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)) in
-      ignore (MultipassWaypointPathRunnable__init_1 (!this, !p_multipassWaypointPathRunnable));
+      ignore (FirstRunnable__clinit ());
+      let val this = ref (jnew (jcid_FirstRunnable, jsize_FirstRunnable)) in
+      ignore (FirstRunnable__init_2 (!this, !p_jouter, !p_multipassWaypointPathRunnable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -488,12 +491,12 @@ fun MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable : jl) 
       end
     )
   end
-fun MultipassWaypointPathRunnable__m_run_0 (this : jl) : jl =
+fun FirstRunnable__m_run_0 (this : jl) : jl =
   let
     val this = ref this
   in
     (
-      ignore (jm_processFirstRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable (!this)));
+      ignore (jm_processFirstRunnable_0 (FirstRunnable__uget_multipassWaypointPathRunnable (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -501,7 +504,7 @@ fun MultipassWaypointPathRunnable__m_run_0 (this : jl) : jl =
       )
     )
   end
-(* jclass SecondRunnable extends WaypointPathRunnableBase *)
+(* jclass SecondRunnable extends ARunnable *)
 (* jfield SecondRunnable jouter multipassWaypointPathRunnable *)
 (* jouter SecondRunnable MultipassWaypointPathRunnable *)
 val SecondRunnable__sinit : jl ref = ref 0w0
@@ -513,7 +516,7 @@ fun SecondRunnable__clinit () : jl =
         0w0
       ) else (
         SecondRunnable__sinit := 0w1;
-        ignore (WaypointPathRunnableBase__clinit ());
+        ignore (ARunnable__clinit ());
         0w0
       )
     )
@@ -526,32 +529,35 @@ fun SecondRunnable__initFields (this : jl) : jl =
       0w0
     )
   end
-fun MultipassWaypointPathRunnable__init_1 (this : jl, p_multipassWaypointPathRunnable : jl) : jl =
+fun SecondRunnable__init_2 (this : jl, p_jouter : jl, p_multipassWaypointPathRunnable : jl) : jl =
   let
     val this = ref this
+    val p_jouter = ref p_jouter
     val p_multipassWaypointPathRunnable = ref p_multipassWaypointPathRunnable
   in
     (
+      ignore (SecondRunnable__uset_jouter (!this, !p_jouter));
       let val l_multipassWaypointPathRunnable = ref (!p_multipassWaypointPathRunnable) in
-      ignore (WaypointPathRunnableBase__init_0 (!this));
+      ignore (ARunnable__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (MultipassWaypointPathRunnable__initFields (!this));
-        ignore (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable (!this, !l_multipassWaypointPathRunnable));
+        ignore (SecondRunnable__initFields (!this));
+        ignore (SecondRunnable__uset_multipassWaypointPathRunnable (!this, !l_multipassWaypointPathRunnable));
         0w0
       )
       end
     )
   end
-fun MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable : jl) : jl =
+fun SecondRunnable__new_2 (p_jouter : jl, p_multipassWaypointPathRunnable : jl) : jl =
   let
+    val p_jouter = ref p_jouter
     val p_multipassWaypointPathRunnable = ref p_multipassWaypointPathRunnable
   in
     (
-      ignore (MultipassWaypointPathRunnable__clinit ());
-      let val this = ref (jnew (jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)) in
-      ignore (MultipassWaypointPathRunnable__init_1 (!this, !p_multipassWaypointPathRunnable));
+      ignore (SecondRunnable__clinit ());
+      let val this = ref (jnew (jcid_SecondRunnable, jsize_SecondRunnable)) in
+      ignore (SecondRunnable__init_2 (!this, !p_jouter, !p_multipassWaypointPathRunnable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -560,12 +566,12 @@ fun MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable : jl) 
       end
     )
   end
-fun MultipassWaypointPathRunnable__m_run_0 (this : jl) : jl =
+fun SecondRunnable__m_run_0 (this : jl) : jl =
   let
     val this = ref this
   in
     (
-      ignore (jm_processSecondRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable (!this)));
+      ignore (jm_processSecondRunnable_0 (SecondRunnable__uget_multipassWaypointPathRunnable (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -573,7 +579,7 @@ fun MultipassWaypointPathRunnable__m_run_0 (this : jl) : jl =
       )
     )
   end
-(* jclass EndRunnable extends WaypointPathRunnableBase *)
+(* jclass EndRunnable extends ARunnable *)
 (* jfield EndRunnable jouter multipassWaypointPathRunnable *)
 (* jouter EndRunnable MultipassWaypointPathRunnable *)
 val EndRunnable__sinit : jl ref = ref 0w0
@@ -585,7 +591,7 @@ fun EndRunnable__clinit () : jl =
         0w0
       ) else (
         EndRunnable__sinit := 0w1;
-        ignore (WaypointPathRunnableBase__clinit ());
+        ignore (ARunnable__clinit ());
         0w0
       )
     )
@@ -598,32 +604,35 @@ fun EndRunnable__initFields (this : jl) : jl =
       0w0
     )
   end
-fun MultipassWaypointPathRunnable__init_1 (this : jl, p_multipassWaypointPathRunnable : jl) : jl =
+fun EndRunnable__init_2 (this : jl, p_jouter : jl, p_multipassWaypointPathRunnable : jl) : jl =
   let
     val this = ref this
+    val p_jouter = ref p_jouter
     val p_multipassWaypointPathRunnable = ref p_multipassWaypointPathRunnable
   in
     (
+      ignore (EndRunnable__uset_jouter (!this, !p_jouter));
       let val l_multipassWaypointPathRunnable = ref (!p_multipassWaypointPathRunnable) in
-      ignore (WaypointPathRunnableBase__init_0 (!this));
+      ignore (ARunnable__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (MultipassWaypointPathRunnable__initFields (!this));
-        ignore (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable (!this, !l_multipassWaypointPathRunnable));
+        ignore (EndRunnable__initFields (!this));
+        ignore (EndRunnable__uset_multipassWaypointPathRunnable (!this, !l_multipassWaypointPathRunnable));
         0w0
       )
       end
     )
   end
-fun MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable : jl) : jl =
+fun EndRunnable__new_2 (p_jouter : jl, p_multipassWaypointPathRunnable : jl) : jl =
   let
+    val p_jouter = ref p_jouter
     val p_multipassWaypointPathRunnable = ref p_multipassWaypointPathRunnable
   in
     (
-      ignore (MultipassWaypointPathRunnable__clinit ());
-      let val this = ref (jnew (jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)) in
-      ignore (MultipassWaypointPathRunnable__init_1 (!this, !p_multipassWaypointPathRunnable));
+      ignore (EndRunnable__clinit ());
+      let val this = ref (jnew (jcid_EndRunnable, jsize_EndRunnable)) in
+      ignore (EndRunnable__init_2 (!this, !p_jouter, !p_multipassWaypointPathRunnable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -632,12 +641,12 @@ fun MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable : jl) 
       end
     )
   end
-fun MultipassWaypointPathRunnable__m_run_0 (this : jl) : jl =
+fun EndRunnable__m_run_0 (this : jl) : jl =
   let
     val this = ref this
   in
     (
-      ignore (jm_processEndRunnable_0 (MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable (!this)));
+      ignore (jm_processEndRunnable_0 (EndRunnable__uget_multipassWaypointPathRunnable (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

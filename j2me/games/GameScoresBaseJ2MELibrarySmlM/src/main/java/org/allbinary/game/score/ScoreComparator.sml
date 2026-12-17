@@ -85,7 +85,7 @@ fun ScoreComparator__m_getBestScore_0 (this : jl) : jl =
       (if (ScoreComparator__uget_isHighestBest (!this) <> 0w0) then (Long__sget_MAX_VALUE ()) else 0w0)
     )
   end
-fun ScoreComparator__m_compare_2__pAA (this : jl, p_recordOne : jl, p_recordTwo : jl) : jl =
+fun ScoreComparator__m_compare_2__pAA__xbyteA_byteA (this : jl, p_recordOne : jl, p_recordTwo : jl) : jl =
   let
     val this = ref this
     val p_recordOne = ref p_recordOne

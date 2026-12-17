@@ -65,7 +65,7 @@ fun LicenseCheckRunnableFactory__new_0 () : jl =
       end
     )
   end
-fun LicenseCheckRunnableFactory__m_getInstance_1__pO (this : jl, p_specialDemoGameMidlet : jl) : jl =
+fun LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet (this : jl, p_specialDemoGameMidlet : jl) : jl =
   let
     val this = ref this
     val p_specialDemoGameMidlet = ref p_specialDemoGameMidlet

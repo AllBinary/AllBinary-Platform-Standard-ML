@@ -76,7 +76,7 @@ fun NonPlayerTopViewCharacterBehavior__new_0 () : jl =
       end
     )
   end
-fun NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (this : jl, p_layer : jl, p_direction : jl, p_x : jl, p_y : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellTypeArray : jl, p_geographicMapCellPosition : jl) : jl =
+fun NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (this : jl, p_layer : jl, p_direction : jl, p_x : jl, p_y : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellTypeArray : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -119,11 +119,11 @@ fun NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (this : jl, p_
               ) else ())
             ) else ())
           ));
-          ignore (jm_getCellTypeAt_3__hAAO (NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior (!this), !l_geographicMapInterfaceArray, !l_geographicMapCellTypeArray, !l_nextTerrainGeographicMapCellPosition));
+          ignore (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior (!this), !l_geographicMapInterfaceArray, !l_geographicMapCellTypeArray, !l_nextTerrainGeographicMapCellPosition));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          let val l_hasSolidBlock = ref (jm_hasSolidBlock_2__hAA (!this, !l_geographicMapInterfaceArray, !l_geographicMapCellTypeArray)) in
+          let val l_hasSolidBlock = ref (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA (!this, !l_geographicMapInterfaceArray, !l_geographicMapCellTypeArray)) in
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
@@ -132,7 +132,7 @@ fun NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (this : jl, p_
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_fireEvent_1__hO (TerrainEventHandler__s_getInstance_1__hO (!l_layer), !l_terrainEvent));
+            ignore (jm_fireEvent_1__hO__xTerrainEvent (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer (!l_layer), !l_terrainEvent));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -146,7 +146,7 @@ fun NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO (this : jl, p_
     )) handle JRet => ();
     !jres
   end
-fun NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (this : jl, p_layer : jl, p_geographicMapInterfaceArray : jl, p_x : jl, p_y : jl) : jl =
+fun NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (this : jl, p_layer : jl, p_geographicMapInterfaceArray : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer

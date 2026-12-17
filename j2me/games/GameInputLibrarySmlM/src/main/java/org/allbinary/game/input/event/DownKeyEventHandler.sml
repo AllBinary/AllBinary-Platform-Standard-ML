@@ -184,14 +184,14 @@ fun DownKeyEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO (!this, !l_eventListenerInterface));
+      ignore (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -207,7 +207,7 @@ fun DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_even
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_removeListenerSingleThreaded_1__hO (jr_aget (DownKeyEventHandler__sget_instanceArray (), !l_index), !l_eventListenerInterface));
+                ignore (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray (), !l_index), !l_eventListenerInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -224,14 +224,14 @@ fun DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_even
       end
     )
   end
-fun DownKeyEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (DownKeyEventHandlerBase__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+      ignore (DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -247,7 +247,7 @@ fun DownKeyEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInter
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_removeListener_1__hO (jr_aget (DownKeyEventHandler__sget_instanceArray (), !l_index), !l_eventListenerInterface));
+                ignore (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (DownKeyEventHandler__sget_instanceArray (), !l_index), !l_eventListenerInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

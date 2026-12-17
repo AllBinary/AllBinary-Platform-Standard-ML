@@ -93,14 +93,14 @@ fun PostGameCommandFactory__s_getInstance_0 () : jl =
       (PostGameCommandFactory__sget_instance ())
     )
   end
-fun PostGameCommandFactory__m_addCommands_1__pO (this : jl, p_canvas : jl) : jl =
+fun PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
   in
     (
       let val l_canvas = ref (!p_canvas) in
-      ignore (jm_addCommands_1__hO (MultiPlayerGameFeatureFactory__s_getInstance_0 (), !l_canvas));
+      ignore (jm_addCommands_1__hO__xMyCanvas (MultiPlayerGameFeatureFactory__s_getInstance_0 (), !l_canvas));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

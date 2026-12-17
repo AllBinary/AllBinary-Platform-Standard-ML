@@ -117,7 +117,7 @@ fun MapSelectionGameInputProcessor__m_process_0 (this : jl) : jl =
       )
     )
   end
-fun MapSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl) : jl =
+fun MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -144,7 +144,7 @@ fun MapSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl) : j
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO (!l_anyType)) in
+                let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO__xAny (!l_anyType)) in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -172,7 +172,7 @@ fun MapSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl) : j
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        ignore (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0 (), MapSelectionGameInputProcessor__uget_abRunnable (!this)));
+                        ignore (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0 (), MapSelectionGameInputProcessor__uget_abRunnable (!this)));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ())
@@ -205,7 +205,7 @@ fun MapSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl) : j
       end end
     )
   end
-fun MapSelectionGameInputProcessor__m_processInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -240,7 +240,7 @@ fun MapSelectionGameInputProcessor__m_getPlayerGameInput_0 (this : jl) : jl =
       (MapSelectionGameInputProcessor__uget_playerGameInput (!this))
     )
   end
-(* jclass MapSelectionRunnable extends Processor *)
+(* jclass MapSelectionRunnable extends ABRunnable *)
 (* jfield MapSelectionRunnable jouter inputProcessor *)
 (* jouter MapSelectionRunnable MapSelectionGameInputProcessor *)
 val MapSelectionRunnable__sinit : jl ref = ref 0w0
@@ -252,7 +252,7 @@ fun MapSelectionRunnable__clinit () : jl =
         0w0
       ) else (
         MapSelectionRunnable__sinit := 0w1;
-        ignore (Processor__clinit ());
+        ignore (ABRunnable__clinit ());
         0w0
       )
     )
@@ -265,32 +265,35 @@ fun MapSelectionRunnable__initFields (this : jl) : jl =
       0w0
     )
   end
-fun MapSelectionGameInputProcessor__init_1 (this : jl, p_inputProcessor : jl) : jl =
+fun MapSelectionRunnable__init_2 (this : jl, p_jouter : jl, p_inputProcessor : jl) : jl =
   let
     val this = ref this
+    val p_jouter = ref p_jouter
     val p_inputProcessor = ref p_inputProcessor
   in
     (
+      ignore (MapSelectionRunnable__uset_jouter (!this, !p_jouter));
       let val l_inputProcessor = ref (!p_inputProcessor) in
-      ignore (Processor__init_0 (!this));
+      ignore (ABRunnable__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (MapSelectionGameInputProcessor__initFields (!this));
-        ignore (MapSelectionGameInputProcessor__uset_inputProcessor (!this, !l_inputProcessor));
+        ignore (MapSelectionRunnable__initFields (!this));
+        ignore (MapSelectionRunnable__uset_inputProcessor (!this, !l_inputProcessor));
         0w0
       )
       end
     )
   end
-fun MapSelectionGameInputProcessor__new_1 (p_inputProcessor : jl) : jl =
+fun MapSelectionRunnable__new_2 (p_jouter : jl, p_inputProcessor : jl) : jl =
   let
+    val p_jouter = ref p_jouter
     val p_inputProcessor = ref p_inputProcessor
   in
     (
-      ignore (MapSelectionGameInputProcessor__clinit ());
-      let val this = ref (jnew (jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor)) in
-      ignore (MapSelectionGameInputProcessor__init_1 (!this, !p_inputProcessor));
+      ignore (MapSelectionRunnable__clinit ());
+      let val this = ref (jnew (jcid_MapSelectionRunnable, jsize_MapSelectionRunnable)) in
+      ignore (MapSelectionRunnable__init_2 (!this, !p_jouter, !p_inputProcessor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -299,7 +302,7 @@ fun MapSelectionGameInputProcessor__new_1 (p_inputProcessor : jl) : jl =
       end
     )
   end
-fun MapSelectionGameInputProcessor__m_run_0 (this : jl) : jl =
+fun MapSelectionRunnable__m_run_0 (this : jl) : jl =
   let
     val this = ref this
     val jres = ref 0w0
@@ -315,23 +318,23 @@ fun MapSelectionGameInputProcessor__m_run_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_track = ref (ji (((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionGameInputProcessor__uget_inputProcessor (!this))))) + 0w1))) in
+            let val l_track = ref (ji (((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (MapSelectionRunnable__uget_inputProcessor (!this))))) + 0w1))) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_wave = ref (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionGameInputProcessor__uget_inputProcessor (!this)), !l_track)) in
+            let val l_wave = ref (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (MapSelectionRunnable__uget_inputProcessor (!this)), !l_track)) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor (!this)))), !l_wave));
+            ignore (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor (!this)))), !l_wave));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionGameInputProcessor__uget_inputProcessor (!this)), 0w0));
+            ignore (jm_buildGameInit_1__hZ (jgetf_gameCanvas (MapSelectionRunnable__uget_inputProcessor (!this)), 0w0));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0 (), jm_getPlayerGameInput_0 (MapSelectionGameInputProcessor__uget_inputProcessor (!this))));
+            ignore (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0 (), jm_getPlayerGameInput_0 (MapSelectionRunnable__uget_inputProcessor (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

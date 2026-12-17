@@ -138,11 +138,11 @@ fun GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode 
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (GameCanvasInputProcessor__uget_downGameKeyEventHandler (!this), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (GameCanvasInputProcessor__uget_downGameKeyEventHandler (!this), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -157,11 +157,11 @@ fun GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_fireEventI_1__hO (GameCanvasInputProcessor__uget_downKeyEventHandler (!this), !l_keyCodeAsInteger));
+            ignore (jm_fireEventI_1__hO__xInteger (GameCanvasInputProcessor__uget_downKeyEventHandler (!this), !l_keyCodeAsInteger));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_fireEventI_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downKeyEventHandler (!this), !l_deviceId), !l_keyCodeAsInteger));
+            ignore (jm_fireEventI_1__hO__xInteger (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_downKeyEventHandler (!this), !l_deviceId), !l_keyCodeAsInteger));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -187,7 +187,7 @@ fun GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode 
     )) handle JRet => ();
     !jres
   end
-fun GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl) : jl =
+fun GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -198,7 +198,7 @@ fun GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas
       let val l_canvas = ref (!p_canvas) in
       let val l_keyCode = ref (!p_keyCode) in
       let val l_deviceId = ref (!p_deviceId) in
-      ignore (jm_removeGameKeyEvent_4__hOIIZ (!this, !l_canvas, !l_keyCode, !l_deviceId, 0w0));
+      ignore (jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean (!this, !l_canvas, !l_keyCode, !l_deviceId, 0w0));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -207,7 +207,7 @@ fun GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas
       end end end
     )
   end
-fun GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl, p_repeated : jl) : jl =
+fun GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl, p_repeated : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -223,21 +223,21 @@ fun GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ (this : jl, p_canvas
       let val l_repeated = ref (!p_repeated) in
       ((while true do (
           (
-            let val l_gameKey = ref (jm_getInstanceForCanvas_2__hOI (GameCanvasInputProcessor__uget_inputToGameKeyMapping (!this), !l_canvas, !l_keyCode)) in
+            let val l_gameKey = ref (jm_getInstanceForCanvas_2__hOI__xCanvas_int (GameCanvasInputProcessor__uget_inputToGameKeyMapping (!this), !l_canvas, !l_keyCode)) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
             (if ((!l_gameKey) <> (GameCanvasInputProcessor__uget_NONE (!this))) then (
               let val l_gameKeyEventSourceInterface = ref (!l_canvas) in
-              let val l_gameKeyEvent = ref (jm_getInstanceForInput_2__hOO (GameCanvasInputProcessor__uget_gameKeyEventFactory (!this), !l_gameKeyEventSourceInterface, !l_gameKey)) in
+              let val l_gameKeyEvent = ref (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (GameCanvasInputProcessor__uget_gameKeyEventFactory (!this), !l_gameKeyEventSourceInterface, !l_gameKey)) in
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (GameCanvasInputProcessor__uget_upGameKeyEventHandler (!this), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (GameCanvasInputProcessor__uget_upGameKeyEventHandler (!this), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_upGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (GameCanvasInputProcessor__uget_upGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

@@ -111,7 +111,7 @@ fun GameNotificationEventHandler__m_removeAllListeners_0 (this : jl) : jl =
         0w0
       ) else (
         (if ((!l_eventListenerInterface) <> (NullEventListener__sget_NULL_EVENT_LISTENER ())) then (
-          ignore (jm_addListenerInterface_1__hO (!this, !l_eventListenerInterface));
+          ignore (jm_addListenerInterface_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -130,7 +130,7 @@ fun GameNotificationEventHandler__s_getInstance_0 () : jl =
       (GameNotificationEventHandler__sget_instance ())
     )
   end
-fun GameNotificationEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -143,7 +143,7 @@ fun GameNotificationEventHandler__m_process_2__pOO (this : jl, p_eventObject : j
         0w0
       ) else (
         let val l_gameNotificationListenerInterface = ref (!l_eventListenerInterface) in
-        ignore (jm_onGameNotificationEvent_1__hO (!l_gameNotificationListenerInterface, !l_eventObject));
+        ignore (jm_onGameNotificationEvent_1__hO__xGameNotificationEvent (!l_gameNotificationListenerInterface, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

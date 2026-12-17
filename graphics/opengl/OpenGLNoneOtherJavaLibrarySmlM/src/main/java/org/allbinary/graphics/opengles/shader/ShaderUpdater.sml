@@ -104,7 +104,7 @@ fun ShaderUpdater__s_getInstance_0 () : jl =
       (ShaderUpdater__sget_instance ())
     )
   end
-fun ShaderUpdater__m_onSurfaceCreated_2__pOO (this : jl, p_gl : jl, p_eglConfig : jl) : jl =
+fun ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (this : jl, p_gl : jl, p_eglConfig : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

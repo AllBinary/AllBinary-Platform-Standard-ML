@@ -142,7 +142,7 @@ fun BasicPlayer__m_close_0 (this : jl) : jl =
       0w0
     )
   end
-fun BasicPlayer__m_addPlayerListener_1__pO (this : jl, p_playerListener : jl) : jl =
+fun BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener (this : jl, p_playerListener : jl) : jl =
   let
     val this = ref this
     val p_playerListener = ref p_playerListener
@@ -150,8 +150,8 @@ fun BasicPlayer__m_addPlayerListener_1__pO (this : jl, p_playerListener : jl) : 
   in
     (jres := (
       let val l_playerListener = ref (!p_playerListener) in
-      (if ((jm_contains_1__hO (BasicPlayer__uget_listenersList (!this), !l_playerListener)) = 0w0) then (
-        ignore (jm_add_1__hO (BasicPlayer__uget_listenersList (!this), !l_playerListener));
+      (if ((jm_contains_1__hO__xPlayerListener (BasicPlayer__uget_listenersList (!this), !l_playerListener)) = 0w0) then (
+        ignore (jm_add_1__hO__xPlayerListener (BasicPlayer__uget_listenersList (!this), !l_playerListener));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -161,14 +161,14 @@ fun BasicPlayer__m_addPlayerListener_1__pO (this : jl, p_playerListener : jl) : 
     )) handle JRet => ();
     !jres
   end
-fun BasicPlayer__m_removePlayerListener_1__pO (this : jl, p_playerListener : jl) : jl =
+fun BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener (this : jl, p_playerListener : jl) : jl =
   let
     val this = ref this
     val p_playerListener = ref p_playerListener
   in
     (
       let val l_playerListener = ref (!p_playerListener) in
-      ignore (jm_remove_1__hO (BasicPlayer__uget_listenersList (!this), !l_playerListener));
+      ignore (jm_remove_1__hO__xPlayerListener (BasicPlayer__uget_listenersList (!this), !l_playerListener));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

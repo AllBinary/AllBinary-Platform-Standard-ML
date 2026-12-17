@@ -104,7 +104,7 @@ fun FileFactory__m_getInstance_1__pS (this : jl, p_filePath : jl) : jl =
       end
     )
   end
-fun FileFactory__m_getInstance_2__pOS (this : jl, p_file : jl, p_childFilePath : jl) : jl =
+fun FileFactory__m_getInstance_2__pOS__xAbFile_String (this : jl, p_file : jl, p_childFilePath : jl) : jl =
   let
     val this = ref this
     val p_file = ref p_file
@@ -113,7 +113,7 @@ fun FileFactory__m_getInstance_2__pOS (this : jl, p_file : jl, p_childFilePath :
     (
       let val l_file = ref (!p_file) in
       let val l_childFilePath = ref (!p_childFilePath) in
-      (AbFile__s_createAbFileWithChild_2__hOS (!l_file, !l_childFilePath))
+      (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String (!l_file, !l_childFilePath))
       end end
     )
   end

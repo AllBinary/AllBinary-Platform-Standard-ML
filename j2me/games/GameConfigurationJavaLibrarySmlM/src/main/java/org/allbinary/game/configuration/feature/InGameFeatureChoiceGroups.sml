@@ -136,7 +136,7 @@ fun InGameFeatureChoiceGroups__m_get_0 (this : jl) : jl =
       (InGameFeatureChoiceGroups__uget_hashtable (!this))
     )
   end
-fun InGameFeatureChoiceGroups__m_add_2__pSO (this : jl, p_name : jl, p_list : jl) : jl =
+fun InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList (this : jl, p_name : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_name = ref p_name
@@ -145,7 +145,7 @@ fun InGameFeatureChoiceGroups__m_add_2__pSO (this : jl, p_name : jl, p_list : jl
     (
       let val l_name = ref (!p_name) in
       let val l_list = ref (!p_list) in
-      ignore (jm_put_2__hSO (InGameFeatureChoiceGroups__uget_hashtable (!this), !l_name, !l_list));
+      ignore (jm_put_2__hSO__xString_BasicArrayList (InGameFeatureChoiceGroups__uget_hashtable (!this), !l_name, !l_list));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

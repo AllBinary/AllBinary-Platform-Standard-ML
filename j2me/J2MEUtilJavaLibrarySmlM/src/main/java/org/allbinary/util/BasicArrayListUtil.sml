@@ -109,14 +109,14 @@ fun BasicArrayListUtil__s_getInstance_0 () : jl =
       (BasicArrayListUtil__sget_instance ())
     )
   end
-fun BasicArrayListUtil__m_getRandom_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
   in
     (
       let val l_list = ref (!p_list) in
-      let val l_i_random = ref (jm_getRandomIndex_1__hO (!this, !l_list)) in
+      let val l_i_random = ref (jm_getRandomIndex_1__hO__xBasicArrayList (!this, !l_list)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -125,7 +125,7 @@ fun BasicArrayListUtil__m_getRandom_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun BasicArrayListUtil__m_getRandomIndex_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -136,7 +136,7 @@ fun BasicArrayListUtil__m_getRandomIndex_1__pO (this : jl, p_list : jl) : jl =
       end
     )
   end
-fun BasicArrayListUtil__m_reverse_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -152,13 +152,13 @@ fun BasicArrayListUtil__m_reverse_1__pO (this : jl, p_list : jl) : jl =
         let val l_secondSwapIndex = ref 0w0 in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N68128 = ref true in
+          let val jfirst_N68114 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N68128) then (
+                (if not (!jfirst_N68114) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N68128 := false;
+                jfirst_N68114 := false;
                 (if not (jle (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -171,7 +171,7 @@ fun BasicArrayListUtil__m_reverse_1__pO (this : jl, p_list : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_addAt_2__hIO (!l_list, ji (((!l_secondSwapIndex) + 0w1)), !l_temp));
+                ignore (jm_addAt_2__hIO__xint_Any (!l_list, ji (((!l_secondSwapIndex) + 0w1)), !l_temp));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -189,7 +189,7 @@ fun BasicArrayListUtil__m_reverse_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun BasicArrayListUtil__m_log_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayListUtil__m_log_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -215,13 +215,13 @@ fun BasicArrayListUtil__m_log_1__pO (this : jl, p_list : jl) : jl =
             ) else (
               (
                 let val l_index = ref (ji (((!l_size) - 0w1))) in
-                let val jfirst_N68654 = ref true in
+                let val jfirst_N68640 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N68654) then (
+                      (if not (!jfirst_N68640) then (
                         l_index := (ji (((!l_index) - 0w1)))
                       ) else ());
-                      jfirst_N68654 := false;
+                      jfirst_N68640 := false;
                       (if not (jge (!l_index, 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -314,7 +314,7 @@ fun BasicArrayListUtil__s_main_1__pA (p_args : jl) : jl =
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
-                            ignore (jm_reverse_1__hO (BasicArrayListUtil__s_getInstance_0 (), !l_list));
+                            ignore (jm_reverse_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0 (), !l_list));
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (

@@ -81,7 +81,7 @@ fun HudGraphicsPosition__init_2 (this : jl, p_point : jl, p_anchor : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setPoint_1__hO (!this, !l_point));
+          ignore (jm_setPoint_1__hO__xGPoint (!this, !l_point));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -137,7 +137,7 @@ fun HudGraphicsPosition__m_getPoint_0 (this : jl) : jl =
       (HudGraphicsPosition__uget_point (!this))
     )
   end
-fun HudGraphicsPosition__m_setPoint_1__pO (this : jl, p_point : jl) : jl =
+fun HudGraphicsPosition__m_setPoint_1__pO__xGPoint (this : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_point = ref p_point

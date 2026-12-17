@@ -140,13 +140,13 @@ fun InputToGameKeyMapping__m_clear_0 (this : jl) : jl =
     (
       (
         let val l_index = ref (ji (((jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping (!this))) - 0w1))) in
-        let val jfirst_N75509 = ref true in
+        let val jfirst_N75587 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N75509) then (
+              (if not (!jfirst_N75587) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N75509 := false;
+              jfirst_N75587 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -183,7 +183,7 @@ fun InputToGameKeyMapping__m_removeAll_0 (this : jl) : jl =
       )
     )
   end
-fun InputToGameKeyMapping__m_addMapping_1__pO (this : jl, p_inputToGameKeyMapping : jl) : jl =
+fun InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping (this : jl, p_inputToGameKeyMapping : jl) : jl =
   let
     val this = ref this
     val p_inputToGameKeyMapping = ref p_inputToGameKeyMapping
@@ -192,13 +192,13 @@ fun InputToGameKeyMapping__m_addMapping_1__pO (this : jl, p_inputToGameKeyMappin
       let val l_inputToGameKeyMapping = ref (!p_inputToGameKeyMapping) in
       (
         let val l_index = ref (ji (((jm_getMaxMappable_0 (!l_inputToGameKeyMapping)) - 0w1))) in
-        let val jfirst_N75745 = ref true in
+        let val jfirst_N75823 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N75745) then (
+              (if not (!jfirst_N75823) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N75745 := false;
+              jfirst_N75823 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -207,7 +207,7 @@ fun InputToGameKeyMapping__m_addMapping_1__pO (this : jl, p_inputToGameKeyMappin
                 raise JBreak
               ) else ());
               (if ((!l_input) <> (jgetf_NONE (InputToGameKeyMapping__uget_gameKeyFactory (!this)))) then (
-                ignore (jm_addAll_2__hOU (!this, !l_input, jm_getMappedInput_1__hO (!l_inputToGameKeyMapping, !l_input)));
+                ignore (jm_addAll_2__hOU (!this, !l_input, jm_getMappedInput_1__hO__xInput (!l_inputToGameKeyMapping, !l_input)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -225,7 +225,7 @@ fun InputToGameKeyMapping__m_addMapping_1__pO (this : jl, p_inputToGameKeyMappin
       end
     )
   end
-fun InputToGameKeyMapping__m_addAll_2__pOO (this : jl, p_input : jl, p_list : jl) : jl =
+fun InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList (this : jl, p_input : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -236,13 +236,13 @@ fun InputToGameKeyMapping__m_addAll_2__pOO (this : jl, p_input : jl, p_list : jl
       let val l_list = ref (!p_list) in
       (
         let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-        let val jfirst_N76064 = ref true in
+        let val jfirst_N76142 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N76064) then (
+              (if not (!jfirst_N76142) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N76064 := false;
+              jfirst_N76142 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -250,7 +250,7 @@ fun InputToGameKeyMapping__m_addAll_2__pOO (this : jl, p_input : jl, p_list : jl
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_add_2__hOO (!this, !l_input, !l_mappedToInput));
+              ignore (jm_add_2__hOO__xInput_Input (!this, !l_input, !l_mappedToInput));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -267,7 +267,7 @@ fun InputToGameKeyMapping__m_addAll_2__pOO (this : jl, p_input : jl, p_list : jl
       end end
     )
   end
-fun InputToGameKeyMapping__m_add_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
+fun InputToGameKeyMapping__m_add_2__pOO__xInput_Input (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -276,11 +276,11 @@ fun InputToGameKeyMapping__m_add_2__pOO (this : jl, p_input : jl, p_mappedToInpu
     (
       let val l_input = ref (!p_input) in
       let val l_mappedToInput = ref (!p_mappedToInput) in
-      ignore (InputMapping__m_add_2__hOO (!this, !l_input, !l_mappedToInput));
+      ignore (InputMapping__m_add_2__hOO__xInput_Input (!this, !l_input, !l_mappedToInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_set_2__hOO (!this, !l_input, !l_mappedToInput));
+        ignore (jm_set_2__hOO__xInput_Input (!this, !l_input, !l_mappedToInput));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -290,7 +290,7 @@ fun InputToGameKeyMapping__m_add_2__pOO (this : jl, p_input : jl, p_mappedToInpu
       end end
     )
   end
-fun InputToGameKeyMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
+fun InputToGameKeyMapping__m_remove_2__pOO__xInput_Input (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -299,11 +299,11 @@ fun InputToGameKeyMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToI
     (
       let val l_input = ref (!p_input) in
       let val l_mappedToInput = ref (!p_mappedToInput) in
-      ignore (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_input)), jr_str (" == ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_mappedToInput))), !this, jr_str ("InputToGameKeyMapping::remove")));
+      ignore (jm_putF_3__hSOS (InputToGameKeyMapping__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jm_toString_1__hO__xInput (StringUtil__s_getInstance_0 (), !l_input)), jr_str (" == ")), jm_toString_1__hO__xInput (StringUtil__s_getInstance_0 (), !l_mappedToInput))), !this, jr_str ("InputToGameKeyMapping::remove")));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (InputMapping__m_remove_2__hOO (!this, !l_input, !l_mappedToInput));
+        ignore (InputMapping__m_remove_2__hOO__xInput_Input (!this, !l_input, !l_mappedToInput));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -318,7 +318,7 @@ fun InputToGameKeyMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToI
       end end
     )
   end
-fun InputToGameKeyMapping__m_set_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
+fun InputToGameKeyMapping__m_set_2__pOO__xInput_Input (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -369,13 +369,13 @@ fun InputToGameKeyMapping__m_getReverseInstance_1__pI (this : jl, p_id : jl) : j
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N77178 = ref true in
+            let val jfirst_N77256 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N77178) then (
+                  (if not (!jfirst_N77256) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N77178 := false;
+                  jfirst_N77256 := false;
                   (if not (jlt (!l_index, jr_alen (InputToGameKeyMapping__uget_platformToGameKeyMapping (!this)))) then (
                     raise JBreak
                   ) else ());
@@ -385,7 +385,7 @@ fun InputToGameKeyMapping__m_getReverseInstance_1__pI (this : jl, p_id : jl) : j
                       raise JBreak
                     ) else ());
                     (if ((!l_input) <> 0w0) then (
-                      ignore (jm_add_1__hO (!l_list, !l_input));
+                      ignore (jm_add_1__hO__xInput (!l_list, !l_input));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
@@ -407,7 +407,7 @@ fun InputToGameKeyMapping__m_getReverseInstance_1__pI (this : jl, p_id : jl) : j
       end end
     )
   end
-fun InputToGameKeyMapping__m_initGameKey_2__pOO (this : jl, p_canvas : jl, p_gameKey : jl) : jl =
+fun InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey (this : jl, p_canvas : jl, p_gameKey : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -447,7 +447,7 @@ fun InputToGameKeyMapping__m_initGameKey_2__pOO (this : jl, p_canvas : jl, p_gam
     )) handle JRet => ();
     !jres
   end
-fun InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (this : jl, p_canvas : jl) : jl =
+fun InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -458,10 +458,10 @@ fun InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (this : jl, p_ca
       let val l_smallestKey = ref 0w0 in
       (
         let val l_index = ref (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys (!this))) in
-        let val jfirst_N78087 = ref true in
+        let val jfirst_N78165 = ref true in
         ((while true do (
             (
-              jfirst_N78087 := false;
+              jfirst_N78165 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -484,7 +484,7 @@ fun InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO (this : jl, p_ca
       end end end
     )
   end
-fun InputToGameKeyMapping__m_init_1__pO (this : jl, p_canvas : jl) : jl =
+fun InputToGameKeyMapping__m_init_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -498,7 +498,7 @@ fun InputToGameKeyMapping__m_init_1__pO (this : jl, p_canvas : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_smallestKey = ref (jm_getSmallestCanvasGameKeyCode_1__hO (!this, !l_canvas)) in
+            let val l_smallestKey = ref (jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas (!this, !l_canvas)) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -513,10 +513,10 @@ fun InputToGameKeyMapping__m_init_1__pO (this : jl, p_canvas : jl) : jl =
               ) else ());
               (
                 let val l_index = ref (jr_alen (!l_negativePlatformToGameKeyMapping)) in
-                let val jfirst_N78612 = ref true in
+                let val jfirst_N78690 = ref true in
                 ((while true do (
                     (
-                      jfirst_N78612 := false;
+                      jfirst_N78690 := false;
                       (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -535,10 +535,10 @@ fun InputToGameKeyMapping__m_init_1__pO (this : jl, p_canvas : jl) : jl =
             ) else ());
             (
               let val l_index = ref (jr_alen (InputToGameKeyMapping__uget_mappedGameKeys (!this))) in
-              let val jfirst_N78762 = ref true in
+              let val jfirst_N78840 = ref true in
               ((while true do (
                   (
-                    jfirst_N78762 := false;
+                    jfirst_N78840 := false;
                     (if not (jge ((let val jt2 = ji (!l_index - 0w1) in l_index := jt2; jt2 end), 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -575,7 +575,7 @@ fun InputToGameKeyMapping__m_init_1__pO (this : jl, p_canvas : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI (this : jl, p_canvas : jl, p_id : jl) : jl =
+fun InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int (this : jl, p_canvas : jl, p_id : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas

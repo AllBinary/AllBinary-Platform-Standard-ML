@@ -126,13 +126,13 @@ fun AngleFactory__init_0 (this : jl) : jl =
             ) else (
               (
                 let val l_index = ref 0w1 in
-                let val jfirst_N68543 = ref true in
+                let val jfirst_N68529 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N68543) then (
+                      (if not (!jfirst_N68529) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N68543 := false;
+                      jfirst_N68529 := false;
                       (if not (jlt (!l_index, 0w90)) then (
                         raise JBreak
                       ) else ());
@@ -157,13 +157,13 @@ fun AngleFactory__init_0 (this : jl) : jl =
                   ) else (
                     (
                       let val l_index = ref 0w91 in
-                      let val jfirst_N68778 = ref true in
+                      let val jfirst_N68764 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N68778) then (
+                            (if not (!jfirst_N68764) then (
                               l_index := (ji (((!l_index) + 0w1)))
                             ) else ());
-                            jfirst_N68778 := false;
+                            jfirst_N68764 := false;
                             (if not (jlt (!l_index, 0w180)) then (
                               raise JBreak
                             ) else ());
@@ -188,13 +188,13 @@ fun AngleFactory__init_0 (this : jl) : jl =
                         ) else (
                           (
                             let val l_index = ref 0w181 in
-                            let val jfirst_N69013 = ref true in
+                            let val jfirst_N68999 = ref true in
                             ((while true do (
                                 (
-                                  (if not (!jfirst_N69013) then (
+                                  (if not (!jfirst_N68999) then (
                                     l_index := (ji (((!l_index) + 0w1)))
                                   ) else ());
-                                  jfirst_N69013 := false;
+                                  jfirst_N68999 := false;
                                   (if not (jlt (!l_index, 0w270)) then (
                                     raise JBreak
                                   ) else ());
@@ -219,13 +219,13 @@ fun AngleFactory__init_0 (this : jl) : jl =
                               ) else (
                                 (
                                   let val l_index = ref 0w271 in
-                                  let val jfirst_N69248 = ref true in
+                                  let val jfirst_N69234 = ref true in
                                   ((while true do (
                                       (
-                                        (if not (!jfirst_N69248) then (
+                                        (if not (!jfirst_N69234) then (
                                           l_index := (ji (((!l_index) + 0w1)))
                                         ) else ());
-                                        jfirst_N69248 := false;
+                                        jfirst_N69234 := false;
                                         (if not (jlt (!l_index, !l_total)) then (
                                           raise JBreak
                                         ) else ());
@@ -347,13 +347,13 @@ fun AngleFactory__s_main_1__pA (p_args : jl) : jl =
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N70164 = ref true in
+            let val jfirst_N70150 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N70164) then (
+                  (if not (!jfirst_N70150) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N70164 := false;
+                  jfirst_N70150 := false;
                   (if not (jlt (!l_index, 0w360)) then (
                     raise JBreak
                   ) else ());

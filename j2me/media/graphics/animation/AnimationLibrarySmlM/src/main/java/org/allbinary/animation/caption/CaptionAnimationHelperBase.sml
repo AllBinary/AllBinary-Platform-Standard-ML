@@ -101,7 +101,7 @@ fun CaptionAnimationHelperBase__m_tick_0 (this : jl) : jl =
       0w0
     )
   end
-fun CaptionAnimationHelperBase__m_update_2__pSO (this : jl, p_message : jl, p_basicColor : jl) : jl =
+fun CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor (this : jl, p_message : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_message = ref p_message
@@ -114,7 +114,7 @@ fun CaptionAnimationHelperBase__m_update_2__pSO (this : jl, p_message : jl, p_ba
       end end
     )
   end
-fun CaptionAnimationHelperBase__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

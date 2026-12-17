@@ -98,14 +98,14 @@ fun ImageArrayRotationAnimationPool__s_getInstance_0 () : jl =
       (ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL ())
     )
   end
-fun ImageArrayRotationAnimationPool__m_remove_1__pO (this : jl, p_key : jl) : jl =
+fun ImageArrayRotationAnimationPool__m_remove_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
   in
     (
       let val l_key = ref (!p_key) in
-      let val l_cacheableInterface = ref (BasicArrayListResetablePool__m_remove_1__hO (!this, !l_key)) in
+      let val l_cacheableInterface = ref (BasicArrayListResetablePool__m_remove_1__hO__xAny (!this, !l_key)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

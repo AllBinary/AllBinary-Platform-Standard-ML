@@ -340,14 +340,14 @@ fun AbFile__m_list_0 (this : jl) : jl =
       (jm_list_0 (AbFile__uget_file (!this)))
     )
   end
-fun AbFile__m_listWithFilter_1__pO (this : jl, p_filter : jl) : jl =
+fun AbFile__m_listWithFilter_1__pO__xFilenameFilter (this : jl, p_filter : jl) : jl =
   let
     val this = ref this
     val p_filter = ref p_filter
   in
     (
       let val l_filter = ref (!p_filter) in
-      (jm_list_1__hO (AbFile__uget_file (!this), !l_filter))
+      (jm_list_1__hO__xFilenameFilter (AbFile__uget_file (!this), !l_filter))
       end
     )
   end
@@ -359,25 +359,25 @@ fun AbFile__m_listFiles_0 (this : jl) : jl =
       (jm_listFiles_0 (AbFile__uget_file (!this)))
     )
   end
-fun AbFile__m_listFilesFileNameFilter_1__pO (this : jl, p_filter : jl) : jl =
+fun AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter (this : jl, p_filter : jl) : jl =
   let
     val this = ref this
     val p_filter = ref p_filter
   in
     (
       let val l_filter = ref (!p_filter) in
-      (jm_listFiles_1__hO (AbFile__uget_file (!this), !l_filter))
+      (jm_listFiles_1__hO__xFilenameFilter (AbFile__uget_file (!this), !l_filter))
       end
     )
   end
-fun AbFile__m_listFilesFileFilter_1__pO (this : jl, p_filter : jl) : jl =
+fun AbFile__m_listFilesFileFilter_1__pO__xFileFilter (this : jl, p_filter : jl) : jl =
   let
     val this = ref this
     val p_filter = ref p_filter
   in
     (
       let val l_filter = ref (!p_filter) in
-      (jm_listFiles_1__hO (AbFile__uget_file (!this), !l_filter))
+      (jm_listFiles_1__hO__xFileFilter (AbFile__uget_file (!this), !l_filter))
       end
     )
   end
@@ -397,7 +397,7 @@ fun AbFile__m_mkdirs_0 (this : jl) : jl =
       (jm_mkdirs_0 (AbFile__uget_file (!this)))
     )
   end
-fun AbFile__m_renameTo_1__pO (this : jl, p_dest : jl) : jl =
+fun AbFile__m_renameTo_1__pO__xAbFile (this : jl, p_dest : jl) : jl =
   let
     val this = ref this
     val p_dest = ref p_dest
@@ -531,18 +531,18 @@ fun AbFile__m_getUsableSpace_0 (this : jl) : jl =
       (jm_getUsableSpace_0 (AbFile__uget_file (!this)))
     )
   end
-fun AbFile__m_compareTo_1__pO (this : jl, p_pathname : jl) : jl =
+fun AbFile__m_compareTo_1__pO__xFile (this : jl, p_pathname : jl) : jl =
   let
     val this = ref this
     val p_pathname = ref p_pathname
   in
     (
       let val l_pathname = ref (!p_pathname) in
-      (jm_compareTo_1__hO (AbFile__uget_file (!this), !l_pathname))
+      (jm_compareTo_1__hO__xFile (AbFile__uget_file (!this), !l_pathname))
       end
     )
   end
-fun AbFile__m_equals_1__pO (this : jl, p_obj : jl) : jl =
+fun AbFile__m_equals_1__pO__xAny (this : jl, p_obj : jl) : jl =
   let
     val this = ref this
     val p_obj = ref p_obj

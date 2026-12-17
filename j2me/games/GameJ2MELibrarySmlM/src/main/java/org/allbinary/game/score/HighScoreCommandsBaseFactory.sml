@@ -77,7 +77,7 @@ fun HighScoreCommandsBaseFactory__new_1 (p_HIGH_SCORE_COMMANDS : jl) : jl =
       end
     )
   end
-fun HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (this : jl, p_command : jl) : jl =
+fun HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -86,13 +86,13 @@ fun HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (this : jl, p_comma
     (jres := (
       let val l_command = ref (!p_command) in
       let val l_index = ref (ji (((jr_alen (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS (!this))) - 0w1))) in
-      let val jfirst_N69092 = ref true in
+      let val jfirst_N69178 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N69092) then (
+            (if not (!jfirst_N69178) then (
               l_index := (ji (((!l_index) - 0w1)))
             ) else ());
-            jfirst_N69092 := false;
+            jfirst_N69178 := false;
             (if not (jge (!l_index, 0w0)) then (
               raise JBreak
             ) else ());
@@ -111,7 +111,7 @@ fun HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO (this : jl, p_comma
     )) handle JRet => ();
     !jres
   end
-fun HighScoreCommandsBaseFactory__m_getIndex_1__pO (this : jl, p_command : jl) : jl =
+fun HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -120,13 +120,13 @@ fun HighScoreCommandsBaseFactory__m_getIndex_1__pO (this : jl, p_command : jl) :
     (jres := (
       let val l_command = ref (!p_command) in
       let val l_index = ref (ji (((jr_alen (HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS (!this))) - 0w1))) in
-      let val jfirst_N69295 = ref true in
+      let val jfirst_N69381 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N69295) then (
+            (if not (!jfirst_N69381) then (
               l_index := (ji (((!l_index) - 0w1)))
             ) else ());
-            jfirst_N69295 := false;
+            jfirst_N69381 := false;
             (if not (jge (!l_index, 0w0)) then (
               raise JBreak
             ) else ());

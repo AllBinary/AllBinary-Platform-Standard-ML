@@ -65,7 +65,7 @@ fun OpenGLESGL11VBOImageFactory__new_0 () : jl =
       end
     )
   end
-fun OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO (this : jl, p_image : jl, p_bitmapFactory : jl, p_textureFactory : jl) : jl =
+fun OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory (this : jl, p_image : jl, p_bitmapFactory : jl, p_textureFactory : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

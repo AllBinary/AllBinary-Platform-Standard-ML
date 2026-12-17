@@ -68,7 +68,7 @@ fun AdvancedRTSLayerFormFactory__init_2 (this : jl, p_label : jl, p_itemArrayFac
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_scrollSelectionForm := (RTSScrollSelectionFormFactory__s_getInstance_2__hSA (!l_label, !l_items));
+                l_scrollSelectionForm := (RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA (!l_label, !l_items));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -119,7 +119,7 @@ fun AdvancedRTSLayerFormFactory__new_2 (p_label : jl, p_itemArrayFactoryInterfac
       end
     )
   end
-fun AdvancedRTSLayerFormFactory__m_getInstance_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer

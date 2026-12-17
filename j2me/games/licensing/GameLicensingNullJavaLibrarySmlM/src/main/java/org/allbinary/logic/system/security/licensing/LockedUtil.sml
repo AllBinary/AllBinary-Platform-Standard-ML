@@ -101,7 +101,7 @@ fun LockedUtil__m_isLocked_0 (this : jl) : jl =
       0w1
     )
   end
-fun LockedUtil__m_isLockedFeature_1__pO (this : jl, p_lockableFeatrue : jl) : jl =
+fun LockedUtil__m_isLockedFeature_1__pO__xLockableFeature (this : jl, p_lockableFeatrue : jl) : jl =
   let
     val this = ref this
     val p_lockableFeatrue = ref p_lockableFeatrue

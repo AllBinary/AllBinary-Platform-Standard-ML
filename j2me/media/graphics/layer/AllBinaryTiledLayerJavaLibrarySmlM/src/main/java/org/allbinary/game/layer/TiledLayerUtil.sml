@@ -93,7 +93,7 @@ fun TiledLayerUtil__s_getInstance_0 () : jl =
       (TiledLayerUtil__sget_instance ())
     )
   end
-fun TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (this : jl, p_terrainTiledLayer : jl, p_x : jl, p_width : jl, p_mapBorderBufferWidth : jl) : jl =
+fun TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int (this : jl, p_terrainTiledLayer : jl, p_x : jl, p_width : jl, p_mapBorderBufferWidth : jl) : jl =
   let
     val this = ref this
     val p_terrainTiledLayer = ref p_terrainTiledLayer
@@ -122,7 +122,7 @@ fun TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (this : jl, p_terrainTiledLayer
       end end end end end end
     )
   end
-fun TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (this : jl, p_terrainTiledLayer : jl, p_y : jl, p_height : jl, p_mapBorderBufferHeight : jl) : jl =
+fun TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int (this : jl, p_terrainTiledLayer : jl, p_y : jl, p_height : jl, p_mapBorderBufferHeight : jl) : jl =
   let
     val this = ref this
     val p_terrainTiledLayer = ref p_terrainTiledLayer
@@ -151,7 +151,7 @@ fun TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (this : jl, p_terrainTiledLayer
       end end end end end end
     )
   end
-fun TiledLayerUtil__m_keepOnMapX_3__pOII (this : jl, p_terrainTiledLayer : jl, p_x : jl, p_width : jl) : jl =
+fun TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int (this : jl, p_terrainTiledLayer : jl, p_x : jl, p_width : jl) : jl =
   let
     val this = ref this
     val p_terrainTiledLayer = ref p_terrainTiledLayer
@@ -178,7 +178,7 @@ fun TiledLayerUtil__m_keepOnMapX_3__pOII (this : jl, p_terrainTiledLayer : jl, p
       end end end end end
     )
   end
-fun TiledLayerUtil__m_keepOnMapY_3__pOII (this : jl, p_terrainTiledLayer : jl, p_y : jl, p_height : jl) : jl =
+fun TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int (this : jl, p_terrainTiledLayer : jl, p_y : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_terrainTiledLayer = ref p_terrainTiledLayer

@@ -266,7 +266,7 @@ fun WindowsHardware__m_toString_0 (this : jl) : jl =
       (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0 ()))
     )
   end
-fun WindowsHardware__m_compareTo_1__pO (this : jl, p_hardwareInterface : jl) : jl =
+fun WindowsHardware__m_compareTo_1__pO__xHardwareInterface (this : jl, p_hardwareInterface : jl) : jl =
   let
     val this = ref this
     val p_hardwareInterface = ref p_hardwareInterface
@@ -277,7 +277,7 @@ fun WindowsHardware__m_compareTo_1__pO (this : jl, p_hardwareInterface : jl) : j
       end
     )
   end
-fun WindowsHardware__m_difference_1__pO (this : jl, p_hardwareInterface : jl) : jl =
+fun WindowsHardware__m_difference_1__pO__xHardwareInterface (this : jl, p_hardwareInterface : jl) : jl =
   let
     val this = ref this
     val p_hardwareInterface = ref p_hardwareInterface

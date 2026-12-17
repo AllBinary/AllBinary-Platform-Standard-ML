@@ -150,7 +150,7 @@ fun GroupFactory__m_getNextGroupByName_1__pS (this : jl, p_name : jl) : jl =
       end end
     )
   end
-fun GroupFactory__m_init_2__pIA (this : jl, p_groups : jl, p_nameArray : jl) : jl =
+fun GroupFactory__m_init_2__pIA__xshort_StringA (this : jl, p_groups : jl, p_nameArray : jl) : jl =
   let
     val this = ref this
     val p_groups = ref p_groups
@@ -196,7 +196,7 @@ fun GroupFactory__m_init_2__pIA (this : jl, p_groups : jl, p_nameArray : jl) : j
                         raise JBreak
                       ) else ())
                     ));
-                    ignore (jm_add_1__hO (GroupFactory__uget_list (!this), Group__new_2 (!l_name, jr_i16 (ji (((!l_size) + 0w3))))));
+                    ignore (jm_add_1__hO__xGroup (GroupFactory__uget_list (!this), Group__new_2 (!l_name, jr_i16 (ji (((!l_size) + 0w3))))));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());

@@ -189,18 +189,18 @@ fun MyCanvas__m_getCommandStack_0 (this : jl) : jl =
       (MyCanvas__uget_commandStack (!this))
     )
   end
-fun MyCanvas__m_isCommand_1__pO (this : jl, p_command : jl) : jl =
+fun MyCanvas__m_isCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
   in
     (
       let val l_command = ref (!p_command) in
-      (jm_contains_1__hO (MyCanvas__uget_commandStack (!this), !l_command))
+      (jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack (!this), !l_command))
       end
     )
   end
-fun MyCanvas__m_addCommand_1__pO (this : jl, p_command : jl) : jl =
+fun MyCanvas__m_addCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -208,12 +208,12 @@ fun MyCanvas__m_addCommand_1__pO (this : jl, p_command : jl) : jl =
   in
     (jres := (
       let val l_command = ref (!p_command) in
-      (if ((jm_contains_1__hO (MyCanvas__uget_commandStack (!this), !l_command)) = 0w0) then (
-        ignore (jm_push_1__hO (MyCanvas__uget_commandStack (!this), !l_command));
+      (if ((jm_contains_1__hO__xCommand (MyCanvas__uget_commandStack (!this), !l_command)) = 0w0) then (
+        ignore (jm_push_1__hO__xCommand (MyCanvas__uget_commandStack (!this), !l_command));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (Canvas__m_addCommand_1__hO (!this, !l_command));
+        ignore (Canvas__m_addCommand_1__hO__xCommand (!this, !l_command));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -223,18 +223,18 @@ fun MyCanvas__m_addCommand_1__pO (this : jl, p_command : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun MyCanvas__m_removeCommand_1__pO (this : jl, p_command : jl) : jl =
+fun MyCanvas__m_removeCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
   in
     (
       let val l_command = ref (!p_command) in
-      ignore (jm_removeElement_1__hO (MyCanvas__uget_commandStack (!this), !l_command));
+      ignore (jm_removeElement_1__hO__xCommand (MyCanvas__uget_commandStack (!this), !l_command));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (Canvas__m_removeCommand_1__hO (!this, !l_command));
+        ignore (Canvas__m_removeCommand_1__hO__xCommand (!this, !l_command));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -255,17 +255,17 @@ fun MyCanvas__m_removeAllCommands_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N80596 = ref true in
+          let val jfirst_N80708 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N80596) then (
+                (if not (!jfirst_N80708) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N80596 := false;
+                jfirst_N80708 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
-                ignore (Canvas__m_removeCommand_1__hO (!this, jm_pop_0 (MyCanvas__uget_commandStack (!this))));
+                ignore (Canvas__m_removeCommand_1__hO__xCommand (!this, jm_pop_0 (MyCanvas__uget_commandStack (!this))));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -282,14 +282,14 @@ fun MyCanvas__m_removeAllCommands_0 (this : jl) : jl =
       end
     )
   end
-fun MyCanvas__m_setCommandListener_1__pO (this : jl, p_l : jl) : jl =
+fun MyCanvas__m_setCommandListener_1__pO__xCommandListener (this : jl, p_l : jl) : jl =
   let
     val this = ref this
     val p_l = ref p_l
   in
     (
       let val l_l = ref (!p_l) in
-      ignore (Canvas__m_setCommandListener_1__hO (!this, !l_l));
+      ignore (Canvas__m_setCommandListener_1__hO__xCommandListener (!this, !l_l));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -397,7 +397,7 @@ fun MyCanvas__m_process_0 (this : jl) : jl =
       )
     )
   end
-fun MyCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun MyCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -408,7 +408,7 @@ fun MyCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun MyCanvas__m_draw_1__pO (this : jl, p_graphics : jl) : jl =
+fun MyCanvas__m_draw_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -419,7 +419,7 @@ fun MyCanvas__m_draw_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun MyCanvas__m_hasChild_1__pO (this : jl, p_displayable : jl) : jl =
+fun MyCanvas__m_hasChild_1__pO__xMyCanvas (this : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_displayable = ref p_displayable
@@ -548,7 +548,7 @@ fun MyCanvas__m_pointerReleased_2__pII (this : jl, p_x : jl, p_y : jl) : jl =
       end end
     )
   end
-fun MyCanvas__m_nextSong_3__pOII (this : jl, p_nextSongSound : jl, p_leftVolume : jl, p_rightVolume : jl) : jl =
+fun MyCanvas__m_nextSong_3__pOII__xSound_int_int (this : jl, p_nextSongSound : jl, p_leftVolume : jl, p_rightVolume : jl) : jl =
   let
     val this = ref this
     val p_nextSongSound = ref p_nextSongSound

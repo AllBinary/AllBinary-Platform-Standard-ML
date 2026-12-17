@@ -96,7 +96,7 @@ fun NullWriter__m_write_1__pI (this : jl, p_c : jl) : jl =
       end
     )
   end
-fun NullWriter__m_write_3__pAII (this : jl, p_cbuf : jl, p_off : jl, p_len : jl) : jl =
+fun NullWriter__m_write_3__pAII__xcharA_int_int (this : jl, p_cbuf : jl, p_off : jl, p_len : jl) : jl =
   let
     val this = ref this
     val p_cbuf = ref p_cbuf

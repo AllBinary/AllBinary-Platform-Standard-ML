@@ -142,7 +142,7 @@ fun RelativeRelationship__m_getTypesAllowedList_0 (this : jl) : jl =
       (RelativeRelationship__uget_typesAllowedList (!this))
     )
   end
-fun RelativeRelationship__m_setTypesAllowedList_1__pO (this : jl, p_typesAllowedList : jl) : jl =
+fun RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList (this : jl, p_typesAllowedList : jl) : jl =
   let
     val this = ref this
     val p_typesAllowedList = ref p_typesAllowedList

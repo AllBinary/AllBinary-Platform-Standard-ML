@@ -105,7 +105,7 @@ fun MyFontProcessor__s_defaultStringWidth_2__pOI (p_font : jl, p_size : jl) : jl
       ignore (MyFontProcessor__clinit ());
       let val l_font = ref (!p_font) in
       let val l_size = ref (!p_size) in
-      (ji (((MyFontProcessor__s_defaultCharWidth_1__hO (!l_font)) * (!l_size))))
+      (ji (((MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font)) * (!l_size))))
       end end
     )
   end
@@ -117,7 +117,7 @@ fun MyFontProcessor__s_getInstance_0 () : jl =
       (MyFontProcessor__sget_instance ())
     )
   end
-fun MyFontProcessor__m_process_1__pO (this : jl, p_graphics : jl) : jl =
+fun MyFontProcessor__m_process_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

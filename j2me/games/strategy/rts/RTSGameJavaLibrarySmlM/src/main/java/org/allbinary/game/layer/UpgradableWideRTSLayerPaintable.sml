@@ -76,14 +76,14 @@ fun UpgradableWideRTSLayerPaintable__new_1 (p_upgradableRTSLayerHudPaintable : j
       end
     )
   end
-fun UpgradableWideRTSLayerPaintable__m_update_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      ignore (RTSLayerCompositePaintable__m_update_1__hO (!this, !l_rtsLayer));
+      ignore (RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer (!this, !l_rtsLayer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -97,7 +97,7 @@ fun UpgradableWideRTSLayerPaintable__m_update_1__pO (this : jl, p_rtsLayer : jl)
       end
     )
   end
-fun UpgradableWideRTSLayerPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

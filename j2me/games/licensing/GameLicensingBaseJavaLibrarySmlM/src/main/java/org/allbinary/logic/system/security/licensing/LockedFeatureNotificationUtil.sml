@@ -117,7 +117,7 @@ fun LockedFeatureNotificationUtil__m_fire_0 (this : jl) : jl =
       )
     )
   end
-fun LockedFeatureNotificationUtil__m_fireWithColor_1__pO (this : jl, p_basicColor : jl) : jl =
+fun LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -128,7 +128,7 @@ fun LockedFeatureNotificationUtil__m_fireWithColor_1__pO (this : jl, p_basicColo
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setBasicColorP_1__hO (LockedFeatureNotificationUtil__uget_gameNotificationEvent (!this), !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (LockedFeatureNotificationUtil__uget_gameNotificationEvent (!this), !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

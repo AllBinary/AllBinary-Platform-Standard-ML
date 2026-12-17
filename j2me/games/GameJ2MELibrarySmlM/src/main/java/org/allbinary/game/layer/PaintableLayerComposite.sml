@@ -72,7 +72,7 @@ fun PaintableLayerComposite__new_1 (p_paintableArray : jl) : jl =
       end
     )
   end
-fun PaintableLayerComposite__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PaintableLayerComposite__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -88,7 +88,7 @@ fun PaintableLayerComposite__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_paint_1__hO (jr_aget (PaintableLayerComposite__uget_paintableArray (!this), !l_index), !l_graphics));
+              ignore (jm_paint_1__hO__xGraphics (jr_aget (PaintableLayerComposite__uget_paintableArray (!this), !l_index), !l_graphics));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -104,7 +104,7 @@ fun PaintableLayerComposite__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun PaintableLayerComposite__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun PaintableLayerComposite__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -125,7 +125,7 @@ fun PaintableLayerComposite__m_paintThreed_1__pO (this : jl, p_graphics : jl) : 
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_paintThreed_1__hO (!l_paintableInterface, !l_graphics));
+              ignore (jm_paintThreed_1__hO__xGraphics (!l_paintableInterface, !l_graphics));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

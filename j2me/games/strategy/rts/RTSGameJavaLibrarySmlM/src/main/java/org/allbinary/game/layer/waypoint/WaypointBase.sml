@@ -110,7 +110,7 @@ fun WaypointBase__m_getSound_0 (this : jl) : jl =
       (WaypointBase__uget_sound (!this))
     )
   end
-fun WaypointBase__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -130,7 +130,7 @@ fun WaypointBase__m_getConnectedWaypointList_0 (this : jl) : jl =
       (WaypointBase__uget_connectedWaypointList (!this))
     )
   end
-fun WaypointBase__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -146,7 +146,7 @@ fun WaypointBase__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun WaypointBase__m_getPathFindingInfo_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -162,7 +162,7 @@ fun WaypointBase__m_getPathFindingInfo_1__pO (this : jl, p_geographicMapCellPosi
       end
     )
   end
-fun WaypointBase__m_getPathsList_3__pOOO (this : jl, p_geographicMapCellPosition : jl, p_pathFindingInfo : jl, p_multipassState : jl) : jl =
+fun WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (this : jl, p_geographicMapCellPosition : jl, p_pathFindingInfo : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -182,7 +182,7 @@ fun WaypointBase__m_getPathsList_3__pOOO (this : jl, p_geographicMapCellPosition
       end end end
     )
   end
-fun WaypointBase__m_getPathsListRunnable_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -198,7 +198,7 @@ fun WaypointBase__m_getPathsListRunnable_1__pO (this : jl, p_geographicMapCellPo
       end
     )
   end
-fun WaypointBase__m_getPathsListFromCacheOnly_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -214,7 +214,7 @@ fun WaypointBase__m_getPathsListFromCacheOnly_1__pO (this : jl, p_geographicMapC
       end
     )
   end
-fun WaypointBase__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
+fun WaypointBase__m_visit_1__pO__xPathFindingLayerInterface (this : jl, p_unitLayer : jl) : jl =
   let
     val this = ref this
     val p_unitLayer = ref p_unitLayer

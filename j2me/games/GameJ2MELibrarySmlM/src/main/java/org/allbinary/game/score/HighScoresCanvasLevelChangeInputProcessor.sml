@@ -96,7 +96,7 @@ fun HighScoresCanvasLevelChangeInputProcessor__new_1 (p_highScoresCanvas : jl) :
       end
     )
   end
-fun HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -163,13 +163,13 @@ fun HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this : jl) : jl =
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N79925 = ref true in
+            let val jfirst_N80030 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N79925) then (
+                  (if not (!jfirst_N80030) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N79925 := false;
+                  jfirst_N80030 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -177,7 +177,7 @@ fun HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO (!l_anyType)) in
+                  let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO__xAny (!l_anyType)) in
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -219,14 +219,14 @@ fun HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this : jl) : jl =
       end
     )
   end
-fun HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

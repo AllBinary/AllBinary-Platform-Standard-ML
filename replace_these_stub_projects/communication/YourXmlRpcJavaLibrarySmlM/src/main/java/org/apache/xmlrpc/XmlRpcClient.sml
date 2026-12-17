@@ -83,7 +83,7 @@ fun XmlRpcClient__m_setBasicAuthentication_2__pSS (this : jl, p_user : jl, p_pas
       end end
     )
   end
-fun XmlRpcClient__m_execute_2__pSO (this : jl, p_method : jl, p_params : jl) : jl =
+fun XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList (this : jl, p_method : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_method = ref p_method
@@ -96,7 +96,7 @@ fun XmlRpcClient__m_execute_2__pSO (this : jl, p_method : jl, p_params : jl) : j
       end end
     )
   end
-fun XmlRpcClient__m_executeWithCrypt_3__pSOO (this : jl, p_method : jl, p_params : jl, p_cryptInterface : jl) : jl =
+fun XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface (this : jl, p_method : jl, p_params : jl, p_cryptInterface : jl) : jl =
   let
     val this = ref this
     val p_method = ref p_method

@@ -65,7 +65,7 @@ fun AllBinaryTiledLayerFactory__new_0 () : jl =
       end
     )
   end
-fun AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this : jl, p_raceTrackInfo : jl, p_raceTrackData : jl) : jl =
+fun AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData (this : jl, p_raceTrackInfo : jl, p_raceTrackData : jl) : jl =
   let
     val this = ref this
     val p_raceTrackInfo = ref p_raceTrackInfo
@@ -75,7 +75,7 @@ fun AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this : jl, p_raceTrackInfo
       let val l_raceTrackInfo = ref (!p_raceTrackInfo) in
       let val l_raceTrackData = ref (!p_raceTrackData) in
       let val l_allbinaryTiledLayer = ref 0w0 in
-      let val l_tiledLayer = ref (jm_getInstance_1__hO (TiledLayerFactory__new_0 (), !l_raceTrackData)) in
+      let val l_tiledLayer = ref (jm_getInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0 (), !l_raceTrackData)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -94,7 +94,7 @@ fun AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this : jl, p_raceTrackInfo
       end end end end
     )
   end
-fun AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (this : jl, p_raceTrackData : jl) : jl =
+fun AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (this : jl, p_raceTrackData : jl) : jl =
   let
     val this = ref this
     val p_raceTrackData = ref p_raceTrackData
@@ -105,7 +105,7 @@ fun AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (this : jl, p_raceTrackD
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_tiledLayer = ref (jm_getMiniInstance_1__hO (TiledLayerFactory__new_0 (), !l_raceTrackData)) in
+        let val l_tiledLayer = ref (jm_getMiniInstance_1__hO__xRaceTrackData (TiledLayerFactory__new_0 (), !l_raceTrackData)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

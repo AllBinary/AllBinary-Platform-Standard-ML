@@ -220,14 +220,14 @@ fun HealthHudWidget__m_onHealthChange_0 (this : jl) : jl =
       )
     )
   end
-fun HealthHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HealthHudWidget__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (HealthHudWidget__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (HealthHudWidget__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -244,7 +244,7 @@ fun HealthHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                   raise JBreak
                 ) else ());
                 (if (jm_isTime_1__hL (HealthHudWidget__uget_timeDelayHelper (!this), jgetf_startTime (HealthHudWidget__uget_gameTickTimeDelayHelper (!this))) <> 0w0) then (
-                  ignore (jm_paintXY_3__hOII (HealthHudWidget__uget_animationInterface (!this), !l_graphics, jr_aget (HealthHudWidget__uget_xArray (!this), !l_index), jm_getY_0 (!this)));
+                  ignore (jm_paintXY_3__hOII__xGraphics_int_int (HealthHudWidget__uget_animationInterface (!this), !l_graphics, jr_aget (HealthHudWidget__uget_xArray (!this), !l_index), jm_getY_0 (!this)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -262,7 +262,7 @@ fun HealthHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun HealthHudWidget__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun HealthHudWidget__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

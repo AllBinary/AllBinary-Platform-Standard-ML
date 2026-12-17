@@ -72,14 +72,14 @@ fun MultipleScrollSelectionFormRectPaintable__new_1 (p_multipleScrollSelectionFo
       end
     )
   end
-fun MultipleScrollSelectionFormRectPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_fillRect_1__hO (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm (!this), !l_graphics));
+      ignore (jm_fillRect_1__hO__xGraphics (MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

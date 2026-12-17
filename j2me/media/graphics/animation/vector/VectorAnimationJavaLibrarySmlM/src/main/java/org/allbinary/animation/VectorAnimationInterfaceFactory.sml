@@ -60,7 +60,7 @@ fun VectorAnimationInterfaceFactory__init_3 (this : jl, p_currentPoints : jl, p_
       ) else (
         ignore (VectorAnimationInterfaceFactory__initFields (!this));
         ignore (VectorAnimationInterfaceFactory__uset_currentPoints (!this, !l_currentPoints));
-        ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -100,7 +100,7 @@ fun VectorAnimationInterfaceFactory__m_getInstance_1__pI (this : jl, p_instanceI
       end
     )
   end
-fun VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -120,7 +120,7 @@ fun VectorAnimationInterfaceFactory__m_getBasicColorP_0 (this : jl) : jl =
       (VectorAnimationInterfaceFactory__uget_basicColor (!this))
     )
   end
-fun VectorAnimationInterfaceFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

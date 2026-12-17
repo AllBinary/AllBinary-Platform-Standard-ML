@@ -94,7 +94,7 @@ fun ByteUtil__new_0 () : jl =
       end
     )
   end
-fun ByteUtil__m_xor_2__pAI (this : jl, p_array : jl, p_mask : jl) : jl =
+fun ByteUtil__m_xor_2__pAI__xbyteA_byte (this : jl, p_array : jl, p_mask : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -133,7 +133,7 @@ fun ByteUtil__m_xor_2__pAI (this : jl, p_array : jl, p_mask : jl) : jl =
       end end end
     )
   end
-fun ByteUtil__m_not_1__pA (this : jl, p_array : jl) : jl =
+fun ByteUtil__m_not_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -165,7 +165,7 @@ fun ByteUtil__m_not_1__pA (this : jl, p_array : jl) : jl =
       end end
     )
   end
-fun ByteUtil__m_xorByte_2__pAI (this : jl, p_array : jl, p_index : jl) : jl =
+fun ByteUtil__m_xorByte_2__pAI__xbyteA_int (this : jl, p_array : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -199,11 +199,11 @@ fun ByteUtil__m_xorByte_2__pAI (this : jl, p_array : jl, p_index : jl) : jl =
       (if ((!l_index) = 0w7) then (
         l_mask := (jr_i8 (0wxFFFFFFFFFFFFFF81))
       ) else ());
-      (jm_xor_2__hAI (!this, !l_array, !l_mask))
+      (jm_xor_2__hAI__xbyteA_byte (!this, !l_array, !l_mask))
       end end end
     )
   end
-fun ByteUtil__m_compare_2__pAA (this : jl, p_newByteArray : jl, p_oldByteArray : jl) : jl =
+fun ByteUtil__m_compare_2__pAA__xbyteA_byteA (this : jl, p_newByteArray : jl, p_oldByteArray : jl) : jl =
   let
     val this = ref this
     val p_newByteArray = ref p_newByteArray
@@ -245,7 +245,7 @@ fun ByteUtil__m_compare_2__pAA (this : jl, p_newByteArray : jl, p_oldByteArray :
     )) handle JRet => ();
     !jres
   end
-fun ByteUtil__m_compareWithStats_4__pAIAA (this : jl, p_newByteArray : jl, p_newSize : jl, p_oldByteArray : jl, p_stats : jl) : jl =
+fun ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA (this : jl, p_newByteArray : jl, p_newSize : jl, p_oldByteArray : jl, p_stats : jl) : jl =
   let
     val this = ref this
     val p_newByteArray = ref p_newByteArray

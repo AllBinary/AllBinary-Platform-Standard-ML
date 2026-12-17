@@ -44,7 +44,7 @@ fun AbFileLocalInputStream__init_1 (this : jl, p_file : jl) : jl =
   in
     (
       let val l_file = ref (!p_file) in
-      ignore (AbFileInputStream__init_1 (!this, jm_getPath_0 (AbFileNativeUtil__s_get_1__hO (!l_file))));
+      ignore (AbFileInputStream__init_1 (!this, jm_getPath_0 (AbFileNativeUtil__s_get_1__hO__xAbFile (!l_file))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

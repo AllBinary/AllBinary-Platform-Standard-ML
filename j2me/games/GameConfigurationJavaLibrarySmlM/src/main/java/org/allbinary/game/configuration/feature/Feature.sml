@@ -122,7 +122,7 @@ fun Feature__s_add_2__pSO (p_name : jl, p_gameFeature : jl) : jl =
       ignore (Feature__clinit ());
       let val l_name = ref (!p_name) in
       let val l_gameFeature = ref (!p_gameFeature) in
-      ignore (jm_put_2__hSO (Feature__sget_hashtable (), !l_name, !l_gameFeature));
+      ignore (jm_put_2__hSO__xString_Feature (Feature__sget_hashtable (), !l_name, !l_gameFeature));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

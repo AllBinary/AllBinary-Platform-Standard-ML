@@ -93,7 +93,7 @@ fun LocationPaintable__s_getInstance_0 () : jl =
       (LocationPaintable__sget_instance ())
     )
   end
-fun LocationPaintable__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

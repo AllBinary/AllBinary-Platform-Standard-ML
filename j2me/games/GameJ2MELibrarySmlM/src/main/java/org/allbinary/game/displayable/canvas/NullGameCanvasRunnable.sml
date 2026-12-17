@@ -166,7 +166,7 @@ fun NullGameCanvasRunnable__m_isGameOver_0 (this : jl) : jl =
       0w0
     )
   end
-fun NullGameCanvasRunnable__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -193,7 +193,7 @@ fun NullGameCanvasRunnable__m_getLoadStateHashtable_0 (this : jl) : jl =
       (jgetf_NULL_TABLE (StdUtil__s_getInstance_0 ()))
     )
   end
-fun NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO (this : jl, p_hashtable : jl) : jl =
+fun NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -212,7 +212,7 @@ fun NullGameCanvasRunnable__m_getType_0 (this : jl) : jl =
       0wxFFFFFFFFFFFFFFFF
     )
   end
-fun NullGameCanvasRunnable__m_setGameState_1__pO (this : jl, p_gameState : jl) : jl =
+fun NullGameCanvasRunnable__m_setGameState_1__pO__xGameState (this : jl, p_gameState : jl) : jl =
   let
     val this = ref this
     val p_gameState = ref p_gameState
@@ -231,7 +231,7 @@ fun NullGameCanvasRunnable__m_getGameState_0 (this : jl) : jl =
       (jgetf_NO_GAME_STATE (NullGameCanvasRunnable__uget_gameStateFactory (!this)))
     )
   end
-fun NullGameCanvasRunnable__m_itemStateChanged_1__pO (this : jl, p_item : jl) : jl =
+fun NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -242,7 +242,7 @@ fun NullGameCanvasRunnable__m_itemStateChanged_1__pO (this : jl, p_item : jl) : 
       end
     )
   end
-fun NullGameCanvasRunnable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun NullGameCanvasRunnable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -253,7 +253,7 @@ fun NullGameCanvasRunnable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun NullGameCanvasRunnable__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -283,7 +283,7 @@ fun NullGameCanvasRunnable__m_setRunning_1__pZ (this : jl, p_isRunning : jl) : j
       end
     )
   end
-fun NullGameCanvasRunnable__m_setThread_1__pO (this : jl, p_thread : jl) : jl =
+fun NullGameCanvasRunnable__m_setThread_1__pO__xThread (this : jl, p_thread : jl) : jl =
   let
     val this = ref this
     val p_thread = ref p_thread

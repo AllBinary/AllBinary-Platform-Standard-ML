@@ -111,7 +111,7 @@ fun CanvasDrawLineString__new_2 (p_x : jl, p_y : jl) : jl =
       end
     )
   end
-fun CanvasDrawLineString__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -137,7 +137,7 @@ fun CanvasDrawLineString__m_updateMeasurement_1__pO (this : jl, p_graphics : jl)
       end end
     )
   end
-fun CanvasDrawLineString__m_paint_3__pOSI (this : jl, p_graphics : jl, p_string : jl, p_line : jl) : jl =
+fun CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int (this : jl, p_graphics : jl, p_string : jl, p_line : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -148,11 +148,11 @@ fun CanvasDrawLineString__m_paint_3__pOSI (this : jl, p_graphics : jl, p_string 
       let val l_graphics = ref (!p_graphics) in
       let val l_string = ref (!p_string) in
       let val l_line = ref (!p_line) in
-      ignore (jm_process_1__hO (CanvasDrawLineString__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (CanvasDrawLineString__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_drawCenterString_6__hOSIIII (CanvasDrawLineString__uget_drawStringUtil (!this), !l_graphics, !l_string, 0w0, jm_length_0 (!l_string), CanvasDrawLineString__uget_x (!this), ji (((CanvasDrawLineString__uget_y (!this)) + (ji (((!l_line) * (CanvasDrawLineString__uget_fontHeight (!this)))))))));
+        ignore (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int (CanvasDrawLineString__uget_drawStringUtil (!this), !l_graphics, !l_string, 0w0, jm_length_0 (!l_string), CanvasDrawLineString__uget_x (!this), ji (((CanvasDrawLineString__uget_y (!this)) + (ji (((!l_line) * (CanvasDrawLineString__uget_fontHeight (!this)))))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

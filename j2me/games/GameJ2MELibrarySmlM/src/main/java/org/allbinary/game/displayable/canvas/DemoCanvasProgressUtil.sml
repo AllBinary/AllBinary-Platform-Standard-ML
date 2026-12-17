@@ -72,7 +72,7 @@ fun DemoCanvasProgressUtil__s_showProgress_1__pO (p_demoCanvas : jl) : jl =
     (
       ignore (DemoCanvasProgressUtil__clinit ());
       let val l_demoCanvas = ref (!p_demoCanvas) in
-      ignore (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ (!l_demoCanvas, 0w0));
+      ignore (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean (!l_demoCanvas, 0w0));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -110,7 +110,7 @@ fun DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ (p_de
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_setDefaultPaintableInterface_1__hO (!l_demoCanvas, PaintableComposite__new_1 (!l_paintableArray)));
+                ignore (jm_setDefaultPaintableInterface_1__hO__xPaintableComposite (!l_demoCanvas, PaintableComposite__new_1 (!l_paintableArray)));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (

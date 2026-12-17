@@ -82,7 +82,7 @@ fun PreGameScrollSelectionForm__new_5 (p_title : jl, p_items : jl, p_formPaintab
       end
     )
   end
-fun PreGameScrollSelectionForm__m_init_1__pO (this : jl, p_rectangle : jl) : jl =
+fun PreGameScrollSelectionForm__m_init_1__pO__xRectangle (this : jl, p_rectangle : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle

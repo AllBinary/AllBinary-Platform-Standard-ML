@@ -86,7 +86,7 @@ fun KeyValueDrawString__new_2 (p_label : jl, p_x : jl) : jl =
       end
     )
   end
-fun KeyValueDrawString__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -108,7 +108,7 @@ fun KeyValueDrawString__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) :
       end end
     )
   end
-fun KeyValueDrawString__m_paint_2__pOI (this : jl, p_graphics : jl, p_y : jl) : jl =
+fun KeyValueDrawString__m_paint_2__pOI__xGraphics_int (this : jl, p_graphics : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -117,7 +117,7 @@ fun KeyValueDrawString__m_paint_2__pOI (this : jl, p_graphics : jl, p_y : jl) : 
     (
       let val l_graphics = ref (!p_graphics) in
       let val l_y = ref (!p_y) in
-      ignore (jm_process_1__hO (KeyValueDrawString__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (KeyValueDrawString__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

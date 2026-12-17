@@ -138,7 +138,7 @@ fun ViewPosition__m_getZ2_0 (this : jl) : jl =
       (ji (jladd (jm_getZ_0 (!this), jm_getDepth_0 (ViewPosition__uget_allbinaryLayer (!this)))))
     )
   end
-fun ViewPosition__m_setAllbinaryLayer_1__pO (this : jl, p_allbinaryLayer : jl) : jl =
+fun ViewPosition__m_setAllbinaryLayer_1__pO__xAny (this : jl, p_allbinaryLayer : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer

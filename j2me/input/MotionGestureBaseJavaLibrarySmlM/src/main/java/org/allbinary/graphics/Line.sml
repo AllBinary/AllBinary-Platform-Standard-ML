@@ -57,11 +57,11 @@ fun Line__init_2 (this : jl, p_p1 : jl, p_p2 : jl) : jl =
           0w0
         ) else (
           ignore (Line__uset_p2 (!this, Line__uget_p1 (!this)));
-          ignore (jm_setP1_1__hO (!this, !l_p1));
+          ignore (jm_setP1_1__hO__xGPoint (!this, !l_p1));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setP2_1__hO (!this, !l_p2));
+            ignore (jm_setP2_1__hO__xGPoint (!this, !l_p2));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -148,7 +148,7 @@ fun Line__m_getP2_0 (this : jl) : jl =
       (Line__uget_p2 (!this))
     )
   end
-fun Line__m_setP1_1__pO (this : jl, p_p1 : jl) : jl =
+fun Line__m_setP1_1__pO__xGPoint (this : jl, p_p1 : jl) : jl =
   let
     val this = ref this
     val p_p1 = ref p_p1
@@ -165,7 +165,7 @@ fun Line__m_setP1_1__pO (this : jl, p_p1 : jl) : jl =
       end
     )
   end
-fun Line__m_setP2_1__pO (this : jl, p_p2 : jl) : jl =
+fun Line__m_setP2_1__pO__xGPoint (this : jl, p_p2 : jl) : jl =
   let
     val this = ref this
     val p_p2 = ref p_p2

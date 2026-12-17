@@ -84,7 +84,7 @@ fun MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 (this : 
       (MotionGestureToMotionGestureActionAssociation__uget_list (!this))
     )
   end
-fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO (this : jl, p_list : jl) : jl =
+fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -104,7 +104,7 @@ fun MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 (this : 
       (MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction (!this))
     )
   end
-fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO (this : jl, p_commandAction : jl) : jl =
+fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent (this : jl, p_commandAction : jl) : jl =
   let
     val this = ref this
     val p_commandAction = ref p_commandAction
@@ -116,7 +116,7 @@ fun MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__p
       end
     )
   end
-fun MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO (this : jl, p_aList : jl) : jl =
+fun MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList (this : jl, p_aList : jl) : jl =
   let
     val this = ref this
     val p_aList = ref p_aList

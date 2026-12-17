@@ -242,7 +242,7 @@ fun ClientInformation__m_toHashtable_0 (this : jl) : jl =
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
-                            let val l_hardwareInterface = ref (jm_getInstance_1__hO (SystemHardwareFactory__s_getInstance_0 (), !l_genericOperatingSystem)) in
+                            let val l_hardwareInterface = ref (jm_getInstance_1__hO__xGenericOperatingSystem (SystemHardwareFactory__s_getInstance_0 (), !l_genericOperatingSystem)) in
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (
@@ -291,7 +291,7 @@ fun ClientInformation__m_isSameId_1__pS (this : jl, p_alicenseId : jl) : jl =
       end
     )
   end
-fun ClientInformation__m_isLargerOrDifferentServerList_1__pO (this : jl, p_list : jl) : jl =
+fun ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -311,13 +311,13 @@ fun ClientInformation__m_isLargerOrDifferentServerList_1__pO (this : jl, p_list 
             0w1
           ) else (
             let val l_index = ref (!l_size) in
-            let val jfirst_N89900 = ref true in
+            let val jfirst_N89949 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N89900) then (
+                  (if not (!jfirst_N89949) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N89900 := false;
+                  jfirst_N89949 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -327,13 +327,13 @@ fun ClientInformation__m_isLargerOrDifferentServerList_1__pO (this : jl, p_list 
                   ) else ());
                   (
                     let val l_index2 = ref (!l_currentSize) in
-                    let val jfirst_N89982 = ref true in
+                    let val jfirst_N90031 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N89982) then (
+                          (if not (!jfirst_N90031) then (
                             l_index2 := (ji (((!l_index2) - 0w1)))
                           ) else ());
-                          jfirst_N89982 := false;
+                          jfirst_N90031 := false;
                           (if not (jge (!l_index2, 0w0)) then (
                             raise JBreak
                           ) else ());
@@ -389,7 +389,7 @@ fun ClientInformation__m_isHardSale_0 (this : jl) : jl =
       (ClientInformation__uget_hardSale (!this))
     )
   end
-fun ClientInformation__m_setOperatingSystemInterface_1__pO (this : jl, p_operatingSystemInterface : jl) : jl =
+fun ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem (this : jl, p_operatingSystemInterface : jl) : jl =
   let
     val this = ref this
     val p_operatingSystemInterface = ref p_operatingSystemInterface
@@ -413,7 +413,7 @@ fun ClientInformation__m_setLicenseId_1__pS (this : jl, p_licenseId : jl) : jl =
       end
     )
   end
-fun ClientInformation__m_setLicenseServers_1__pO (this : jl, p_licenseServers : jl) : jl =
+fun ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList (this : jl, p_licenseServers : jl) : jl =
   let
     val this = ref this
     val p_licenseServers = ref p_licenseServers

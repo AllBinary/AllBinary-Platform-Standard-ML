@@ -162,7 +162,7 @@ fun GeographicMapCellTypeFactory__m_getEmptyType_0 (this : jl) : jl =
       )
     )
   end
-fun GeographicMapCellTypeFactory__m_isPath_1__pO (this : jl, p_cellType : jl) : jl =
+fun GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this : jl, p_cellType : jl) : jl =
   let
     val this = ref this
     val p_cellType = ref p_cellType

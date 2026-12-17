@@ -93,7 +93,7 @@ fun ResizableListenerHandler__s_getInstance_0 () : jl =
       (ResizableListenerHandler__sget_instance ())
     )
   end
-fun ResizableListenerHandler__m_setListener_1__pO (this : jl, p_resizableListenerInterface : jl) : jl =
+fun ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface (this : jl, p_resizableListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_resizableListenerInterface = ref p_resizableListenerInterface

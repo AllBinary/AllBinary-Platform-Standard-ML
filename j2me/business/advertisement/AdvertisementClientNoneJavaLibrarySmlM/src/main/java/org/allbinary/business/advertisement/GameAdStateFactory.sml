@@ -98,7 +98,7 @@ fun GameAdStateFactory__m_getCurrentInstance_0 (this : jl) : jl =
       (GameAdStateFactory__uget_gameAdState (!this))
     )
   end
-fun GameAdStateFactory__m_getInstanceForApp_1__pO (this : jl, p_softwareInformation : jl) : jl =
+fun GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation (this : jl, p_softwareInformation : jl) : jl =
   let
     val this = ref this
     val p_softwareInformation = ref p_softwareInformation

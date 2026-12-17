@@ -70,7 +70,7 @@ fun SpecialFireGameInputProcessor__new_1 (p_collidableDestroyableDamageableLayer
       end
     )
   end
-fun SpecialFireGameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -79,7 +79,7 @@ fun SpecialFireGameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbinary
     (
       let val l_allbinaryLayerManager = ref (!p_allbinaryLayerManager) in
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_fire_2__hOO (SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer (!this), !l_allbinaryLayerManager, !l_gameKeyEvent));
+      ignore (jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent (SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer (!this), !l_allbinaryLayerManager, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

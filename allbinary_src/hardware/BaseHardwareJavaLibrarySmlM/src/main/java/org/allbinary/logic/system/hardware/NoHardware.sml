@@ -112,7 +112,7 @@ fun NoHardware__m_toString_0 (this : jl) : jl =
       (jr_str ("No Hardware"))
     )
   end
-fun NoHardware__m_compareTo_1__pO (this : jl, p_hardwareInterface : jl) : jl =
+fun NoHardware__m_compareTo_1__pO__xHardwareInterface (this : jl, p_hardwareInterface : jl) : jl =
   let
     val this = ref this
     val p_hardwareInterface = ref p_hardwareInterface
@@ -123,7 +123,7 @@ fun NoHardware__m_compareTo_1__pO (this : jl, p_hardwareInterface : jl) : jl =
       end
     )
   end
-fun NoHardware__m_difference_1__pO (this : jl, p_hardwareInterface : jl) : jl =
+fun NoHardware__m_difference_1__pO__xHardwareInterface (this : jl, p_hardwareInterface : jl) : jl =
   let
     val this = ref this
     val p_hardwareInterface = ref p_hardwareInterface

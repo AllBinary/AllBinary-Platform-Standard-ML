@@ -92,7 +92,7 @@ fun MirrorMotionGestureEventUtil__new_0 () : jl =
       end
     )
   end
-fun MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (this : jl, p_motionGestureEvent : jl, p_halfWidth : jl) : jl =
+fun MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int (this : jl, p_motionGestureEvent : jl, p_halfWidth : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
@@ -125,11 +125,11 @@ fun MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (this : jl, p_motionGe
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_setPreviousPoint_1__hO (!l_event, !l_mirroredPreviousPoint));
+                  ignore (jm_setPreviousPoint_1__hO__xGPoint (!l_event, !l_mirroredPreviousPoint));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_setCurrentPoint_1__hO (!l_event, !l_mirroredCurrentPoint));
+                    ignore (jm_setCurrentPoint_1__hO__xGPoint (!l_event, !l_mirroredCurrentPoint));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (

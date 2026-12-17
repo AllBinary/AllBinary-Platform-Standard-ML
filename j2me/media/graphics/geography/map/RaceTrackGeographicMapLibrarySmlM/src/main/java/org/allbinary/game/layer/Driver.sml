@@ -84,11 +84,11 @@ fun Driver__init_3 (this : jl, p_turnSpeed : jl, p_trackPathSelectionSkill : jl,
         0w0
       ) else (
         ignore (Driver__initFields (!this));
-        ignore (jm_setTurnSpeed_1__hO (!this, !l_turnSpeed));
+        ignore (jm_setTurnSpeed_1__hO__xInteger (!this, !l_turnSpeed));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setTrackPathSelectionSkill_1__hO (!this, !l_trackPathSelectionSkill));
+          ignore (jm_setTrackPathSelectionSkill_1__hO__xInteger (!this, !l_trackPathSelectionSkill));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -126,7 +126,7 @@ fun Driver__m_getTurnSpeed_0 (this : jl) : jl =
       (Driver__uget_turnSpeed (!this))
     )
   end
-fun Driver__m_setTurnSpeed_1__pO (this : jl, p_turnSpeed : jl) : jl =
+fun Driver__m_setTurnSpeed_1__pO__xInteger (this : jl, p_turnSpeed : jl) : jl =
   let
     val this = ref this
     val p_turnSpeed = ref p_turnSpeed
@@ -146,7 +146,7 @@ fun Driver__m_getTrackPathSelectionSkill_0 (this : jl) : jl =
       (Driver__uget_trackPathSelectionSkill (!this))
     )
   end
-fun Driver__m_setTrackPathSelectionSkill_1__pO (this : jl, p_trackPathSelectionSkill : jl) : jl =
+fun Driver__m_setTrackPathSelectionSkill_1__pO__xInteger (this : jl, p_trackPathSelectionSkill : jl) : jl =
   let
     val this = ref this
     val p_trackPathSelectionSkill = ref p_trackPathSelectionSkill
@@ -166,7 +166,7 @@ fun Driver__m_getAggression_0 (this : jl) : jl =
       (Driver__uget_aggression (!this))
     )
   end
-fun Driver__m_setAggression_1__pO (this : jl, p_aggression : jl) : jl =
+fun Driver__m_setAggression_1__pO__xAggression (this : jl, p_aggression : jl) : jl =
   let
     val this = ref this
     val p_aggression = ref p_aggression

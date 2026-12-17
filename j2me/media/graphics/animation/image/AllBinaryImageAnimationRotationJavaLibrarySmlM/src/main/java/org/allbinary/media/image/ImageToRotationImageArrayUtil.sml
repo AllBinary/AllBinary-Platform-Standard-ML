@@ -94,7 +94,7 @@ fun ImageToRotationImageArrayUtil__new_0 () : jl =
       end
     )
   end
-fun ImageToRotationImageArrayUtil__m_generate_3__pOII (this : jl, p_image : jl, p_angleIncrement : jl, p_totalAngle : jl) : jl =
+fun ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int (this : jl, p_image : jl, p_angleIncrement : jl, p_totalAngle : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -120,17 +120,17 @@ fun ImageToRotationImageArrayUtil__m_generate_3__pOII (this : jl, p_image : jl, 
           ) else (
             (
               let val l_index = ref 0w1 in
-              let val jfirst_N70815 = ref true in
+              let val jfirst_N70842 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N70815) then (
+                    (if not (!jfirst_N70842) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N70815 := false;
+                    jfirst_N70842 := false;
                     (if not (jlt (!l_index, !l_totalFrames)) then (
                       raise JBreak
                     ) else ());
-                    ignore (jr_aset (!l_imageArray, !l_index, jm_createRotatedImage_2__hOI (!l_imageRotationUtil, !l_image, ji (((!l_index) * (!l_angleIncrement))))));
+                    ignore (jr_aset (!l_imageArray, !l_index, jm_createRotatedImage_2__hOI__xImage_int (!l_imageRotationUtil, !l_image, ji (((!l_index) * (!l_angleIncrement))))));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())

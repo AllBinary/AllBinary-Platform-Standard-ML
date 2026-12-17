@@ -106,10 +106,10 @@ fun KeyValueFactory__m_get_1__pS (this : jl, p_key : jl) : jl =
   in
     (
       let val l_key = ref (!p_key) in
-      if ((jm_containsKey_1__hO (KeyValueFactory__uget_MAP (!this), !l_key)) = 0w0) then (
+      if ((jm_containsKey_1__hO__xAny (KeyValueFactory__uget_MAP (!this), !l_key)) = 0w0) then (
         (!l_key)
       ) else (
-        (jm_get_1__hO (KeyValueFactory__uget_MAP (!this), !l_key))
+        (jm_get_1__hO__xAny (KeyValueFactory__uget_MAP (!this), !l_key))
       )
       end
     )

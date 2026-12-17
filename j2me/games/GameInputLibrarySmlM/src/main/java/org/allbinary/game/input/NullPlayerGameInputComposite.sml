@@ -93,7 +93,7 @@ fun NullPlayerGameInputComposite__m_getName_0 (this : jl) : jl =
       (jgetf_EMPTY_STRING (StringUtil__s_getInstance_0 ()))
     )
   end
-fun NullPlayerGameInputComposite__m_processInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager

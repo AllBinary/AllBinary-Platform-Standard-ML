@@ -100,7 +100,7 @@ fun PropertyInitUtil__s_getInstance_1__pI (p_value : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_putF_3__hSOS (!l_logUtil, jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jr_str ("PropertyInitUtil: ")), !l_value)), !l_logUtil, jgetf_CONSTRUCTOR (!l_commonStrings)));
+          ignore (jm_putF_3__hSOS__xString_LogUtil_String (!l_logUtil, jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jr_str ("PropertyInitUtil: ")), !l_value)), !l_logUtil, jgetf_CONSTRUCTOR (!l_commonStrings)));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

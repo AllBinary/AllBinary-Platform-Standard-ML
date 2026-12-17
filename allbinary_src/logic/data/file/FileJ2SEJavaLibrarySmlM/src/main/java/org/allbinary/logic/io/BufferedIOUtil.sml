@@ -78,11 +78,11 @@ fun BufferedIOUtil__s_copy_2__pOO (p_backupFile : jl, p_backupFileBak : jl) : jl
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_tmpOut = ref (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO (!l_backupFileBak)))) in
+        let val l_tmpOut = ref (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (!l_backupFileBak)))) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_tmpIn = ref (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO (!l_backupFile)))) in
+          let val l_tmpIn = ref (BufferedReader__new_1 (FileReader__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (!l_backupFile)))) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

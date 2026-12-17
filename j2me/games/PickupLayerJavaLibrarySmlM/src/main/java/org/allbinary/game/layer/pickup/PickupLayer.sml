@@ -84,7 +84,7 @@ fun PickupLayer__init_7 (this : jl, p_name : jl, p_remoteInfo : jl, p_total : jl
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_init_2__hOO (!this, !l_pickedUpLayerInterfaceFactoryInterface, !l_animationInterface));
+              ignore (jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation (!this, !l_pickedUpLayerInterfaceFactoryInterface, !l_animationInterface));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -119,7 +119,7 @@ fun PickupLayer__new_7 (p_name : jl, p_remoteInfo : jl, p_total : jl, p_pickedUp
       end
     )
   end
-fun PickupLayer__m_init_2__pOO (this : jl, p_pickedUpLayerInterfaceFactoryInterface : jl, p_animationInterface : jl) : jl =
+fun PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation (this : jl, p_pickedUpLayerInterfaceFactoryInterface : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_pickedUpLayerInterfaceFactoryInterface = ref p_pickedUpLayerInterfaceFactoryInterface
@@ -159,7 +159,7 @@ fun PickupLayer__m_initXYZ_3__pIII (this : jl, p_x : jl, p_y : jl, p_z : jl) : j
       end end end
     )
   end
-fun PickupLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PickupLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -178,7 +178,7 @@ fun PickupLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paintXY_3__hOII (PickupLayer__uget_animationInterface (!this), !l_graphics, !l_viewX, !l_viewY));
+            ignore (jm_paintXY_3__hOII__xGraphics_int_int (PickupLayer__uget_animationInterface (!this), !l_graphics, !l_viewX, !l_viewY));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -192,7 +192,7 @@ fun PickupLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end end
     )
   end
-fun PickupLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun PickupLayer__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -211,7 +211,7 @@ fun PickupLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paintThreedXYZ_4__hOIII (PickupLayer__uget_animationInterface (!this), !l_graphics, !l_viewX, !l_viewY, 0w3));
+            ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (PickupLayer__uget_animationInterface (!this), !l_graphics, !l_viewX, !l_viewY, 0w3));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -298,7 +298,7 @@ fun PickupLayer__m_getDamage_1__pI (this : jl, p_damageType : jl) : jl =
       end
     )
   end
-fun PickupLayer__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun PickupLayer__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -306,7 +306,7 @@ fun PickupLayer__m_set_1__pO (this : jl, p_gl : jl) : jl =
     (
       let val l_gl = ref (!p_gl) in
       let val l_openGLSurfaceChangedInterface = ref (PickupLayer__uget_animationInterface (!this)) in
-      ignore (jm_set_1__hO (!l_openGLSurfaceChangedInterface, !l_gl));
+      ignore (jm_set_1__hO__xGL (!l_openGLSurfaceChangedInterface, !l_gl));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

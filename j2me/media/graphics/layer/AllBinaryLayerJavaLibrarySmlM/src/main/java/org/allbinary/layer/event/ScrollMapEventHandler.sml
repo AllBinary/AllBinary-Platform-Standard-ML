@@ -94,7 +94,7 @@ fun ScrollMapEventHandler__s_getInstance_0 () : jl =
       (ScrollMapEventHandler__sget_SINGLETON ())
     )
   end
-fun ScrollMapEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -104,7 +104,7 @@ fun ScrollMapEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_ev
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_scrollMapEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onMoveEvent_1__hO (!l_scrollMapEventListenerInterface, !l_eventObject));
+      ignore (jm_onMoveEvent_1__hO__xScrollMapEvent (!l_scrollMapEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

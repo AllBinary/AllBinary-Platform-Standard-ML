@@ -66,7 +66,7 @@ fun SensorGameUpdateProcessor__new_0 () : jl =
       end
     )
   end
-fun SensorGameUpdateProcessor__m_setInputSensor_1__pO (this : jl, p_inputSensor : jl) : jl =
+fun SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor (this : jl, p_inputSensor : jl) : jl =
   let
     val this = ref this
     val p_inputSensor = ref p_inputSensor
@@ -86,7 +86,7 @@ fun SensorGameUpdateProcessor__m_getInputSensor_0 (this : jl) : jl =
       (SensorGameUpdateProcessor__uget_inputSensor (!this))
     )
   end
-fun SensorGameUpdateProcessor__m_process_1__pO (this : jl, p_anyType : jl) : jl =
+fun SensorGameUpdateProcessor__m_process_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -97,7 +97,7 @@ fun SensorGameUpdateProcessor__m_process_1__pO (this : jl, p_anyType : jl) : jl 
       end
     )
   end
-fun SensorGameUpdateProcessor__m_sendNotifications_1__pO (this : jl, p_anyType : jl) : jl =
+fun SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType

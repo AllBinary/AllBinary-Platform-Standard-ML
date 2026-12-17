@@ -77,7 +77,7 @@ fun MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO (p_title : j
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_init_2__hOO (!l_scrollSelectionForm, !l_rectangle, !l_formType));
+        ignore (jm_init_2__hOO__xRectangle_FormType (!l_scrollSelectionForm, !l_rectangle, !l_formType));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -145,7 +145,7 @@ fun MultipleScrollSelectionHorizontalForm__new_6 (p_title : jl, p_items : jl, p_
       end
     )
   end
-fun MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (this : jl, p_graphics : jl) : jl =
+fun MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -166,7 +166,7 @@ fun MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (this : jl, p_graphi
       end
     )
   end
-fun MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_formType : jl) : jl =
+fun MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType (this : jl, p_rectangle : jl, p_formType : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle
@@ -176,7 +176,7 @@ fun MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this : jl, p_rectangle
     (jres := (
       let val l_rectangle = ref (!p_rectangle) in
       let val l_formType = ref (!p_formType) in
-      ignore (ScrollSelectionForm__m_init_2__hOO (!this, !l_rectangle, !l_formType));
+      ignore (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType (!this, !l_rectangle, !l_formType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -214,7 +214,7 @@ fun MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this : jl, p_rectangle
     )) handle JRet => ();
     !jres
   end
-fun MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -240,7 +240,7 @@ fun MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (this : jl,
       end end
     )
   end
-fun MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -255,11 +255,11 @@ fun MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this : j
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      let val l_dx2 = ref (ji (((jm_paintItem_5__hOIOII (!this, !l_graphics, !l_index, !l_item, !l_dx, !l_dy)) + (MultipleScrollSelectionHorizontalForm__uget_border (!this))))) in
+      let val l_dx2 = ref (ji (((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (!this, !l_graphics, !l_index, !l_item, !l_dx, !l_dy)) + (MultipleScrollSelectionHorizontalForm__uget_border (!this))))) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable (!this), !l_graphics, !l_index, !l_dx, !l_dy));
+        ignore (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable (!this), !l_graphics, !l_index, !l_dx, !l_dy));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -270,7 +270,7 @@ fun MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this : j
       end end end end end end
     )
   end
-fun MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -285,11 +285,11 @@ fun MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this : jl,
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      ignore (jm_paintItem_5__hOIOII (!this, !l_graphics, !l_index, !l_item, !l_dx, !l_dy));
+      ignore (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (!this, !l_graphics, !l_index, !l_item, !l_dx, !l_dy));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_4__hOIII (MultipleScrollSelectionHorizontalForm__uget_paintable (!this), !l_graphics, !l_index, !l_dx, !l_dy));
+        ignore (jm_paint_4__hOIII__xGraphics_int_int_int (MultipleScrollSelectionHorizontalForm__uget_paintable (!this), !l_graphics, !l_index, !l_dx, !l_dy));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -307,7 +307,7 @@ fun MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 (this : jl) : jl =
       (jm_getSelectedIndex_0 (!this))
     )
   end
-fun MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -317,7 +317,7 @@ fun MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this : jl, p_graphics 
       let val l_graphics = ref (!p_graphics) in
       ((while true do (
           (
-            ignore (jm_process_1__hO (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor (!this), !l_graphics));
+            ignore (jm_process_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_myFontProcessor (!this), !l_graphics));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -331,7 +331,7 @@ fun MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this : jl, p_graphics 
             ) else ());
             let val l_dx = ref (MultipleScrollSelectionHorizontalForm__uget_x (!this)) in
             let val l_dy = ref (MultipleScrollSelectionHorizontalForm__uget_y (!this)) in
-            ignore (jm_paint_1__hO (MultipleScrollSelectionHorizontalForm__uget_rectPaintable (!this), !l_graphics));
+            ignore (jm_paint_1__hO__xGraphics (MultipleScrollSelectionHorizontalForm__uget_rectPaintable (!this), !l_graphics));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -342,13 +342,13 @@ fun MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this : jl, p_graphics 
             let val l_item = ref 0w0 in
             (
               let val l_index = ref (!l_start) in
-              let val jfirst_N77537 = ref true in
+              let val jfirst_N77557 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N77537) then (
+                    (if not (!jfirst_N77557) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N77537 := false;
+                    jfirst_N77557 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -367,7 +367,7 @@ fun MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this : jl, p_graphics 
                         ) else ())
                       ))
                     ) else ());
-                    l_dx := (jm_paint_5__hOIOII (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable (!this), !l_graphics, !l_index, !l_item, !l_dx, !l_dy));
+                    l_dx := (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable (!this), !l_graphics, !l_index, !l_item, !l_dx, !l_dy));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())

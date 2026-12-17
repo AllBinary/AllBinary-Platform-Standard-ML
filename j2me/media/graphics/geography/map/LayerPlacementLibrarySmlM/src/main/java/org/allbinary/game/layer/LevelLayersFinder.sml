@@ -99,7 +99,7 @@ fun LevelLayersFinder__s_getInstance_0 () : jl =
       (LevelLayersFinder__sget_instance ())
     )
   end
-fun LevelLayersFinder__m_get_1__pO (this : jl, p_hashtable : jl) : jl =
+fun LevelLayersFinder__m_get_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -121,13 +121,13 @@ fun LevelLayersFinder__m_get_1__pO (this : jl, p_hashtable : jl) : jl =
             let val l_layerHashtableCanBeNull = ref 0w0 in
             let val l_integerCanBeNull = ref 0w0 in
             let val l_cachedIntegerCanBeNull = ref 0w0 in
-            ((while (jm_hasMoreElements_1__hO (LevelLayersFinder__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+            ((while (jm_hasMoreElements_1__hO__xEnumeration (LevelLayersFinder__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
                 (
-                  l_layerHashtableCanBeNull := (jm_get_1__hO (!l_hashtable, jm_nextElement_1__hO (LevelLayersFinder__uget_enumerationUtil (!this), !l_enumeration)));
+                  l_layerHashtableCanBeNull := (jm_get_1__hO__xAny (!l_hashtable, jm_nextElement_1__hO__xEnumeration (LevelLayersFinder__uget_enumerationUtil (!this), !l_enumeration)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  l_integerCanBeNull := (jm_get_1__hO (!l_layerHashtableCanBeNull, Layer__sget_ID ()));
+                  l_integerCanBeNull := (jm_get_1__hO__xAny (!l_layerHashtableCanBeNull, Layer__sget_ID ()));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -135,8 +135,8 @@ fun LevelLayersFinder__m_get_1__pO (this : jl, p_hashtable : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  (if ((jm_contains_1__hO (!l_list, !l_cachedIntegerCanBeNull)) = 0w0) then (
-                    ignore (jm_add_1__hO (!l_list, !l_cachedIntegerCanBeNull));
+                  (if ((jm_contains_1__hO__xInteger (!l_list, !l_cachedIntegerCanBeNull)) = 0w0) then (
+                    ignore (jm_add_1__hO__xInteger (!l_list, !l_cachedIntegerCanBeNull));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())

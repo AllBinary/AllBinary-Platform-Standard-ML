@@ -166,7 +166,7 @@ fun PlayerGameNotificationHud__new_4 (p_location : jl, p_direction : jl, p_buffe
       end
     )
   end
-fun PlayerGameNotificationHud__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -176,7 +176,7 @@ fun PlayerGameNotificationHud__m_updateMeasurement_1__pO (this : jl, p_graphics 
       let val l_graphics = ref (!p_graphics) in
       ((while true do (
           (
-            ignore (GameNotificationHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+            ignore (GameNotificationHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -254,7 +254,7 @@ fun PlayerGameNotificationHud__m_getPoint_2__pII (this : jl, p_x : jl, p_y : jl)
       end end
     )
   end
-fun PlayerGameNotificationHud__m_add_4__pSOOO (this : jl, p_string : jl, p_seconds : jl, p_basicColor : jl, p_permanent : jl) : jl =
+fun PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (this : jl, p_string : jl, p_seconds : jl, p_basicColor : jl, p_permanent : jl) : jl =
   let
     val this = ref this
     val p_string = ref p_string
@@ -276,7 +276,7 @@ fun PlayerGameNotificationHud__m_add_4__pSOOO (this : jl, p_string : jl, p_secon
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        ignore (jm_add_3__hSOO (PlayerGameNotificationHud__uget_permanentGameNotification (!this), !l_string, !l_seconds, !l_basicColor));
+        ignore (jm_add_3__hSOO__xString_Integer_BasicColor (PlayerGameNotificationHud__uget_permanentGameNotification (!this), !l_string, !l_seconds, !l_basicColor));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -285,7 +285,7 @@ fun PlayerGameNotificationHud__m_add_4__pSOOO (this : jl, p_string : jl, p_secon
           (jres := 0w0; raise JRet)
         ) else ())
       ) else (
-        ignore (jm_add_3__hSOO (PlayerGameNotificationHud__uget_gameNotification (!this), !l_string, !l_seconds, !l_basicColor));
+        ignore (jm_add_3__hSOO__xString_Integer_BasicColor (PlayerGameNotificationHud__uget_gameNotification (!this), !l_string, !l_seconds, !l_basicColor));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -375,7 +375,7 @@ fun PlayerGameNotificationHud__m_setAndRemoveProcess_0 (this : jl) : jl =
                   l_iTime := 0w500
                 ) else ());
                 ignore (jsetf_delay (PlayerGameNotificationHud__uget_timeDelayHelper (!this), !l_iTime));
-                ignore (jm_setBasicColorP_1__hO (!this, jm_removeAt_1__hI (jgetf_colorList (PlayerGameNotificationHud__uget_gameNotification (!this)), 0w0)));
+                ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, jm_removeAt_1__hI (jgetf_colorList (PlayerGameNotificationHud__uget_gameNotification (!this)), 0w0)));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -439,7 +439,7 @@ fun PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 (this : jl) : jl =
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_setBasicColorP_1__hO (!this, jr_aget (jgetf_objectArray (jgetf_colorList (PlayerGameNotificationHud__uget_permanentGameNotification (!this))), !l_index)));
+                  ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, jr_aget (jgetf_objectArray (jgetf_colorList (PlayerGameNotificationHud__uget_permanentGameNotification (!this))), !l_index)));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -478,18 +478,18 @@ fun PlayerGameNotificationHud__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun PlayerGameNotificationHud__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PlayerGameNotificationHud__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (PlayerGameNotificationHud__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (PlayerGameNotificationHud__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (GameNotificationHud__m_paintString_2__hOS (!this, !l_graphics, PlayerGameNotificationHud__uget_string (!this)));
+        ignore (GameNotificationHud__m_paintString_2__hOS__xGraphics_String (!this, !l_graphics, PlayerGameNotificationHud__uget_string (!this)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

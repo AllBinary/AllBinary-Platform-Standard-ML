@@ -165,7 +165,7 @@ fun BasicTopViewGeographicMapCellType__new_3 (p_name : jl, p_types : jl, p_cost 
       end
     )
   end
-fun BasicTopViewGeographicMapCellType__m_isType_1__pO (this : jl, p_type : jl) : jl =
+fun BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (this : jl, p_type : jl) : jl =
   let
     val this = ref this
     val p_type = ref p_type

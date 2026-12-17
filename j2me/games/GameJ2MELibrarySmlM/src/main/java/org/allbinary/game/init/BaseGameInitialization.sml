@@ -127,7 +127,7 @@ fun BaseGameInitialization__m_initKey_1__pI (this : jl, p_portion : jl) : jl =
       end
     )
   end
-fun BaseGameInitialization__m_initKeyMapping_2__pOI (this : jl, p_abeClientInformation : jl, p_portion : jl) : jl =
+fun BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int (this : jl, p_abeClientInformation : jl, p_portion : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -138,7 +138,7 @@ fun BaseGameInitialization__m_initKeyMapping_2__pOI (this : jl, p_abeClientInfor
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
       let val l_portion = ref (!p_portion) in
       (if (jm_isChangedFeature_1__hU (ChangedGameFeatureListener__s_getInstance_0 (), jgetf_INPUT_MAPPING (InputFeatureFactory__s_getInstance_0 ())) <> 0w0) then (
-        ignore (jm_init_1__hO (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0 ()), !l_abeClientInformation));
+        ignore (jm_init_1__hO__xAbeClientInformationInterface (jm_getPersistentInputMappingInstance_0 (PlatformInputMappingFactory__s_getInstance_0 ()), !l_abeClientInformation));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -156,7 +156,7 @@ fun BaseGameInitialization__m_initKeyMapping_2__pOI (this : jl, p_abeClientInfor
     )) handle JRet => ();
     !jres
   end
-fun BaseGameInitialization__m_init_3__pOOI (this : jl, p_abeClientInformation : jl, p_commandListener : jl, p_level : jl) : jl =
+fun BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (this : jl, p_abeClientInformation : jl, p_commandListener : jl, p_level : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -185,7 +185,7 @@ fun BaseGameInitialization__m_init_3__pOOI (this : jl, p_abeClientInformation : 
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_initKeyMapping_2__hOI (!this, !l_abeClientInformation, jm_getPortion_0 (!this)));
+          ignore (jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int (!this, !l_abeClientInformation, jm_getPortion_0 (!this)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());

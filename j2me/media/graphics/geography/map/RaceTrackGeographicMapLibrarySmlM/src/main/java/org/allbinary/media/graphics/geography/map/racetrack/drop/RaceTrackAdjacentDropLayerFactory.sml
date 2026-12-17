@@ -134,14 +134,14 @@ fun RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0 (this : jl) : jl =
       (jm_getRandom_1__hO (RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil (!this), RaceTrackAdjacentDropLayerFactory__uget_list (!this)))
     )
   end
-fun RaceTrackAdjacentDropLayerFactory__m_add_1__pO (this : jl, p_layerInterfaceFactoryInterface : jl) : jl =
+fun RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface (this : jl, p_layerInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterfaceFactoryInterface = ref p_layerInterfaceFactoryInterface
   in
     (
       let val l_layerInterfaceFactoryInterface = ref (!p_layerInterfaceFactoryInterface) in
-      ignore (jm_add_1__hO (RaceTrackAdjacentDropLayerFactory__uget_list (!this), !l_layerInterfaceFactoryInterface));
+      ignore (jm_add_1__hO__xLayerInterfaceFactoryInterface (RaceTrackAdjacentDropLayerFactory__uget_list (!this), !l_layerInterfaceFactoryInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

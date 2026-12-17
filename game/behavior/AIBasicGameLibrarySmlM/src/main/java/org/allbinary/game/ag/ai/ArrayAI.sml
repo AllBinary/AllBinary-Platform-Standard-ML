@@ -78,7 +78,7 @@ fun ArrayAI__new_3 (p_artificialIntelligenceInterface : jl, p_ownerLayerInterfac
       end
     )
   end
-fun ArrayAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -88,17 +88,17 @@ fun ArrayAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
       let val l_size = ref (jr_alen (ArrayAI__uget_artificialIntelligenceInterfaceArray (!this))) in
       (
         let val l_index = ref 0w0 in
-        let val jfirst_N70194 = ref true in
+        let val jfirst_N70209 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N70194) then (
+              (if not (!jfirst_N70209) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N70194 := false;
+              jfirst_N70209 := false;
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_processAI_1__hO (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray (!this), !l_index), !l_allBinaryLayerManager));
+              ignore (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (ArrayAI__uget_artificialIntelligenceInterfaceArray (!this), !l_index), !l_allBinaryLayerManager));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

@@ -203,7 +203,7 @@ fun InputMappingHelpPaintable__new_3 (p_gameInputMappingArray : jl, p_background
       end
     )
   end
-fun InputMappingHelpPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -273,7 +273,7 @@ fun InputMappingHelpPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics 
                                   (if ((!jexc) <> 0w0) then (
                                     raise JBreak
                                   ) else ());
-                                  l_keyMappings := (jm_get_1__hO (!this, !l_list));
+                                  l_keyMappings := (jm_get_1__hO__xBasicArrayList (!this, !l_list));
                                   (if ((!jexc) <> 0w0) then (
                                     raise JBreak
                                   ) else ());
@@ -382,7 +382,7 @@ fun InputMappingHelpPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics 
                             0w0
                           ) else (
                             ignore (InputMappingHelpPaintable__uset_updateMyFontProperties (!this, !l_updateMyFontProperties));
-                            ignore (HelpPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+                            ignore (HelpPaintable__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (
@@ -406,7 +406,7 @@ fun InputMappingHelpPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics 
       end end
     )
   end
-fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : jl, p_selectedInput : jl) : jl =
+fun InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (this : jl, p_selectedGameKey : jl, p_selectedInput : jl) : jl =
   let
     val this = ref this
     val p_selectedGameKey = ref p_selectedGameKey
@@ -419,7 +419,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jr_str ("selected GameKey: ")), jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedGameKey)), jr_str (" Input: ")), jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedInput))), !this, jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings (!this))));
+        ignore (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jr_str ("selected GameKey: ")), jm_toString_1__hO__xGameKey (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedGameKey)), jr_str (" Input: ")), jm_toString_1__hO__xInput (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedInput))), !this, jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings (!this))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -467,7 +467,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
-                            l_list := (jm_getMappedInput_1__hO (jm_getInputMapping_0 (!l_gameKeyMapping), !l_gameKey));
+                            l_list := (jm_getMappedInput_1__hO__xGameKey (jm_getInputMapping_0 (!l_gameKeyMapping), !l_gameKey));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
@@ -507,7 +507,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
-                              ignore (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, jr_str ("Found: selected GameKey: ")), jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedGameKey))), !this, jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings (!this))));
+                              ignore (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, jr_str ("Found: selected GameKey: ")), jm_toString_1__hO__xGameKey (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedGameKey))), !this, jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings (!this))));
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
@@ -515,7 +515,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
-                              let val l_indexOfSelectedInput = ref (jm_indexOf_1__hO (!l_list, !l_selectedInput)) in
+                              let val l_indexOfSelectedInput = ref (jm_indexOf_1__hO__xInput (!l_list, !l_selectedInput)) in
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
@@ -524,7 +524,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
-                                ignore (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, jr_str ("Found: selected Input: ")), jm_toString_1__hO (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedInput))), !this, jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings (!this))));
+                                ignore (jm_putF_3__hSOS (InputMappingHelpPaintable__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (!l_stringMaker, jr_str ("Found: selected Input: ")), jm_toString_1__hO__xInput (InputMappingHelpPaintable__uget_stringUtil (!this), !l_selectedInput))), !this, jgetf_UPDATE (InputMappingHelpPaintable__uget_commonStrings (!this))));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
@@ -559,7 +559,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
                       ignore (InputMappingHelpPaintable__uset_keyMappingArray (!this, !l_keyMappingArray));
                       ignore (InputMappingHelpPaintable__uset_actionBasicColor (!this, !l_actionBasicColor));
                       ignore (InputMappingHelpPaintable__uset_inputBasicColorArray (!this, !l_inputBasicColorArray));
-                      ignore (HelpPaintable__m_setInputInfoP_1__hA (!this, !l_keyInfo));
+                      ignore (HelpPaintable__m_setInputInfoP_1__hA__xStringA (!this, !l_keyInfo));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
@@ -583,7 +583,7 @@ fun InputMappingHelpPaintable__m_update_2__pOO (this : jl, p_selectedGameKey : j
       end end end
     )
   end
-fun InputMappingHelpPaintable__m_get_1__pO (this : jl, p_keyList : jl) : jl =
+fun InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (this : jl, p_keyList : jl) : jl =
   let
     val this = ref this
     val p_keyList = ref p_keyList
@@ -654,14 +654,14 @@ fun InputMappingHelpPaintable__m_get_1__pO (this : jl, p_keyList : jl) : jl =
       end end
     )
   end
-fun InputMappingHelpPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun InputMappingHelpPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (InputMappingHelpPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (InputMappingHelpPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -110,7 +110,7 @@ fun TouchButtonRecognizer__new_0 () : jl =
       end
     )
   end
-fun TouchButtonRecognizer__m_processRelease_2__pOI (this : jl, p_touchButtonInput : jl, p_deviceId : jl) : jl =
+fun TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int (this : jl, p_touchButtonInput : jl, p_deviceId : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
@@ -119,7 +119,7 @@ fun TouchButtonRecognizer__m_processRelease_2__pOI (this : jl, p_touchButtonInpu
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
       let val l_deviceId = ref (!p_deviceId) in
-      ignore (jm_release_2__hOI (TouchButtonRecognizer__uget_releaseHelper (!this), !l_touchButtonInput, !l_deviceId));
+      ignore (jm_release_2__hOI__xTouchButtonInput_int (TouchButtonRecognizer__uget_releaseHelper (!this), !l_touchButtonInput, !l_deviceId));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -127,15 +127,15 @@ fun TouchButtonRecognizer__m_processRelease_2__pOI (this : jl, p_touchButtonInpu
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_fireEvent_1__hO (TouchButtonRecognizer__uget_upGameKeyEventHandler (!this), !l_gameKeyEvent));
+          ignore (jm_fireEvent_1__hO__xGameKeyEvent (TouchButtonRecognizer__uget_upGameKeyEventHandler (!this), !l_gameKeyEvent));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_upGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
+            ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_upGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_remove_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput));
+              ignore (jm_remove_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -162,12 +162,12 @@ fun TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this : jl, p_x : j
       let val l_y = ref (!p_y) in
       let val l_deviceId = ref (!p_deviceId) in
       let val l_touchButtonInput = ref (TouchButtonRecognizer__uget_lastPressedTouchButtonInput (!this)) in
-      if (jm_contains_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput) <> 0w0) then (
+      if (jm_contains_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput) <> 0w0) then (
         ignore (TouchButtonRecognizer__uset_lastPressedTouchButtonInput (!this, jgetf_NONE (BasicTouchInputFactory__s_getInstance_0 ())));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_processRelease_2__hOI (!this, !l_touchButtonInput, !l_deviceId));
+          ignore (jm_processRelease_2__hOI__xTouchButtonInput_int (!this, !l_touchButtonInput, !l_deviceId));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -183,13 +183,13 @@ fun TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this : jl, p_x : j
           let val l_point = ref 0w0 in
           let val l_touchButton = ref 0w0 in
           let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-          let val jfirst_N70813 = ref true in
+          let val jfirst_N70825 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N70813) then (
+                (if not (!jfirst_N70825) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N70813 := false;
+                jfirst_N70825 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -210,7 +210,7 @@ fun TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this : jl, p_x : j
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_processRelease_2__hOI (!this, !l_touchButtonInput, !l_deviceId));
+                  ignore (jm_processRelease_2__hOI__xTouchButtonInput_int (!this, !l_touchButtonInput, !l_deviceId));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -254,13 +254,13 @@ fun TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this : jl, p_x : jl,
         let val l_touchButtonInput = ref 0w0 in
         let val l_gameKeyEvent = ref 0w0 in
         let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-        let val jfirst_N71611 = ref true in
+        let val jfirst_N71623 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N71611) then (
+              (if not (!jfirst_N71623) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N71611 := false;
+              jfirst_N71623 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -281,13 +281,13 @@ fun TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this : jl, p_x : jl,
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                (if ((jm_contains_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput)) = 0w0) then (
-                  ignore (jm_release_2__hOI (TouchButtonRecognizer__uget_releaseHelper (!this), !l_touchButtonInput, !l_deviceId));
+                (if ((jm_contains_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput)) = 0w0) then (
+                  ignore (jm_release_2__hOI__xTouchButtonInput_int (TouchButtonRecognizer__uget_releaseHelper (!this), !l_touchButtonInput, !l_deviceId));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
                   ignore (TouchButtonRecognizer__uset_lastPressedTouchButtonInput (!this, !l_touchButtonInput));
-                  ignore (jm_add_1__hO (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput));
+                  ignore (jm_add_1__hO__xTouchButtonInput (TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton (!this), !l_touchButtonInput));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -295,11 +295,11 @@ fun TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this : jl, p_x : jl,
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_fireEvent_1__hO (TouchButtonRecognizer__uget_downGameKeyEventHandler (!this), !l_gameKeyEvent));
+                  ignore (jm_fireEvent_1__hO__xGameKeyEvent (TouchButtonRecognizer__uget_downGameKeyEventHandler (!this), !l_gameKeyEvent));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_downGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
+                  ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (TouchButtonRecognizer__uget_downGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

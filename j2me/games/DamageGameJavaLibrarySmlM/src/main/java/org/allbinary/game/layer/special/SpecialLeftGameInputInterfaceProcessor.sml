@@ -70,7 +70,7 @@ fun SpecialLeftGameInputInterfaceProcessor__new_1 (p_collidableDestroyableDamage
       end
     )
   end
-fun SpecialLeftGameInputInterfaceProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialLeftGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

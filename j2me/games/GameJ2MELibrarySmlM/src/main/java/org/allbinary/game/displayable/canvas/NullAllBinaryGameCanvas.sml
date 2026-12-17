@@ -98,7 +98,7 @@ fun NullAllBinaryGameCanvas__m_getLayerManager_0 (this : jl) : jl =
       )
     )
   end
-fun NullAllBinaryGameCanvas__m_addCommand_1__pO (this : jl, p_cmd : jl) : jl =
+fun NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand (this : jl, p_cmd : jl) : jl =
   let
     val this = ref this
     val p_cmd = ref p_cmd
@@ -140,7 +140,7 @@ fun NullAllBinaryGameCanvas__m_getWidth_0 (this : jl) : jl =
       )
     )
   end
-fun NullAllBinaryGameCanvas__m_removeCommand_1__pO (this : jl, p_cmd : jl) : jl =
+fun NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand (this : jl, p_cmd : jl) : jl =
   let
     val this = ref this
     val p_cmd = ref p_cmd
@@ -156,7 +156,7 @@ fun NullAllBinaryGameCanvas__m_removeCommand_1__pO (this : jl, p_cmd : jl) : jl 
       end
     )
   end
-fun NullAllBinaryGameCanvas__m_setCommandListener_1__pO (this : jl, p_l : jl) : jl =
+fun NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener (this : jl, p_l : jl) : jl =
   let
     val this = ref this
     val p_l = ref p_l

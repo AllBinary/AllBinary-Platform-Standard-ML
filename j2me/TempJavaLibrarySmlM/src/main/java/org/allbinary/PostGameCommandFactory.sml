@@ -98,7 +98,7 @@ fun PostGameCommandFactory__s_getInstance_0 () : jl =
       )
     )
   end
-fun PostGameCommandFactory__m_addCommands_1__pO (this : jl, p_canvas : jl) : jl =
+fun PostGameCommandFactory__m_addCommands_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas

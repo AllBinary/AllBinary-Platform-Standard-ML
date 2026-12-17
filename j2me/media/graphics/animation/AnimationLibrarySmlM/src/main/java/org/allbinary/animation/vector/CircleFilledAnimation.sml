@@ -56,7 +56,7 @@ fun CircleFilledAnimation__init_3 (this : jl, p_width : jl, p_height : jl, p_bas
         ignore (CircleFilledAnimation__initFields (!this));
         ignore (CircleFilledAnimation__uset_width (!this, !l_width));
         ignore (CircleFilledAnimation__uset_height (!this, !l_height));
-        ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -92,7 +92,7 @@ fun CircleFilledAnimation__m_nextFrame_0 (this : jl) : jl =
       0w0
     )
   end
-fun CircleFilledAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CircleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -125,14 +125,14 @@ fun CircleFilledAnimation__m_getBasicColorP_0 (this : jl) : jl =
       (Animation__m_getBasicColorP_0 (!this))
     )
   end
-fun CircleFilledAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun CircleFilledAnimation__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
   in
     (
       let val l_basicColor = ref (!p_basicColor) in
-      ignore (Animation__m_setBasicColorP_1__hO (!this, !l_basicColor));
+      ignore (Animation__m_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

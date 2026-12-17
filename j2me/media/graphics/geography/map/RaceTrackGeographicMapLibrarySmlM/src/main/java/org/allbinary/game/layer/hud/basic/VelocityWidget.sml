@@ -119,7 +119,7 @@ fun VelocityWidget__new_4 (p_powerOfTenVelocity : jl, p_location : jl, p_directi
       end
     )
   end
-fun VelocityWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun VelocityWidget__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -134,15 +134,15 @@ fun VelocityWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (BasicHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+          ignore (BasicHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (VelocityWidget__uset_offset (!this, ji (((MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, jm_getMaxDigits_0 (VelocityWidget__uget_primitiveLongUtil (!this)))) + (MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, 0w2))))));
+            ignore (VelocityWidget__uset_offset (!this, ji (((MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, jm_getMaxDigits_0 (VelocityWidget__uget_primitiveLongUtil (!this)))) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, 0w2))))));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (VelocityWidget__uset_offset2 (!this, ji (((ji (((VelocityWidget__uget_offset (!this)) - (MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, VelocityWidget__uget_totalDigits (!this)))))) - (MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, 0w2))))));
+              ignore (VelocityWidget__uset_offset2 (!this, ji (((ji (((VelocityWidget__uget_offset (!this)) - (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, VelocityWidget__uget_totalDigits (!this)))))) - (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, 0w2))))));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -231,7 +231,7 @@ fun VelocityWidget__m_reduce_1__pI (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun VelocityWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun VelocityWidget__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

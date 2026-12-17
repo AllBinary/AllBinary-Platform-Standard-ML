@@ -65,7 +65,7 @@ fun ThirdPartyInApplicationPurchase__new_0 () : jl =
       end
     )
   end
-fun ThirdPartyInApplicationPurchase__m_isPurchased_1__pO (this : jl, p_lockableFeature : jl) : jl =
+fun ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature (this : jl, p_lockableFeature : jl) : jl =
   let
     val this = ref this
     val p_lockableFeature = ref p_lockableFeature
@@ -76,7 +76,7 @@ fun ThirdPartyInApplicationPurchase__m_isPurchased_1__pO (this : jl, p_lockableF
       end
     )
   end
-fun ThirdPartyInApplicationPurchase__m_onCreate_2__pOO (this : jl, p_anyType : jl, p_stateObject : jl) : jl =
+fun ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any (this : jl, p_anyType : jl, p_stateObject : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -105,7 +105,7 @@ fun ThirdPartyInApplicationPurchase__m_onStart_0 (this : jl) : jl =
       0w0
     )
   end
-fun ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (this : jl, p_requestCode : jl, p_resultCode : jl, p_dataObject : jl) : jl =
+fun ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any (this : jl, p_requestCode : jl, p_resultCode : jl, p_dataObject : jl) : jl =
   let
     val this = ref this
     val p_requestCode = ref p_requestCode
@@ -120,7 +120,7 @@ fun ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (this : jl, p_re
       end end end
     )
   end
-fun ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO (this : jl, p_anyType : jl) : jl =
+fun ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -139,7 +139,7 @@ fun ThirdPartyInApplicationPurchase__m_onStop_0 (this : jl) : jl =
       0w0
     )
   end
-fun ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO (this : jl, p_lockableFeature : jl) : jl =
+fun ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature (this : jl, p_lockableFeature : jl) : jl =
   let
     val this = ref this
     val p_lockableFeature = ref p_lockableFeature
@@ -158,7 +158,7 @@ fun ThirdPartyInApplicationPurchase__m_requestReceipts_0 (this : jl) : jl =
       0w0
     )
   end
-fun ThirdPartyInApplicationPurchase__m_add_1__pO (this : jl, p_lockableFeature : jl) : jl =
+fun ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature (this : jl, p_lockableFeature : jl) : jl =
   let
     val this = ref this
     val p_lockableFeature = ref p_lockableFeature

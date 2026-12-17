@@ -79,7 +79,7 @@ fun ScreenRelationalUtil__s_getInstance_0 () : jl =
       (ScreenRelationalUtil__sget_instance ())
     )
   end
-fun ScreenRelationalUtil__m_getScaleImage_1__pO (this : jl, p_image : jl) : jl =
+fun ScreenRelationalUtil__m_getScaleImage_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

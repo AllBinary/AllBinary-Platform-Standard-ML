@@ -76,13 +76,13 @@ fun AccelerometerSensorUpdateProcessor__m_process_0 (this : jl) : jl =
         0w0
       ) else (
         (if (jm_isFeature_1__hU (Features__s_getInstance_0 (), jgetf_ORIENTATION_SENSORS (!l_sensorFeatureFactory)) <> 0w0) then (
-          ignore (jm_setCompleteMotionGestureInputEventListener_1__hO (AccelerometerSensorFactory__s_getInstance_0 (), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
+          ignore (jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (AccelerometerSensorFactory__s_getInstance_0 (), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
           (if (jm_isFeature_1__hU (Features__s_getInstance_0 (), jgetf_SIMULATED_ORIENTATION_SENSORS (!l_sensorFeatureFactory)) <> 0w0) then (
-            ignore (jm_setCompleteMotionGestureInputEventListener_1__hO (AccelerometerSensorFactory__s_getInstance_0 (), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
+            ignore (jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (AccelerometerSensorFactory__s_getInstance_0 (), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())

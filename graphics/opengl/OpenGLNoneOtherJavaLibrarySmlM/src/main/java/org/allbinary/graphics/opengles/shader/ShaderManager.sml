@@ -114,7 +114,7 @@ fun ShaderManager__new_2 (p_GL_VERTEX_SHADER : jl, p_GL_FRAGMENT_SHADER : jl) : 
       end
     )
   end
-fun ShaderManager__m_load_4__pOSAI (this : jl, p_gl : jl, p_resource : jl, p_shaderAsStringArray : jl, p_shaderType : jl) : jl =
+fun ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int (this : jl, p_gl : jl, p_resource : jl, p_shaderAsStringArray : jl, p_shaderType : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -131,7 +131,7 @@ fun ShaderManager__m_load_4__pOSAI (this : jl, p_gl : jl, p_resource : jl, p_sha
       end end end end
     )
   end
-fun ShaderManager__m_loadShader_4__pOSOI (this : jl, p_gl : jl, p_resource : jl, p_stringList : jl, p_shaderType : jl) : jl =
+fun ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int (this : jl, p_gl : jl, p_resource : jl, p_stringList : jl, p_shaderType : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

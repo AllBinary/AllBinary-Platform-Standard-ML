@@ -88,14 +88,14 @@ fun BasicMenuInputProcessor__new_3 (p_gameKeyEventList : jl, p_playerInputId : j
       end
     )
   end
-fun BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
   in
     (
       let val l_motionGestureEvent = ref (!p_motionGestureEvent) in
-      ignore (jm_add_1__hO (BasicMenuInputProcessor__uget_motionGestureEventList (!this), !l_motionGestureEvent));
+      ignore (jm_add_1__hO__xMotionGestureEvent (BasicMenuInputProcessor__uget_motionGestureEventList (!this), !l_motionGestureEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -104,7 +104,7 @@ fun BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO (this : jl, p_motionGe
       end
     )
   end
-fun BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
@@ -115,7 +115,7 @@ fun BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO (this : jl, p_
       end
     )
   end
-fun BasicMenuInputProcessor__m_setCanvas_1__pO (this : jl, p_canvas : jl) : jl =
+fun BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas

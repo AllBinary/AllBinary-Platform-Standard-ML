@@ -74,7 +74,7 @@ fun CompleteMotionGestureInputEvent__init_2 (this : jl, p_name : jl, p_motionGes
         ) else (
           ((while true do (
               (
-                ignore (jm_setMotionGestureInput_1__hO (!this, !l_motionGestureInput));
+                ignore (jm_setMotionGestureInput_1__hO__xMotionGestureInput (!this, !l_motionGestureInput));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -142,7 +142,7 @@ fun CompleteMotionGestureInputEvent__m_getName_0 (this : jl) : jl =
       (CompleteMotionGestureInputEvent__uget_name (!this))
     )
   end
-fun CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO (this : jl, p_motionGestureInput : jl) : jl =
+fun CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput (this : jl, p_motionGestureInput : jl) : jl =
   let
     val this = ref this
     val p_motionGestureInput = ref p_motionGestureInput

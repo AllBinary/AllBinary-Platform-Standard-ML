@@ -180,14 +180,14 @@ fun GameGraphicsResourceUtil__m_getString_0 (this : jl) : jl =
               ))
             ))
           ));
-          (jm_getStringForFeature_1__hO (!this, !l_graphicsFeature))
+          (jm_getStringForFeature_1__hO__xGraphicsFeature (!this, !l_graphicsFeature))
         )
         end end
       )
       end
     )
   end
-fun GameGraphicsResourceUtil__m_getStringForFeature_1__pO (this : jl, p_graphicsFeature : jl) : jl =
+fun GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature (this : jl, p_graphicsFeature : jl) : jl =
   let
     val this = ref this
     val p_graphicsFeature = ref p_graphicsFeature

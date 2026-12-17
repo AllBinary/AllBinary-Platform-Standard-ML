@@ -81,11 +81,11 @@ fun GameOptionsForm__init_4 (this : jl, p_commandListener : jl, p_title : jl, p_
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_initCommands_1__hO (!this, !l_commandListener));
+                  ignore (jm_initCommands_1__hO__xCommandListener (!this, !l_commandListener));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_setItemStateListener_1__hO (!this, GameFeatureItemStateListener__new_1 (!this)));
+                    ignore (jm_setItemStateListener_1__hO__xGameFeatureItemStateListener (!this, GameFeatureItemStateListener__new_1 (!this)));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -126,7 +126,7 @@ fun GameOptionsForm__new_4 (p_commandListener : jl, p_title : jl, p_backgrounBas
       end
     )
   end
-fun GameOptionsForm__m_closeClientInformation_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -137,7 +137,7 @@ fun GameOptionsForm__m_closeClientInformation_1__pO (this : jl, p_abeClientInfor
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_save_1__hO (!this, !l_abeClientInformation));
+        ignore (jm_save_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -199,7 +199,7 @@ fun GameOptionsForm__m_addTextFields_0 (this : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_objectArray = ref (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
+          let val l_objectArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -207,17 +207,17 @@ fun GameOptionsForm__m_addTextFields_0 (this : jl) : jl =
             let val l_textField = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N82421 = ref true in
+              let val jfirst_N83527 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N82421) then (
+                    (if not (!jfirst_N83527) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N82421 := false;
+                    jfirst_N83527 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
-                    l_gameConfigurationTextInput := (jm_get_1__hO (!l_hashtable, jr_aget (!l_objectArray, !l_index)));
+                    l_gameConfigurationTextInput := (jm_get_1__hO__xAny (!l_hashtable, jr_aget (!l_objectArray, !l_index)));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -274,13 +274,13 @@ fun GameOptionsForm__m_addConfiguration_0 (this : jl) : jl =
               let val l_gauge = ref 0w0 in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N83059 = ref true in
+                let val jfirst_N84165 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N83059) then (
+                      (if not (!jfirst_N84165) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N83059 := false;
+                      jfirst_N84165 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -300,11 +300,11 @@ fun GameOptionsForm__m_addConfiguration_0 (this : jl) : jl =
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_setDefaultCommand_1__hO (!l_gauge, !l_GAUGE_CHANGE));
+                      ignore (jm_setDefaultCommand_1__hO__xCommand (!l_gauge, !l_GAUGE_CHANGE));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_setItemCommandListener_1__hO (!l_gauge, GameFeatureItemCommandListener__new_1 (!this)));
+                      ignore (jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener (!l_gauge, GameFeatureItemCommandListener__new_1 (!this)));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
@@ -332,7 +332,7 @@ fun GameOptionsForm__m_addConfiguration_0 (this : jl) : jl =
       end end end
     )
   end
-fun GameOptionsForm__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun GameOptionsForm__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -355,7 +355,7 @@ fun GameOptionsForm__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+              ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -368,7 +368,7 @@ fun GameOptionsForm__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
       end end
     )
   end
-fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -382,13 +382,13 @@ fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl 
         let val l_item = ref 0w0 in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N83800 = ref true in
+          let val jfirst_N84906 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N83800) then (
+                (if not (!jfirst_N84906) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N83800 := false;
+                jfirst_N84906 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -397,13 +397,13 @@ fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl 
                   raise JBreak
                 ) else ());
                 (if jisa (jclass (!l_item), jcid_GameConfigurationGauge) then (
-                  ignore (jm_update_1__hO (GameConfigurationUtil__s_getInstance_0 (), !l_item));
+                  ignore (jm_update_1__hO__xGameConfigurationGauge (GameConfigurationUtil__s_getInstance_0 (), !l_item));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
                 ) else (
                   (if jisa (jclass (!l_item), jcid_TextField) then (
-                    ignore (GameConfigurationTextInput__s_update_1__hO (!l_item));
+                    ignore (GameConfigurationTextInput__s_update_1__hO__xTextField (!l_item));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -440,7 +440,7 @@ fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl 
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_loadAll_1__hO (!l_keyValuePersistance, !l_abeClientInformation));
+                      ignore (jm_loadAll_1__hO__xAbeClientInformationInterface (!l_keyValuePersistance, !l_abeClientInformation));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
@@ -448,7 +448,7 @@ fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl 
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
-                          ignore (jm_save_2__hOO (!l_keyValuePersistance, !l_abeClientInformation, !l_hashtable));
+                          ignore (jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable (!l_keyValuePersistance, !l_abeClientInformation, !l_hashtable));
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
@@ -459,13 +459,13 @@ fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl 
                               let val l_integer = ref 0w0 in
                               (
                                 let val l_index = ref 0w0 in
-                                let val jfirst_N84577 = ref true in
+                                let val jfirst_N85683 = ref true in
                                 ((while true do (
                                     (
-                                      (if not (!jfirst_N84577) then (
+                                      (if not (!jfirst_N85683) then (
                                         l_index := (ji (((!l_index) + 0w1)))
                                       ) else ());
-                                      jfirst_N84577 := false;
+                                      jfirst_N85683 := false;
                                       (if not (jlt (!l_index, !l_size2)) then (
                                         raise JBreak
                                       ) else ());
@@ -473,7 +473,7 @@ fun GameOptionsForm__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl 
                                       (if ((!jexc) <> 0w0) then (
                                         raise JBreak
                                       ) else ());
-                                      ignore (jm_delete_2__hOI (!l_keyValuePersistance, !l_abeClientInformation, jm_intValue_0 (!l_integer)));
+                                      ignore (jm_delete_2__hOI__xAbeClientInformationInterface_int (!l_keyValuePersistance, !l_abeClientInformation, jm_intValue_0 (!l_integer)));
                                       (if ((!jexc) <> 0w0) then (
                                         raise JBreak
                                       ) else ())

@@ -76,7 +76,7 @@ fun HighScoresHelperBase__new_0 () : jl =
       end
     )
   end
-fun HighScoresHelperBase__m_setHighScoresArray_1__pA (this : jl, p_highScoresArrayP : jl) : jl =
+fun HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA (this : jl, p_highScoresArrayP : jl) : jl =
   let
     val this = ref this
     val p_highScoresArrayP = ref p_highScoresArrayP
@@ -132,7 +132,7 @@ fun HighScoresHelperBase__m_isAnyHighScores_0 (this : jl) : jl =
       )
     )
   end
-fun HighScoresHelperBase__m_setSelectedHighScores_1__pO (this : jl, p_selectedHighScores : jl) : jl =
+fun HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores (this : jl, p_selectedHighScores : jl) : jl =
   let
     val this = ref this
     val p_selectedHighScores = ref p_selectedHighScores

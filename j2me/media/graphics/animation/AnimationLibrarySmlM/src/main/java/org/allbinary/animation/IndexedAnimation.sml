@@ -168,7 +168,7 @@ fun IndexedAnimation__m_isLastFrame_0 (this : jl) : jl =
       )
     )
   end
-fun IndexedAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun IndexedAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -187,7 +187,7 @@ fun IndexedAnimation__m_getSequence_0 (this : jl) : jl =
       (PrimitiveIntUtil__s_getArrayInstance_0 ())
     )
   end
-fun IndexedAnimation__m_setState_1__pO (this : jl, p_indexedAnimation : jl) : jl =
+fun IndexedAnimation__m_setState_1__pO__xIndexedAnimation (this : jl, p_indexedAnimation : jl) : jl =
   let
     val this = ref this
     val p_indexedAnimation = ref p_indexedAnimation

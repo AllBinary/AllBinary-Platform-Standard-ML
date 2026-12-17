@@ -85,7 +85,7 @@ fun PathFindingNodeCostInfoFactoryBase__new_0 () : jl =
       end
     )
   end
-fun PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
+fun PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -109,7 +109,7 @@ fun PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL (this : jl, p_geograp
       end end end end end
     )
   end
-fun PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
+fun PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface

@@ -104,7 +104,7 @@ fun GameFeatureFormUtil__s_getInstance_0 () : jl =
       (GameFeatureFormUtil__sget_instance ())
     )
   end
-fun GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this : jl, p_hashtable : jl, p_name : jl, p_option : jl) : jl =
+fun GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int (this : jl, p_hashtable : jl, p_name : jl, p_option : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -123,7 +123,7 @@ fun GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this : jl, p_hashtable : jl, 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_list = ref (jm_get_1__hO (!l_hashtable, !l_name)) in
+          let val l_list = ref (jm_get_1__hO__xAny (!l_hashtable, !l_name)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -139,13 +139,13 @@ fun GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this : jl, p_hashtable : jl, 
               ) else (
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N80676 = ref true in
+                  let val jfirst_N81198 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N80676) then (
+                        (if not (!jfirst_N81198) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N80676 := false;
+                        jfirst_N81198 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());
@@ -165,7 +165,7 @@ fun GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this : jl, p_hashtable : jl, 
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+                        (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
                           ignore (jm_setSelectedIndex_2__hIZ (!l_choiceGroup, !l_index, 0w1));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
@@ -193,7 +193,7 @@ fun GameFeatureFormUtil__m_getChoiceGroup_3__pOSI (this : jl, p_hashtable : jl, 
       end end end end
     )
   end
-fun GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this : jl, p_form : jl, p_hashtable : jl, p_option : jl) : jl =
+fun GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int (this : jl, p_form : jl, p_hashtable : jl, p_option : jl) : jl =
   let
     val this = ref this
     val p_form = ref p_form
@@ -214,20 +214,20 @@ fun GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this : jl, p_form : jl, p_has
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_objectArray = ref (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
+          let val l_objectArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
             let val l_name = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N81493 = ref true in
+              let val jfirst_N82015 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N81493) then (
+                    (if not (!jfirst_N82015) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N81493 := false;
+                    jfirst_N82015 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -243,7 +243,7 @@ fun GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this : jl, p_form : jl, p_has
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_appendItem_2__hOO (GameFeatureFormUtil__uget_meUtil (!this), !l_form, jm_getChoiceGroup_3__hOSI (!this, !l_hashtable, !l_name, !l_option)));
+                    ignore (jm_appendItem_2__hOO (GameFeatureFormUtil__uget_meUtil (!this), !l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int (!this, !l_hashtable, !l_name, !l_option)));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -265,7 +265,7 @@ fun GameFeatureFormUtil__m_addChoiceGroup_3__pOOI (this : jl, p_form : jl, p_has
       end end end end
     )
   end
-fun GameFeatureFormUtil__m_setDefault_1__pO (this : jl, p_form : jl) : jl =
+fun GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm (this : jl, p_form : jl) : jl =
   let
     val this = ref this
     val p_form = ref p_form
@@ -278,13 +278,13 @@ fun GameFeatureFormUtil__m_setDefault_1__pO (this : jl, p_form : jl) : jl =
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N81983 = ref true in
+          let val jfirst_N82505 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N81983) then (
+                (if not (!jfirst_N82505) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N81983 := false;
+                jfirst_N82505 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -293,13 +293,13 @@ fun GameFeatureFormUtil__m_setDefault_1__pO (this : jl, p_form : jl) : jl =
                   raise JBreak
                 ) else ());
                 (if jisa (jclass (!l_item), jcid_GameConfigurationGauge) then (
-                  ignore (jm_setDefault_1__hO (GameConfigurationUtil__s_getInstance_0 (), !l_item));
+                  ignore (jm_setDefault_1__hO__xGameConfigurationGauge (GameConfigurationUtil__s_getInstance_0 (), !l_item));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
                 ) else (
                   (if jisa (jclass (!l_item), jcid_ChoiceGroup) then (
-                    ignore (jm_setDefault_1__hO (GameFeatureUtil__s_getInstance_0 (), !l_item));
+                    ignore (jm_setDefault_1__hO__xChoiceGroup (GameFeatureUtil__s_getInstance_0 (), !l_item));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())

@@ -99,7 +99,7 @@ fun NullTickable__s_getInstance_0 () : jl =
       (NullTickable__sget_SINGLETON ())
     )
   end
-fun NullTickable__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun NullTickable__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

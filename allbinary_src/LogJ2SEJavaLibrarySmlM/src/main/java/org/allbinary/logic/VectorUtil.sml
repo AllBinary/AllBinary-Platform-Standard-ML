@@ -93,7 +93,7 @@ fun VectorUtil__s_getInstance_0 () : jl =
       (VectorUtil__sget_instance ())
     )
   end
-fun VectorUtil__m_getSize_1__pO (this : jl, p_anyType : jl) : jl =
+fun VectorUtil__m_getSize_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -105,7 +105,7 @@ fun VectorUtil__m_getSize_1__pO (this : jl, p_anyType : jl) : jl =
       end end
     )
   end
-fun VectorUtil__m_elementAt_2__pOI (this : jl, p_anyType : jl, p_index : jl) : jl =
+fun VectorUtil__m_elementAt_2__pOI__xAny_int (this : jl, p_anyType : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType

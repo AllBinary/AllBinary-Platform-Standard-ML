@@ -65,7 +65,7 @@ fun PreciseConstantVelocityMovement__new_2 (p_basicDecimal : jl, p_velocityPrope
       end
     )
   end
-fun PreciseConstantVelocityMovement__m_init_3__pOII (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_speedBasicDecimal = ref p_speedBasicDecimal
@@ -80,7 +80,7 @@ fun PreciseConstantVelocityMovement__m_init_3__pOII (this : jl, p_speedBasicDeci
       end end end
     )
   end
-fun PreciseConstantVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer

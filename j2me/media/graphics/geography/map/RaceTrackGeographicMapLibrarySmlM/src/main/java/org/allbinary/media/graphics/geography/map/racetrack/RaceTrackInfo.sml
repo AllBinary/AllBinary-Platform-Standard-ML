@@ -108,7 +108,7 @@ fun RaceTrackInfo__m_getId_0 (this : jl) : jl =
       (RaceTrackInfo__uget_id (!this))
     )
   end
-fun RaceTrackInfo__m_setId_1__pO (this : jl, p_id : jl) : jl =
+fun RaceTrackInfo__m_setId_1__pO__xInteger (this : jl, p_id : jl) : jl =
   let
     val this = ref this
     val p_id = ref p_id
@@ -208,7 +208,7 @@ fun RaceTrackInfo__m_getForegroundBasicColor_0 (this : jl) : jl =
       (RaceTrackInfo__uget_foregroundBasicColor (!this))
     )
   end
-fun RaceTrackInfo__m_setForegroundBasicColor_1__pO (this : jl, p_foregroundBasicColor : jl) : jl =
+fun RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor (this : jl, p_foregroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_foregroundBasicColor = ref p_foregroundBasicColor
@@ -228,7 +228,7 @@ fun RaceTrackInfo__m_getBackgroundBasicColor_0 (this : jl) : jl =
       (RaceTrackInfo__uget_backgroundBasicColor (!this))
     )
   end
-fun RaceTrackInfo__m_setBackgroundBasicColor_1__pO (this : jl, p_backgroundBasicColor : jl) : jl =
+fun RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor (this : jl, p_backgroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_backgroundBasicColor = ref p_backgroundBasicColor
@@ -248,7 +248,7 @@ fun RaceTrackInfo__m_getRaceTrackFrictionProperties_0 (this : jl) : jl =
       (RaceTrackInfo__uget_raceTrackFrictionProperties (!this))
     )
   end
-fun RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO (this : jl, p_raceTrackFrictionProperties : jl) : jl =
+fun RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties (this : jl, p_raceTrackFrictionProperties : jl) : jl =
   let
     val this = ref this
     val p_raceTrackFrictionProperties = ref p_raceTrackFrictionProperties

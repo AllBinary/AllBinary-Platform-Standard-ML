@@ -100,14 +100,14 @@ fun DestroyEventCircularStaticPool__new_0 () : jl =
       end
     )
   end
-fun DestroyEventCircularStaticPool__m_init_1__pO (this : jl, p_combatGameCanvas : jl) : jl =
+fun DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas (this : jl, p_combatGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_combatGameCanvas = ref p_combatGameCanvas
   in
     (
       let val l_combatGameCanvas = ref (!p_combatGameCanvas) in
-      ignore (jm_initAllBinaryEventCircularPool_1__hO (DestroyEventCircularStaticPool__uget_EVENT_POOL (!this), DestroyEventFactory__new_1 (!l_combatGameCanvas)));
+      ignore (jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory (DestroyEventCircularStaticPool__uget_EVENT_POOL (!this), DestroyEventFactory__new_1 (!l_combatGameCanvas)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -116,7 +116,7 @@ fun DestroyEventCircularStaticPool__m_init_1__pO (this : jl, p_combatGameCanvas 
       end
     )
   end
-fun DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -127,7 +127,7 @@ fun DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO (this : jl, p_la
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setLayerInterfaceForCircularStaticPool_1__hO (!l_destroyedEvent, !l_layerInterface));
+        ignore (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer (!l_destroyedEvent, !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

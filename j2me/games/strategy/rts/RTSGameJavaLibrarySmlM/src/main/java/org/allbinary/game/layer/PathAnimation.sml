@@ -101,7 +101,7 @@ fun PathAnimation__new_2 (p_pathFindingLayer : jl, p_linePathAnimation : jl) : j
       end
     )
   end
-fun PathAnimation__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -121,7 +121,7 @@ fun PathAnimation__m_nextFrame_0 (this : jl) : jl =
       0w0
     )
   end
-fun PathAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun PathAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -168,13 +168,13 @@ fun PathAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y 
                 let val l_start = ref (ji (((!l_size) - 0w2))) in
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N76923 = ref true in
+                  let val jfirst_N76938 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N76923) then (
+                        (if not (!jfirst_N76938) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N76923 := false;
+                        jfirst_N76938 := false;
                         (if not (jlt (!l_index, ji (((!l_size) - 0w1)))) then (
                           raise JBreak
                         ) else ());
@@ -188,7 +188,7 @@ fun PathAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y 
                             raise JBreak
                           ) else ())
                         ) else (
-                          (if (jm_isVisited_1__hO (!l_geographicMapCellHistory, !l_geographicMapCellPosition) <> 0w0) then (
+                          (if (jm_isVisited_1__hO__xGeographicMapCellPosition (!l_geographicMapCellHistory, !l_geographicMapCellPosition) <> 0w0) then (
                             ignore (jm_setBasicColorP_1__hO (!this, PathAnimation__uget_endColor (!this)));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
@@ -224,7 +224,7 @@ fun PathAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y 
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        ignore (jm_paint_4__hOOOO (PathAnimation__uget_linePathAnimation (!this), !l_graphics, !l_point, !l_nextPoint, !l_tiledLayer));
+                        ignore (jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer (PathAnimation__uget_linePathAnimation (!this), !l_graphics, !l_point, !l_nextPoint, !l_tiledLayer));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ())

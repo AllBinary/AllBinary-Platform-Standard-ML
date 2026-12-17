@@ -104,7 +104,7 @@ fun PaintableToImageUtil__s_getImage_3__pOII (p_paintableInterface : jl, p_width
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paint_1__hO (!l_paintableInterface, !l_graphics));
+          ignore (jm_paint_1__hO__xGraphics (!l_paintableInterface, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

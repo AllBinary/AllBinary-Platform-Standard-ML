@@ -85,7 +85,7 @@ fun LayerBounds__m_getRectangleP_0 (this : jl) : jl =
       (LayerBounds__uget_rectangle (!this))
     )
   end
-fun LayerBounds__m_visit_1__pO (this : jl, p_boundsVisitorInterface : jl) : jl =
+fun LayerBounds__m_visit_1__pO__xBoundsVisitorInterface (this : jl, p_boundsVisitorInterface : jl) : jl =
   let
     val this = ref this
     val p_boundsVisitorInterface = ref p_boundsVisitorInterface
@@ -96,7 +96,7 @@ fun LayerBounds__m_visit_1__pO (this : jl, p_boundsVisitorInterface : jl) : jl =
       end
     )
   end
-fun LayerBounds__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -112,7 +112,7 @@ fun LayerBounds__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun LayerBounds__m_onBoundsChangeEvent_1__pO (this : jl, p_boundsChangeEvent : jl) : jl =
+fun LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent (this : jl, p_boundsChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_boundsChangeEvent = ref p_boundsChangeEvent

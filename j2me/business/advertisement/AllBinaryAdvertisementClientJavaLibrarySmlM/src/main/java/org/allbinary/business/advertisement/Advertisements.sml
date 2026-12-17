@@ -81,7 +81,7 @@ fun Advertisements__new_0 () : jl =
       end
     )
   end
-fun Advertisements__m_addPage_1__pO (this : jl, p_advertisementProcessorInterface : jl) : jl =
+fun Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface (this : jl, p_advertisementProcessorInterface : jl) : jl =
   let
     val this = ref this
     val p_advertisementProcessorInterface = ref p_advertisementProcessorInterface
@@ -89,8 +89,8 @@ fun Advertisements__m_addPage_1__pO (this : jl, p_advertisementProcessorInterfac
   in
     (jres := (
       let val l_advertisementProcessorInterface = ref (!p_advertisementProcessorInterface) in
-      (if ((jm_contains_1__hO (Advertisements__uget_pageList (!this), !l_advertisementProcessorInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (Advertisements__uget_pageList (!this), !l_advertisementProcessorInterface));
+      (if ((jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList (!this), !l_advertisementProcessorInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_pageList (!this), !l_advertisementProcessorInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -197,7 +197,7 @@ fun Advertisements__m_stopAllPage_0 (this : jl) : jl =
       )
     )
   end
-fun Advertisements__m_addBanner_1__pO (this : jl, p_advertisementProcessorInterface : jl) : jl =
+fun Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface (this : jl, p_advertisementProcessorInterface : jl) : jl =
   let
     val this = ref this
     val p_advertisementProcessorInterface = ref p_advertisementProcessorInterface
@@ -205,8 +205,8 @@ fun Advertisements__m_addBanner_1__pO (this : jl, p_advertisementProcessorInterf
   in
     (jres := (
       let val l_advertisementProcessorInterface = ref (!p_advertisementProcessorInterface) in
-      (if ((jm_contains_1__hO (Advertisements__uget_bannerList (!this), !l_advertisementProcessorInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (Advertisements__uget_bannerList (!this), !l_advertisementProcessorInterface));
+      (if ((jm_contains_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList (!this), !l_advertisementProcessorInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xAdvertisementProcessorInterface (Advertisements__uget_bannerList (!this), !l_advertisementProcessorInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

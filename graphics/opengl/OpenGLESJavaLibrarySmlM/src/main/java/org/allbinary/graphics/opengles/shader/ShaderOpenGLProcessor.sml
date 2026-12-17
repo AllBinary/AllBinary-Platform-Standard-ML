@@ -52,7 +52,7 @@ fun ShaderOpenGLProcessor__new_0 () : jl =
       end
     )
   end
-fun ShaderOpenGLProcessor__m_process0_1__pO (this : jl, p_gl : jl) : jl =
+fun ShaderOpenGLProcessor__m_process0_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -63,7 +63,7 @@ fun ShaderOpenGLProcessor__m_process0_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun ShaderOpenGLProcessor__m_process1_1__pO (this : jl, p_gl : jl) : jl =
+fun ShaderOpenGLProcessor__m_process1_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -74,7 +74,7 @@ fun ShaderOpenGLProcessor__m_process1_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun ShaderOpenGLProcessor__m_process_1__pO (this : jl, p_gl : jl) : jl =
+fun ShaderOpenGLProcessor__m_process_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -85,7 +85,7 @@ fun ShaderOpenGLProcessor__m_process_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun ShaderOpenGLProcessor__m_process2_1__pO (this : jl, p_gl : jl) : jl =
+fun ShaderOpenGLProcessor__m_process2_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -96,7 +96,7 @@ fun ShaderOpenGLProcessor__m_process2_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun ShaderOpenGLProcessor__m_process3_1__pO (this : jl, p_gl : jl) : jl =
+fun ShaderOpenGLProcessor__m_process3_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

@@ -130,7 +130,7 @@ fun GeographicMapCellPosition__m_getMidPoint_0 (this : jl) : jl =
       (GeographicMapCellPosition__uget_midPoint (!this))
     )
   end
-fun GeographicMapCellPosition__m_setMidPoint_1__pO (this : jl, p_midPoint : jl) : jl =
+fun GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint (this : jl, p_midPoint : jl) : jl =
   let
     val this = ref this
     val p_midPoint = ref p_midPoint

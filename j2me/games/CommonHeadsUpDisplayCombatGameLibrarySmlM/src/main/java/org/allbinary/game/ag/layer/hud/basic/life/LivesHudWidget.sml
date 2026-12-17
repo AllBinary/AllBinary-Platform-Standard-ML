@@ -99,14 +99,14 @@ fun LivesHudWidget__new_4 (p_animationInterface : jl, p_lifeInterface : jl, p_lo
       end
     )
   end
-fun LivesHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun LivesHudWidget__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (BasicHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+      ignore (BasicHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -145,14 +145,14 @@ fun LivesHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl 
       end
     )
   end
-fun LivesHudWidget__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChangeEvent : jl) : jl =
+fun LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEvent = ref p_displayChangeEvent
   in
     (
       let val l_displayChangeEvent = ref (!p_displayChangeEvent) in
-      ignore (BasicHud__m_onDisplayChangeEvent_1__hO (!this, !l_displayChangeEvent));
+      ignore (BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent (!this, !l_displayChangeEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -179,14 +179,14 @@ fun LivesHudWidget__m_setX_1__pI (this : jl, p_x : jl) : jl =
       end
     )
   end
-fun LivesHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun LivesHudWidget__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (LivesHudWidget__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (LivesHudWidget__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -199,7 +199,7 @@ fun LivesHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                 (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_paintXY_3__hOII (LivesHudWidget__uget_animationInterface (!this), !l_graphics, jr_aget (LivesHudWidget__uget_xArray (!this), !l_index), jm_getY_0 (!this)));
+                ignore (jm_paintXY_3__hOII__xGraphics_int_int (LivesHudWidget__uget_animationInterface (!this), !l_graphics, jr_aget (LivesHudWidget__uget_xArray (!this), !l_index), jm_getY_0 (!this)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -216,7 +216,7 @@ fun LivesHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun LivesHudWidget__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun LivesHudWidget__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

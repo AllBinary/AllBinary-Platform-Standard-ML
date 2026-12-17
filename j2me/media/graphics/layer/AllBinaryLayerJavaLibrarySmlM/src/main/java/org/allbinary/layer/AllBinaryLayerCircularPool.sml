@@ -66,7 +66,7 @@ fun AllBinaryLayerCircularPool__new_0 () : jl =
       end
     )
   end
-fun AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI (this : jl, p_allbinaryLayerFactoryInterface : jl, p_total : jl) : jl =
+fun AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int (this : jl, p_allbinaryLayerFactoryInterface : jl, p_total : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerFactoryInterface = ref p_allbinaryLayerFactoryInterface

@@ -168,7 +168,7 @@ fun ProgressCanvas__new_3 (p_title : jl, p_backgroundBasicColor : jl, p_foregrou
       end
     )
   end
-fun ProgressCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun ProgressCanvas__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -194,7 +194,7 @@ fun ProgressCanvas__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl 
       end end
     )
   end
-fun ProgressCanvas__m_init_1__pO (this : jl, p_gameMidlet : jl) : jl =
+fun ProgressCanvas__m_init_1__pO__xAllBinaryMidlet (this : jl, p_gameMidlet : jl) : jl =
   let
     val this = ref this
     val p_gameMidlet = ref p_gameMidlet
@@ -206,7 +206,7 @@ fun ProgressCanvas__m_init_1__pO (this : jl, p_gameMidlet : jl) : jl =
       end
     )
   end
-fun ProgressCanvas__m_update_1__pO (this : jl, p_graphics : jl) : jl =
+fun ProgressCanvas__m_update_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -217,7 +217,7 @@ fun ProgressCanvas__m_update_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun ProgressCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun ProgressCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -527,14 +527,14 @@ fun ProgressCanvas__m_setValue_1__pI (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun ProgressCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun ProgressCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (ProgressCanvas__uget_paintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (ProgressCanvas__uget_paintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -543,14 +543,14 @@ fun ProgressCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun ProgressCanvas__m_paint2_1__pO (this : jl, p_graphics : jl) : jl =
+fun ProgressCanvas__m_paint2_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (ProgressCanvas__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (ProgressCanvas__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -562,7 +562,7 @@ fun ProgressCanvas__m_paint2_1__pO (this : jl, p_graphics : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paintXY_3__hOII (ProgressCanvas__uget_gauge (!this), !l_graphics, 0w0, 0w0));
+            ignore (jm_paintXY_3__hOII__xGraphics_int_int (ProgressCanvas__uget_gauge (!this), !l_graphics, 0w0, 0w0));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -575,7 +575,7 @@ fun ProgressCanvas__m_paint2_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun ProgressCanvas__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun ProgressCanvas__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

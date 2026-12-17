@@ -105,7 +105,7 @@ fun NoHighScoresFactory__new_0 () : jl =
       end
     )
   end
-fun NoHighScoresFactory__m_fetchHighScores_2__pOO (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
+fun NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this : jl, p_gameInfo : jl, p_highScoresResultsListener : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo

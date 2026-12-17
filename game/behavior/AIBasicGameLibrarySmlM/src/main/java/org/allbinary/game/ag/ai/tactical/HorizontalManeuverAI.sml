@@ -80,7 +80,7 @@ fun HorizontalManeuverAI__new_2 (p_ownerLayerInterface : jl, p_gameInput : jl) :
       end
     )
   end
-fun HorizontalManeuverAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

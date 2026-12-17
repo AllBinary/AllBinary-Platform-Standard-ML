@@ -269,7 +269,7 @@ fun NullGameCanvas__m_unPause_0 (this : jl) : jl =
       )
     )
   end
-fun NullGameCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun NullGameCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -280,7 +280,7 @@ fun NullGameCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+        ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -301,7 +301,7 @@ fun NullGameCanvas__m_buildGameInit_1__pZ (this : jl, p_isProgress : jl) : jl =
       end
     )
   end
-fun NullGameCanvas__m_draw_1__pO (this : jl, p_graphics : jl) : jl =
+fun NullGameCanvas__m_draw_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

@@ -85,7 +85,7 @@ fun FontDebugBase__s_getInstance_0 () : jl =
       (FontDebugBase__sget_instanceBase ())
     )
   end
-fun FontDebugBase__m_debugMetrics_4__pODOO (this : jl, p_currentFont : jl, p_convertedTextSize : jl, p_displayMetrics : jl, p_stringBuffer : jl) : jl =
+fun FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker (this : jl, p_currentFont : jl, p_convertedTextSize : jl, p_displayMetrics : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_currentFont = ref p_currentFont
@@ -102,7 +102,7 @@ fun FontDebugBase__m_debugMetrics_4__pODOO (this : jl, p_currentFont : jl, p_con
       end end end end
     )
   end
-fun FontDebugBase__m_debugDpi_2__pIO (this : jl, p_densityDpi : jl, p_stringBuffer : jl) : jl =
+fun FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker (this : jl, p_densityDpi : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_densityDpi = ref p_densityDpi
@@ -115,7 +115,7 @@ fun FontDebugBase__m_debugDpi_2__pIO (this : jl, p_densityDpi : jl, p_stringBuff
       end end
     )
   end
-fun FontDebugBase__m_debugDimension_4__pODIO (this : jl, p_currentFont : jl, p_convertedTextSize : jl, p_longestDimensionTotalPixels : jl, p_stringBuffer : jl) : jl =
+fun FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker (this : jl, p_currentFont : jl, p_convertedTextSize : jl, p_longestDimensionTotalPixels : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_currentFont = ref p_currentFont

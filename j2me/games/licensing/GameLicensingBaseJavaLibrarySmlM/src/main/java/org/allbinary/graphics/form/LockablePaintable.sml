@@ -77,7 +77,7 @@ fun LockablePaintable__new_1 (p_lockedIndex : jl) : jl =
       end
     )
   end
-fun LockablePaintable__m_paint_4__pOIII (this : jl, p_graphics : jl, p_currentIndex : jl, p_x : jl, p_y : jl) : jl =
+fun LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_currentIndex : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -92,7 +92,7 @@ fun LockablePaintable__m_paint_4__pOIII (this : jl, p_graphics : jl, p_currentIn
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
       (if ((jm_isLocked_0 (LockedUtil__s_getInstance_0 ()) <> 0w0) andalso jge (!l_currentIndex, jm_getLockedIndex_0 (!this))) then (
-        ignore (jm_paintXY_3__hOII (jm_getAnimation_0 (!this), !l_graphics, !l_x, !l_y));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 (!this), !l_graphics, !l_x, !l_y));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

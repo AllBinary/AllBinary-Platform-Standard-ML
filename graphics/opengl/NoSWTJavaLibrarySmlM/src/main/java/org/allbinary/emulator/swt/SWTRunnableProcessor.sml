@@ -93,7 +93,7 @@ fun SWTRunnableProcessor__s_getInstance_0 () : jl =
       (SWTRunnableProcessor__sget_instanceR ())
     )
   end
-fun SWTRunnableProcessor__m_process_1__pO (this : jl, p_display : jl) : jl =
+fun SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay (this : jl, p_display : jl) : jl =
   let
     val this = ref this
     val p_display = ref p_display

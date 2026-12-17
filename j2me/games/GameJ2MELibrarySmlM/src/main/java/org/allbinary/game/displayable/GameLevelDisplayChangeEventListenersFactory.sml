@@ -99,18 +99,18 @@ fun GameLevelDisplayChangeEventListenersFactory__s_getInstance_0 () : jl =
       (GameLevelDisplayChangeEventListenersFactory__sget_instance ())
     )
   end
-fun GameLevelDisplayChangeEventListenersFactory__m_add_1__pO (this : jl, p_displayChangeEventListener : jl) : jl =
+fun GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener (this : jl, p_displayChangeEventListener : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEventListener = ref p_displayChangeEventListener
   in
     (
       let val l_displayChangeEventListener = ref (!p_displayChangeEventListener) in
-      ignore (jm_add_1__hO (GameLevelDisplayChangeEventListenersFactory__uget_list (!this), !l_displayChangeEventListener));
+      ignore (jm_add_1__hO__xDisplayChangeEventListener (GameLevelDisplayChangeEventListenersFactory__uget_list (!this), !l_displayChangeEventListener));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addListenerInterface_1__hO (DisplayChangeEventHandler__s_getInstance_0 (), !l_displayChangeEventListener));
+        ignore (jm_addListenerInterface_1__hO__xDisplayChangeEventListener (DisplayChangeEventHandler__s_getInstance_0 (), !l_displayChangeEventListener));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -143,7 +143,7 @@ fun GameLevelDisplayChangeEventListenersFactory__m_clear_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_removeListener_1__hO (!l_displayChangeEventHandler, !l_displayChangeEventListener));
+                ignore (jm_removeListener_1__hO__xDisplayChangeEventListener (!l_displayChangeEventHandler, !l_displayChangeEventListener));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

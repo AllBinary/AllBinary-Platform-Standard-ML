@@ -86,7 +86,7 @@ fun BaseChangedGameFeatureListener__new_0 () : jl =
       end
     )
   end
-fun BaseChangedGameFeatureListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -102,7 +102,7 @@ fun BaseChangedGameFeatureListener__m_onEvent_1__pO (this : jl, p_eventObject : 
       end
     )
   end
-fun BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (this : jl, p_gameFeatureEvent : jl) : jl =
+fun BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent (this : jl, p_gameFeatureEvent : jl) : jl =
   let
     val this = ref this
     val p_gameFeatureEvent = ref p_gameFeatureEvent
@@ -128,14 +128,14 @@ fun BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (this : jl, p_ga
       end
     )
   end
-fun BaseChangedGameFeatureListener__m_add_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun BaseChangedGameFeatureListener__m_add_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
   in
     (
       let val l_gameFeature = ref (!p_gameFeature) in
-      ignore (jm_add_1__hO (BaseChangedGameFeatureListener__uget_list (!this), !l_gameFeature));
+      ignore (jm_add_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list (!this), !l_gameFeature));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -144,14 +144,14 @@ fun BaseChangedGameFeatureListener__m_add_1__pO (this : jl, p_gameFeature : jl) 
       end
     )
   end
-fun BaseChangedGameFeatureListener__m_remove_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun BaseChangedGameFeatureListener__m_remove_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
   in
     (
       let val l_gameFeature = ref (!p_gameFeature) in
-      ignore (jm_remove_1__hO (BaseChangedGameFeatureListener__uget_list (!this), !l_gameFeature));
+      ignore (jm_remove_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list (!this), !l_gameFeature));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -180,14 +180,14 @@ fun BaseChangedGameFeatureListener__m_setChanged_1__pZ (this : jl, p_initialized
     )) handle JRet => ();
     !jres
   end
-fun BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
   in
     (
       let val l_gameFeature = ref (!p_gameFeature) in
-      let val l_isChanged = ref (jm_contains_1__hO (BaseChangedGameFeatureListener__uget_list (!this), !l_gameFeature)) in
+      let val l_isChanged = ref (jm_contains_1__hO__xFeature (BaseChangedGameFeatureListener__uget_list (!this), !l_gameFeature)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -199,7 +199,7 @@ fun BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this : jl, p_gameF
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_gameFeature)));
+            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xFeature (StringUtil__s_getInstance_0 (), !l_gameFeature)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -207,7 +207,7 @@ fun BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this : jl, p_gameF
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_appendboolean_1__hZ (!l_stringBuffer, jm_isFeature_1__hO (Features__s_getInstance_0 (), !l_gameFeature)));
+                ignore (jm_appendboolean_1__hZ (!l_stringBuffer, jm_isFeature_1__hO__xFeature (Features__s_getInstance_0 (), !l_gameFeature)));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (

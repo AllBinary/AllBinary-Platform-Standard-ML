@@ -99,7 +99,7 @@ fun CamelCaseUtil__s_getInstance_0 () : jl =
       (CamelCaseUtil__sget_instance ())
     )
   end
-fun CamelCaseUtil__m_getAsCamelCase_2__pSO (this : jl, p_string : jl, p_stringBuilder : jl) : jl =
+fun CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker (this : jl, p_string : jl, p_stringBuilder : jl) : jl =
   let
     val this = ref this
     val p_string = ref p_string
@@ -124,7 +124,7 @@ fun CamelCaseUtil__m_getAsCamelCase_2__pSO (this : jl, p_string : jl, p_stringBu
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_getTokensFromString_2__hSO (!l_tokenizer, !l_string, !l_list));
+              ignore (jm_getTokensFromString_2__hSO__xString_BasicArrayList (!l_tokenizer, !l_string, !l_list));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -135,13 +135,13 @@ fun CamelCaseUtil__m_getAsCamelCase_2__pSO (this : jl, p_string : jl, p_stringBu
                   let val l_word = ref 0w0 in
                   (
                     let val l_i = ref 0w0 in
-                    let val jfirst_N68086 = ref true in
+                    let val jfirst_N69269 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N68086) then (
+                          (if not (!jfirst_N69269) then (
                             l_i := (ji (((!l_i) + 0w1)))
                           ) else ());
-                          jfirst_N68086 := false;
+                          jfirst_N69269 := false;
                           (if not (jlt (!l_i, !l_size)) then (
                             raise JBreak
                           ) else ());

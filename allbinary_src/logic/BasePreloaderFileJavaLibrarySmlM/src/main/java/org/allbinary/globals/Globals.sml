@@ -100,7 +100,7 @@ fun Globals__new_0 () : jl =
       end
     )
   end
-fun Globals__m_init_2__pOS (this : jl, p_classLoader : jl, p_pathString : jl) : jl =
+fun Globals__m_init_2__pOS__xClassLoader_String (this : jl, p_classLoader : jl, p_pathString : jl) : jl =
   let
     val this = ref this
     val p_classLoader = ref p_classLoader
@@ -122,11 +122,11 @@ fun Globals__m_init_2__pOS (this : jl, p_classLoader : jl, p_pathString : jl) : 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (URLGLOBALS__s_init_1__hO (!l_appUrlGlobals));
+            ignore (URLGLOBALS__s_init_1__hO__xAppUrlGlobals (!l_appUrlGlobals));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (WebappClassLoaderInfo__s_setLoader_1__hO (!l_classLoader));
+              ignore (WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader (!l_classLoader));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (

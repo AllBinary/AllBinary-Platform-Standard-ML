@@ -65,7 +65,7 @@ fun MotionInputMappingEventListener__new_0 () : jl =
       end
     )
   end
-fun MotionInputMappingEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -81,7 +81,7 @@ fun MotionInputMappingEventListener__m_onEvent_1__pO (this : jl, p_eventObject :
       end
     )
   end
-fun MotionInputMappingEventListener__m_onInputMappingEvent_1__pO (this : jl, p_inputMappingEvent : jl) : jl =
+fun MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent (this : jl, p_inputMappingEvent : jl) : jl =
   let
     val this = ref this
     val p_inputMappingEvent = ref p_inputMappingEvent

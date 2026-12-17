@@ -104,7 +104,7 @@ fun BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII (this : jl, p_ma
                 (if not (jge (!l_index, BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths (!this))) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list (!this), BasicArrayListS__new_1 (!l_maxPaths)));
+                ignore (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathsCacheFactory__uget_list (!this), BasicArrayListS__new_1 (!l_maxPaths)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -135,7 +135,7 @@ fun BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 (this : jl) : jl 
       )
     )
   end
-fun BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this : jl, p_list : jl) : jl =
+fun BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -154,7 +154,7 @@ fun BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this : jl, p_
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_release_1__hO (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 (), jm_get_1__hI (!l_list, !l_index)));
+              ignore (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 (), jm_get_1__hI (!l_list, !l_index)));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -169,7 +169,7 @@ fun BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this : jl, p_
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (BasicGeographicMapExtractedPathsCacheFactory__uget_list (!this), !l_list));
+          ignore (jm_add_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathsCacheFactory__uget_list (!this), !l_list));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

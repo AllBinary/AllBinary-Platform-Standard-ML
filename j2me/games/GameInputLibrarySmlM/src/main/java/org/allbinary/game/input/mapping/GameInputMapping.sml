@@ -66,7 +66,7 @@ fun GameInputMapping__init_2 (this : jl, p_name : jl, p_gameKey : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setGameKey_1__hO (!this, !l_gameKey));
+          ignore (jm_setGameKey_1__hO__xGameKey (!this, !l_gameKey));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -94,7 +94,7 @@ fun GameInputMapping__new_2 (p_name : jl, p_gameKey : jl) : jl =
       end
     )
   end
-fun GameInputMapping__m_setGameKey_1__pO (this : jl, p_gameKey : jl) : jl =
+fun GameInputMapping__m_setGameKey_1__pO__xGameKey (this : jl, p_gameKey : jl) : jl =
   let
     val this = ref this
     val p_gameKey = ref p_gameKey

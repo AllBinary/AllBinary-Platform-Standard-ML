@@ -76,7 +76,7 @@ fun InputMappingEvent__new_1 (p_anyType : jl) : jl =
       end
     )
   end
-fun InputMappingEvent__m_setInputToGameKeyMapping_1__pO (this : jl, p_inputToGameKeyMapping : jl) : jl =
+fun InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping (this : jl, p_inputToGameKeyMapping : jl) : jl =
   let
     val this = ref this
     val p_inputToGameKeyMapping = ref p_inputToGameKeyMapping

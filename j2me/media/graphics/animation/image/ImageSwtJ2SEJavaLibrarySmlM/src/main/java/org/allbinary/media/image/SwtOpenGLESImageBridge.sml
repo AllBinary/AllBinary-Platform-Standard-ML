@@ -61,7 +61,7 @@ fun SwtOpenGLESImageBridge__s_addImage_2__pOO (p_util : jl, p_image : jl) : jl =
       ignore (SwtOpenGLESImageBridge__clinit ());
       let val l_util = ref (!p_util) in
       let val l_image = ref (!p_image) in
-      (jm_addImage_1__hO (!l_util, !l_image))
+      (jm_addImage_1__hO__xImage (!l_util, !l_image))
       end end
     )
   end
@@ -74,7 +74,7 @@ fun SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO (p_util : jl, p_image : jl)
       ignore (SwtOpenGLESImageBridge__clinit ());
       let val l_util = ref (!p_util) in
       let val l_image = ref (!p_image) in
-      (jm_isCustomScaling_1__hO (!l_util, !l_image))
+      (jm_isCustomScaling_1__hO__xImage (!l_util, !l_image))
       end end
     )
   end

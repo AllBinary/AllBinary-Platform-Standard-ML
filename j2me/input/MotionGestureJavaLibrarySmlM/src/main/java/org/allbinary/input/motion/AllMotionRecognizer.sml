@@ -158,7 +158,7 @@ fun AllMotionRecognizer__m_processStartMotionEvent_4__pIIII (this : jl, p_x : jl
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_processPressedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+        ignore (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -199,7 +199,7 @@ fun AllMotionRecognizer__m_processEndMotionEvent_4__pIIII (this : jl, p_x : jl, 
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_processReleasedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+        ignore (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -246,7 +246,7 @@ fun AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII (this : jl, p_x : 
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_processDraggedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+        ignore (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -286,7 +286,7 @@ fun AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII (this : jl, p_x : jl
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_processMovedMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+        ignore (jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -322,7 +322,7 @@ fun AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII (this : jl, p_x :
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_processScrolledMotionEvent_3__hOII (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
+            ignore (jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int (AllMotionRecognizer__uget_motionGestureRecognizer (!this), !l_point, !l_deviceId, !l_modifiers));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

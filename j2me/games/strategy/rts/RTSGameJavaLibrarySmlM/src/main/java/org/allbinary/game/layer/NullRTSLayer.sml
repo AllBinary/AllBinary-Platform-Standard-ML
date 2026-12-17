@@ -98,7 +98,7 @@ fun NullRTSLayer__m_getName_0 (this : jl) : jl =
       )
     )
   end
-fun NullRTSLayer__m_processInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -153,7 +153,7 @@ fun NullRTSLayer__m_getCurrentScrollSelectionForm_0 (this : jl) : jl =
       )
     )
   end
-fun NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO (this : jl, p_currentScrollSelectionForm : jl) : jl =
+fun NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm (this : jl, p_currentScrollSelectionForm : jl) : jl =
   let
     val this = ref this
     val p_currentScrollSelectionForm = ref p_currentScrollSelectionForm
@@ -195,7 +195,7 @@ fun NullRTSLayer__m_getPlayerGameInput_0 (this : jl) : jl =
       )
     )
   end
-fun NullRTSLayer__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -211,7 +211,7 @@ fun NullRTSLayer__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun NullRTSLayer__m_onDestroyed_1__pO (this : jl, p_destroyedEvent : jl) : jl =
+fun NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent (this : jl, p_destroyedEvent : jl) : jl =
   let
     val this = ref this
     val p_destroyedEvent = ref p_destroyedEvent
@@ -227,7 +227,7 @@ fun NullRTSLayer__m_onDestroyed_1__pO (this : jl, p_destroyedEvent : jl) : jl =
       end
     )
   end
-fun NullRTSLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -264,7 +264,7 @@ fun NullRTSLayer__m_getRTSFormInput_0 (this : jl) : jl =
       (NullRTSFormInputFactory__s_getInstance_0 ())
     )
   end
-fun NullRTSLayer__m_add_1__pO (this : jl, p_sound : jl) : jl =
+fun NullRTSLayer__m_add_1__pO__xSound (this : jl, p_sound : jl) : jl =
   let
     val this = ref this
     val p_sound = ref p_sound

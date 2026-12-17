@@ -85,7 +85,7 @@ fun NullRecordComparator__new_0 () : jl =
       end
     )
   end
-fun NullRecordComparator__m_compare_2__pAA (this : jl, p_rec1 : jl, p_rec2 : jl) : jl =
+fun NullRecordComparator__m_compare_2__pAA__xbyteA_byteA (this : jl, p_rec1 : jl, p_rec2 : jl) : jl =
   let
     val this = ref this
     val p_rec1 = ref p_rec1

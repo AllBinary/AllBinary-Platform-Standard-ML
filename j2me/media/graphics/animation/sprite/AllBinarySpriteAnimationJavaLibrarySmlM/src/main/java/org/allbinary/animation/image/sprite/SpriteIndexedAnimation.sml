@@ -99,7 +99,7 @@ fun SpriteIndexedAnimation__m_getAnimationSize_0 (this : jl) : jl =
       (jm_getSize_0 (!this))
     )
   end
-fun SpriteIndexedAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -108,13 +108,13 @@ fun SpriteIndexedAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl
       let val l_basicColor = ref (!p_basicColor) in
       (
         let val l_index = ref 0w0 in
-        let val jfirst_N73762 = ref true in
+        let val jfirst_N73789 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N73762) then (
+              (if not (!jfirst_N73789) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N73762 := false;
+              jfirst_N73789 := false;
               (if not (jlt (!l_index, jr_alen (SpriteIndexedAnimation__uget_basicColorArray (!this)))) then (
                 raise JBreak
               ) else ());
@@ -149,7 +149,7 @@ fun SpriteIndexedAnimation__m_getBasicColorP_0 (this : jl) : jl =
       )
     )
   end
-fun SpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_graphics : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
+fun SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -170,7 +170,7 @@ fun SpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_graphics : jl, p
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite (!this), !l_graphics));
+          ignore (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite (!this), !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -181,7 +181,7 @@ fun SpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_graphics : jl, p
       end end end end
     )
   end
-fun SpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -196,7 +196,7 @@ fun SpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -206,14 +206,14 @@ fun SpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x :
       end end end
     )
   end
-fun SpriteIndexedAnimation__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun SpriteIndexedAnimation__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (SpriteIndexedAnimation__uget_sprite (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (SpriteIndexedAnimation__uget_sprite (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -300,7 +300,7 @@ fun SpriteIndexedAnimation__m_getLastFrame_0 (this : jl) : jl =
       (jm_getSize_0 (!this))
     )
   end
-fun SpriteIndexedAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun SpriteIndexedAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence

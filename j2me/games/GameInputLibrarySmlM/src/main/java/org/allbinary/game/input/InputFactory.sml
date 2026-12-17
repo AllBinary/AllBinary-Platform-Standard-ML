@@ -164,7 +164,7 @@ fun InputFactory__new_0 () : jl =
       end
     )
   end
-fun InputFactory__m_add_2__pIO (this : jl, p_id : jl, p_input : jl) : jl =
+fun InputFactory__m_add_2__pIO__xint_Input (this : jl, p_id : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_id = ref p_id

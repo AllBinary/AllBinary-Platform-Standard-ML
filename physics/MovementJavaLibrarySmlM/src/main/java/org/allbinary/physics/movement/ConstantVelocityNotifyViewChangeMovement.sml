@@ -78,7 +78,7 @@ fun ConstantVelocityNotifyViewChangeMovement__new_0 () : jl =
       end
     )
   end
-fun ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_speedBasicDecimal = ref p_speedBasicDecimal
@@ -104,7 +104,7 @@ fun ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (this : jl, p_speed
       end end end end
     )
   end
-fun ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (this : jl, p_layer : jl, p_radius : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (this : jl, p_layer : jl, p_radius : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -149,7 +149,7 @@ fun ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (this
       end end end end end
     )
   end
-fun ConstantVelocityNotifyViewChangeMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer

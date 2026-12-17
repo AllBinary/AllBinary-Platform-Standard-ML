@@ -110,7 +110,7 @@ fun KeySpecFactory__new_0 () : jl =
       end
     )
   end
-fun KeySpecFactory__m_getInstance_2__pSA (this : jl, p_algorithm : jl, p_keyData : jl) : jl =
+fun KeySpecFactory__m_getInstance_2__pSA__xString_byteA (this : jl, p_algorithm : jl, p_keyData : jl) : jl =
   let
     val this = ref this
     val p_algorithm = ref p_algorithm

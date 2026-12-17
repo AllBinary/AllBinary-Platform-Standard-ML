@@ -65,7 +65,7 @@ fun DiveAndDirectionalTrackingAIFactory__new_0 () : jl =
       end
     )
   end
-fun DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this : jl, p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
+fun DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this : jl, p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -77,7 +77,7 @@ fun DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this : jl, p_has
       let val l_hashtable = ref (!p_hashtable) in
       let val l_ownerLayerInterface = ref (!p_ownerLayerInterface) in
       let val l_gameInput = ref (!p_gameInput) in
-      let val l_visitorCanBeNull = ref (jm_get_1__hO (!l_hashtable, BasicAI__sget_AI_VISITOR ())) in
+      let val l_visitorCanBeNull = ref (jm_get_1__hO__xAny (!l_hashtable, BasicAI__sget_AI_VISITOR ())) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -95,7 +95,7 @@ fun DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this : jl, p_has
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            let val l_artificialIntelligenceInterface = ref (jm_getInstance_3__hOOO (BasicRandomAIFactory__new_0 (), !l_hashtable2, !l_ownerLayerInterface, !l_gameInput)) in
+            let val l_artificialIntelligenceInterface = ref (jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput (BasicRandomAIFactory__new_0 (), !l_hashtable2, !l_ownerLayerInterface, !l_gameInput)) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

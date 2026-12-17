@@ -65,7 +65,7 @@ fun LoadTextures__new_0 () : jl =
       end
     )
   end
-fun LoadTextures__m_load_1__pO (this : jl, p_gl : jl) : jl =
+fun LoadTextures__m_load_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

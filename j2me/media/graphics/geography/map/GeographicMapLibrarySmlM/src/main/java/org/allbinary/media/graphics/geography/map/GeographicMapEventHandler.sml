@@ -100,7 +100,7 @@ fun GeographicMapEventHandler__new_0 () : jl =
       end
     )
   end
-fun GeographicMapEventHandler__m_addListener_1__pO (this : jl, p_gameLayer : jl) : jl =
+fun GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer (this : jl, p_gameLayer : jl) : jl =
   let
     val this = ref this
     val p_gameLayer = ref p_gameLayer
@@ -108,8 +108,8 @@ fun GeographicMapEventHandler__m_addListener_1__pO (this : jl, p_gameLayer : jl)
   in
     (jres := (
       let val l_gameLayer = ref (!p_gameLayer) in
-      (if ((jm_contains_1__hO (GeographicMapEventHandler__uget_list (!this), !l_gameLayer)) = 0w0) then (
-        ignore (jm_add_1__hO (GeographicMapEventHandler__uget_list (!this), !l_gameLayer));
+      (if ((jm_contains_1__hO__xAllBinaryGameLayer (GeographicMapEventHandler__uget_list (!this), !l_gameLayer)) = 0w0) then (
+        ignore (jm_add_1__hO__xAllBinaryGameLayer (GeographicMapEventHandler__uget_list (!this), !l_gameLayer));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -137,18 +137,18 @@ fun GeographicMapEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun GeographicMapEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (GeographicMapEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (GeographicMapEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -165,10 +165,10 @@ fun GeographicMapEventHandler__m_fireEvent_0 (this : jl) : jl =
     (
       (
         let val l_index = ref (jm_size_0 (GeographicMapEventHandler__uget_list (!this))) in
-        let val jfirst_N69961 = ref true in
+        let val jfirst_N69976 = ref true in
         ((while true do (
             (
-              jfirst_N69961 := false;
+              jfirst_N69976 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());

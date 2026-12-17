@@ -230,7 +230,7 @@ fun NullGL10__m_glColorMask_4__pZZZZ (this : jl, p_red : jl, p_green : jl, p_blu
       end end end end
     )
   end
-fun NullGL10__m_glColorPointer_4__pIIIO (this : jl, p_size : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
+fun NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer (this : jl, p_size : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
   let
     val this = ref this
     val p_size = ref p_size
@@ -247,7 +247,7 @@ fun NullGL10__m_glColorPointer_4__pIIIO (this : jl, p_size : jl, p_type : jl, p_
       end end end end
     )
   end
-fun NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (this : jl, p_target : jl, p_level : jl, p_internalformat : jl, p_width : jl, p_height : jl, p_border : jl, p_imageSize : jl, p_data : jl) : jl =
+fun NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer (this : jl, p_target : jl, p_level : jl, p_internalformat : jl, p_width : jl, p_height : jl, p_border : jl, p_imageSize : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_target = ref p_target
@@ -272,7 +272,7 @@ fun NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (this : jl, p_target : jl, p
       end end end end end end end end
     )
   end
-fun NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO (this : jl, p_target : jl, p_level : jl, p_xoffset : jl, p_yoffset : jl, p_width : jl, p_height : jl, p_format : jl, p_imageSize : jl, p_data : jl) : jl =
+fun NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this : jl, p_target : jl, p_level : jl, p_xoffset : jl, p_yoffset : jl, p_width : jl, p_height : jl, p_format : jl, p_imageSize : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_target = ref p_target
@@ -360,7 +360,7 @@ fun NullGL10__m_glCullFace_1__pI (this : jl, p_mode : jl) : jl =
       end
     )
   end
-fun NullGL10__m_glDeleteTextures_3__pIAI (this : jl, p_n : jl, p_textures : jl, p_offset : jl) : jl =
+fun NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int (this : jl, p_n : jl, p_textures : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_n = ref p_n
@@ -375,7 +375,7 @@ fun NullGL10__m_glDeleteTextures_3__pIAI (this : jl, p_n : jl, p_textures : jl, 
       end end end
     )
   end
-fun NullGL10__m_glDeleteTextures_2__pIO (this : jl, p_n : jl, p_textures : jl) : jl =
+fun NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer (this : jl, p_n : jl, p_textures : jl) : jl =
   let
     val this = ref this
     val p_n = ref p_n
@@ -460,7 +460,7 @@ fun NullGL10__m_glDrawArrays_3__pIII (this : jl, p_mode : jl, p_first : jl, p_co
       end end end
     )
   end
-fun NullGL10__m_glDrawElements_4__pIIIO (this : jl, p_mode : jl, p_count : jl, p_type : jl, p_indices : jl) : jl =
+fun NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer (this : jl, p_mode : jl, p_count : jl, p_type : jl, p_indices : jl) : jl =
   let
     val this = ref this
     val p_mode = ref p_mode
@@ -528,7 +528,7 @@ fun NullGL10__m_glFogf_2__pID (this : jl, p_pname : jl, p_param : jl) : jl =
       end end
     )
   end
-fun NullGL10__m_glFogfv_3__pIAI (this : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
+fun NullGL10__m_glFogfv_3__pIAI__xint_floatA_int (this : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_pname = ref p_pname
@@ -543,7 +543,7 @@ fun NullGL10__m_glFogfv_3__pIAI (this : jl, p_pname : jl, p_params : jl, p_offse
       end end end
     )
   end
-fun NullGL10__m_glFogfv_2__pIO (this : jl, p_pname : jl, p_params : jl) : jl =
+fun NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer (this : jl, p_pname : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_pname = ref p_pname
@@ -588,7 +588,7 @@ fun NullGL10__m_glFrustumf_6__pDDDDDD (this : jl, p_left : jl, p_right : jl, p_b
       end end end end end end
     )
   end
-fun NullGL10__m_glGenTextures_3__pIAI (this : jl, p_n : jl, p_textures : jl, p_offset : jl) : jl =
+fun NullGL10__m_glGenTextures_3__pIAI__xint_intA_int (this : jl, p_n : jl, p_textures : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_n = ref p_n
@@ -603,7 +603,7 @@ fun NullGL10__m_glGenTextures_3__pIAI (this : jl, p_n : jl, p_textures : jl, p_o
       end end end
     )
   end
-fun NullGL10__m_glGenTextures_2__pIO (this : jl, p_n : jl, p_textures : jl) : jl =
+fun NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer (this : jl, p_n : jl, p_textures : jl) : jl =
   let
     val this = ref this
     val p_n = ref p_n
@@ -624,7 +624,7 @@ fun NullGL10__m_glGetError_0 (this : jl) : jl =
       0w0
     )
   end
-fun NullGL10__m_glGetIntegerv_3__pIAI (this : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
+fun NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int (this : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_pname = ref p_pname
@@ -639,7 +639,7 @@ fun NullGL10__m_glGetIntegerv_3__pIAI (this : jl, p_pname : jl, p_params : jl, p
       end end end
     )
   end
-fun NullGL10__m_glGetIntegerv_2__pIO (this : jl, p_pname : jl, p_params : jl) : jl =
+fun NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer (this : jl, p_pname : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_pname = ref p_pname
@@ -689,7 +689,7 @@ fun NullGL10__m_glLightModelf_2__pID (this : jl, p_pname : jl, p_param : jl) : j
       end end
     )
   end
-fun NullGL10__m_glLightModelfv_3__pIAI (this : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
+fun NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int (this : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_pname = ref p_pname
@@ -704,7 +704,7 @@ fun NullGL10__m_glLightModelfv_3__pIAI (this : jl, p_pname : jl, p_params : jl, 
       end end end
     )
   end
-fun NullGL10__m_glLightModelfv_2__pIO (this : jl, p_pname : jl, p_params : jl) : jl =
+fun NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer (this : jl, p_pname : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_pname = ref p_pname
@@ -732,7 +732,7 @@ fun NullGL10__m_glLightf_3__pIID (this : jl, p_light : jl, p_pname : jl, p_param
       end end end
     )
   end
-fun NullGL10__m_glLightfv_4__pIIAI (this : jl, p_light : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
+fun NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int (this : jl, p_light : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_light = ref p_light
@@ -749,7 +749,7 @@ fun NullGL10__m_glLightfv_4__pIIAI (this : jl, p_light : jl, p_pname : jl, p_par
       end end end end
     )
   end
-fun NullGL10__m_glLightfv_3__pIIO (this : jl, p_light : jl, p_pname : jl, p_params : jl) : jl =
+fun NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer (this : jl, p_light : jl, p_pname : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_light = ref p_light
@@ -783,7 +783,7 @@ fun NullGL10__m_glLoadIdentity_0 (this : jl) : jl =
       0w0
     )
   end
-fun NullGL10__m_glLoadMatrixf_2__pAI (this : jl, p_m : jl, p_offset : jl) : jl =
+fun NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int (this : jl, p_m : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_m = ref p_m
@@ -796,7 +796,7 @@ fun NullGL10__m_glLoadMatrixf_2__pAI (this : jl, p_m : jl, p_offset : jl) : jl =
       end end
     )
   end
-fun NullGL10__m_glLoadMatrixf_1__pO (this : jl, p_m : jl) : jl =
+fun NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer (this : jl, p_m : jl) : jl =
   let
     val this = ref this
     val p_m = ref p_m
@@ -833,7 +833,7 @@ fun NullGL10__m_glMaterialf_3__pIID (this : jl, p_face : jl, p_pname : jl, p_par
       end end end
     )
   end
-fun NullGL10__m_glMaterialfv_4__pIIAI (this : jl, p_face : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
+fun NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int (this : jl, p_face : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_face = ref p_face
@@ -850,7 +850,7 @@ fun NullGL10__m_glMaterialfv_4__pIIAI (this : jl, p_face : jl, p_pname : jl, p_p
       end end end end
     )
   end
-fun NullGL10__m_glMaterialfv_3__pIIO (this : jl, p_face : jl, p_pname : jl, p_params : jl) : jl =
+fun NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer (this : jl, p_face : jl, p_pname : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_face = ref p_face
@@ -876,7 +876,7 @@ fun NullGL10__m_glMatrixMode_1__pI (this : jl, p_mode : jl) : jl =
       end
     )
   end
-fun NullGL10__m_glMultMatrixf_2__pAI (this : jl, p_m : jl, p_offset : jl) : jl =
+fun NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int (this : jl, p_m : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_m = ref p_m
@@ -889,7 +889,7 @@ fun NullGL10__m_glMultMatrixf_2__pAI (this : jl, p_m : jl, p_offset : jl) : jl =
       end end
     )
   end
-fun NullGL10__m_glMultMatrixf_1__pO (this : jl, p_m : jl) : jl =
+fun NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer (this : jl, p_m : jl) : jl =
   let
     val this = ref this
     val p_m = ref p_m
@@ -934,7 +934,7 @@ fun NullGL10__m_glNormal3f_3__pDDD (this : jl, p_nx : jl, p_ny : jl, p_nz : jl) 
       end end end
     )
   end
-fun NullGL10__m_glNormalPointer_3__pIIO (this : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
+fun NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer (this : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
   let
     val this = ref this
     val p_type = ref p_type
@@ -1023,7 +1023,7 @@ fun NullGL10__m_glPushMatrix_0 (this : jl) : jl =
       0w0
     )
   end
-fun NullGL10__m_glReadPixels_7__pIIIIIIO (this : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl, p_format : jl, p_type : jl, p_pixels : jl) : jl =
+fun NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer (this : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl, p_format : jl, p_type : jl, p_pixels : jl) : jl =
   let
     val this = ref this
     val p_x = ref p_x
@@ -1192,7 +1192,7 @@ fun NullGL10__m_glStencilOp_3__pIII (this : jl, p_fail : jl, p_zfail : jl, p_zpa
       end end end
     )
   end
-fun NullGL10__m_glTexCoordPointer_4__pIIIO (this : jl, p_size : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
+fun NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer (this : jl, p_size : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
   let
     val this = ref this
     val p_size = ref p_size
@@ -1224,7 +1224,7 @@ fun NullGL10__m_glTexEnvf_3__pIID (this : jl, p_target : jl, p_pname : jl, p_par
       end end end
     )
   end
-fun NullGL10__m_glTexEnvfv_4__pIIAI (this : jl, p_target : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
+fun NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int (this : jl, p_target : jl, p_pname : jl, p_params : jl, p_offset : jl) : jl =
   let
     val this = ref this
     val p_target = ref p_target
@@ -1241,7 +1241,7 @@ fun NullGL10__m_glTexEnvfv_4__pIIAI (this : jl, p_target : jl, p_pname : jl, p_p
       end end end end
     )
   end
-fun NullGL10__m_glTexEnvfv_3__pIIO (this : jl, p_target : jl, p_pname : jl, p_params : jl) : jl =
+fun NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer (this : jl, p_target : jl, p_pname : jl, p_params : jl) : jl =
   let
     val this = ref this
     val p_target = ref p_target
@@ -1256,7 +1256,7 @@ fun NullGL10__m_glTexEnvfv_3__pIIO (this : jl, p_target : jl, p_pname : jl, p_pa
       end end end
     )
   end
-fun NullGL10__m_glTexImage2D_9__pIIIIIIIIO (this : jl, p_target : jl, p_level : jl, p_internalformat : jl, p_width : jl, p_height : jl, p_border : jl, p_format : jl, p_type : jl, p_pixels : jl) : jl =
+fun NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this : jl, p_target : jl, p_level : jl, p_internalformat : jl, p_width : jl, p_height : jl, p_border : jl, p_format : jl, p_type : jl, p_pixels : jl) : jl =
   let
     val this = ref this
     val p_target = ref p_target
@@ -1313,7 +1313,7 @@ fun NullGL10__m_glTexParameteri_3__pIII (this : jl, p_target : jl, p_pname : jl,
       end end end
     )
   end
-fun NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO (this : jl, p_target : jl, p_level : jl, p_xoffset : jl, p_yoffset : jl, p_width : jl, p_height : jl, p_format : jl, p_type : jl, p_pixels : jl) : jl =
+fun NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this : jl, p_target : jl, p_level : jl, p_xoffset : jl, p_yoffset : jl, p_width : jl, p_height : jl, p_format : jl, p_type : jl, p_pixels : jl) : jl =
   let
     val this = ref this
     val p_target = ref p_target
@@ -1355,7 +1355,7 @@ fun NullGL10__m_glTranslatef_3__pDDD (this : jl, p_x : jl, p_y : jl, p_z : jl) :
       end end end
     )
   end
-fun NullGL10__m_glVertexPointer_4__pIIIO (this : jl, p_size : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
+fun NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer (this : jl, p_size : jl, p_type : jl, p_stride : jl, p_pointer : jl) : jl =
   let
     val this = ref this
     val p_size = ref p_size

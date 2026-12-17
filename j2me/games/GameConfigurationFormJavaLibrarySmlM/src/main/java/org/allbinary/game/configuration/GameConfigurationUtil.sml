@@ -124,7 +124,7 @@ fun GameConfigurationUtil__s_getInstance_0 () : jl =
       (GameConfigurationUtil__sget_instance ())
     )
   end
-fun GameConfigurationUtil__m_change_2__pOO (this : jl, p_gameOptionsForm : jl, p_gauge : jl) : jl =
+fun GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge (this : jl, p_gameOptionsForm : jl, p_gauge : jl) : jl =
   let
     val this = ref this
     val p_gameOptionsForm = ref p_gameOptionsForm
@@ -133,7 +133,7 @@ fun GameConfigurationUtil__m_change_2__pOO (this : jl, p_gameOptionsForm : jl, p
     (
       let val l_gameOptionsForm = ref (!p_gameOptionsForm) in
       let val l_gauge = ref (!p_gauge) in
-      ignore (jm_update_1__hO (!this, !l_gauge));
+      ignore (jm_update_1__hO__xGameConfigurationGauge (!this, !l_gauge));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -145,7 +145,7 @@ fun GameConfigurationUtil__m_change_2__pOO (this : jl, p_gameOptionsForm : jl, p
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_updateChallange_2__hOO (!this, !l_gameOptionsForm, !l_gameConfiguration));
+            ignore (jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration (!this, !l_gameOptionsForm, !l_gameConfiguration));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -159,7 +159,7 @@ fun GameConfigurationUtil__m_change_2__pOO (this : jl, p_gameOptionsForm : jl, p
       end end
     )
   end
-fun GameConfigurationUtil__m_update_1__pO (this : jl, p_gauge : jl) : jl =
+fun GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge (this : jl, p_gauge : jl) : jl =
   let
     val this = ref this
     val p_gauge = ref p_gauge
@@ -214,7 +214,7 @@ fun GameConfigurationUtil__m_update_1__pO (this : jl, p_gauge : jl) : jl =
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (
-                              ignore (jm_setValue_1__hO (!l_gameConfiguration, !l_value));
+                              ignore (jm_setValue_1__hO__xInteger (!l_gameConfiguration, !l_value));
                               if ((!jexc) <> 0w0) then (
                                 0w0
                               ) else (
@@ -239,7 +239,7 @@ fun GameConfigurationUtil__m_update_1__pO (this : jl, p_gauge : jl) : jl =
       end end
     )
   end
-fun GameConfigurationUtil__m_setDefault_1__pO (this : jl, p_gauge : jl) : jl =
+fun GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge (this : jl, p_gauge : jl) : jl =
   let
     val this = ref this
     val p_gauge = ref p_gauge
@@ -302,7 +302,7 @@ fun GameConfigurationUtil__m_setDefault_1__pO (this : jl, p_gauge : jl) : jl =
       end end
     )
   end
-fun GameConfigurationUtil__m_updateChallange_2__pOO (this : jl, p_gameOptionsForm : jl, p_gameConfiguration : jl) : jl =
+fun GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration (this : jl, p_gameOptionsForm : jl, p_gameConfiguration : jl) : jl =
   let
     val this = ref this
     val p_gameOptionsForm = ref p_gameOptionsForm
@@ -347,13 +347,13 @@ fun GameConfigurationUtil__m_updateChallange_2__pOO (this : jl, p_gameOptionsFor
             ) else ());
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N79827 = ref true in
+              let val jfirst_N81035 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N79827) then (
+                    (if not (!jfirst_N81035) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N79827 := false;
+                    jfirst_N81035 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());

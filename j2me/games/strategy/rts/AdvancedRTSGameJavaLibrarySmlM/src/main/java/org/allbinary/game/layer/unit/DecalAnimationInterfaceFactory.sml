@@ -93,7 +93,7 @@ fun DecalAnimationInterfaceFactory__s_getInstance_0 () : jl =
       (DecalAnimationInterfaceFactory__sget_instance ())
     )
   end
-fun DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO (this : jl, p_basicGameResources : jl, p_basicColor : jl) : jl =
+fun DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor (this : jl, p_basicGameResources : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicGameResources = ref p_basicGameResources

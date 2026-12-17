@@ -77,14 +77,14 @@ fun WaypointInfoHudPaintable__new_0 () : jl =
       end
     )
   end
-fun WaypointInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -129,7 +129,7 @@ fun WaypointInfoHudPaintable__m_updateSelectionInfo_0 (this : jl) : jl =
       end
     )
   end
-fun WaypointInfoHudPaintable__m_setRtsLayer_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -149,18 +149,18 @@ fun WaypointInfoHudPaintable__m_getRtsLayer_0 (this : jl) : jl =
       (WaypointInfoHudPaintable__uget_rtsLayerP (!this))
     )
   end
-fun WaypointInfoHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun WaypointInfoHudPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_paint_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_2__hOI (WaypointInfoHudPaintable__uget_keyvalueDrawString (!this), !l_graphics, WaypointInfoHudPaintable__uget_textLine2Y (!this)));
+        ignore (jm_paint_2__hOI__xGraphics_int (WaypointInfoHudPaintable__uget_keyvalueDrawString (!this), !l_graphics, WaypointInfoHudPaintable__uget_textLine2Y (!this)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

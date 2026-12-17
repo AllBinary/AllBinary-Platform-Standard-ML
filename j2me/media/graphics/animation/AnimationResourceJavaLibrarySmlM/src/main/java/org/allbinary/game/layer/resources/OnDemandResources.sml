@@ -108,7 +108,7 @@ fun OnDemandResources__m_init_0 (this : jl) : jl =
       0w0
     )
   end
-fun OnDemandResources__m_initAt_5__pOOISI (this : jl, p_imageCache : jl, p_resourceAnimationInterfaceFactoryInterfaceFactory : jl, p_portion : jl, p_loadingString : jl, p_index : jl) : jl =
+fun OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int (this : jl, p_imageCache : jl, p_resourceAnimationInterfaceFactoryInterfaceFactory : jl, p_portion : jl, p_loadingString : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache

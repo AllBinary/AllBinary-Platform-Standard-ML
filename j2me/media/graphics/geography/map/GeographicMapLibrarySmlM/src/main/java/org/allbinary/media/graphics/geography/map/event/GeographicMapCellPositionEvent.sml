@@ -80,14 +80,14 @@ fun GeographicMapCellPositionEvent__new_2 (p_anyType : jl, p_geographicMapCellPo
       end
     )
   end
-fun GeographicMapCellPositionEvent__m_init_1__pO (this : jl, p_anyType : jl) : jl =
+fun GeographicMapCellPositionEvent__m_init_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
   in
     (
       let val l_anyType = ref (!p_anyType) in
-      ignore (jm_setSource_1__hO (!this, !l_anyType));
+      ignore (jm_setSource_1__hO__xAny (!this, !l_anyType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -96,7 +96,7 @@ fun GeographicMapCellPositionEvent__m_init_1__pO (this : jl, p_anyType : jl) : j
       end
     )
   end
-fun GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition

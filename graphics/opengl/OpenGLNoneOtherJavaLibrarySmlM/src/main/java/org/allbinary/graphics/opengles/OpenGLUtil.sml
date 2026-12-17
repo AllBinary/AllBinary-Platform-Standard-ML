@@ -79,7 +79,7 @@ fun OpenGLUtil__s_getInstance_0 () : jl =
       (OpenGLUtil__sget_instance ())
     )
   end
-fun OpenGLUtil__m_addImage_1__pO (this : jl, p_image : jl) : jl =
+fun OpenGLUtil__m_addImage_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -98,7 +98,7 @@ fun OpenGLUtil__m_clear_0 (this : jl) : jl =
       0w0
     )
   end
-fun OpenGLUtil__m_addRunnable_1__pO (this : jl, p_runnable : jl) : jl =
+fun OpenGLUtil__m_addRunnable_1__pO__xRunnable (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable

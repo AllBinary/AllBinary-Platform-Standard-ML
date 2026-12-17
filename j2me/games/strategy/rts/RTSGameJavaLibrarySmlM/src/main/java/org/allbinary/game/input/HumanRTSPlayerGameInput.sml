@@ -184,7 +184,7 @@ fun HumanRTSPlayerGameInput__new_8 (p_gameCanvas : jl, p_inputList : jl, p_playe
       end
     )
   end
-fun HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -206,7 +206,7 @@ fun HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_
       end end end
     )
   end
-fun HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -231,7 +231,7 @@ fun HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this : jl, p_la
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              (if (jm_isInForm_1__hO (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 (!this)), !l_point) <> 0w0) then (
+              (if (jm_isInForm_1__hO__xGPoint (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 (!this)), !l_point) <> 0w0) then (
                 ignore (HumanRTSPlayerGameInput__uset_isDragging (!this, jm_processSticky_4__hOUOO (!l_rtsFormInput, jm_getSelectedRtsLayer_0 (!this), jm_getRtsPlayerLayerInterface_0 (!this), !l_layerManager, !l_point)));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
@@ -244,7 +244,7 @@ fun HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this : jl, p_la
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
-                (if (jm_isInForm_1__hO (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 (!this)), !l_point) <> 0w0) then (
+                (if (jm_isInForm_1__hO__xGPoint (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 (!this)), !l_point) <> 0w0) then (
                   ignore (jm_processAtPoint_4__hOUOO (!l_rtsFormInput, jm_getSelectedRtsLayer_0 (!this), jm_getRtsPlayerLayerInterface_0 (!this), !l_layerManager, !l_point));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
@@ -252,7 +252,7 @@ fun HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this : jl, p_la
                 ) else (
                   (if (jm_isStickyItemSelected_0 (!l_rtsFormInput) <> 0w0) then (
                     let val l_previousRtsFormInput = ref (!l_rtsFormInput) in
-                    ignore (jm_select_1__hO (!this, !l_motionGestureEvent));
+                    ignore (jm_select_1__hO__xMotionGestureEvent (!this, !l_motionGestureEvent));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
@@ -270,7 +270,7 @@ fun HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this : jl, p_la
                     ) else ())
                     end
                   ) else (
-                    ignore (jm_select_1__hO (!this, !l_motionGestureEvent));
+                    ignore (jm_select_1__hO__xMotionGestureEvent (!this, !l_motionGestureEvent));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ())
@@ -385,13 +385,13 @@ fun HumanRTSPlayerGameInput__m_makeSelection_0 (this : jl) : jl =
                                     let val l_rtsLayer = ref 0w0 in
                                     (
                                       let val l_index = ref (ji (((jm_size_0 (!l_rtsLayerList)) - 0w1))) in
-                                      let val jfirst_N100889 = ref true in
+                                      let val jfirst_N101017 = ref true in
                                       ((while true do (
                                           (
-                                            (if not (!jfirst_N100889) then (
+                                            (if not (!jfirst_N101017) then (
                                               l_index := (ji (((!l_index) - 0w1)))
                                             ) else ());
-                                            jfirst_N100889 := false;
+                                            jfirst_N101017 := false;
                                             (if not (jge (!l_index, 0w0)) then (
                                               raise JBreak
                                             ) else ());
@@ -448,7 +448,7 @@ fun HumanRTSPlayerGameInput__m_makeSelection_0 (this : jl) : jl =
                                               (if ((!jexc) <> 0w0) then (
                                                 raise JBreak
                                               ) else ());
-                                              ignore (jm_addSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 (!this), !l_rtsLayer));
+                                              ignore (jm_addSelectedRTSLayer_1__hO__xRTSLayer (jm_getSelectedBuildingPlayerGameInput_0 (!this), !l_rtsLayer));
                                               (if ((!jexc) <> 0w0) then (
                                                 raise JBreak
                                               ) else ())
@@ -472,7 +472,7 @@ fun HumanRTSPlayerGameInput__m_makeSelection_0 (this : jl) : jl =
                                             (if ((!jexc) <> 0w0) then (
                                               (jres := 0w0; raise JRet)
                                             ) else ());
-                                            ignore (jm_setSelectedRtsLayer_1__hO (!this, !l_lastRTSLayer));
+                                            ignore (jm_setSelectedRtsLayer_1__hO__xRTSLayer (!this, !l_lastRTSLayer));
                                             (if ((!jexc) <> 0w0) then (
                                               (jres := 0w0; raise JRet)
                                             ) else ())
@@ -513,7 +513,7 @@ fun HumanRTSPlayerGameInput__m_makeSelection_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -522,13 +522,13 @@ fun HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this : jl, 
       let val l_layerManager = ref (!p_layerManager) in
       (
         let val l_index = ref (ji (((jm_size_0 (jm_getMotionGestureInputList_0 (!this))) - 0w1))) in
-        let val jfirst_N102105 = ref true in
+        let val jfirst_N102233 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N102105) then (
+              (if not (!jfirst_N102233) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N102105 := false;
+              jfirst_N102233 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -579,7 +579,7 @@ fun HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this : jl, 
       end
     )
   end
-fun HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -588,12 +588,12 @@ fun HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this : jl, p_layerManag
     (jres := (
       let val l_layerManager = ref (!p_layerManager) in
       (if jgt (jm_size_0 (jm_getMotionGestureInputList_0 (!this)), 0w0) then (
-        let val l_endDrag = ref (jm_processDraggingMotionInput_1__hO (!this, !l_layerManager)) in
+        let val l_endDrag = ref (jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager (!this, !l_layerManager)) in
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
         (if ((HumanRTSPlayerGameInput__uget_isDragging (!this)) = 0w0) then (
-          ignore (jm_processSelectionBoxMotionInput_1__hO (!this, !l_layerManager));
+          ignore (jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager (!this, !l_layerManager));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -613,7 +613,7 @@ fun HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this : jl, p_layerManag
     )) handle JRet => ();
     !jres
   end
-fun HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this : jl, p_selectedRtsFormInput : jl) : jl =
+fun HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (this : jl, p_selectedRtsFormInput : jl) : jl =
   let
     val this = ref this
     val p_selectedRtsFormInput = ref p_selectedRtsFormInput
@@ -624,11 +624,11 @@ fun HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this : jl, p_selec
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_putF_3__hSOS (HumanRTSPlayerGameInput__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START (CommonLabels__s_getInstance_0 ())), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_selectedRtsFormInput))), !this, jr_str ("setSelectedRtsFormInput")));
+        ignore (jm_putF_3__hSOS (HumanRTSPlayerGameInput__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START (CommonLabels__s_getInstance_0 ())), jm_toString_1__hO__xRTSFormInput (StringUtil__s_getInstance_0 (), !l_selectedRtsFormInput))), !this, jr_str ("setSelectedRtsFormInput")));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO (!this, !l_selectedRtsFormInput));
+          ignore (RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput (!this, !l_selectedRtsFormInput));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -644,7 +644,7 @@ fun HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this : jl, p_selec
       end end
     )
   end
-fun HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -665,7 +665,7 @@ fun HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this : jl, p_rtsLayer :
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_setSelectedRtsLayer_1__hO (!this, !l_rtsLayer));
+          ignore (jm_setSelectedRtsLayer_1__hO__xRTSLayer (!this, !l_rtsLayer));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -689,7 +689,7 @@ fun HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this : jl, p_rtsLayer :
     )) handle JRet => ();
     !jres
   end
-fun HumanRTSPlayerGameInput__m_updateForm_2__pOO (this : jl, p_scrollSelectionForm : jl, p_rtfFormInput : jl) : jl =
+fun HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput (this : jl, p_scrollSelectionForm : jl, p_rtfFormInput : jl) : jl =
   let
     val this = ref this
     val p_scrollSelectionForm = ref p_scrollSelectionForm
@@ -698,11 +698,11 @@ fun HumanRTSPlayerGameInput__m_updateForm_2__pOO (this : jl, p_scrollSelectionFo
     (
       let val l_scrollSelectionForm = ref (!p_scrollSelectionForm) in
       let val l_rtfFormInput = ref (!p_rtfFormInput) in
-      ignore (jm_setCurrentScrollSelectionForm_1__hO (jm_getRtsPlayerLayerInterface_0 (!this), !l_scrollSelectionForm));
+      ignore (jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm (jm_getRtsPlayerLayerInterface_0 (!this), !l_scrollSelectionForm));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setSelectedRtsFormInput_1__hO (!this, !l_rtfFormInput));
+        ignore (jm_setSelectedRtsFormInput_1__hO__xRTSFormInput (!this, !l_rtfFormInput));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -712,7 +712,7 @@ fun HumanRTSPlayerGameInput__m_updateForm_2__pOO (this : jl, p_scrollSelectionFo
       end end
     )
   end
-fun HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this : jl, p_rtSLayer : jl, p_geographicMapCellPosition : jl) : jl =
+fun HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (this : jl, p_rtSLayer : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_rtSLayer = ref p_rtSLayer
@@ -749,18 +749,18 @@ fun HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this : jl, p_rtSLayer
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_updateFormForLayer_1__hO (!this, !l_rtsLayer));
+            ignore (jm_updateFormForLayer_1__hO__xRTSLayer (!this, !l_rtsLayer));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
             (if ((jm_getGameState_0 (!l_gameCanvas)) = (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory (!this)))) then (
               (if (jm_isSelfUpgradeable_0 (!l_rtsLayer) <> 0w0) then (
-                ignore (jm_updateCurrentTouchInputFactory_1__hO (!l_gameCanvas, RTSTouchButtonsBuilder__new_0 ()));
+                ignore (jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder (!l_gameCanvas, RTSTouchButtonsBuilder__new_0 ()));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
               ) else (
-                ignore (jm_updateCurrentTouchInputFactory_1__hO (!l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
+                ignore (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder (!l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -776,7 +776,7 @@ fun HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this : jl, p_rtSLayer
                   (jres := 0w0; raise JRet)
                 ) else ())
               ) else ());
-              ignore (jm_updateCurrentTouchInputFactory_1__hO (!l_gameCanvas, !l_endLevelTouchButtonsBuilder));
+              ignore (jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder (!l_gameCanvas, !l_endLevelTouchButtonsBuilder));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -801,7 +801,7 @@ fun HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this : jl, p_rtSLayer
               (jres := 0w0; raise JRet)
             ) else ());
             (if ((jm_getGameState_0 (!l_gameCanvas)) = (jgetf_PLAYING_GAME_STATE (HumanRTSPlayerGameInput__uget_gameStateFactory (!this)))) then (
-              ignore (jm_updateCurrentTouchInputFactory_1__hO (!l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
+              ignore (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder (!l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -816,18 +816,18 @@ fun HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this : jl, p_rtSLayer
                   (jres := 0w0; raise JRet)
                 ) else ())
               ) else ());
-              ignore (jm_updateCurrentTouchInputFactory_1__hO (!l_gameCanvas, !l_endLevelNoBuildingSelectedTouchButtonsBuilder));
+              ignore (jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder (!l_gameCanvas, !l_endLevelNoBuildingSelectedTouchButtonsBuilder));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
               end
             ))
           ));
-          ignore (jm_setSelectedGeographicCellPosition_1__hO (jm_getSelectedRtsFormInput_0 (!this), !l_geographicMapCellPosition));
+          ignore (jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition (jm_getSelectedRtsFormInput_0 (!this), !l_geographicMapCellPosition));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 (!this), !l_rtSLayer));
+            ignore (jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer (jm_getSelectedBuildingPlayerGameInput_0 (!this), !l_rtSLayer));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -869,7 +869,7 @@ fun HumanRTSPlayerGameInput__m_updatePaintable_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_update_1__hO (HumanRTSPlayerGameInput__uget_multiSelectPaintable (!this), !l_list));
+          ignore (jm_update_1__hO__xBasicArrayList (HumanRTSPlayerGameInput__uget_multiSelectPaintable (!this), !l_list));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
@@ -902,7 +902,7 @@ fun HumanRTSPlayerGameInput__m_updatePaintable_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun HumanRTSPlayerGameInput__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -910,7 +910,7 @@ fun HumanRTSPlayerGameInput__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
   in
     (jres := (
       let val l_graphics = ref (!p_graphics) in
-      ignore (RTSPlayerGameInput__m_paint_1__hO (!this, !l_graphics));
+      ignore (RTSPlayerGameInput__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -961,14 +961,14 @@ fun HumanRTSPlayerGameInput__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
   in
     (
       let val l_motionGestureEvent = ref (!p_motionGestureEvent) in
-      ignore (jm_add_1__hO (jm_getMotionGestureInputList_0 (!this), !l_motionGestureEvent));
+      ignore (jm_add_1__hO__xMotionGestureEvent (jm_getMotionGestureInputList_0 (!this), !l_motionGestureEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -977,7 +977,7 @@ fun HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO (this : jl, p_motionGe
       end
     )
   end
-fun HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
@@ -996,7 +996,7 @@ fun HumanRTSPlayerGameInput__m_getSelectedRtsLayer_0 (this : jl) : jl =
       (HumanRTSPlayerGameInput__uget_selectedRtsLayer (!this))
     )
   end
-fun HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO (this : jl, p_selectedRtsLayer : jl) : jl =
+fun HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer (this : jl, p_selectedRtsLayer : jl) : jl =
   let
     val this = ref this
     val p_selectedRtsLayer = ref p_selectedRtsLayer

@@ -104,7 +104,7 @@ fun BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII (this : jl, p_max
                 (if not (jge (!l_index, BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths (!this))) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_add_1__hO (BasicGeographicMapExtractedPathCacheFactory__uget_list (!this), BasicArrayListS__new_1 (!l_maxPaths)));
+                ignore (jm_add_1__hO__xBasicArrayListS (BasicGeographicMapExtractedPathCacheFactory__uget_list (!this), BasicArrayListS__new_1 (!l_maxPaths)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -135,7 +135,7 @@ fun BasicGeographicMapExtractedPathCacheFactory__m_getPath_0 (this : jl) : jl =
       )
     )
   end
-fun BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO (this : jl, p_list : jl) : jl =
+fun BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -146,7 +146,7 @@ fun BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO (this : jl, p_l
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (BasicGeographicMapExtractedPathCacheFactory__uget_list (!this), !l_list));
+        ignore (jm_add_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathCacheFactory__uget_list (!this), !l_list));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

@@ -85,7 +85,7 @@ fun OpenGLBitmapFactory__s_getInstance_0 () : jl =
       (OpenGLBitmapFactory__sget_instance ())
     )
   end
-fun OpenGLBitmapFactory__m_createBitmap_3__pIIO (this : jl, p_width : jl, p_height : jl, p_config : jl) : jl =
+fun OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig (this : jl, p_width : jl, p_height : jl, p_config : jl) : jl =
   let
     val this = ref this
     val p_width = ref p_width
@@ -100,7 +100,7 @@ fun OpenGLBitmapFactory__m_createBitmap_3__pIIO (this : jl, p_width : jl, p_heig
       end end end
     )
   end
-fun OpenGLBitmapFactory__m_decodeStream_1__pO (this : jl, p_inputStream : jl) : jl =
+fun OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream (this : jl, p_inputStream : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -111,7 +111,7 @@ fun OpenGLBitmapFactory__m_decodeStream_1__pO (this : jl, p_inputStream : jl) : 
       end
     )
   end
-fun OpenGLBitmapFactory__m_createBitmap_1__pO (this : jl, p_image : jl) : jl =
+fun OpenGLBitmapFactory__m_createBitmap_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

@@ -101,7 +101,7 @@ fun PathFinder__new_0 () : jl =
       end
     )
   end
-fun PathFinder__m_init_1__pO (this : jl, p_geographicMapInterface : jl) : jl =
+fun PathFinder__m_init_1__pO__xBasicGeographicMap (this : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -190,7 +190,7 @@ fun PathFinder__m_init_1__pO (this : jl, p_geographicMapInterface : jl) : jl =
       end end
     )
   end
-fun PathFinder__m_searchTotalPath_3__pOOI (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl) : jl =
+fun PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNodeList = ref p_startPathFindingNodeList
@@ -204,7 +204,7 @@ fun PathFinder__m_searchTotalPath_3__pOOI (this : jl, p_startPathFindingNodeList
       let val l_totalPaths = ref (!p_totalPaths) in
       ((while true do (
           (
-            (jres := (jm_search_2__hOO (!this, jm_get_1__hI (!l_startPathFindingNodeList, 0w0), jm_get_1__hI (!l_endPathFindingNodeList, 0w0))); raise JRet)
+            (jres := (jm_search_2__hOO__xPathFindingNode_PathFindingNode (!this, jm_get_1__hI (!l_startPathFindingNodeList, 0w0), jm_get_1__hI (!l_endPathFindingNodeList, 0w0))); raise JRet)
           )
         )) handle JBreak => ());
       if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
@@ -233,7 +233,7 @@ fun PathFinder__m_searchTotalPath_3__pOOI (this : jl, p_startPathFindingNodeList
     )) handle JRet => ();
     !jres
   end
-fun PathFinder__m_searchTotalPathN_4__pOOIO (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl, p_multipassState : jl) : jl =
+fun PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNodeList = ref p_startPathFindingNodeList
@@ -251,13 +251,13 @@ fun PathFinder__m_searchTotalPathN_4__pOOIO (this : jl, p_startPathFindingNodeLi
         ignore (jsetf_step (!l_multipassState, ji (((jgetf_step (!l_multipassState)) + 0w1))))
       ) else (
         (if ((jgetf_step (!l_multipassState)) = 0w1) then (
-          ignore (jm_searchStart_3__hOOO (!this, jm_get_1__hI (!l_startPathFindingNodeList, 0w0), jm_get_1__hI (!l_endPathFindingNodeList, 0w0), !l_multipassState));
+          ignore (jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState (!this, jm_get_1__hI (!l_startPathFindingNodeList, 0w0), jm_get_1__hI (!l_endPathFindingNodeList, 0w0), !l_multipassState));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
           (if ((jgetf_step (!l_multipassState)) = 0w2) then (
-            (jres := (jm_searchN_3__hOOO (!this, jm_get_1__hI (!l_startPathFindingNodeList, 0w0), jm_get_1__hI (!l_endPathFindingNodeList, 0w0), !l_multipassState)); raise JRet)
+            (jres := (jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState (!this, jm_get_1__hI (!l_startPathFindingNodeList, 0w0), jm_get_1__hI (!l_endPathFindingNodeList, 0w0), !l_multipassState)); raise JRet)
           ) else ())
         ))
       ));
@@ -266,7 +266,7 @@ fun PathFinder__m_searchTotalPathN_4__pOOIO (this : jl, p_startPathFindingNodeLi
     )) handle JRet => ();
     !jres
   end
-fun PathFinder__m_search_2__pOO (this : jl, p_startPathFindingNode : jl, p_endPathFindingNode : jl) : jl =
+fun PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode (this : jl, p_startPathFindingNode : jl, p_endPathFindingNode : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNode = ref p_startPathFindingNode
@@ -283,7 +283,7 @@ fun PathFinder__m_search_2__pOO (this : jl, p_startPathFindingNode : jl, p_endPa
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (!l_pathList, !l_list));
+          ignore (jm_add_1__hO__xBasicArrayList (!l_pathList, !l_list));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -295,7 +295,7 @@ fun PathFinder__m_search_2__pOO (this : jl, p_startPathFindingNode : jl, p_endPa
       end end end
     )
   end
-fun PathFinder__m_searchStart_3__pOOO (this : jl, p_startPathFindingNode : jl, p_endPathFindingNode : jl, p_multipassState : jl) : jl =
+fun PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState (this : jl, p_startPathFindingNode : jl, p_endPathFindingNode : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNode = ref p_startPathFindingNode
@@ -315,7 +315,7 @@ fun PathFinder__m_searchStart_3__pOOO (this : jl, p_startPathFindingNode : jl, p
       end end end
     )
   end
-fun PathFinder__m_searchN_3__pOOO (this : jl, p_startPathFindingNode : jl, p_endPathFindingNode : jl, p_multipassState : jl) : jl =
+fun PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState (this : jl, p_startPathFindingNode : jl, p_endPathFindingNode : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNode = ref p_startPathFindingNode
@@ -337,7 +337,7 @@ fun PathFinder__m_searchN_3__pOOO (this : jl, p_startPathFindingNode : jl, p_end
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_add_1__hO (!l_pathList, !l_list));
+            ignore (jm_add_1__hO__xBasicArrayList (!l_pathList, !l_list));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -352,7 +352,7 @@ fun PathFinder__m_searchN_3__pOOO (this : jl, p_startPathFindingNode : jl, p_end
       end end end end
     )
   end
-fun PathFinder__m_findPath_2__pOO (this : jl, p_start : jl, p_target : jl) : jl =
+fun PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_start : jl, p_target : jl) : jl =
   let
     val this = ref this
     val p_start = ref p_start
@@ -437,7 +437,7 @@ fun PathFinder__m_findPath_2__pOO (this : jl, p_start : jl, p_target : jl) : jl 
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_add_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_startNode));
+                    ignore (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_startNode));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -466,12 +466,12 @@ fun PathFinder__m_findPath_2__pOO (this : jl, p_start : jl, p_target : jl) : jl 
                                   (if ((!jexc) <> 0w0) then (
                                     raise JBreak
                                   ) else ());
-                                  ignore (jm_add_1__hO (PathFinder__uget_closedSet (!this), !l_current));
+                                  ignore (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet (!this), !l_current));
                                   (if ((!jexc) <> 0w0) then (
                                     raise JBreak
                                   ) else ());
-                                  (if (jm_equals_1__hO (!l_current, !l_targetNode) <> 0w0) then (
-                                    (jres := (jm_extractPath_2__hOO (!this, !l_start, !l_current)); raise JRet)
+                                  (if (jm_equals_1__hO__xPathFindingNodeCost (!l_current, !l_targetNode) <> 0w0) then (
+                                    (jres := (jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost (!this, !l_start, !l_current)); raise JRet)
                                   ) else ());
                                   let val l_neighbor = ref 0w0 in
                                   let val l_neighborInfo = ref 0w0 in
@@ -505,17 +505,17 @@ fun PathFinder__m_findPath_2__pOO (this : jl, p_start : jl, p_target : jl) : jl 
                                                     (if ((!jexc) <> 0w0) then (
                                                       raise JBreak
                                                     ) else ());
-                                                    (if (jm_contains_1__hO (PathFinder__uget_closedSet (!this), !l_neighbor) <> 0w0) then (
+                                                    (if (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet (!this), !l_neighbor) <> 0w0) then (
                                                       raise JCont
                                                     ) else ());
                                                     l_neighborInfo := (jgetf_pathFindingNodeCostInfoP (!l_neighbor));
                                                     l_calculatedCost := (jladd (jladd (jgetf_costToEndP (!l_neighborInfo), jgetf_costFromStartP (!l_neighborInfo)), jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP (!l_current))));
-                                                    (if (jlt (!l_calculatedCost, jgetf_totalCostP (!l_neighborInfo)) orelse ((jm_contains_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0)) then (
+                                                    (if (jlt (!l_calculatedCost, jgetf_totalCostP (!l_neighborInfo)) orelse ((jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0)) then (
                                                       ignore (jsetf_totalCostP (!l_neighborInfo, !l_calculatedCost));
                                                       ignore (jsetf_parent (!l_neighbor, !l_current));
-                                                      (if ((jm_contains_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0) then (
+                                                      (if ((jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0) then (
                                                         (if (jm_isOfFourDirections_2__hUU (!l_geographicMapInterface, jgetf_geographicMapCellPosition (!l_current), jgetf_geographicMapCellPosition (!l_neighbor)) <> 0w0) then (
-                                                          ignore (jm_add_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_neighbor));
+                                                          ignore (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_neighbor));
                                                           (if ((!jexc) <> 0w0) then (
                                                             raise JBreak
                                                           ) else ())
@@ -573,7 +573,7 @@ fun PathFinder__m_findPath_2__pOO (this : jl, p_start : jl, p_target : jl) : jl 
     )) handle JRet => ();
     !jres
   end
-fun PathFinder__m_findPathStart_3__pOOO (this : jl, p_start : jl, p_target : jl, p_multipassState : jl) : jl =
+fun PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState (this : jl, p_start : jl, p_target : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_start = ref p_start
@@ -659,7 +659,7 @@ fun PathFinder__m_findPathStart_3__pOOO (this : jl, p_start : jl, p_target : jl,
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_add_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_startNode));
+                    ignore (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_startNode));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -680,7 +680,7 @@ fun PathFinder__m_findPathStart_3__pOOO (this : jl, p_start : jl, p_target : jl,
       end end end
     )
   end
-fun PathFinder__m_findPathEnd_3__pOOO (this : jl, p_start : jl, p_target : jl, p_multipassState : jl) : jl =
+fun PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState (this : jl, p_start : jl, p_target : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_start = ref p_start
@@ -718,12 +718,12 @@ fun PathFinder__m_findPathEnd_3__pOOO (this : jl, p_start : jl, p_target : jl, p
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_add_1__hO (PathFinder__uget_closedSet (!this), !l_current));
+                  ignore (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet (!this), !l_current));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  (if (jm_equals_1__hO (!l_current, !l_targetNode) <> 0w0) then (
-                    (jres := (jm_extractPath_2__hOO (!this, !l_start, !l_current)); raise JRet)
+                  (if (jm_equals_1__hO__xPathFindingNodeCost (!l_current, !l_targetNode) <> 0w0) then (
+                    (jres := (jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost (!this, !l_start, !l_current)); raise JRet)
                   ) else ());
                   let val l_neighbor = ref 0w0 in
                   let val l_neighborInfo = ref 0w0 in
@@ -757,17 +757,17 @@ fun PathFinder__m_findPathEnd_3__pOOO (this : jl, p_start : jl, p_target : jl, p
                                     (if ((!jexc) <> 0w0) then (
                                       raise JBreak
                                     ) else ());
-                                    (if (jm_contains_1__hO (PathFinder__uget_closedSet (!this), !l_neighbor) <> 0w0) then (
+                                    (if (jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_closedSet (!this), !l_neighbor) <> 0w0) then (
                                       raise JCont
                                     ) else ());
                                     l_neighborInfo := (jgetf_pathFindingNodeCostInfoP (!l_neighbor));
                                     l_calculatedCost := (jladd (jladd (jgetf_costToEndP (!l_neighborInfo), jgetf_costFromStartP (!l_neighborInfo)), jgetf_totalCostP (jgetf_pathFindingNodeCostInfoP (!l_current))));
-                                    (if (jlt (!l_calculatedCost, jgetf_totalCostP (!l_neighborInfo)) orelse ((jm_contains_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0)) then (
+                                    (if (jlt (!l_calculatedCost, jgetf_totalCostP (!l_neighborInfo)) orelse ((jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0)) then (
                                       ignore (jsetf_totalCostP (!l_neighborInfo, !l_calculatedCost));
                                       ignore (jsetf_parent (!l_neighbor, !l_current));
-                                      (if ((jm_contains_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0) then (
+                                      (if ((jm_contains_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_neighbor)) = 0w0) then (
                                         (if (jm_isOfFourDirections_2__hUU (!l_geographicMapInterface, jgetf_geographicMapCellPosition (!l_current), jgetf_geographicMapCellPosition (!l_neighbor)) <> 0w0) then (
-                                          ignore (jm_add_1__hO (PathFinder__uget_openPriorityQueue (!this), !l_neighbor));
+                                          ignore (jm_add_1__hO__xPathFindingNodeCost (PathFinder__uget_openPriorityQueue (!this), !l_neighbor));
                                           (if ((!jexc) <> 0w0) then (
                                             raise JBreak
                                           ) else ())
@@ -816,7 +816,7 @@ fun PathFinder__m_findPathEnd_3__pOOO (this : jl, p_start : jl, p_target : jl, p
     )) handle JRet => ();
     !jres
   end
-fun PathFinder__m_extractPath_2__pOO (this : jl, p_start : jl, p_current : jl) : jl =
+fun PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost (this : jl, p_start : jl, p_current : jl) : jl =
   let
     val this = ref this
     val p_start = ref p_start
@@ -841,11 +841,11 @@ fun PathFinder__m_extractPath_2__pOO (this : jl, p_start : jl, p_current : jl) :
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (!l_path, !l_start));
+          ignore (jm_add_1__hO__xGeographicMapCellPosition (!l_path, !l_start));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_reverse_1__hO (PathFinder__uget_basicArrayListUtil (!this), !l_path));
+            ignore (jm_reverse_1__hO__xBasicArrayList (PathFinder__uget_basicArrayListUtil (!this), !l_path));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

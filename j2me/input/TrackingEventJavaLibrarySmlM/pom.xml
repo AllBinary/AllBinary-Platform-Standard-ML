@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Sml: AndroidUtil of J2MEForJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: AndroidUtil of J2MEForJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibrarySml</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: Features of GameConfigurationJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: Features of GameConfigurationJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibrarySml</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: HardwareFactory of NoHardwareJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: HardwareFactory of NoHardwareJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibrarySml</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: LogFormatUtil of LogJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: LogFormatUtil of LogJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibrarySml</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: Memory of ApplicationStatisticsJ2MELibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: Memory of ApplicationStatisticsJ2MELibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibrarySml</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibrarySml</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: OperatingSystemFactory of NoSystemJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: OperatingSystemFactory of NoSystemJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibrarySml</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: ThreadObjectUtil of ThreadJ2MELibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: ThreadObjectUtil of ThreadJ2MELibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibrarySml</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: ABCustomGaugeItem of NullCustomUIPreJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: ABCustomGaugeItem of NullCustomUIPreJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibrarySml</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: ImageCache of ImageCacheJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: ImageCache of ImageCacheJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibrarySml</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: KeyValuePersistance of GameConfigurationJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: KeyValuePersistance of GameConfigurationJ2MEJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibrarySml</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: MIDPUtil of J2MEOnlyJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: MIDPUtil of J2MEOnlyJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibrarySml</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: MultiPlayerGameFeatureFactory of TempJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: MultiPlayerGameFeatureFactory of TempJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibrarySml</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: TouchJ2ME of TouchJ2MENoneJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: TouchJ2ME of TouchJ2MENoneJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibrarySml</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: GDResources of GameResourceNoneJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: GDResources of GameResourceNoneJavaLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibrarySml</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Sml: ResourceUtil of PCResourceLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the Sml check of a module requires every file of its dependencies) -->
+        <!-- SML: ResourceUtil of PCResourceLibrarySml is used by a dependency (an optional dependency of a dependency is not transitive, and the SML check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibrarySml</artifactId>

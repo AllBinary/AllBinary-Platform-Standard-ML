@@ -71,7 +71,7 @@ fun ABRunnable__new_0 () : jl =
       end
     )
   end
-fun ABRunnable__m_setThread_1__pO (this : jl, p_thread : jl) : jl =
+fun ABRunnable__m_setThread_1__pO__xThread (this : jl, p_thread : jl) : jl =
   let
     val this = ref this
     val p_thread = ref p_thread

@@ -150,7 +150,7 @@ fun ImageCopyUtil__new_0 () : jl =
       end
     )
   end
-fun ImageCopyUtil__m_createImageForRotation_1__pO (this : jl, p_originalImage : jl) : jl =
+fun ImageCopyUtil__m_createImageForRotation_1__pO__xImage (this : jl, p_originalImage : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -167,12 +167,12 @@ fun ImageCopyUtil__m_createImageForRotation_1__pO (this : jl, p_originalImage : 
         )
         end
       ) else (
-        (jm_createImage_1__hO (!this, !l_originalImage))
+        (jm_createImage_1__hO__xImage (!this, !l_originalImage))
       )
       end
     )
   end
-fun ImageCopyUtil__m_createImage_1__pO (this : jl, p_originalImage : jl) : jl =
+fun ImageCopyUtil__m_createImage_1__pO__xImage (this : jl, p_originalImage : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -191,11 +191,11 @@ fun ImageCopyUtil__m_createImage_1__pO (this : jl, p_originalImage : jl) : jl =
         let val l_originalImage2 = ref (!l_originalImage) in
         (if (jm_isFeature_1__hU (ImageCopyUtil__uget_features (!this), jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory (!this))) <> 0w0) then (
           (if jge (jm_getType_0 (!l_originalImage), OpenGLESImage__sget_TYPE ()) then (
-            let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (!l_originalImage)) in
+            let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (!l_originalImage)) in
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            l_originalImage2 := (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO (!l_openGLESImage));
+            l_originalImage2 := (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage (!l_openGLESImage));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -230,7 +230,7 @@ fun ImageCopyUtil__m_createImage_1__pO (this : jl, p_originalImage : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ImageCopyUtil__m_createImageWH_4__pOIIZ (this : jl, p_originalImage : jl, p_width : jl, p_height : jl, p_mutable : jl) : jl =
+fun ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean (this : jl, p_originalImage : jl, p_width : jl, p_height : jl, p_mutable : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -255,14 +255,14 @@ fun ImageCopyUtil__m_createImageWH_4__pOIIZ (this : jl, p_originalImage : jl, p_
       ) else (
         (if (jm_isFeature_1__hU (ImageCopyUtil__uget_features (!this), jgetf_OPENGL (ImageCopyUtil__uget_openGLFeatureFactory (!this))) <> 0w0) then (
           (if (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO (ImageCopyUtil__uget_openGLESImageExclusionUtil (!this), !l_originalImage) <> 0w0) then (
-            (jres := (jm_createImage2_4__hOIIZ (!this, !l_originalImage, !l_width, !l_height, !l_mutable)); raise JRet)
+            (jres := (jm_createImage2_4__hOIIZ__xImage_int_int_boolean (!this, !l_originalImage, !l_width, !l_height, !l_mutable)); raise JRet)
           ) else ());
           (if jge (jm_getType_0 (!l_originalImage), OpenGLESImage__sget_TYPE ()) then (
-            let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (!l_originalImage)) in
+            let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (!l_originalImage)) in
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            l_originalImage2 := (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO (!l_openGLESImage));
+            l_originalImage2 := (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage (!l_openGLESImage));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -281,7 +281,7 @@ fun ImageCopyUtil__m_createImageWH_4__pOIIZ (this : jl, p_originalImage : jl, p_
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            l_image := (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO (!l_imageData)));
+            l_image := (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData (!l_imageData)));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -305,7 +305,7 @@ fun ImageCopyUtil__m_createImageWH_4__pOIIZ (this : jl, p_originalImage : jl, p_
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              l_image := (SwtImmutableImage__new_2 (jm_getName_0 (!l_originalImage), SwtDeviceComponent__s_createImage_1__hO (!l_imageData)));
+              l_image := (SwtImmutableImage__new_2 (jm_getName_0 (!l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData (!l_imageData)));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -341,7 +341,7 @@ fun ImageCopyUtil__m_createImageWH_4__pOIIZ (this : jl, p_originalImage : jl, p_
     )) handle JRet => ();
     !jres
   end
-fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_width : jl, p_height : jl, p_mutable : jl) : jl =
+fun ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean (this : jl, p_originalImage : jl, p_width : jl, p_height : jl, p_mutable : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -371,7 +371,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_w
             (jres := 0w0; raise JRet)
           ) else ());
           (if jge (jm_getType_0 (!l_originalImage), OpenGLESImage__sget_TYPE ()) then (
-            let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (!l_originalImage)) in
+            let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (!l_originalImage)) in
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -394,7 +394,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_w
               ignore (jsetf_scaleX2 (!l_openGLESImageProperties, jd2f (jd (((jf (jgetf_scaleX2 (!l_openGLESImageProperties))) + (jf (jd2f (jd (((jf (0w4607182418800017408)) / (jf (jd2f (jl2d (!l_openGLWidth))))))))))))));
               ignore (jsetf_scaleY2 (!l_openGLESImageProperties, jd2f (jd (((jf (jgetf_scaleY2 (!l_openGLESImageProperties))) + (jf (jd2f (jd (((jf (0w4607182418800017408)) / (jf (jd2f (jl2d (!l_openGLHeight))))))))))))))
             ) else ());
-            l_image := (SwtOpenGLESImageBridge__s_asImage_1__hO (!l_openGLESImage));
+            l_image := (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage (!l_openGLESImage));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -455,7 +455,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_w
                 ignore (jsetf_scaleY (!l_openGLESImageProperties, 0w4607182418800017408))
               ))
             ));
-            l_image := (SwtOpenGLESImageBridge__s_asImage_1__hO (!l_openGLESImage));
+            l_image := (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage (!l_openGLESImage));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -474,7 +474,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_w
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              l_image := (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO (!l_imageData)));
+              l_image := (SwtMutableImage__new_1 (SwtDeviceComponent__s_createImage_1__hO__xImageData (!l_imageData)));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -497,7 +497,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_w
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              l_image := (SwtImmutableImage__new_2 (jm_getName_0 (!l_originalImage), SwtDeviceComponent__s_createImage_1__hO (!l_imageData)));
+              l_image := (SwtImmutableImage__new_2 (jm_getName_0 (!l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData (!l_imageData)));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -522,7 +522,7 @@ fun ImageCopyUtil__m_createImage2_4__pOIIZ (this : jl, p_originalImage : jl, p_w
     )) handle JRet => ();
     !jres
   end
-fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, p_canvasScale : jl, p_resize : jl) : jl =
+fun ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (this : jl, p_originalImage : jl, p_canvasScale : jl, p_resize : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -557,7 +557,7 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                 l_newHeight := (!l_newWidth)
               ) else ())
             ) else ());
-            let val l_image = ref (jm_createImageWH_4__hOIIZ (!this, !l_originalImage, !l_newWidth, !l_newHeight, 0w1)) in
+            let val l_image = ref (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (!this, !l_originalImage, !l_newWidth, !l_newHeight, 0w1)) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -593,17 +593,17 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                             ) else (
                               (
                                 let val l_i = ref 0w0 in
-                                let val jfirst_N91548 = ref true in
+                                let val jfirst_N91888 = ref true in
                                 ((while true do (
                                     (
-                                      (if not (!jfirst_N91548) then (
+                                      (if not (!jfirst_N91888) then (
                                         l_i := (ji (((!l_i) + 0w1)))
                                       ) else ());
-                                      jfirst_N91548 := false;
+                                      jfirst_N91888 := false;
                                       (if not (jlt (!l_i, !l_height)) then (
                                         raise JBreak
                                       ) else ());
-                                      ignore (jm_getPixels_5__hIIIAI (!l_originalImageData, 0w0, !l_i, !l_width, !l_originalPixelArray, ji (((!l_i) * (!l_width)))));
+                                      ignore (jm_getPixels_5__hIIIAI__xint_int_int_intA_int (!l_originalImageData, 0w0, !l_i, !l_width, !l_originalPixelArray, ji (((!l_i) * (!l_width)))));
                                       (if ((!jexc) <> 0w0) then (
                                         raise JBreak
                                       ) else ())
@@ -616,25 +616,25 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                               ) else (
                                 (
                                   let val l_index = ref (!l_halfWidthDelta) in
-                                  let val jfirst_N91698 = ref true in
+                                  let val jfirst_N92038 = ref true in
                                   ((while true do (
                                       (
-                                        (if not (!jfirst_N91698) then (
+                                        (if not (!jfirst_N92038) then (
                                           l_index := (ji (((!l_index) + 0w1)))
                                         ) else ());
-                                        jfirst_N91698 := false;
+                                        jfirst_N92038 := false;
                                         (if not (jlt (!l_index, !l_width)) then (
                                           raise JBreak
                                         ) else ());
                                         (
                                           let val l_index2 = ref (!l_halfHeightDelta) in
-                                          let val jfirst_N91706 = ref true in
+                                          let val jfirst_N92046 = ref true in
                                           ((while true do (
                                               (
-                                                (if not (!jfirst_N91706) then (
+                                                (if not (!jfirst_N92046) then (
                                                   l_index2 := (ji (((!l_index2) + 0w1)))
                                                 ) else ());
-                                                jfirst_N91706 := false;
+                                                jfirst_N92046 := false;
                                                 (if not (jlt (!l_index2, !l_height)) then (
                                                   raise JBreak
                                                 ) else ());
@@ -656,7 +656,7 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                                 if ((!jexc) <> 0w0) then (
                                   0w0
                                 ) else (
-                                  ignore (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 (!l_mutableImage2)), 0w0, 0w0, jm_getWidth_0 (!l_image), !l_newPixelArray, 0w0));
+                                  ignore (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 (!l_mutableImage2)), 0w0, 0w0, jm_getWidth_0 (!l_image), !l_newPixelArray, 0w0));
                                   if ((!jexc) <> 0w0) then (
                                     0w0
                                   ) else (
@@ -710,17 +710,17 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                             ) else (
                               (
                                 let val l_i = ref 0w0 in
-                                let val jfirst_N90394 = ref true in
+                                let val jfirst_N90734 = ref true in
                                 ((while true do (
                                     (
-                                      (if not (!jfirst_N90394) then (
+                                      (if not (!jfirst_N90734) then (
                                         l_i := (ji (((!l_i) + 0w1)))
                                       ) else ());
-                                      jfirst_N90394 := false;
+                                      jfirst_N90734 := false;
                                       (if not (jlt (!l_i, !l_height)) then (
                                         raise JBreak
                                       ) else ());
-                                      ignore (jm_getPixels_5__hIIIAI (!l_originalImageData, 0w0, !l_i, !l_width, !l_originalPixelArray, ji (((!l_i) * (!l_width)))));
+                                      ignore (jm_getPixels_5__hIIIAI__xint_int_int_intA_int (!l_originalImageData, 0w0, !l_i, !l_width, !l_originalPixelArray, ji (((!l_i) * (!l_width)))));
                                       (if ((!jexc) <> 0w0) then (
                                         raise JBreak
                                       ) else ())
@@ -733,25 +733,25 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                               ) else (
                                 (
                                   let val l_index = ref (!l_halfWidthDelta) in
-                                  let val jfirst_N90544 = ref true in
+                                  let val jfirst_N90884 = ref true in
                                   ((while true do (
                                       (
-                                        (if not (!jfirst_N90544) then (
+                                        (if not (!jfirst_N90884) then (
                                           l_index := (ji (((!l_index) + 0w1)))
                                         ) else ());
-                                        jfirst_N90544 := false;
+                                        jfirst_N90884 := false;
                                         (if not (jlt (!l_index, !l_width)) then (
                                           raise JBreak
                                         ) else ());
                                         (
                                           let val l_index2 = ref (!l_halfHeightDelta) in
-                                          let val jfirst_N90552 = ref true in
+                                          let val jfirst_N90892 = ref true in
                                           ((while true do (
                                               (
-                                                (if not (!jfirst_N90552) then (
+                                                (if not (!jfirst_N90892) then (
                                                   l_index2 := (ji (((!l_index2) + 0w1)))
                                                 ) else ());
-                                                jfirst_N90552 := false;
+                                                jfirst_N90892 := false;
                                                 (if not (jlt (!l_index2, !l_height)) then (
                                                   raise JBreak
                                                 ) else ());
@@ -773,7 +773,7 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                                 if ((!jexc) <> 0w0) then (
                                   0w0
                                 ) else (
-                                  ignore (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 (!l_originalImmutableImage)), 0w0, 0w0, jm_getWidth_0 (!l_image), !l_newPixelArray, 0w0));
+                                  ignore (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 (!l_originalImmutableImage)), 0w0, 0w0, jm_getWidth_0 (!l_image), !l_newPixelArray, 0w0));
                                   if ((!jexc) <> 0w0) then (
                                     0w0
                                   ) else (

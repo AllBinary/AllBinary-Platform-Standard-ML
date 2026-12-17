@@ -79,7 +79,7 @@ fun AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO (p_image : jl, p_
       ignore (AllBinarySpriteRotationAnimationFactory__clinit ());
       let val l_image = ref (!p_image) in
       let val l_animationBehaviorFactory = ref (!p_animationBehaviorFactory) in
-      (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO (!l_image, 0w0, 0w0, !l_animationBehaviorFactory))
+      (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory (!l_image, 0w0, 0w0, !l_animationBehaviorFactory))
       end end
     )
   end
@@ -277,7 +277,7 @@ fun AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI (this : jl, p_i
       end end
     )
   end
-fun AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO (this : jl, p_animationInterface : jl) : jl =
+fun AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_animationInterface = ref p_animationInterface

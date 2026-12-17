@@ -65,7 +65,7 @@ fun LayerManagerLoggingBase__new_0 () : jl =
       end
     )
   end
-fun LayerManagerLoggingBase__m_append_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -76,7 +76,7 @@ fun LayerManagerLoggingBase__m_append_1__pO (this : jl, p_layerInterface : jl) :
       end
     )
   end
-fun LayerManagerLoggingBase__m_appendAt_2__pOI (this : jl, p_layerInterface : jl, p_index : jl) : jl =
+fun LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int (this : jl, p_layerInterface : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -89,7 +89,7 @@ fun LayerManagerLoggingBase__m_appendAt_2__pOI (this : jl, p_layerInterface : jl
       end end
     )
   end
-fun LayerManagerLoggingBase__m_remove_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -100,7 +100,7 @@ fun LayerManagerLoggingBase__m_remove_1__pO (this : jl, p_layerInterface : jl) :
       end
     )
   end
-fun LayerManagerLoggingBase__m_removeResult_3__pOOZ (this : jl, p_layerManager : jl, p_layerInterface : jl, p_result : jl) : jl =
+fun LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean (this : jl, p_layerManager : jl, p_layerInterface : jl, p_result : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager

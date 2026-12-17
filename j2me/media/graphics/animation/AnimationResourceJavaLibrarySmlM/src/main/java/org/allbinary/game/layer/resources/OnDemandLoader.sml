@@ -80,7 +80,7 @@ fun OnDemandLoader__new_3 (p_onDemandResourcesFactory : jl, p_gameLayerPlacement
       end
     )
   end
-fun OnDemandLoader__m_init_3__pOIS (this : jl, p_imageCache : jl, p_level : jl, p_loadingString : jl) : jl =
+fun OnDemandLoader__m_init_3__pOIS__xImageCache_int_String (this : jl, p_imageCache : jl, p_level : jl, p_loadingString : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -100,7 +100,7 @@ fun OnDemandLoader__m_init_3__pOIS (this : jl, p_imageCache : jl, p_level : jl, 
           (if (jm_isInitialized_0 (OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory (!this)) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_initAll_2__hOS (!this, !l_imageCache, !l_loadingString));
+          ignore (jm_initAll_2__hOS__xImageCache_String (!this, !l_imageCache, !l_loadingString));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -110,7 +110,7 @@ fun OnDemandLoader__m_init_3__pOIS (this : jl, p_imageCache : jl, p_level : jl, 
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_initLevel_4__hOOIS (!this, !l_layerPlacementInterfaceBasicArrayListFactoryInterface, !l_imageCache, !l_level, !l_loadingString));
+            ignore (jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String (!this, !l_layerPlacementInterfaceBasicArrayListFactoryInterface, !l_imageCache, !l_level, !l_loadingString));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -123,7 +123,7 @@ fun OnDemandLoader__m_init_3__pOIS (this : jl, p_imageCache : jl, p_level : jl, 
     )) handle JRet => ();
     !jres
   end
-fun OnDemandLoader__m_initAll_2__pOS (this : jl, p_imageCache : jl, p_loadingString : jl) : jl =
+fun OnDemandLoader__m_initAll_2__pOS__xImageCache_String (this : jl, p_imageCache : jl, p_loadingString : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -137,10 +137,10 @@ fun OnDemandLoader__m_initAll_2__pOS (this : jl, p_imageCache : jl, p_loadingStr
       let val l_onDemandResources = ref 0w0 in
       (
         let val l_onDemandIndex = ref (jm_size_0 (OnDemandLoader__uget_onDemandResourcesFactory (!this))) in
-        let val jfirst_N70714 = ref true in
+        let val jfirst_N70819 = ref true in
         ((while true do (
             (
-              jfirst_N70714 := false;
+              jfirst_N70819 := false;
               (if not (jge ((let val jt1 = ji (!l_onDemandIndex - 0w1) in l_onDemandIndex := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -166,7 +166,7 @@ fun OnDemandLoader__m_initAll_2__pOS (this : jl, p_imageCache : jl, p_loadingStr
       end end end end end
     )
   end
-fun OnDemandLoader__m_initLevel_4__pOOIS (this : jl, p_layerPlacementInterfaceBasicArrayListFactoryInterface : jl, p_imageCache : jl, p_level : jl, p_loadingString : jl) : jl =
+fun OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String (this : jl, p_layerPlacementInterfaceBasicArrayListFactoryInterface : jl, p_imageCache : jl, p_level : jl, p_loadingString : jl) : jl =
   let
     val this = ref this
     val p_layerPlacementInterfaceBasicArrayListFactoryInterface = ref p_layerPlacementInterfaceBasicArrayListFactoryInterface
@@ -196,10 +196,10 @@ fun OnDemandLoader__m_initLevel_4__pOOIS (this : jl, p_layerPlacementInterfaceBa
             let val l_onDemandResources = ref 0w0 in
             (
               let val l_onDemandIndex = ref (jr_alen (!l_onDemandArray)) in
-              let val jfirst_N71338 = ref true in
+              let val jfirst_N71443 = ref true in
               ((while true do (
                   (
-                    jfirst_N71338 := false;
+                    jfirst_N71443 := false;
                     (if not (jge ((let val jt1 = ji (!l_onDemandIndex - 0w1) in l_onDemandIndex := jt1; jt1 end), 0w0)) then (
                       raise JBreak
                     ) else ());

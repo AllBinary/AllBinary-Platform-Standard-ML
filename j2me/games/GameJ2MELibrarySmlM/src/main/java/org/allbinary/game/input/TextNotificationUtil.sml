@@ -183,7 +183,7 @@ fun TextNotificationUtil__m_fire_1__pS (this : jl, p_message : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_fireEvent_1__hO (TextNotificationUtil__uget_gameNotificationEventHandler (!this), !l_gameNotificationEvent));
+        ignore (jm_fireEvent_1__hO__xGameNotificationEvent (TextNotificationUtil__uget_gameNotificationEventHandler (!this), !l_gameNotificationEvent));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

@@ -99,7 +99,7 @@ fun BuildingPropertiesFactory__s_getInstance_0 () : jl =
       (BuildingPropertiesFactory__sget_instance ())
     )
   end
-fun BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (this : jl, p_buildingLayer : jl) : jl =
+fun BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer (this : jl, p_buildingLayer : jl) : jl =
   let
     val this = ref this
     val p_buildingLayer = ref p_buildingLayer
@@ -110,7 +110,7 @@ fun BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (this : jl, p_build
       end
     )
   end
-fun BuildingPropertiesFactory__m_getDamageFloaters_1__pO (this : jl, p_buildingLayer : jl) : jl =
+fun BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer (this : jl, p_buildingLayer : jl) : jl =
   let
     val this = ref this
     val p_buildingLayer = ref p_buildingLayer
@@ -140,7 +140,7 @@ fun BuildingPropertiesFactory__m_getDamageFloaters_1__pO (this : jl, p_buildingL
     )) handle JRet => ();
     !jres
   end
-fun BuildingPropertiesFactory__m_getHealthBar_1__pO (this : jl, p_buildingLayer : jl) : jl =
+fun BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer (this : jl, p_buildingLayer : jl) : jl =
   let
     val this = ref this
     val p_buildingLayer = ref p_buildingLayer
@@ -172,7 +172,7 @@ fun BuildingPropertiesFactory__m_getHashtable_0 (this : jl) : jl =
       (jm_createHashtable_0 (StdUtil__s_getInstance_0 ()))
     )
   end
-fun BuildingPropertiesFactory__m_getTrackingEvent_1__pO (this : jl, p_buildingLayer : jl) : jl =
+fun BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer (this : jl, p_buildingLayer : jl) : jl =
   let
     val this = ref this
     val p_buildingLayer = ref p_buildingLayer

@@ -190,7 +190,7 @@ fun CurrentDisplayableFactory__new_0 () : jl =
       end
     )
   end
-fun CurrentDisplayableFactory__m_setMyCanvas_1__pO (this : jl, p_displayable : jl) : jl =
+fun CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas (this : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_displayable = ref p_displayable
@@ -199,15 +199,15 @@ fun CurrentDisplayableFactory__m_setMyCanvas_1__pO (this : jl, p_displayable : j
     (jres := (
       let val l_displayable = ref (!p_displayable) in
       (if jisa (jclass (CurrentDisplayableFactory__uget_displayable (!this)), jcid_MyCanvas) then (
-        (if (jm_hasChild_1__hO (!l_displayable, CurrentDisplayableFactory__uget_displayable (!this)) <> 0w0) then (
-          ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Child Displayable is already set for: ")), jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil (!this), !l_displayable))), !this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE (!this)));
+        (if (jm_hasChild_1__hO__xMyCanvas (!l_displayable, CurrentDisplayableFactory__uget_displayable (!this)) <> 0w0) then (
+          ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Child Displayable is already set for: ")), jm_toString_1__hO__xMyCanvas (CurrentDisplayableFactory__uget_stringUtil (!this), !l_displayable))), !this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE (!this)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
           (jres := 0w0; raise JRet)
         ) else ())
       ) else ());
-      ignore (jm_setDisplayable_1__hO (!this, !l_displayable));
+      ignore (jm_setDisplayable_1__hO__xMyCanvas (!this, !l_displayable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -217,7 +217,7 @@ fun CurrentDisplayableFactory__m_setMyCanvas_1__pO (this : jl, p_displayable : j
     )) handle JRet => ();
     !jres
   end
-fun CurrentDisplayableFactory__m_setDisplayable_1__pO (this : jl, p_displayable : jl) : jl =
+fun CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable (this : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_displayable = ref p_displayable
@@ -225,7 +225,7 @@ fun CurrentDisplayableFactory__m_setDisplayable_1__pO (this : jl, p_displayable 
     (
       let val l_displayable = ref (!p_displayable) in
       ignore (CurrentDisplayableFactory__uset_displayable (!this, !l_displayable));
-      ignore (jm_setOpenGlReadydisplayable_1__hO (!this, !l_displayable));
+      ignore (jm_setOpenGlReadydisplayable_1__hO__xDisplayable (!this, !l_displayable));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -234,7 +234,7 @@ fun CurrentDisplayableFactory__m_setDisplayable_1__pO (this : jl, p_displayable 
       end
     )
   end
-fun CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO (this : jl, p_openGlReadydisplayable : jl) : jl =
+fun CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable (this : jl, p_openGlReadydisplayable : jl) : jl =
   let
     val this = ref this
     val p_openGlReadydisplayable = ref p_openGlReadydisplayable
@@ -259,7 +259,7 @@ fun CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0 (this : jl) : jl =
       (CurrentDisplayableFactory__uget_openGlReadydisplayable (!this))
     )
   end
-fun CurrentDisplayableFactory__m_setRunnable_1__pO (this : jl, p_runnable : jl) : jl =
+fun CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable
@@ -267,7 +267,7 @@ fun CurrentDisplayableFactory__m_setRunnable_1__pO (this : jl, p_runnable : jl) 
   in
     (jres := (
       let val l_runnable = ref (!p_runnable) in
-      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), CurrentDisplayableFactory__uget_RUNNABLE (!this)), jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil (!this), !l_runnable))), !this, CurrentDisplayableFactory__uget_SET_RUNNABLE (!this)));
+      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), CurrentDisplayableFactory__uget_RUNNABLE (!this)), jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil (!this), !l_runnable))), !this, CurrentDisplayableFactory__uget_SET_RUNNABLE (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -278,7 +278,7 @@ fun CurrentDisplayableFactory__m_setRunnable_1__pO (this : jl, p_runnable : jl) 
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
-          ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE (!this)), jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil (!this), !l_runnable))), !this, CurrentDisplayableFactory__uget_SET_RUNNABLE (!this)));
+          ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE (!this)), jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil (!this), !l_runnable))), !this, CurrentDisplayableFactory__uget_SET_RUNNABLE (!this)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -397,14 +397,14 @@ fun CurrentDisplayableFactory__m_getUsedRunnable_0 (this : jl) : jl =
       (CurrentDisplayableFactory__uget_usedRunnable (!this))
     )
   end
-fun CurrentDisplayableFactory__m_setUsedRunnable_1__pO (this : jl, p_usedRunnable : jl) : jl =
+fun CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable (this : jl, p_usedRunnable : jl) : jl =
   let
     val this = ref this
     val p_usedRunnable = ref p_usedRunnable
   in
     (
       let val l_usedRunnable = ref (!p_usedRunnable) in
-      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), CurrentDisplayableFactory__uget_RUNNABLE (!this)), jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil (!this), CurrentDisplayableFactory__uget_runnable (!this))), jgetf_COLON_SEP (CommonSeps__s_getInstance_0 ())), jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil (!this), !l_usedRunnable))), !this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE (!this)));
+      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), CurrentDisplayableFactory__uget_RUNNABLE (!this)), jm_toString_1__hO (CurrentDisplayableFactory__uget_stringUtil (!this), CurrentDisplayableFactory__uget_runnable (!this))), jgetf_COLON_SEP (CommonSeps__s_getInstance_0 ())), jm_toString_1__hO__xGameRunnable (CurrentDisplayableFactory__uget_stringUtil (!this), !l_usedRunnable))), !this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

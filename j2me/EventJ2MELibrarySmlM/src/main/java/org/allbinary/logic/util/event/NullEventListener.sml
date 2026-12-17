@@ -85,7 +85,7 @@ fun NullEventListener__new_0 () : jl =
       end
     )
   end
-fun NullEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject

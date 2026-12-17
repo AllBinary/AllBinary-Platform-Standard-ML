@@ -113,7 +113,7 @@ fun CountedPickedUpLayerInterfaceFactory__new_3 (p_pickeUpLayerType : jl, p_icon
       end
     )
   end
-fun CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable

@@ -90,7 +90,7 @@ fun WorkWaypoint__new_1 (p_ownerLayer : jl) : jl =
       end
     )
   end
-fun WorkWaypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
+fun WorkWaypoint__m_visit_1__pO__xUnitLayer (this : jl, p_unitLayer : jl) : jl =
   let
     val this = ref this
     val p_unitLayer = ref p_unitLayer
@@ -115,10 +115,10 @@ fun WorkWaypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
             let val l_geologicalResource = ref 0w0 in
             (
               let val l_index = ref (jm_size_0 (!l_occupyList)) in
-              let val jfirst_N79331 = ref true in
+              let val jfirst_N79346 = ref true in
               ((while true do (
                   (
-                    jfirst_N79331 := false;
+                    jfirst_N79346 := false;
                     (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -176,12 +176,12 @@ fun WorkWaypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
                       raise JBreak
                     ) else ());
                     (if (jm_isDestroyed_0 (!l_rtsLayer) <> 0w0) then (
-                      ignore (jm_remove_1__hO (jm_getConnectedWaypointList_0 (!this), !l_rtsLayer));
+                      ignore (jm_remove_1__hO__xRTSLayer (jm_getConnectedWaypointList_0 (!this), !l_rtsLayer));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
                     ) else (
-                      ignore (jm_insertWaypoint_2__hIO (!l_unitWaypointBehavior, 0w0, !l_rtsLayer));
+                      ignore (jm_insertWaypoint_2__hIO__xint_RTSLayer (!l_unitWaypointBehavior, 0w0, !l_rtsLayer));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());

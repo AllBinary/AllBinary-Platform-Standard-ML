@@ -170,7 +170,7 @@ fun GameConfigurationTextInput__s_update_1__pO (p_textField : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_gameConfigurationTextInput = ref (jm_get_1__hO (GameConfigurationTextInput__sget_hashtable (), !l_anyType)) in
+        let val l_gameConfigurationTextInput = ref (jm_get_1__hO__xAny (GameConfigurationTextInput__sget_hashtable (), !l_anyType)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

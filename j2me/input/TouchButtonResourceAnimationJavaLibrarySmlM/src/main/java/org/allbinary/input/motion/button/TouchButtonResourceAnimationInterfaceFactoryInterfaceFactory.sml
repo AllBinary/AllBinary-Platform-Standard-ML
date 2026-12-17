@@ -94,7 +94,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (
       end
     )
   end
-fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__jchunk1 (this : jl ref, p_imageCache : jl ref, p_level : jl ref, l_imageCache : jl ref, l_level : jl ref, l_portion : jl ref, l_loadingString : jl ref, l_index : jl ref, l_progressCanvas : jl ref, l_touchButtonBlankResource : jl ref, l_touchButtonGenericActionResource : jl ref, l_touchButtonStartResource : jl ref, l_touchButtonUpResource : jl ref, l_touchButtonDownResource : jl ref, l_touchButtonTurnLeftResource : jl ref, l_touchButtonTurnRightResource : jl ref, l_touchButtonStrafeLeftResource : jl ref, l_touchButtonStrafeRightResource : jl ref, l_touchButtonBlankResourceImage : jl ref, l_touchButtonGenericActionResourceImage : jl ref, l_touchButtonStartResourceImage : jl ref, l_touchButtonUpResourceImage : jl ref, l_touchButtonDownResourceImage : jl ref, l_touchButtonTurnLeftResourceImage : jl ref, l_touchButtonTurnRightResourceImage : jl ref, l_touchButtonStrafeLeftResourceImage : jl ref, l_touchButtonStrafeRightResourceImage : jl ref, l_nullAnimationFactory : jl ref, l_imageCompleteUtil : jl ref, jres : jl ref) : unit =
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int__jchunk1 (this : jl ref, p_imageCache : jl ref, p_level : jl ref, l_imageCache : jl ref, l_level : jl ref, l_portion : jl ref, l_loadingString : jl ref, l_index : jl ref, l_progressCanvas : jl ref, l_touchButtonBlankResource : jl ref, l_touchButtonGenericActionResource : jl ref, l_touchButtonStartResource : jl ref, l_touchButtonUpResource : jl ref, l_touchButtonDownResource : jl ref, l_touchButtonTurnLeftResource : jl ref, l_touchButtonTurnRightResource : jl ref, l_touchButtonStrafeLeftResource : jl ref, l_touchButtonStrafeRightResource : jl ref, l_touchButtonBlankResourceImage : jl ref, l_touchButtonGenericActionResourceImage : jl ref, l_touchButtonStartResourceImage : jl ref, l_touchButtonUpResourceImage : jl ref, l_touchButtonDownResourceImage : jl ref, l_touchButtonTurnLeftResourceImage : jl ref, l_touchButtonTurnRightResourceImage : jl ref, l_touchButtonStrafeLeftResourceImage : jl ref, l_touchButtonStrafeRightResourceImage : jl ref, l_nullAnimationFactory : jl ref, l_imageCompleteUtil : jl ref, jres : jl ref) : unit =
   (
     l_imageCache := (!p_imageCache);
     l_level := (!p_level);
@@ -189,7 +189,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     ) else ());
     l_nullAnimationFactory := (NullAnimationFactory__s_getFactoryInstance_0 ())
   )
-fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__jchunk2 (this : jl ref, p_imageCache : jl ref, p_level : jl ref, l_imageCache : jl ref, l_level : jl ref, l_portion : jl ref, l_loadingString : jl ref, l_index : jl ref, l_progressCanvas : jl ref, l_touchButtonBlankResource : jl ref, l_touchButtonGenericActionResource : jl ref, l_touchButtonStartResource : jl ref, l_touchButtonUpResource : jl ref, l_touchButtonDownResource : jl ref, l_touchButtonTurnLeftResource : jl ref, l_touchButtonTurnRightResource : jl ref, l_touchButtonStrafeLeftResource : jl ref, l_touchButtonStrafeRightResource : jl ref, l_touchButtonBlankResourceImage : jl ref, l_touchButtonGenericActionResourceImage : jl ref, l_touchButtonStartResourceImage : jl ref, l_touchButtonUpResourceImage : jl ref, l_touchButtonDownResourceImage : jl ref, l_touchButtonTurnLeftResourceImage : jl ref, l_touchButtonTurnRightResourceImage : jl ref, l_touchButtonStrafeLeftResourceImage : jl ref, l_touchButtonStrafeRightResourceImage : jl ref, l_nullAnimationFactory : jl ref, l_imageCompleteUtil : jl ref, jres : jl ref) : unit =
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int__jchunk2 (this : jl ref, p_imageCache : jl ref, p_level : jl ref, l_imageCache : jl ref, l_level : jl ref, l_portion : jl ref, l_loadingString : jl ref, l_index : jl ref, l_progressCanvas : jl ref, l_touchButtonBlankResource : jl ref, l_touchButtonGenericActionResource : jl ref, l_touchButtonStartResource : jl ref, l_touchButtonUpResource : jl ref, l_touchButtonDownResource : jl ref, l_touchButtonTurnLeftResource : jl ref, l_touchButtonTurnRightResource : jl ref, l_touchButtonStrafeLeftResource : jl ref, l_touchButtonStrafeRightResource : jl ref, l_touchButtonBlankResourceImage : jl ref, l_touchButtonGenericActionResourceImage : jl ref, l_touchButtonStartResourceImage : jl ref, l_touchButtonUpResourceImage : jl ref, l_touchButtonDownResourceImage : jl ref, l_touchButtonTurnLeftResourceImage : jl ref, l_touchButtonTurnRightResourceImage : jl ref, l_touchButtonStrafeLeftResourceImage : jl ref, l_touchButtonStrafeRightResourceImage : jl ref, l_nullAnimationFactory : jl ref, l_imageCompleteUtil : jl ref, jres : jl ref) : unit =
   (
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
@@ -212,7 +212,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonBlankResourceImage, jgetf_RESOURCE (!l_touchButtonBlankResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonBlankResourceImage, jgetf_RESOURCE (!l_touchButtonBlankResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -220,7 +220,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonBlankResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonBlankResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -228,7 +228,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonGenericActionResourceImage, jgetf_RESOURCE (!l_touchButtonGenericActionResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonGenericActionResourceImage, jgetf_RESOURCE (!l_touchButtonGenericActionResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -236,7 +236,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonGenericActionResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonGenericActionResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -244,7 +244,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonStartResourceImage, jgetf_RESOURCE (!l_touchButtonStartResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonStartResourceImage, jgetf_RESOURCE (!l_touchButtonStartResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -256,7 +256,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonUpResourceImage, jgetf_RESOURCE (!l_touchButtonUpResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonUpResourceImage, jgetf_RESOURCE (!l_touchButtonUpResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -264,7 +264,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonUpResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonUpResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -272,7 +272,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonDownResourceImage, jgetf_RESOURCE (!l_touchButtonDownResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonDownResourceImage, jgetf_RESOURCE (!l_touchButtonDownResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -280,7 +280,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonDownResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonDownResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -288,18 +288,18 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE (!l_touchButtonTurnLeftResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE (!l_touchButtonTurnLeftResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ())
   )
-fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__jchunk3 (this : jl ref, p_imageCache : jl ref, p_level : jl ref, l_imageCache : jl ref, l_level : jl ref, l_portion : jl ref, l_loadingString : jl ref, l_index : jl ref, l_progressCanvas : jl ref, l_touchButtonBlankResource : jl ref, l_touchButtonGenericActionResource : jl ref, l_touchButtonStartResource : jl ref, l_touchButtonUpResource : jl ref, l_touchButtonDownResource : jl ref, l_touchButtonTurnLeftResource : jl ref, l_touchButtonTurnRightResource : jl ref, l_touchButtonStrafeLeftResource : jl ref, l_touchButtonStrafeRightResource : jl ref, l_touchButtonBlankResourceImage : jl ref, l_touchButtonGenericActionResourceImage : jl ref, l_touchButtonStartResourceImage : jl ref, l_touchButtonUpResourceImage : jl ref, l_touchButtonDownResourceImage : jl ref, l_touchButtonTurnLeftResourceImage : jl ref, l_touchButtonTurnRightResourceImage : jl ref, l_touchButtonStrafeLeftResourceImage : jl ref, l_touchButtonStrafeRightResourceImage : jl ref, l_nullAnimationFactory : jl ref, l_imageCompleteUtil : jl ref, jres : jl ref) : unit =
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int__jchunk3 (this : jl ref, p_imageCache : jl ref, p_level : jl ref, l_imageCache : jl ref, l_level : jl ref, l_portion : jl ref, l_loadingString : jl ref, l_index : jl ref, l_progressCanvas : jl ref, l_touchButtonBlankResource : jl ref, l_touchButtonGenericActionResource : jl ref, l_touchButtonStartResource : jl ref, l_touchButtonUpResource : jl ref, l_touchButtonDownResource : jl ref, l_touchButtonTurnLeftResource : jl ref, l_touchButtonTurnRightResource : jl ref, l_touchButtonStrafeLeftResource : jl ref, l_touchButtonStrafeRightResource : jl ref, l_touchButtonBlankResourceImage : jl ref, l_touchButtonGenericActionResourceImage : jl ref, l_touchButtonStartResourceImage : jl ref, l_touchButtonUpResourceImage : jl ref, l_touchButtonDownResourceImage : jl ref, l_touchButtonTurnLeftResourceImage : jl ref, l_touchButtonTurnRightResourceImage : jl ref, l_touchButtonStrafeLeftResourceImage : jl ref, l_touchButtonStrafeRightResourceImage : jl ref, l_nullAnimationFactory : jl ref, l_imageCompleteUtil : jl ref, jres : jl ref) : unit =
   (
     ignore (jm_add_2__hSU (!this, jgetf_RESOURCE (!l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU (!l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0 ())));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonTurnLeftResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonTurnLeftResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -307,7 +307,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonTurnRightResourceImage, jgetf_RESOURCE (!l_touchButtonTurnRightResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonTurnRightResourceImage, jgetf_RESOURCE (!l_touchButtonTurnRightResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -315,7 +315,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonTurnRightResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonTurnRightResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -323,7 +323,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE (!l_touchButtonStrafeLeftResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE (!l_touchButtonStrafeLeftResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -331,7 +331,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonStrafeLeftResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonStrafeLeftResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -339,7 +339,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_waitForImage_2__hOS (!l_imageCompleteUtil, !l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE (!l_touchButtonStrafeRightResource)));
+    ignore (jm_waitForImage_2__hOS__xImage_String (!l_imageCompleteUtil, !l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE (!l_touchButtonStrafeRightResource)));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -347,7 +347,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
-    ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonStrafeRightResource), !l_nullAnimationFactory));
+    ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonStrafeRightResource), !l_nullAnimationFactory));
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
     ) else ());
@@ -362,7 +362,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
       ) else ())
       end
     ) else (
-      ignore (jm_add_2__hSO (!this, jgetf_HINT (!l_touchButtonStartResource), !l_nullAnimationFactory));
+      ignore (jm_add_2__hSO__xString_NullAnimationFactory (!this, jgetf_HINT (!l_touchButtonStartResource), !l_nullAnimationFactory));
       (if ((!jexc) <> 0w0) then (
         (jres := 0w0; raise JRet)
       ) else ())
@@ -373,7 +373,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     ) else ());
     (jres := 0w0; raise JRet)
   )
-fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this : jl, p_imageCache : jl, p_level : jl) : jl =
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this : jl, p_imageCache : jl, p_level : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -407,9 +407,9 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCac
     val jres = ref 0w0
   in
     ((
-      TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__jchunk1 (this, p_imageCache, p_level, l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, jres);
-      TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__jchunk2 (this, p_imageCache, p_level, l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, jres);
-      TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__jchunk3 (this, p_imageCache, p_level, l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, jres);
+      TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int__jchunk1 (this, p_imageCache, p_level, l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, jres);
+      TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int__jchunk2 (this, p_imageCache, p_level, l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, jres);
+      TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int__jchunk3 (this, p_imageCache, p_level, l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, jres);
       ()
     ) handle JRet => ());
     !jres

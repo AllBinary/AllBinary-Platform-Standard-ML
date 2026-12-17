@@ -157,7 +157,7 @@ fun DirectionUtil__new_0 () : jl =
       end
     )
   end
-fun DirectionUtil__m_getAngle_1__pO (this : jl, p_direction : jl) : jl =
+fun DirectionUtil__m_getAngle_1__pO__xDirection (this : jl, p_direction : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
@@ -168,7 +168,7 @@ fun DirectionUtil__m_getAngle_1__pO (this : jl, p_direction : jl) : jl =
       end
     )
   end
-fun DirectionUtil__m_getFrameAngle_1__pO (this : jl, p_direction : jl) : jl =
+fun DirectionUtil__m_getFrameAngle_1__pO__xDirection (this : jl, p_direction : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction

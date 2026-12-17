@@ -110,14 +110,14 @@ fun UpgradableRTSLayerHudPaintable__new_0 () : jl =
       end
     )
   end
-fun UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -129,7 +129,7 @@ fun UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO (this : jl, p_grap
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (UpgradableRTSLayerHudPaintable__uset_charWidth (!this, MyFontProcessor__s_defaultCharWidth_1__hO (!l_font)));
+            ignore (UpgradableRTSLayerHudPaintable__uset_charWidth (!this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -192,7 +192,7 @@ fun UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_update_1__hO (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit (!this), !l_rtsLayer));
+        ignore (jm_update_1__hO__xRTSLayer (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit (!this), !l_rtsLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -250,18 +250,18 @@ fun UpgradableRTSLayerHudPaintable__m_updateInfo_0 (this : jl) : jl =
       end
     )
   end
-fun UpgradableRTSLayerHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_paint_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -286,7 +286,7 @@ fun UpgradableRTSLayerHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) :
       end
     )
   end
-fun UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer

@@ -104,7 +104,7 @@ fun TrackingEventCircularStaticPool__m_init_0 (this : jl) : jl =
     val this = ref this
   in
     (
-      ignore (jm_initAllBinaryEventCircularPool_1__hO (TrackingEventCircularStaticPool__uget_EVENT_POOL (!this), TrackingEventFactory__new_0 ()));
+      ignore (jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory (TrackingEventCircularStaticPool__uget_EVENT_POOL (!this), TrackingEventFactory__new_0 ()));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -112,7 +112,7 @@ fun TrackingEventCircularStaticPool__m_init_0 (this : jl) : jl =
       )
     )
   end
-fun TrackingEventCircularStaticPool__m_getNextInstance_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -123,7 +123,7 @@ fun TrackingEventCircularStaticPool__m_getNextInstance_1__pO (this : jl, p_layer
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setLayerInterfaceForCircularStaticPool_1__hO (!l_trackingEvent, !l_layerInterface));
+        ignore (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer (!l_trackingEvent, !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

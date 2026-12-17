@@ -137,7 +137,7 @@ fun NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0 (this : jl) : jl =
       )
     )
   end
-fun NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA (this : jl, p_layer : jl, p_currentCellPositionArray : jl, p_cellPositionArray : jl) : jl =
+fun NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (this : jl, p_layer : jl, p_currentCellPositionArray : jl, p_cellPositionArray : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -227,7 +227,7 @@ fun NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII (this : jl, p_x : jl, p
       end end
     )
   end
-fun NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -308,7 +308,7 @@ fun NullRaceTrackGeographicMap__m_getRaceTrackInfo_0 (this : jl) : jl =
       )
     )
   end
-fun NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this : jl, p_aRaceTrackInfo : jl) : jl =
+fun NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (this : jl, p_aRaceTrackInfo : jl) : jl =
   let
     val this = ref this
     val p_aRaceTrackInfo = ref p_aRaceTrackInfo
@@ -337,7 +337,7 @@ fun NullRaceTrackGeographicMap__m_getRaceTrackData_0 (this : jl) : jl =
       )
     )
   end
-fun NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO (this : jl, p_raceTrackData : jl) : jl =
+fun NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (this : jl, p_raceTrackData : jl) : jl =
   let
     val this = ref this
     val p_raceTrackData = ref p_raceTrackData

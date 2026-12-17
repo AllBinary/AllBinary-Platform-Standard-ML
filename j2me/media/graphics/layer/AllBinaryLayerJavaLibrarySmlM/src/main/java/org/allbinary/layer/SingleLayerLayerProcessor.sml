@@ -66,7 +66,7 @@ fun SingleLayerLayerProcessor__new_0 () : jl =
       end
     )
   end
-fun SingleLayerLayerProcessor__m_process_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -77,7 +77,7 @@ fun SingleLayerLayerProcessor__m_process_1__pO (this : jl, p_allBinaryLayerManag
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_processAt_3__hOOI (!this, !l_allBinaryLayerManager, jm_getLayerAt_1__hI (!l_layerManager, 0w0), 0w0));
+        ignore (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int (!this, !l_allBinaryLayerManager, jm_getLayerAt_1__hI (!l_layerManager, 0w0), 0w0));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

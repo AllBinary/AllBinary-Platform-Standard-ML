@@ -99,7 +99,7 @@ fun HashtableUtil__s_getInstance_0 () : jl =
       (HashtableUtil__sget_instance ())
     )
   end
-fun HashtableUtil__m_putAll_2__pOO (this : jl, p_fromHashtable : jl, p_hashtable : jl) : jl =
+fun HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable (this : jl, p_fromHashtable : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_fromHashtable = ref p_fromHashtable
@@ -114,20 +114,20 @@ fun HashtableUtil__m_putAll_2__pOO (this : jl, p_fromHashtable : jl, p_hashtable
       ) else (
         let val l_keyCanBeNull = ref 0w0 in
         let val l_valueCanBeNull = ref 0w0 in
-        ((while (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+        ((while (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
             (
-              l_keyCanBeNull := (jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration));
+              l_keyCanBeNull := (jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              l_valueCanBeNull := (jm_get_1__hO (!l_hashtable, !l_keyCanBeNull));
+              l_valueCanBeNull := (jm_get_1__hO__xAny (!l_hashtable, !l_keyCanBeNull));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
               (if ((!l_valueCanBeNull) = 0w0) then (
                 ()
               ) else (
-                ignore (jm_put_2__hOO (!l_hashtable, !l_keyCanBeNull, !l_valueCanBeNull));
+                ignore (jm_put_2__hOO__xAny_Any (!l_hashtable, !l_keyCanBeNull, !l_valueCanBeNull));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -144,7 +144,7 @@ fun HashtableUtil__m_putAll_2__pOO (this : jl, p_fromHashtable : jl, p_hashtable
       end end end
     )
   end
-fun HashtableUtil__m_getKeysAsArray_1__pO (this : jl, p_hashtable : jl) : jl =
+fun HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -160,9 +160,9 @@ fun HashtableUtil__m_getKeysAsArray_1__pO (this : jl, p_hashtable : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ((while (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+          ((while (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
               (
-                ignore (jr_aset (!l_objectArray, (let val jt1 = !l_index in l_index := ji (jt1 + 0w1); jt1 end), jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration)));
+                ignore (jr_aset (!l_objectArray, (let val jt1 = !l_index in l_index := ji (jt1 + 0w1); jt1 end), jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -179,7 +179,7 @@ fun HashtableUtil__m_getKeysAsArray_1__pO (this : jl, p_hashtable : jl) : jl =
       end end
     )
   end
-fun HashtableUtil__m_getKeysAsList_1__pO (this : jl, p_hashtable : jl) : jl =
+fun HashtableUtil__m_getKeysAsList_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -194,9 +194,9 @@ fun HashtableUtil__m_getKeysAsList_1__pO (this : jl, p_hashtable : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ((while (jm_hasMoreElements_1__hO (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+          ((while (jm_hasMoreElements_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
               (
-                ignore (jm_add_1__hU (!l_list, jm_nextElement_1__hO (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration)));
+                ignore (jm_add_1__hU (!l_list, jm_nextElement_1__hO__xEnumeration (HashtableUtil__uget_enumerationUtil (!this), !l_enumeration)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

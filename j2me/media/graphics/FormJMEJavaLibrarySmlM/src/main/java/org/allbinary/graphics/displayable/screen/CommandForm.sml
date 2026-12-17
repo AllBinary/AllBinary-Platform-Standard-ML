@@ -160,7 +160,7 @@ fun CommandForm__new_4 (p_commandListener : jl, p_formTitle : jl, p_backgrounBas
       end
     )
   end
-fun CommandForm__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun CommandForm__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -218,18 +218,18 @@ fun CommandForm__m_getSourceId_0 (this : jl) : jl =
       0w0
     )
   end
-fun CommandForm__m_addCommand_1__pO (this : jl, p_command : jl) : jl =
+fun CommandForm__m_addCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
   in
     (
       let val l_command = ref (!p_command) in
-      ignore (jm_push_1__hO (CommandForm__uget_commandStack (!this), !l_command));
+      ignore (jm_push_1__hO__xCommand (CommandForm__uget_commandStack (!this), !l_command));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (Form__m_addCommand_1__hO (!this, !l_command));
+        ignore (Form__m_addCommand_1__hO__xCommand (!this, !l_command));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -250,17 +250,17 @@ fun CommandForm__m_removeAllCommands_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N77903 = ref true in
+          let val jfirst_N78666 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N77903) then (
+                (if not (!jfirst_N78666) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N77903 := false;
+                jfirst_N78666 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
-                ignore (Form__m_removeCommand_1__hO (!this, jm_pop_0 (CommandForm__uget_commandStack (!this))));
+                ignore (Form__m_removeCommand_1__hO__xCommand (!this, jm_pop_0 (CommandForm__uget_commandStack (!this))));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

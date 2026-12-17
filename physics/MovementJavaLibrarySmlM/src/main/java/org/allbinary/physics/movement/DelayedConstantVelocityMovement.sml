@@ -79,7 +79,7 @@ fun DelayedConstantVelocityMovement__new_2 (p_basicDecimal : jl, p_velocityPrope
       end
     )
   end
-fun DelayedConstantVelocityMovement__m_init_3__pOII (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_speedBasicDecimal = ref p_speedBasicDecimal
@@ -94,7 +94,7 @@ fun DelayedConstantVelocityMovement__m_init_3__pOII (this : jl, p_speedBasicDeci
       end end end
     )
   end
-fun DelayedConstantVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -103,7 +103,7 @@ fun DelayedConstantVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) :
     (jres := (
       let val l_layer = ref (!p_layer) in
       (if (jm_isTime_1__hL (DelayedConstantVelocityMovement__uget_timeDelayHelper (!this), jgetf_startTime (GameTickTimeDelayHelperFactory__s_getInstance_0 ())) <> 0w0) then (
-        ignore (BasicConstantVelocityMovement__m_process_1__hO (!this, !l_layer));
+        ignore (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer (!this, !l_layer));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

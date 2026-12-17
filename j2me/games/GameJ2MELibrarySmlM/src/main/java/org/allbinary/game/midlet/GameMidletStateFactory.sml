@@ -99,14 +99,14 @@ fun GameMidletStateFactory__m_getCurrentGameState_0 (this : jl) : jl =
       (GameMidletStateFactory__uget_currentGameState (!this))
     )
   end
-fun GameMidletStateFactory__m_setCurrentGameState_1__pO (this : jl, p_currentGameState : jl) : jl =
+fun GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState (this : jl, p_currentGameState : jl) : jl =
   let
     val this = ref this
     val p_currentGameState = ref p_currentGameState
   in
     (
       let val l_currentGameState = ref (!p_currentGameState) in
-      ignore (jm_putF_3__hSOS (GameMidletStateFactory__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_CURRENT (CommonLabels__s_getInstance_0 ())), jr_str (" GameState: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_currentGameState))), !this, jr_str ("setCurrentGameState")));
+      ignore (jm_putF_3__hSOS (GameMidletStateFactory__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_CURRENT (CommonLabels__s_getInstance_0 ())), jr_str (" GameState: ")), jm_toString_1__hO__xGameState (StringUtil__s_getInstance_0 (), !l_currentGameState))), !this, jr_str ("setCurrentGameState")));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

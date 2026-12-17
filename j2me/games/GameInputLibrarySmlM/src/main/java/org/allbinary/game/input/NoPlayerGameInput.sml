@@ -94,7 +94,7 @@ fun NoPlayerGameInput__new_0 () : jl =
       end
     )
   end
-fun NoPlayerGameInput__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -105,7 +105,7 @@ fun NoPlayerGameInput__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : j
       end
     )
   end
-fun NoPlayerGameInput__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent

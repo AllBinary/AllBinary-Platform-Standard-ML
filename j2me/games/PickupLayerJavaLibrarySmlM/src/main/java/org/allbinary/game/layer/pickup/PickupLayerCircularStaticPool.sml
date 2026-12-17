@@ -94,7 +94,7 @@ fun PickupLayerCircularStaticPool__s_getInstance_0 () : jl =
       (PickupLayerCircularStaticPool__sget_SINGLETON ())
     )
   end
-fun PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII (this : jl, p_pickedUpLayerInterfaceFactoryInterface : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (this : jl, p_pickedUpLayerInterfaceFactoryInterface : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_pickedUpLayerInterfaceFactoryInterface = ref p_pickedUpLayerInterfaceFactoryInterface

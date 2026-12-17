@@ -81,7 +81,7 @@ fun GeographicMapCellPositionEventUtil__new_1 (p_anyType : jl) : jl =
       end
     )
   end
-fun GeographicMapCellPositionEventUtil__m_update_1__pO (this : jl, p_geographicMapCellPositionTracking : jl) : jl =
+fun GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking (this : jl, p_geographicMapCellPositionTracking : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPositionTracking = ref p_geographicMapCellPositionTracking
@@ -102,7 +102,7 @@ fun GeographicMapCellPositionEventUtil__m_update_1__pO (this : jl, p_geographicM
       end
     )
   end
-fun GeographicMapCellPositionEventUtil__m_remove_1__pO (this : jl, p_geographicMapCellPositionTracking : jl) : jl =
+fun GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking (this : jl, p_geographicMapCellPositionTracking : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPositionTracking = ref p_geographicMapCellPositionTracking

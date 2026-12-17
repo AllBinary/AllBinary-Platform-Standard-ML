@@ -96,7 +96,7 @@ fun ArcedMultiBeamWeaponPart__new_7 (p_animationInterface : jl, p_sourceLayerInt
       end
     )
   end
-fun ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO (this : jl, p_allbinaryLayerManager : jl, p_angle : jl, p_otherAngle : jl, p_weaponProperties : jl, p_scoreableInterface : jl) : jl =
+fun ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this : jl, p_allbinaryLayerManager : jl, p_angle : jl, p_otherAngle : jl, p_weaponProperties : jl, p_scoreableInterface : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -117,13 +117,13 @@ fun ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO (this : jl, p_allbinaryLa
       let val l_weaponLayer = ref 0w0 in
       (
         let val l_index = ref 0w0 in
-        let val jfirst_N73847 = ref true in
+        let val jfirst_N73862 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N73847) then (
+              (if not (!jfirst_N73862) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N73847 := false;
+              jfirst_N73862 := false;
               (if not (jlt (!l_index, ArcedMultiBeamWeaponPart__uget_total (!this))) then (
                 raise JBreak
               ) else ());

@@ -137,7 +137,7 @@ fun PathFindingInfoFactory__new_0 () : jl =
       end
     )
   end
-fun PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this : jl, p_geographicMapInterface : jl, p_mapArray : jl) : jl =
+fun PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA (this : jl, p_geographicMapInterface : jl, p_mapArray : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -154,11 +154,11 @@ fun PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this : jl, p_ge
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_init_3__hOOA (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_mapArray));
+          ignore (jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_mapArray));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_init_1__hO (PathFindingInfoFactory__uget_pathFinder (!this), !l_geographicMapInterface));
+            ignore (jm_init_1__hO__xBasicGeographicMap (PathFindingInfoFactory__uget_pathFinder (!this), !l_geographicMapInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -175,7 +175,7 @@ fun PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this : jl, p_ge
       end end end
     )
   end
-fun PathFindingInfoFactory__m_init_3__pOOA (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_mapArray : jl) : jl =
+fun PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_mapArray : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -186,11 +186,11 @@ fun PathFindingInfoFactory__m_init_3__pOOA (this : jl, p_geographicMapInterface 
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
       let val l_pathFindingInfo = ref (!p_pathFindingInfo) in
       let val l_mapArray = ref (!p_mapArray) in
-      ignore (BasePathFindingInfoFactory__m_init_3__hOOA (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_mapArray));
+      ignore (BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_mapArray));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_buildPathFindingNodes_3__hOOA (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_mapArray));
+        ignore (jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA (!this, !l_geographicMapInterface, !l_pathFindingInfo, !l_mapArray));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -200,7 +200,7 @@ fun PathFindingInfoFactory__m_init_3__pOOA (this : jl, p_geographicMapInterface 
       end end end
     )
   end
-fun PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_mapArray : jl, p_cellPosition : jl) : jl =
+fun PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_mapArray : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -217,7 +217,7 @@ fun PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (thi
       end end end end
     )
   end
-fun PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_mapArray : jl) : jl =
+fun PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (this : jl, p_geographicMapInterface : jl, p_pathFindingInfo : jl, p_mapArray : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface

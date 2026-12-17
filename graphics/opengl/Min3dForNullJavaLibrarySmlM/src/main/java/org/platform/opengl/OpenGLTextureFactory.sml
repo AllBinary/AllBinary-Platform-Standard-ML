@@ -86,7 +86,7 @@ fun OpenGLTextureFactory__new_0 () : jl =
       end
     )
   end
-fun OpenGLTextureFactory__m_load_6__pOIIOIZ (this : jl, p_gl : jl, p_target : jl, p_level : jl, p_image : jl, p_border : jl, p_flip : jl) : jl =
+fun OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean (this : jl, p_gl : jl, p_target : jl, p_level : jl, p_image : jl, p_border : jl, p_flip : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

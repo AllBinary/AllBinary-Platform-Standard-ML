@@ -100,7 +100,7 @@ fun ImageRotationUtil__new_0 () : jl =
       end
     )
   end
-fun ImageRotationUtil__m_createRotatedImage_2__pOI (this : jl, p_originalImage : jl, p_rotationInDegrees : jl) : jl =
+fun ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (this : jl, p_originalImage : jl, p_rotationInDegrees : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage

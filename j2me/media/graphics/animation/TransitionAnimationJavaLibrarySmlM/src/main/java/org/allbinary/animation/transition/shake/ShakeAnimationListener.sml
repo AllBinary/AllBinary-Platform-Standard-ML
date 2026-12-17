@@ -89,7 +89,7 @@ fun ShakeAnimationListener__m_onLargeShakeEvent_0 (this : jl) : jl =
       0w0
     )
   end
-fun ShakeAnimationListener__m_onShakeEvent_1__pO (this : jl, p_shakeEvent : jl) : jl =
+fun ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent (this : jl, p_shakeEvent : jl) : jl =
   let
     val this = ref this
     val p_shakeEvent = ref p_shakeEvent

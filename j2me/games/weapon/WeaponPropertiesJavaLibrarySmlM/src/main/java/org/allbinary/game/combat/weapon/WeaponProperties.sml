@@ -203,7 +203,7 @@ fun WeaponProperties__init_5 (this : jl, p_reloadTime : jl, p_targetingTime : jl
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_setSpeed_1__hO (!this, BasicDecimal__new_1 (!l_speed)));
+                ignore (jm_setSpeed_1__hO__xBasicDecimal (!this, BasicDecimal__new_1 (!l_speed)));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -302,7 +302,7 @@ fun WeaponProperties__m_getSpeed_0 (this : jl) : jl =
       (WeaponProperties__uget_speed (!this))
     )
   end
-fun WeaponProperties__m_setSpeed_1__pO (this : jl, p_speed : jl) : jl =
+fun WeaponProperties__m_setSpeed_1__pO__xBasicDecimal (this : jl, p_speed : jl) : jl =
   let
     val this = ref this
     val p_speed = ref p_speed

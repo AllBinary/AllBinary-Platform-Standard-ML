@@ -76,7 +76,7 @@ fun ColorFillPaintable__new_1 (p_basicColor : jl) : jl =
       end
     )
   end
-fun ColorFillPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun ColorFillPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

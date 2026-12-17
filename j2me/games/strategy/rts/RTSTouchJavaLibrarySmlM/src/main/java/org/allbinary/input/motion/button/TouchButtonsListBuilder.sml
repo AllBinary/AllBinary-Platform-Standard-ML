@@ -71,7 +71,7 @@ fun TouchButtonsListBuilder__new_0 () : jl =
       end
     )
   end
-fun TouchButtonsListBuilder__m_addList_1__pO (this : jl, p_list : jl) : jl =
+fun TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -117,14 +117,14 @@ fun TouchButtonsListBuilder__m_addList_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun TouchButtonsListBuilder__m_add_1__pO (this : jl, p_baseTouchInput : jl) : jl =
+fun TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput (this : jl, p_baseTouchInput : jl) : jl =
   let
     val this = ref this
     val p_baseTouchInput = ref p_baseTouchInput
   in
     (
       let val l_baseTouchInput = ref (!p_baseTouchInput) in
-      ignore (jm_add_1__hO (TouchButtonsListBuilder__uget_baseTouchInputList (!this), !l_baseTouchInput));
+      ignore (jm_add_1__hO__xBaseTouchInput (TouchButtonsListBuilder__uget_baseTouchInputList (!this), !l_baseTouchInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

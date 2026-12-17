@@ -65,7 +65,7 @@ fun TouchButtonVisitor__new_0 () : jl =
       end
     )
   end
-fun TouchButtonVisitor__m_process_2__pOS (this : jl, p_touchButtonInput : jl, p_string : jl) : jl =
+fun TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String (this : jl, p_touchButtonInput : jl, p_string : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput

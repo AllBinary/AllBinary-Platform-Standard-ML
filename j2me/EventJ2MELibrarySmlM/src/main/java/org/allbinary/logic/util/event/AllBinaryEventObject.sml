@@ -100,7 +100,7 @@ fun AllBinaryEventObject__m_getSource_0 (this : jl) : jl =
       (AllBinaryEventObject__uget_source (!this))
     )
   end
-fun AllBinaryEventObject__m_setSource_1__pO (this : jl, p_source : jl) : jl =
+fun AllBinaryEventObject__m_setSource_1__pO__xAny (this : jl, p_source : jl) : jl =
   let
     val this = ref this
     val p_source = ref p_source

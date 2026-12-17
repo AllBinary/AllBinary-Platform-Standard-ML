@@ -84,7 +84,7 @@ fun OpenGLOptions__m_init_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_add_2__hSO (GameFeatureChoiceGroups__s_getMultipleInstance_0 (), jr_str ("OpenGL (Complete Restart)"), !l_openGLMultipleList));
+          ignore (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getMultipleInstance_0 (), jr_str ("OpenGL (Complete Restart)"), !l_openGLMultipleList));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
@@ -100,7 +100,7 @@ fun OpenGLOptions__m_init_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_add_2__hSO (GameFeatureChoiceGroups__s_getExclusiveInstance_0 (), jr_str ("OpenGL Version Selector"), !l_openGLVersionSelectorMultipleList));
+          ignore (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getExclusiveInstance_0 (), jr_str ("OpenGL Version Selector"), !l_openGLVersionSelectorMultipleList));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
@@ -116,7 +116,7 @@ fun OpenGLOptions__m_init_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_add_2__hSO (GameFeatureChoiceGroups__s_getExclusiveInstance_0 (), jr_str ("OpenGL Image Color RGBA"), !l_openGLImageColorMultipleList));
+          ignore (jm_add_2__hSO__xString_BasicArrayList (GameFeatureChoiceGroups__s_getExclusiveInstance_0 (), jr_str ("OpenGL Image Color RGBA"), !l_openGLImageColorMultipleList));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())

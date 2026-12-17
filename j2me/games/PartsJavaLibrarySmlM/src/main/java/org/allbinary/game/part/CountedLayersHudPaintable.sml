@@ -118,7 +118,7 @@ fun CountedLayersHudPaintable__new_5 (p_partInterfaceArray : jl, p_dropSize : jl
       end
     )
   end
-fun CountedLayersHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -157,7 +157,7 @@ fun CountedLayersHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics 
     )) handle JRet => ();
     !jres
   end
-fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun CountedLayersHudPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -165,7 +165,7 @@ fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
   in
     (jres := (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (CountedLayersHudPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (CountedLayersHudPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -183,13 +183,13 @@ fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           let val l_charArray = ref 0w0 in
           (
             let val l_index = ref (CountedLayersHudPaintable__uget_startIndex (!this)) in
-            let val jfirst_N73070 = ref true in
+            let val jfirst_N73085 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N73070) then (
+                  (if not (!jfirst_N73085) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N73070 := false;
+                  jfirst_N73085 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -211,7 +211,7 @@ fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_paint_1__hO (!l_layerInterface, !l_graphics));
+                    ignore (jm_paint_1__hO__xGraphics (!l_layerInterface, !l_graphics));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -219,7 +219,7 @@ fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_paint_1__hO (!l_countedLayerInterfaceFactory, !l_graphics));
+                    ignore (jm_paint_1__hO__xGraphics (!l_countedLayerInterfaceFactory, !l_graphics));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -227,7 +227,7 @@ fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray, 0w0, jr_alen (!l_charArray), ji (((!l_widthEdge) - (jm_getXOffset_0 (!l_countedLayerInterfaceFactory)))), !l_y, 0w0));
+                    ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray, 0w0, jr_alen (!l_charArray), ji (((!l_widthEdge) - (jm_getXOffset_0 (!l_countedLayerInterfaceFactory)))), !l_y, 0w0));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -260,7 +260,7 @@ fun CountedLayersHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun CountedLayersHudPaintable__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

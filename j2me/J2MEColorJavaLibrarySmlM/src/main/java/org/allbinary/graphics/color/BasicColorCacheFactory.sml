@@ -100,14 +100,14 @@ fun BasicColorCacheFactory__new_0 () : jl =
       end
     )
   end
-fun BasicColorCacheFactory__m_add_1__pO (this : jl, p_basicDefaultColor : jl) : jl =
+fun BasicColorCacheFactory__m_add_1__pO__xBasicColor (this : jl, p_basicDefaultColor : jl) : jl =
   let
     val this = ref this
     val p_basicDefaultColor = ref p_basicDefaultColor
   in
     (
       let val l_basicDefaultColor = ref (!p_basicDefaultColor) in
-      ignore (jm_put_2__hOO (BasicColorCacheFactory__uget_hashtable (!this), Integer__new_1 (jm_intValue_0 (!l_basicDefaultColor)), !l_basicDefaultColor));
+      ignore (jm_put_2__hOO__xInteger_BasicColor (BasicColorCacheFactory__uget_hashtable (!this), Integer__new_1 (jm_intValue_0 (!l_basicDefaultColor)), !l_basicDefaultColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -116,7 +116,7 @@ fun BasicColorCacheFactory__m_add_1__pO (this : jl, p_basicDefaultColor : jl) : 
       end
     )
   end
-fun BasicColorCacheFactory__m_getAndOrCreate_1__pO (this : jl, p_integer : jl) : jl =
+fun BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger (this : jl, p_integer : jl) : jl =
   let
     val this = ref this
     val p_integer = ref p_integer
@@ -124,7 +124,7 @@ fun BasicColorCacheFactory__m_getAndOrCreate_1__pO (this : jl, p_integer : jl) :
   in
     (jres := (
       let val l_integer = ref (!p_integer) in
-      let val l_basicColor = ref (jm_get_1__hO (BasicColorCacheFactory__uget_hashtable (!this), !l_integer)) in
+      let val l_basicColor = ref (jm_get_1__hO__xInteger (BasicColorCacheFactory__uget_hashtable (!this), !l_integer)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -133,7 +133,7 @@ fun BasicColorCacheFactory__m_getAndOrCreate_1__pO (this : jl, p_integer : jl) :
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_put_2__hOO (BasicColorCacheFactory__uget_hashtable (!this), !l_integer, !l_basicColor));
+          ignore (jm_put_2__hOO__xInteger_BasicColor (BasicColorCacheFactory__uget_hashtable (!this), !l_integer, !l_basicColor));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())

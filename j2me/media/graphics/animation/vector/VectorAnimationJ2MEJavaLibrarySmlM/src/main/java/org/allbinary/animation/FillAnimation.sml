@@ -69,7 +69,7 @@ fun FillAnimation__new_4 (p_pixelBuffer : jl, p_width : jl, p_height : jl, p_ani
       end
     )
   end
-fun FillAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun FillAnimation__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -81,7 +81,7 @@ fun FillAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
       (if (((jm_getBasicColorP_0 (!this)) = 0w0) orelse ((jm_intValue_0 (jm_getBasicColorP_0 (!this))) <> (jm_intValue_0 (!l_basicColor)))) then (
         l_changed := 0w1
       ) else ());
-      ignore (IndexedAnimation__m_setBasicColorP_1__hO (!this, !l_basicColor));
+      ignore (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -97,7 +97,7 @@ fun FillAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun FillAnimation__m_changeBasicColor_1__pO (this : jl, p_basicColor : jl) : jl =
+fun FillAnimation__m_changeBasicColor_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -109,7 +109,7 @@ fun FillAnimation__m_changeBasicColor_1__pO (this : jl, p_basicColor : jl) : jl 
       (if (((jm_getChangeBasicColor_0 (!this)) = 0w0) orelse ((jm_intValue_0 (jm_getChangeBasicColor_0 (!this))) <> (jm_intValue_0 (!l_basicColor)))) then (
         l_changed := 0w1
       ) else ());
-      ignore (IndexedAnimation__m_changeBasicColor_1__hO (!this, !l_basicColor));
+      ignore (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor (!this, !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -187,14 +187,14 @@ fun FillAnimation__m_updateModifiers_0 (this : jl) : jl =
       0w0
     )
   end
-fun FillAnimation__m_paint_1__pO (this : jl, p_g : jl) : jl =
+fun FillAnimation__m_paint_1__pO__xGraphics (this : jl, p_g : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
   in
     (
       let val l_g = ref (!p_g) in
-      ignore (jm_drawRGB_8__hAIIIIIIZ (!l_g, FillAnimation__uget_pixelBuffer (!this), 0w0, FillAnimation__uget_width (!this), 0w0, 0w0, FillAnimation__uget_width (!this), FillAnimation__uget_height (!this), 0w1));
+      ignore (jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean (!l_g, FillAnimation__uget_pixelBuffer (!this), 0w0, FillAnimation__uget_width (!this), 0w0, 0w0, FillAnimation__uget_width (!this), FillAnimation__uget_height (!this), 0w1));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

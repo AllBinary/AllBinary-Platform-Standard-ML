@@ -93,7 +93,7 @@ fun ItemIndexPaintable__s_getInstance_0 () : jl =
       (ItemIndexPaintable__sget_instance ())
     )
   end
-fun ItemIndexPaintable__m_paint_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

@@ -85,7 +85,7 @@ fun AdjustedVectorAnimation__new_5 (p_currentPoints : jl, p_basicColor : jl, p_d
       end
     )
   end
-fun AdjustedVectorAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun AdjustedVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -96,7 +96,7 @@ fun AdjustedVectorAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x 
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (VectorAnimation__m_paintXY_3__hOII (!this, !l_graphics, ji (((!l_x) + (AdjustedVectorAnimation__uget_dx (!this)))), ji (((!l_y) + (AdjustedVectorAnimation__uget_dy (!this))))));
+      ignore (VectorAnimation__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, ji (((!l_x) + (AdjustedVectorAnimation__uget_dx (!this)))), ji (((!l_y) + (AdjustedVectorAnimation__uget_dy (!this))))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

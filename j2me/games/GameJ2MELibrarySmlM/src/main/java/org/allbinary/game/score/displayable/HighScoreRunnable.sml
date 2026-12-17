@@ -117,7 +117,7 @@ fun HighScoreRunnable__m_run_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_onChangeRepaint_1__hO (jgetf_repaintBehavior (!l_highScoresCanvas), !l_highScoresCanvas));
+                ignore (jm_onChangeRepaint_1__hO__xHighScoresCanvas (jgetf_repaintBehavior (!l_highScoresCanvas), !l_highScoresCanvas));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());

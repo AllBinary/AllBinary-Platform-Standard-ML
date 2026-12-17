@@ -99,7 +99,7 @@ fun OpenGLESImageExclusionUtil__s_getInstance_0 () : jl =
       (OpenGLESImageExclusionUtil__sget_instance ())
     )
   end
-fun OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO (this : jl, p_image : jl) : jl =
+fun OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

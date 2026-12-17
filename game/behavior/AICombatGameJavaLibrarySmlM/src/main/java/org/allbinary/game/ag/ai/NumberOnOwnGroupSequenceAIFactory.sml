@@ -71,7 +71,7 @@ fun NumberOnOwnGroupSequenceAIFactory__new_0 () : jl =
       end
     )
   end
-fun NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this : jl, p_hashtable : jl, p_artificialIntelligenceInterface : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
+fun NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (this : jl, p_hashtable : jl, p_artificialIntelligenceInterface : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -95,24 +95,24 @@ fun NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this : jl, p_hash
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N71220 = ref true in
+            let val jfirst_N71278 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N71220) then (
+                  (if not (!jfirst_N71278) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N71220 := false;
+                  jfirst_N71278 := false;
                   (if not (jlt (!l_index, jr_alen (!l_integerArray))) then (
                     raise JBreak
                   ) else ());
-                  let val l_integerCanBeNull = ref (jm_get_1__hO (!l_hashtable, jr_aget (!l_integerArray, !l_index))) in
+                  let val l_integerCanBeNull = ref (jm_get_1__hO__xAny (!l_hashtable, jr_aget (!l_integerArray, !l_index))) in
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
                   (if ((!l_integerCanBeNull) = 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_add_1__hO (!l_list, !l_integerCanBeNull));
+                  ignore (jm_add_1__hO__xAny (!l_list, !l_integerCanBeNull));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -174,13 +174,13 @@ fun NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this : jl, p_hash
                             ) else (
                               (
                                 let val l_index = ref 0w0 in
-                                let val jfirst_N71984 = ref true in
+                                let val jfirst_N72042 = ref true in
                                 ((while true do (
                                     (
-                                      (if not (!jfirst_N71984) then (
+                                      (if not (!jfirst_N72042) then (
                                         l_index := (ji (((!l_index) + 0w1)))
                                       ) else ());
-                                      jfirst_N71984 := false;
+                                      jfirst_N72042 := false;
                                       (if not (jlt (!l_index, jr_alen (!l_numberOnSameTeam))) then (
                                         raise JBreak
                                       ) else ());

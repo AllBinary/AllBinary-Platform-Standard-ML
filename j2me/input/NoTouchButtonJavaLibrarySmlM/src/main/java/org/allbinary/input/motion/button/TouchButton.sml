@@ -117,14 +117,14 @@ fun TouchButton__new_6 (p_touchButtonInput : jl, p_animationInterface : jl, p_ra
       end
     )
   end
-fun TouchButton__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun TouchButton__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paintXY_3__hOII (TouchButton__uget_animationInterface (!this), !l_graphics, TouchButton__uget_animationX (!this), TouchButton__uget_animationY (!this)));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (TouchButton__uget_animationInterface (!this), !l_graphics, TouchButton__uget_animationX (!this), TouchButton__uget_animationY (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

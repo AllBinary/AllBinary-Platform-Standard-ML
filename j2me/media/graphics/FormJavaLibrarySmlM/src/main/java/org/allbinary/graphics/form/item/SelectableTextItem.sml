@@ -90,7 +90,7 @@ fun SelectableTextItem__m_isFocusable_0 (this : jl) : jl =
       0w1
     )
   end
-fun SelectableTextItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -102,7 +102,7 @@ fun SelectableTextItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl,
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_process_1__hO (SelectableTextItem__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (SelectableTextItem__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

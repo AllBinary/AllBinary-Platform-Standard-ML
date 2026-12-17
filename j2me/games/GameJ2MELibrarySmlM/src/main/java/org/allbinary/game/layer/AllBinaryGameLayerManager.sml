@@ -181,7 +181,7 @@ fun AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 (this : jl) : jl =
       (AllBinaryGameLayerManager__uget_backgroundBasicColor (!this))
     )
   end
-fun AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO (this : jl, p_backgroundBasicColor : jl) : jl =
+fun AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor (this : jl, p_backgroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_backgroundBasicColor = ref p_backgroundBasicColor
@@ -206,7 +206,7 @@ fun AllBinaryGameLayerManager__m_getForegroundBasicColor_0 (this : jl) : jl =
       (AllBinaryGameLayerManager__uget_foregroundBasicColor (!this))
     )
   end
-fun AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO (this : jl, p_foregroundBasicColor : jl) : jl =
+fun AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor (this : jl, p_foregroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_foregroundBasicColor = ref p_foregroundBasicColor
@@ -231,7 +231,7 @@ fun AllBinaryGameLayerManager__m_getGameInfo_0 (this : jl) : jl =
       (AllBinaryGameLayerManager__uget_gameInfo (!this))
     )
   end
-fun AllBinaryGameLayerManager__m_setGameInfo_1__pO (this : jl, p_gameInfo : jl) : jl =
+fun AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo (this : jl, p_gameInfo : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo
@@ -243,7 +243,7 @@ fun AllBinaryGameLayerManager__m_setGameInfo_1__pO (this : jl, p_gameInfo : jl) 
       end
     )
   end
-fun AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this : jl, p_list : jl) : jl =
+fun AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -278,7 +278,7 @@ fun AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this : jl, p_list 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setLayerProcessorArray_1__hA (!this, !l_layerProcessorInterfaceArray));
+          ignore (jm_setLayerProcessorArray_1__hA__xLayerProcessorA (!this, !l_layerProcessorInterfaceArray));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -290,7 +290,7 @@ fun AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this : jl, p_list 
       end end
     )
   end
-fun AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO (this : jl, p_playerGameInputCompositeInterface : jl) : jl =
+fun AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface (this : jl, p_playerGameInputCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_playerGameInputCompositeInterface = ref p_playerGameInputCompositeInterface

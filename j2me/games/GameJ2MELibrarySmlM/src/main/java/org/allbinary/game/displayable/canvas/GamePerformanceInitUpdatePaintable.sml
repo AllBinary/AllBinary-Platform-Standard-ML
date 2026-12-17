@@ -91,7 +91,7 @@ fun GamePerformanceInitUpdatePaintable__new_0 () : jl =
       end
     )
   end
-fun GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -102,7 +102,7 @@ fun GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO (this : jl, p_
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth (!this, MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, 0w2)));
+        ignore (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth (!this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, 0w2)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -138,14 +138,14 @@ fun GamePerformanceInitUpdatePaintable__m_update_0 (this : jl) : jl =
       )
     )
   end
-fun GamePerformanceInitUpdatePaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (GamePerformanceInitUpdatePaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (GamePerformanceInitUpdatePaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -180,11 +180,11 @@ fun GamePerformanceInitUpdatePaintable__m_paint_1__pO (this : jl, p_graphics : j
                   ) else ());
                   l_size2 := (jr_alen (!l_charArray));
                   l_size3 := (jr_alen (!l_charArray2));
-                  ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray, 0w0, !l_size2, 0w0, jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray (!this), !l_index), 0w0));
+                  ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray, 0w0, !l_size2, 0w0, jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray (!this), !l_index), 0w0));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_drawChars_6__hAIIIII (!l_graphics, !l_charArray2, 0w0, !l_size3, ji (((!l_size2) * (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth (!this)))), jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray (!this), ji (((!l_index) + 0w1))), 0w0));
+                  ignore (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int (!l_graphics, !l_charArray2, 0w0, !l_size3, ji (((!l_size2) * (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth (!this)))), jr_aget (GamePerformanceInitUpdatePaintable__uget_yArray (!this), ji (((!l_index) + 0w1))), 0w0));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

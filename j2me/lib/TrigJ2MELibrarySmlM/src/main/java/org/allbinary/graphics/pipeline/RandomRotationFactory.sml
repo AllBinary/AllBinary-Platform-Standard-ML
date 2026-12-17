@@ -104,7 +104,7 @@ fun RandomRotationFactory__s_getInstance_0 () : jl =
       (RandomRotationFactory__sget_instance ())
     )
   end
-fun RandomRotationFactory__m_getInstanceList_2__pOI (this : jl, p_vector : jl, p_howMuch : jl) : jl =
+fun RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int (this : jl, p_vector : jl, p_howMuch : jl) : jl =
   let
     val this = ref this
     val p_vector = ref p_vector

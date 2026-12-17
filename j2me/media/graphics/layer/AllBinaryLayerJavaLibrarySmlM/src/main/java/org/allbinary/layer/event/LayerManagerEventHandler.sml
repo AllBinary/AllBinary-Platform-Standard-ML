@@ -110,7 +110,7 @@ fun LayerManagerEventHandler__new_0 () : jl =
       end
     )
   end
-fun LayerManagerEventHandler__m_addListener_1__pO (this : jl, p_layerManagerEventListener : jl) : jl =
+fun LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener (this : jl, p_layerManagerEventListener : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEventListener = ref p_layerManagerEventListener
@@ -118,8 +118,8 @@ fun LayerManagerEventHandler__m_addListener_1__pO (this : jl, p_layerManagerEven
   in
     (jres := (
       let val l_layerManagerEventListener = ref (!p_layerManagerEventListener) in
-      (if ((jm_contains_1__hO (LayerManagerEventHandler__uget_list (!this), !l_layerManagerEventListener)) = 0w0) then (
-        ignore (jm_add_1__hO (LayerManagerEventHandler__uget_list (!this), !l_layerManagerEventListener));
+      (if ((jm_contains_1__hO__xLayerManagerEventListener (LayerManagerEventHandler__uget_list (!this), !l_layerManagerEventListener)) = 0w0) then (
+        ignore (jm_add_1__hO__xLayerManagerEventListener (LayerManagerEventHandler__uget_list (!this), !l_layerManagerEventListener));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -147,18 +147,18 @@ fun LayerManagerEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun LayerManagerEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (LayerManagerEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (LayerManagerEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -168,7 +168,7 @@ fun LayerManagerEventHandler__m_removeListener_1__pO (this : jl, p_eventListener
       end
     )
   end
-fun LayerManagerEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -190,7 +190,7 @@ fun LayerManagerEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onCreateLayerManagerEvent_1__hO (!l_layerManagerEventListener, !l_eventObject));
+                    ignore (jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent (!l_layerManagerEventListener, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -217,7 +217,7 @@ fun LayerManagerEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -227,7 +227,7 @@ fun LayerManagerEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
       end
     )
   end
-fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -249,7 +249,7 @@ fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this : jl, p_eventObject 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onDeleteLayerManagerEvent_1__hO (!l_layerManagerEventListener, !l_eventObject));
+                    ignore (jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent (!l_layerManagerEventListener, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -289,7 +289,7 @@ fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this : jl, p_eventObject 
                       raise JBreak
                     ) else ());
                     l_layerManagerEventListenerInterface := (!l_eventListenerInterface);
-                    ignore (jm_onDeleteLayerManagerEvent_1__hO (!l_layerManagerEventListenerInterface, !l_eventObject));
+                    ignore (jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent (!l_layerManagerEventListenerInterface, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -321,7 +321,7 @@ fun LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this : jl, p_eventObject 
       end
     )
   end
-fun LayerManagerEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -331,7 +331,7 @@ fun LayerManagerEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_layerManagerEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onCreateLayerManagerEvent_1__hO (!l_layerManagerEventListenerInterface, !l_eventObject));
+      ignore (jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent (!l_layerManagerEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

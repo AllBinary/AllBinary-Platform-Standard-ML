@@ -93,7 +93,7 @@ fun AboutCommandProcessor__s_getInstance_0 () : jl =
       (AboutCommandProcessor__sget_instance ())
     )
   end
-fun AboutCommandProcessor__m_process_3__pOOO (this : jl, p_midletCommandListener : jl, p_command : jl, p_canvas : jl) : jl =
+fun AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this : jl, p_midletCommandListener : jl, p_command : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_midletCommandListener = ref p_midletCommandListener
@@ -104,7 +104,7 @@ fun AboutCommandProcessor__m_process_3__pOOO (this : jl, p_midletCommandListener
       let val l_midletCommandListener = ref (!p_midletCommandListener) in
       let val l_command = ref (!p_command) in
       let val l_canvas = ref (!p_canvas) in
-      ignore (jm_commandAction_2__hOO (!l_midletCommandListener, !l_command, !l_canvas));
+      ignore (jm_commandAction_2__hOO__xCommand_Canvas (!l_midletCommandListener, !l_command, !l_canvas));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

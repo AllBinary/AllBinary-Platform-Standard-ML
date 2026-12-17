@@ -153,7 +153,7 @@ fun HighScoresCanvas__init_6 (this : jl, p_commandListener : jl, p_allBinaryGame
                       (jres := 0w0; raise JRet)
                     ) else ())
                   ));
-                  ignore (jm_runTask_1__hO (SecondaryThreadPool__s_getInstance_0 (), HighScoreRunnable__new_1 (!this)));
+                  ignore (jm_runTask_1__hO__xHighScoreRunnable (SecondaryThreadPool__s_getInstance_0 (), HighScoreRunnable__new_1 (!this)));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -190,7 +190,7 @@ fun HighScoresCanvas__new_6 (p_commandListener : jl, p_allBinaryGameLayerManager
       end
     )
   end
-fun HighScoresCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun HighScoresCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -205,7 +205,7 @@ fun HighScoresCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+          ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -252,7 +252,7 @@ fun HighScoresCanvas__m_close_0 (this : jl) : jl =
       )
     )
   end
-fun HighScoresCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HighScoresCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -260,21 +260,21 @@ fun HighScoresCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
   in
     (jres := (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (HighScoresCanvas__uget_colorFillPaintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (HighScoresCanvas__uget_colorFillPaintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (HighScoresCanvas__uget_paintable (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (HighScoresCanvas__uget_paintable (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
           (if ((HighScoresCanvas__uget_waitPaintable (!this)) <> (HighScoresCanvas__uget_paintable (!this))) then (
-            ignore (jm_paint_1__hO (HighScoresCanvas__uget_highScoresCanvasInputProcessor (!this), !l_graphics));
+            ignore (jm_paint_1__hO__xGraphics (HighScoresCanvas__uget_highScoresCanvasInputProcessor (!this), !l_graphics));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
           ) else ());
-          ignore (GameCommandCanvas__m_paint_1__hO (!this, !l_graphics));
+          ignore (GameCommandCanvas__m_paint_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -327,7 +327,7 @@ fun HighScoresCanvas__m_getHighScoresPaintable_0 (this : jl) : jl =
       (HighScoresCanvas__uget_highScoresPaintable (!this))
     )
   end
-fun HighScoresCanvas__m_setHighScoresArray_1__pA (this : jl, p_highScoresArray : jl) : jl =
+fun HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA (this : jl, p_highScoresArray : jl) : jl =
   let
     val this = ref this
     val p_highScoresArray = ref p_highScoresArray
@@ -348,7 +348,7 @@ fun HighScoresCanvas__m_setHighScoresArray_1__pA (this : jl, p_highScoresArray :
                 raise JBreak
               ) else ())
             ));
-            ignore (jm_setHighScoresArray_1__hA (HighScoresCanvas__uget_highScoresHelper (!this), !l_highScoresArray));
+            ignore (jm_setHighScoresArray_1__hA__xHighScoresA (HighScoresCanvas__uget_highScoresHelper (!this), !l_highScoresArray));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -381,7 +381,7 @@ fun HighScoresCanvas__m_setHighScoresArray_1__pA (this : jl, p_highScoresArray :
     )) handle JRet => ();
     !jres
   end
-fun HighScoresCanvas__m_updateCommand_1__pO (this : jl, p_command : jl) : jl =
+fun HighScoresCanvas__m_updateCommand_1__pO__xCommand (this : jl, p_command : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command
@@ -389,7 +389,7 @@ fun HighScoresCanvas__m_updateCommand_1__pO (this : jl, p_command : jl) : jl =
   in
     (jres := (
       let val l_command = ref (!p_command) in
-      ignore (jm_putF_3__hSOS (HighScoresCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START (HighScoresCanvas__uget_commonStrings (!this))), jm_toString_1__hO (HighScoresCanvas__uget_stringUtil (!this), !l_command))), !this, jgetf_UPDATE (HighScoresCanvas__uget_commonStrings (!this))));
+      ignore (jm_putF_3__hSOS (HighScoresCanvas__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START (HighScoresCanvas__uget_commonStrings (!this))), jm_toString_1__hO__xCommand (HighScoresCanvas__uget_stringUtil (!this), !l_command))), !this, jgetf_UPDATE (HighScoresCanvas__uget_commonStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -397,8 +397,8 @@ fun HighScoresCanvas__m_updateCommand_1__pO (this : jl, p_command : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (if (jm_isHighScoreCommand_1__hO (HighScoresCanvas__uget_highScoreCommandsFactory (!this), !l_command) <> 0w0) then (
-            let val l_index = ref (jm_getIndex_1__hO (HighScoresCanvas__uget_highScoreCommandsFactory (!this), !l_command)) in
+          (if (jm_isHighScoreCommand_1__hO__xCommand (HighScoresCanvas__uget_highScoreCommandsFactory (!this), !l_command) <> 0w0) then (
+            let val l_index = ref (jm_getIndex_1__hO__xCommand (HighScoresCanvas__uget_highScoreCommandsFactory (!this), !l_command)) in
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -474,7 +474,7 @@ fun HighScoresCanvas__m_getGameInfo_0 (this : jl) : jl =
       (HighScoresCanvas__uget_gameInfo (!this))
     )
   end
-fun HighScoresCanvas__m_setPaintable_1__pO (this : jl, p_paintable : jl) : jl =
+fun HighScoresCanvas__m_setPaintable_1__pO__xPaintable (this : jl, p_paintable : jl) : jl =
   let
     val this = ref this
     val p_paintable = ref p_paintable

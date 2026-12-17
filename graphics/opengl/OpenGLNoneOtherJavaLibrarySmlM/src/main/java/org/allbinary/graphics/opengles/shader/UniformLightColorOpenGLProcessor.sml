@@ -73,7 +73,7 @@ fun UniformLightColorOpenGLProcessor__new_2 (p_shaderComposite : jl, p_handleInd
       end
     )
   end
-fun UniformLightColorOpenGLProcessor__m_process_2__pOO (this : jl, p_gl : jl, p_unused : jl) : jl =
+fun UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any (this : jl, p_gl : jl, p_unused : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

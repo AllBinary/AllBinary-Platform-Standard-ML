@@ -111,7 +111,7 @@ fun ImageAnimationFactory__m_getInstance_1__pI (this : jl, p_instanceId : jl) : 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          l_scaledImage := (jm_addImage_1__hO (!l_openGLUtil, !l_scaledImage));
+          l_scaledImage := (jm_addImage_1__hO__xImage (!l_openGLUtil, !l_scaledImage));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

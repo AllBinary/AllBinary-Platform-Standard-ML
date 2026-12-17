@@ -94,7 +94,7 @@ fun ScreenRepaintProcessorFactory__new_0 () : jl =
       end
     )
   end
-fun ScreenRepaintProcessorFactory__m_create_1__pO (this : jl, p_displayable : jl) : jl =
+fun ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable (this : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_displayable = ref p_displayable

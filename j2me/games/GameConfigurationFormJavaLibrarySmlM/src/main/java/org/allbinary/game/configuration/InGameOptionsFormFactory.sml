@@ -112,7 +112,7 @@ fun InGameOptionsFormFactory__s_getInstance_0 () : jl =
     )) handle JRet => ();
     !jres
   end
-fun InGameOptionsFormFactory__m_init_5__pOOSOO (this : jl, p_commandListener : jl, p_initInterface : jl, p_title : jl, p_backgrounBasicColor : jl, p_foregroundBasicColor : jl) : jl =
+fun InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor (this : jl, p_commandListener : jl, p_initInterface : jl, p_title : jl, p_backgrounBasicColor : jl, p_foregroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_commandListener = ref p_commandListener

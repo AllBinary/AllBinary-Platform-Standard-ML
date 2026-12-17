@@ -93,7 +93,7 @@ fun NoHardwareComponent__s_getInstance_0 () : jl =
       (NoHardwareComponent__sget_instance ())
     )
   end
-fun NoHardwareComponent__m_compareTo_1__pO (this : jl, p_componentInterface : jl) : jl =
+fun NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface (this : jl, p_componentInterface : jl) : jl =
   let
     val this = ref this
     val p_componentInterface = ref p_componentInterface

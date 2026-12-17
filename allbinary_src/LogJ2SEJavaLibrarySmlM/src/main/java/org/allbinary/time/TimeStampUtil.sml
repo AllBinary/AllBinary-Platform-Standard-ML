@@ -113,7 +113,7 @@ fun TimeStampUtil__m_getAsString_0 (this : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (jm_format_1__hO (TimeStampUtil__uget_simpleDataFormat (!this), !l_date))
+          (jm_format_1__hO__xDate (TimeStampUtil__uget_simpleDataFormat (!this), !l_date))
         )
         end
       )

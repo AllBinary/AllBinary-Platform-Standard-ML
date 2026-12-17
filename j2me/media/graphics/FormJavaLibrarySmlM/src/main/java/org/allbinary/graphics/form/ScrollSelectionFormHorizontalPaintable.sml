@@ -72,7 +72,7 @@ fun ScrollSelectionFormHorizontalPaintable__new_1 (p_scrollSelectionForm : jl) :
       end
     )
   end
-fun ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -87,7 +87,7 @@ fun ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII (this : jl, p_grap
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      (jm_paintItemHorizontal_5__hOIOII (ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm (!this), !l_graphics, !l_index, !l_item, !l_dx, !l_dy))
+      (jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm (!this), !l_graphics, !l_index, !l_item, !l_dx, !l_dy))
       end end end end end
     )
   end

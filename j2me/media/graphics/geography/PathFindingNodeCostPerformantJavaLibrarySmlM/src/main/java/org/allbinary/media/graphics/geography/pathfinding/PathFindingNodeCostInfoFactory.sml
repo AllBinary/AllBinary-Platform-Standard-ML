@@ -70,7 +70,7 @@ fun PathFindingNodeCostInfoFactory__new_1 (p_max : jl) : jl =
       end
     )
   end
-fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this : jl, p_geographicMapInterface : jl, p_goingToGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
+fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this : jl, p_geographicMapInterface : jl, p_goingToGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -89,7 +89,7 @@ fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this : jl, p_geographicM
       end end end end end
     )
   end
-fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
+fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -100,11 +100,11 @@ fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this : jl, p_geograp
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
       let val l_comingFromGeographicMapCellPosition = ref (!p_comingFromGeographicMapCellPosition) in
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      let val l_geographicMapCellType = ref (jm_getCellTypeAt_1__hO (!l_geographicMapInterface, !l_comingFromGeographicMapCellPosition)) in
+      let val l_geographicMapCellType = ref (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (!l_geographicMapInterface, !l_comingFromGeographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_geographicMapCellType2 = ref (jm_getCellTypeAt_1__hO (!l_geographicMapInterface, !l_geographicMapCellPosition)) in
+        let val l_geographicMapCellType2 = ref (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (!l_geographicMapInterface, !l_geographicMapCellPosition)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

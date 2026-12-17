@@ -172,7 +172,7 @@ fun ChoiceGroupImageFactory__m_getImageArray_0 (this : jl) : jl =
       (ChoiceGroupImageFactory__uget_imageArray (!this))
     )
   end
-fun ChoiceGroupImageFactory__m_init_1__pA (this : jl, p_imageArray : jl) : jl =
+fun ChoiceGroupImageFactory__m_init_1__pA__xImageA (this : jl, p_imageArray : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray

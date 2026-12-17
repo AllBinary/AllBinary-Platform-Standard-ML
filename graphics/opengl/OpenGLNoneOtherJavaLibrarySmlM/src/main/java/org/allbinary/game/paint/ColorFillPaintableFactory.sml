@@ -93,7 +93,7 @@ fun ColorFillPaintableFactory__s_getInstance_0 () : jl =
       (ColorFillPaintableFactory__sget_instance ())
     )
   end
-fun ColorFillPaintableFactory__m_getInstance_2__pOZ (this : jl, p_basicColor : jl, p_forThreedCanvas : jl) : jl =
+fun ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean (this : jl, p_basicColor : jl, p_forThreedCanvas : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

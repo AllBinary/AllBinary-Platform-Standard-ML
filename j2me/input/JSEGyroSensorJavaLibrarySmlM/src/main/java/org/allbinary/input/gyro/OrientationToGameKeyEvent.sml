@@ -85,7 +85,7 @@ fun OrientationToGameKeyEvent__new_0 () : jl =
       end
     )
   end
-fun OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO (this : jl, p_allBinaryGyroSensor : jl) : jl =
+fun OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor (this : jl, p_allBinaryGyroSensor : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGyroSensor = ref p_allBinaryGyroSensor
@@ -113,7 +113,7 @@ fun OrientationToGameKeyEvent__m_process_0 (this : jl) : jl =
       0w0
     )
   end
-fun OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII (this : jl, p_orientation : jl, p_yaw : jl, p_pitch : jl, p_roll : jl) : jl =
+fun OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int (this : jl, p_orientation : jl, p_yaw : jl, p_pitch : jl, p_roll : jl) : jl =
   let
     val this = ref this
     val p_orientation = ref p_orientation

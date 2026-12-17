@@ -238,7 +238,7 @@ fun Layer__m_isVisible_0 (this : jl) : jl =
       (Layer__uget_visible (!this))
     )
   end
-fun Layer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun Layer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -305,7 +305,7 @@ fun Layer__m_setLayerHeight_1__pI (this : jl, p_height : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun Layer__m_toStringAppend_1__pO (this : jl, p_stringBuffer : jl) : jl =
+fun Layer__m_toStringAppend_1__pO__xStringMaker (this : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_stringBuffer = ref p_stringBuffer

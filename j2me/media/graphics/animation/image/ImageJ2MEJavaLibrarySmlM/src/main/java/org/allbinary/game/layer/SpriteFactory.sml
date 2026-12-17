@@ -99,7 +99,7 @@ fun SpriteFactory__s_getInstance_0 () : jl =
       (SpriteFactory__sget_instance ())
     )
   end
-fun SpriteFactory__m_createSprite_3__pOII (this : jl, p_image : jl, p_frameWidth : jl, p_frameHeight : jl) : jl =
+fun SpriteFactory__m_createSprite_3__pOII__xImage_int_int (this : jl, p_image : jl, p_frameWidth : jl, p_frameHeight : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

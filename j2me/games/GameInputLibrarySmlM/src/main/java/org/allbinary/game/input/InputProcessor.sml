@@ -84,7 +84,7 @@ fun InputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode : jl, p_de
       end end
     )
   end
-fun InputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl) : jl =
+fun InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas

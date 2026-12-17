@@ -213,7 +213,7 @@ fun CustomTextBox__m_keyPressedByDevice_2__pII (this : jl, p_keyCode : jl, p_dev
       let val l_deviceId = ref (!p_deviceId) in
       ((while true do (
           (
-            ignore (jm_putF_3__hSOU (CustomTextBox__uget_logUtil (!this), jm_toString_0 (jm_appendint_1__hI (jm_append_1__hU (StringMaker__new_0 (), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), !l_keyCode)), !this, jgetf_KEY_PRESSED (CustomTextBox__uget_gameInputStrings (!this))));
+            ignore (jm_putF_3__hSOU (CustomTextBox__uget_logUtil (!this), jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), !l_keyCode)), !this, jgetf_KEY_PRESSED (CustomTextBox__uget_gameInputStrings (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -225,7 +225,7 @@ fun CustomTextBox__m_keyPressedByDevice_2__pII (this : jl, p_keyCode : jl, p_dev
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            (if (jm_isSubmission_1__hO (!l_platformKeyFactory, !l_input) <> 0w0) then (
+            (if (jm_isSubmission_1__hO__xInput (!l_platformKeyFactory, !l_input) <> 0w0) then (
               ignore (jm_submit_0 (!this));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
@@ -271,7 +271,7 @@ fun CustomTextBox__m_keyReleasedByDevice_2__pII (this : jl, p_keyCode : jl, p_de
       end end
     )
   end
-fun CustomTextBox__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun CustomTextBox__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -297,11 +297,11 @@ fun CustomTextBox__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                 (jres := 0w0; raise JRet)
               ) else ())
             ) else ());
-            ignore (jm_paintXY_3__hOII (!this, !l_graphics, 0w8, ji (((jm_getHeight_0 (jm_getFont_0 (!l_graphics))) + 0w2))));
+            ignore (jm_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, 0w8, ji (((jm_getHeight_0 (jm_getFont_0 (!l_graphics))) + 0w2))));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (GameCommandCanvas__m_paint_1__hO (!this, !l_graphics));
+              ignore (GameCommandCanvas__m_paint_1__hO__xGraphics (!this, !l_graphics));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -315,7 +315,7 @@ fun CustomTextBox__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun CustomTextBox__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -326,7 +326,7 @@ fun CustomTextBox__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y 
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (CustomTextBox__uget_textFieldItem (!this), !l_graphics, !l_x, !l_y));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (CustomTextBox__uget_textFieldItem (!this), !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

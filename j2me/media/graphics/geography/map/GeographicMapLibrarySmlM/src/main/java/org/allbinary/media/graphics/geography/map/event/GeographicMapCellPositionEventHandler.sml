@@ -100,7 +100,7 @@ fun GeographicMapCellPositionEventHandler__new_0 () : jl =
       end
     )
   end
-fun GeographicMapCellPositionEventHandler__m_addListener_1__pO (this : jl, p_miniMapLayer : jl) : jl =
+fun GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer (this : jl, p_miniMapLayer : jl) : jl =
   let
     val this = ref this
     val p_miniMapLayer = ref p_miniMapLayer
@@ -108,8 +108,8 @@ fun GeographicMapCellPositionEventHandler__m_addListener_1__pO (this : jl, p_min
   in
     (jres := (
       let val l_miniMapLayer = ref (!p_miniMapLayer) in
-      (if ((jm_contains_1__hO (GeographicMapCellPositionEventHandler__uget_list (!this), !l_miniMapLayer)) = 0w0) then (
-        ignore (jm_add_1__hO (GeographicMapCellPositionEventHandler__uget_list (!this), !l_miniMapLayer));
+      (if ((jm_contains_1__hO__xMiniMapLayer (GeographicMapCellPositionEventHandler__uget_list (!this), !l_miniMapLayer)) = 0w0) then (
+        ignore (jm_add_1__hO__xMiniMapLayer (GeographicMapCellPositionEventHandler__uget_list (!this), !l_miniMapLayer));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -137,18 +137,18 @@ fun GeographicMapCellPositionEventHandler__m_removeAllListeners_0 (this : jl) : 
       )
     )
   end
-fun GeographicMapCellPositionEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (GeographicMapCellPositionEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (GeographicMapCellPositionEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -158,7 +158,7 @@ fun GeographicMapCellPositionEventHandler__m_removeListener_1__pO (this : jl, p_
       end
     )
   end
-fun GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -167,10 +167,10 @@ fun GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (this : jl, p_event
       let val l_eventObject = ref (!p_eventObject) in
       (
         let val l_index = ref (jm_size_0 (GeographicMapCellPositionEventHandler__uget_list (!this))) in
-        let val jfirst_N70512 = ref true in
+        let val jfirst_N70527 = ref true in
         ((while true do (
             (
-              jfirst_N70512 := false;
+              jfirst_N70527 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -180,7 +180,7 @@ fun GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (this : jl, p_event
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onGeographicMapCellPositionEvent_1__hO (!l_miniMapLayer, !l_eventObject));
+                    ignore (jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (!l_miniMapLayer, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -207,7 +207,7 @@ fun GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (this : jl, p_event
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -217,7 +217,7 @@ fun GeographicMapCellPositionEventHandler__m_fireEvent_1__pO (this : jl, p_event
       end
     )
   end
-fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -227,10 +227,10 @@ fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (this : jl, p
       let val l_list = ref (GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList (!this)) in
       (
         let val l_index = ref (jm_size_0 (GeographicMapCellPositionEventHandler__uget_list (!this))) in
-        let val jfirst_N70951 = ref true in
+        let val jfirst_N70966 = ref true in
         ((while true do (
             (
-              jfirst_N70951 := false;
+              jfirst_N70966 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -240,7 +240,7 @@ fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (this : jl, p
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onRemoveGeographicMapCellPositionEvent_1__hO (!l_miniMapLayer, !l_eventObject));
+                    ignore (jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (!l_miniMapLayer, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -275,13 +275,13 @@ fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (this : jl, p
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N71359 = ref true in
+            let val jfirst_N71374 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N71359) then (
+                  (if not (!jfirst_N71374) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N71359 := false;
+                  jfirst_N71374 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -292,7 +292,7 @@ fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (this : jl, p
                           raise JBreak
                         ) else ());
                         l_geographicMapCellPositionEventListenerInterface := (!l_eventListenerInterface);
-                        ignore (jm_onRemoveGeographicMapCellPositionEvent_1__hO (!l_geographicMapCellPositionEventListenerInterface, !l_eventObject));
+                        ignore (jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (!l_geographicMapCellPositionEventListenerInterface, !l_eventObject));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
@@ -326,7 +326,7 @@ fun GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO (this : jl, p
       end end
     )
   end
-fun GeographicMapCellPositionEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -336,7 +336,7 @@ fun GeographicMapCellPositionEventHandler__m_process_2__pOO (this : jl, p_eventO
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_geographicMapCellPositionEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onGeographicMapCellPositionEvent_1__hO (!l_geographicMapCellPositionEventListenerInterface, !l_eventObject));
+      ignore (jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent (!l_geographicMapCellPositionEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -78,7 +78,7 @@ fun SpinnerAI__new_3 (p_direction : jl, p_ownerLayerInterface : jl, p_gameInput 
       end
     )
   end
-fun SpinnerAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

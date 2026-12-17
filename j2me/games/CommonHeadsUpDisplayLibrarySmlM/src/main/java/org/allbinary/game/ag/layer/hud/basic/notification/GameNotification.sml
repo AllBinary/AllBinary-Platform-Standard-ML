@@ -101,7 +101,7 @@ fun GameNotification__new_0 () : jl =
       end
     )
   end
-fun GameNotification__m_add_3__pSOO (this : jl, p_string : jl, p_seconds : jl, p_basicColor : jl) : jl =
+fun GameNotification__m_add_3__pSOO__xString_Integer_BasicColor (this : jl, p_string : jl, p_seconds : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_string = ref p_string
@@ -118,11 +118,11 @@ fun GameNotification__m_add_3__pSOO (this : jl, p_string : jl, p_seconds : jl, p
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (GameNotification__uget_timeList (!this), !l_seconds));
+        ignore (jm_add_1__hO__xInteger (GameNotification__uget_timeList (!this), !l_seconds));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (GameNotification__uget_colorList (!this), !l_basicColor));
+        ignore (jm_add_1__hO__xBasicColor (GameNotification__uget_colorList (!this), !l_basicColor));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

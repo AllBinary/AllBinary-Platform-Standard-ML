@@ -162,7 +162,7 @@ fun BasicUserRole__m_getSessionInactivityTimeout_0 (this : jl) : jl =
       (BasicUserRole__uget_sessionInactivityTimeout (!this))
     )
   end
-fun BasicUserRole__m_equals_1__pO (this : jl, p_basicUserRole : jl) : jl =
+fun BasicUserRole__m_equals_1__pO__xBasicUserRole (this : jl, p_basicUserRole : jl) : jl =
   let
     val this = ref this
     val p_basicUserRole = ref p_basicUserRole

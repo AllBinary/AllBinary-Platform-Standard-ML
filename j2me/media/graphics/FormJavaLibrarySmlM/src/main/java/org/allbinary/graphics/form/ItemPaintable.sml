@@ -65,7 +65,7 @@ fun ItemPaintable__new_0 () : jl =
       end
     )
   end
-fun ItemPaintable__m_paint_4__pOIII (this : jl, p_graphics : jl, p_currentIndex : jl, p_x : jl, p_y : jl) : jl =
+fun ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_currentIndex : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

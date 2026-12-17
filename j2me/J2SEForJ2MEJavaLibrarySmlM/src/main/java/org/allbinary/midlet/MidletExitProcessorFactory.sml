@@ -93,14 +93,14 @@ fun MidletExitProcessorFactory__s_getInstance_0 () : jl =
       (MidletExitProcessorFactory__sget_instance ())
     )
   end
-fun MidletExitProcessorFactory__m_getExitInstance_1__pO (this : jl, p_midlet : jl) : jl =
+fun MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet (this : jl, p_midlet : jl) : jl =
   let
     val this = ref this
     val p_midlet = ref p_midlet
   in
     (
       let val l_midlet = ref (!p_midlet) in
-      if ((AppletUtil__s_isAppletLoader_1__hO (!l_midlet) <> 0w0) orelse (J2MEUtil__s_isJ2ME_0 () <> 0w0)) then (
+      if ((AppletUtil__s_isAppletLoader_1__hO__xMIDlet (!l_midlet) <> 0w0) orelse (J2MEUtil__s_isJ2ME_0 () <> 0w0)) then (
         (Processor__s_getInstance_0 ())
       ) else (
         (MidletExitProcessor__new_1 (!l_midlet))

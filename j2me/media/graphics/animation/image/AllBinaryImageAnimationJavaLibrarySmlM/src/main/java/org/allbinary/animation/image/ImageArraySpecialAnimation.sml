@@ -162,7 +162,7 @@ fun ImageArraySpecialAnimation__m_isComplete_0 (this : jl) : jl =
       )
     )
   end
-fun ImageArraySpecialAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -178,7 +178,7 @@ fun ImageArraySpecialAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p
         0w0
       ) else (
         l_y := 0w5;
-        ignore (ImageArrayAnimation__m_paintXY_3__hOII (!this, !l_graphics, !l_x, !l_y));
+        ignore (ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

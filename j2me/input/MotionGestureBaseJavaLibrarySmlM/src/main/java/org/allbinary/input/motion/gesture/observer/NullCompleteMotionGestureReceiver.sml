@@ -83,7 +83,7 @@ fun NullCompleteMotionGestureReceiver__new_0 () : jl =
       end
     )
   end
-fun NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO (this : jl, p_list : jl) : jl =
+fun NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list

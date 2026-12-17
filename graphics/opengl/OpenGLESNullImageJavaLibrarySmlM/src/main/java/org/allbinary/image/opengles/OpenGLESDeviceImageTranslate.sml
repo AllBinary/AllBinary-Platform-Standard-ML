@@ -86,7 +86,7 @@ fun OpenGLESDeviceImageTranslate__new_0 () : jl =
       end
     )
   end
-fun OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this : jl, p_gl : jl, p_openGLESImage : jl, p_x : jl, p_y : jl) : jl =
+fun OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (this : jl, p_gl : jl, p_openGLESImage : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -99,7 +99,7 @@ fun OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this : jl, p_gl : jl, p_
       let val l_openGLESImage = ref (!p_openGLESImage) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_translate_3__hODD (jgetf_imageProcessor (!l_openGLESImage), !l_gl, jd2f (jd (((jf (OpenGLESDeviceImageTranslate__uget_translateX (!this))) + (jf (jd2f (jd (((jf (jgetf_scaleX (jgetf_openGLESImageProperties (!l_openGLESImage)))) * (jf (!l_x)))))))))), jd2f (jd (((jf (OpenGLESDeviceImageTranslate__uget_translateY (!this))) + (jf (jd2f (jd (((jf (jgetf_scaleY (jgetf_openGLESImageProperties (!l_openGLESImage)))) * (jf (!l_y))))))))))));
+      ignore (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor (!l_openGLESImage), !l_gl, jd2f (jd (((jf (OpenGLESDeviceImageTranslate__uget_translateX (!this))) + (jf (jd2f (jd (((jf (jgetf_scaleX (jgetf_openGLESImageProperties (!l_openGLESImage)))) * (jf (!l_x)))))))))), jd2f (jd (((jf (OpenGLESDeviceImageTranslate__uget_translateY (!this))) + (jf (jd2f (jd (((jf (jgetf_scaleY (jgetf_openGLESImageProperties (!l_openGLESImage)))) * (jf (!l_y))))))))))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -108,7 +108,7 @@ fun OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this : jl, p_gl : jl, p_
       end end end end
     )
   end
-fun OpenGLESDeviceImageTranslate__m_translate2_2__pOO (this : jl, p_gl : jl, p_openGLESImage : jl) : jl =
+fun OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (this : jl, p_gl : jl, p_openGLESImage : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -117,7 +117,7 @@ fun OpenGLESDeviceImageTranslate__m_translate2_2__pOO (this : jl, p_gl : jl, p_o
     (
       let val l_gl = ref (!p_gl) in
       let val l_openGLESImage = ref (!p_openGLESImage) in
-      ignore (jm_translate_3__hODD (jgetf_imageProcessor (!l_openGLESImage), !l_gl, OpenGLESDeviceImageTranslate__uget_translateX2 (!this), OpenGLESDeviceImageTranslate__uget_translateY2 (!this)));
+      ignore (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor (!l_openGLESImage), !l_gl, OpenGLESDeviceImageTranslate__uget_translateX2 (!this), OpenGLESDeviceImageTranslate__uget_translateY2 (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

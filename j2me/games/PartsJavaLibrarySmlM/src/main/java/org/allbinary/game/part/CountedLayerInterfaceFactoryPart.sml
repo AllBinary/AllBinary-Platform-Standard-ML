@@ -101,7 +101,7 @@ fun CountedLayerInterfaceFactoryPart__init_2 (this : jl, p_total : jl, p_counted
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_init_2__hIO (!this, !l_total, !l_countedPickedUpLayerInterfaceFactory));
+          ignore (jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory (!this, !l_total, !l_countedPickedUpLayerInterfaceFactory));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -129,7 +129,7 @@ fun CountedLayerInterfaceFactoryPart__new_2 (p_total : jl, p_countedPickedUpLaye
       end
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -155,7 +155,7 @@ fun CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO (this : jl, p_gr
       end end
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_init_2__pIO (this : jl, p_total : jl, p_countedPickedUpLayerInterfaceFactory : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory (this : jl, p_total : jl, p_countedPickedUpLayerInterfaceFactory : jl) : jl =
   let
     val this = ref this
     val p_total = ref p_total
@@ -164,7 +164,7 @@ fun CountedLayerInterfaceFactoryPart__m_init_2__pIO (this : jl, p_total : jl, p_
     (
       let val l_total = ref (!p_total) in
       let val l_countedPickedUpLayerInterfaceFactory = ref (!p_countedPickedUpLayerInterfaceFactory) in
-      ignore (jm_setCountedPickedUpLayerInterfaceFactory_1__hO (!this, !l_countedPickedUpLayerInterfaceFactory));
+      ignore (jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory (!this, !l_countedPickedUpLayerInterfaceFactory));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -174,7 +174,7 @@ fun CountedLayerInterfaceFactoryPart__m_init_2__pIO (this : jl, p_total : jl, p_
       end end
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -192,7 +192,7 @@ fun CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII (this : jl, p_hasht
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (jm_getNextInstance_4__hOIII (jm_getCountedPickedUpLayerInterfaceFactory_0 (!this), !l_hashtable, !l_x, !l_y, !l_z))
+          (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getCountedPickedUpLayerInterfaceFactory_0 (!this), !l_hashtable, !l_x, !l_y, !l_z))
         )
       ) else (
         ignore (jthrow (Exception__new_1 (jr_str ("No more left. Could use a listener to automatically remove"))));
@@ -231,14 +231,14 @@ fun CountedLayerInterfaceFactoryPart__m_setTotal_1__pI (this : jl, p_total : jl)
       end
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (CountedLayerInterfaceFactoryPart__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (CountedLayerInterfaceFactoryPart__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -247,7 +247,7 @@ fun CountedLayerInterfaceFactoryPart__m_paint_1__pO (this : jl, p_graphics : jl)
       end
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -266,7 +266,7 @@ fun CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 (this : jl) : jl
       (CountedLayerInterfaceFactoryPart__uget_animationInterface (!this))
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO (this : jl, p_animationInterface : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation (this : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_animationInterface = ref p_animationInterface
@@ -314,7 +314,7 @@ fun CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_
       (CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory (!this))
     )
   end
-fun CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO (this : jl, p_countedPickedUpLayerInterfaceFactory : jl) : jl =
+fun CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory (this : jl, p_countedPickedUpLayerInterfaceFactory : jl) : jl =
   let
     val this = ref this
     val p_countedPickedUpLayerInterfaceFactory = ref p_countedPickedUpLayerInterfaceFactory

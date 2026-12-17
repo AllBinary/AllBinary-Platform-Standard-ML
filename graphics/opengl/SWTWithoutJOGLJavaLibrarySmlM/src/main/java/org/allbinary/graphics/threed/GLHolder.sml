@@ -72,7 +72,7 @@ fun GLHolder__new_0 () : jl =
       end
     )
   end
-fun GLHolder__m_runOnSurfaceCreated_1__pO (this : jl, p_renderer : jl) : jl =
+fun GLHolder__m_runOnSurfaceCreated_1__pO__xAny (this : jl, p_renderer : jl) : jl =
   let
     val this = ref this
     val p_renderer = ref p_renderer
@@ -83,7 +83,7 @@ fun GLHolder__m_runOnSurfaceCreated_1__pO (this : jl, p_renderer : jl) : jl =
       end
     )
   end
-fun GLHolder__m_runOnSurfaceChanged_3__pOII (this : jl, p_renderer : jl, p_width : jl, p_height : jl) : jl =
+fun GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int (this : jl, p_renderer : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_renderer = ref p_renderer
@@ -98,7 +98,7 @@ fun GLHolder__m_runOnSurfaceChanged_3__pOII (this : jl, p_renderer : jl, p_width
       end end end
     )
   end
-fun GLHolder__m_run_1__pO (this : jl, p_renderer : jl) : jl =
+fun GLHolder__m_run_1__pO__xAny (this : jl, p_renderer : jl) : jl =
   let
     val this = ref this
     val p_renderer = ref p_renderer

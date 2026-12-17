@@ -166,7 +166,7 @@ fun PersistentInputMapping__m_getDefault_0 (this : jl) : jl =
       (InputToGameKeyMapping__s_getNullInstance_0 ())
     )
   end
-fun PersistentInputMapping__m_setDefault_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -181,7 +181,7 @@ fun PersistentInputMapping__m_setDefault_1__pO (this : jl, p_abeClientInformatio
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_save_1__hO (!this, !l_abeClientInformation));
+          ignore (jm_save_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -192,18 +192,18 @@ fun PersistentInputMapping__m_setDefault_1__pO (this : jl, p_abeClientInformatio
       end
     )
   end
-fun PersistentInputMapping__m_update_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
   in
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
-      ignore (jm_deleteAll_1__hO (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
+      ignore (jm_deleteAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_save_1__hO (!this, !l_abeClientInformation));
+        ignore (jm_save_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -213,7 +213,7 @@ fun PersistentInputMapping__m_update_1__pO (this : jl, p_abeClientInformation : 
       end
     )
   end
-fun PersistentInputMapping__m_save_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -242,7 +242,7 @@ fun PersistentInputMapping__m_save_1__pO (this : jl, p_abeClientInformation : jl
     )) handle JRet => ();
     !jres
   end
-fun PersistentInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -256,7 +256,7 @@ fun PersistentInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl
       ) else (
         ((while true do (
             (
-              ignore (jm_loadAll_1__hO (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
+              ignore (jm_loadAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -270,15 +270,15 @@ fun PersistentInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_deleteRecoreStore_1__hO (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
+          ignore (jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_setDefault_1__hO (!this, !l_abeClientInformation));
+          ignore (jm_setDefault_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_loadAll_1__hO (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
+          ignore (jm_loadAll_1__hO__xAbeClientInformationInterface (PersistentInputMapping__uget_inputPersistance (!this), !l_abeClientInformation));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -302,13 +302,13 @@ fun PersistentInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl
               let val l_gameActionInput = ref 0w0 in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N72051 = ref true in
+                let val jfirst_N72094 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N72051) then (
+                      (if not (!jfirst_N72094) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N72051 := false;
+                      jfirst_N72094 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -320,18 +320,18 @@ fun PersistentInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ((while (jm_hasMoreElements_1__hO (PersistentInputMapping__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+                      ((while (jm_hasMoreElements_1__hO__xEnumeration (PersistentInputMapping__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
                           (
-                            l_mappedToInput := (jm_nextElement_1__hO (PersistentInputMapping__uget_enumerationUtil (!this), !l_enumeration));
+                            l_mappedToInput := (jm_nextElement_1__hO__xEnumeration (PersistentInputMapping__uget_enumerationUtil (!this), !l_enumeration));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
-                            l_gameActionInput := (jm_get_1__hO (!l_hashtable, !l_mappedToInput));
+                            l_gameActionInput := (jm_get_1__hO__xInput (!l_hashtable, !l_mappedToInput));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
                             l_totalMappedTo := (ji (((!l_totalMappedTo) + 0w1)));
-                            ignore (jm_add_2__hOO (jm_getInputMapping_0 (!this), !l_gameActionInput, !l_mappedToInput));
+                            ignore (jm_add_2__hOO__xInput_Input (jm_getInputMapping_0 (!this), !l_gameActionInput, !l_mappedToInput));
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ())
@@ -391,7 +391,7 @@ fun PersistentInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl
     )) handle JRet => ();
     !jres
   end
-fun PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO (this : jl, p_inputMappingEventListenerInterface : jl) : jl =
+fun PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface (this : jl, p_inputMappingEventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_inputMappingEventListenerInterface = ref p_inputMappingEventListenerInterface
@@ -419,7 +419,7 @@ fun PersistentInputMapping__m_getInputMapping_0 (this : jl) : jl =
       (PersistentInputMapping__uget_inputMapping (!this))
     )
   end
-fun PersistentInputMapping__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
+fun PersistentInputMapping__m_isDelete_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -435,7 +435,7 @@ fun PersistentInputMapping__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PersistentInputMapping__m_isSystemInput_1__pO (this : jl, p_input : jl) : jl =
+fun PersistentInputMapping__m_isSystemInput_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input

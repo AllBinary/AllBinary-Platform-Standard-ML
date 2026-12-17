@@ -117,7 +117,7 @@ fun PickupBehavior__new_2 (p_ownerLayerInterface : jl, p_countedIndex : jl) : jl
       end
     )
   end
-fun PickupBehavior__m_doPickup_1__pO (this : jl, p_pickupProcessorInterface : jl) : jl =
+fun PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface (this : jl, p_pickupProcessorInterface : jl) : jl =
   let
     val this = ref this
     val p_pickupProcessorInterface = ref p_pickupProcessorInterface
@@ -160,7 +160,7 @@ fun PickupBehavior__m_doPickup_1__pO (this : jl, p_pickupProcessorInterface : jl
     )) handle JRet => ();
     !jres
   end
-fun PickupBehavior__m_doPickupLayer_1__pO (this : jl, p_pickupLayerInterface : jl) : jl =
+fun PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface (this : jl, p_pickupLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pickupLayerInterface = ref p_pickupLayerInterface
@@ -183,14 +183,14 @@ fun PickupBehavior__m_doPickupLayer_1__pO (this : jl, p_pickupLayerInterface : j
               raise JBreak
             ) else ());
             (if (((((!l_pickedUpLayerType) = (jgetf_BEAM (!l_pickedUpLayerTypeFactory))) orelse ((!l_pickedUpLayerType) = (jgetf_MINE (!l_pickedUpLayerTypeFactory)))) orelse ((!l_pickedUpLayerType) = (jgetf_PROJECTILE (!l_pickedUpLayerTypeFactory)))) orelse ((!l_pickedUpLayerType) = (jgetf_ENHANCEMENT (!l_pickedUpLayerTypeFactory)))) then (
-              ignore (jm_add_1__hO (!this, !l_pickedUpLayerInterfaceFactoryInterface));
+              ignore (jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface (!this, !l_pickedUpLayerInterfaceFactoryInterface));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
             ) else (
               (if ((jm_getPickedUpLayerType_0 (!l_pickedUpLayerInterfaceFactoryInterface)) = (jgetf_PART (!l_pickedUpLayerTypeFactory))) then (
                 let val l_collidableDestroyableDamageableLayer = ref (PickupBehavior__uget_ownerLayerInterface (!this)) in
-                ignore (jm_addPart_1__hO (!l_collidableDestroyableDamageableLayer, !l_pickedUpLayerInterfaceFactoryInterface));
+                ignore (jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface (!l_collidableDestroyableDamageableLayer, !l_pickedUpLayerInterfaceFactoryInterface));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -200,7 +200,7 @@ fun PickupBehavior__m_doPickupLayer_1__pO (this : jl, p_pickupLayerInterface : j
                   ()
                 ) else (
                   let val l_pickupProcessorInterface = ref (!l_pickedUpLayerInterfaceFactoryInterface) in
-                  ignore (jm_doPickup_1__hO (!this, !l_pickupProcessorInterface));
+                  ignore (jm_doPickup_1__hO__xPickupProcessorInterface (!this, !l_pickupProcessorInterface));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -238,7 +238,7 @@ fun PickupBehavior__m_doPickupLayer_1__pO (this : jl, p_pickupLayerInterface : j
     )) handle JRet => ();
     !jres
   end
-fun PickupBehavior__m_add_1__pO (this : jl, p_countedPickedUpLayerInterfaceFactoryInterface : jl) : jl =
+fun PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface (this : jl, p_countedPickedUpLayerInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_countedPickedUpLayerInterfaceFactoryInterface = ref p_countedPickedUpLayerInterfaceFactoryInterface
@@ -249,7 +249,7 @@ fun PickupBehavior__m_add_1__pO (this : jl, p_countedPickedUpLayerInterfaceFacto
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addAt_2__hOI (!this, !l_countedPickedUpLayerInterfaceFactoryInterface, !l_partIndex));
+        ignore (jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int (!this, !l_countedPickedUpLayerInterfaceFactoryInterface, !l_partIndex));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -259,7 +259,7 @@ fun PickupBehavior__m_add_1__pO (this : jl, p_countedPickedUpLayerInterfaceFacto
       end end
     )
   end
-fun PickupBehavior__m_addAt_2__pOI (this : jl, p_countedPickedUpLayerInterfaceFactoryInterface : jl, p_partIndex : jl) : jl =
+fun PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int (this : jl, p_countedPickedUpLayerInterfaceFactoryInterface : jl, p_partIndex : jl) : jl =
   let
     val this = ref this
     val p_countedPickedUpLayerInterfaceFactoryInterface = ref p_countedPickedUpLayerInterfaceFactoryInterface
@@ -283,7 +283,7 @@ fun PickupBehavior__m_addAt_2__pOI (this : jl, p_countedPickedUpLayerInterfaceFa
       end end end end
     )
   end
-fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this : jl, p_pickedUpLayerTypeArray : jl) : jl =
+fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA (this : jl, p_pickedUpLayerTypeArray : jl) : jl =
   let
     val this = ref this
     val p_pickedUpLayerTypeArray = ref p_pickedUpLayerTypeArray
@@ -300,13 +300,13 @@ fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this 
         let val l_nextCountedLayerInterfaceFactory = ref 0w0 in
         let val l_countedPickedUpLayerInterfaceFactory = ref 0w0 in
         let val l_index = ref (PickupBehavior__uget_countedIndex (!this)) in
-        let val jfirst_N74677 = ref true in
+        let val jfirst_N74692 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N74677) then (
+              (if not (!jfirst_N74692) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N74677 := false;
+              jfirst_N74692 := false;
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
@@ -320,10 +320,10 @@ fun PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this 
               ) else ());
               (
                 let val l_index2 = ref (jr_alen (!l_pickedUpLayerTypeArray)) in
-                let val jfirst_N74775 = ref true in
+                let val jfirst_N74790 = ref true in
                 ((while true do (
                     (
-                      jfirst_N74775 := false;
+                      jfirst_N74790 := false;
                       (if not (jge ((let val jt1 = ji (!l_index2 - 0w1) in l_index2 := jt1; jt1 end), 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -370,13 +370,13 @@ fun PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI (this : jl, p
         let val l_size = ref (jr_alen (!l_partInterfaceArray)) in
         let val l_nextCountedLayerInterfaceFactory = ref 0w0 in
         let val l_index = ref (PickupBehavior__uget_countedIndex (!this)) in
-        let val jfirst_N75310 = ref true in
+        let val jfirst_N75325 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N75310) then (
+              (if not (!jfirst_N75325) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N75310 := false;
+              jfirst_N75325 := false;
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());

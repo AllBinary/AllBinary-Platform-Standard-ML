@@ -100,7 +100,7 @@ fun StreamUtil__new_0 () : jl =
       end
     )
   end
-fun StreamUtil__m_get_3__pOOA (this : jl, p_inputStream : jl, p_outputStream : jl, p_buffer : jl) : jl =
+fun StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA (this : jl, p_inputStream : jl, p_outputStream : jl, p_buffer : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -114,7 +114,7 @@ fun StreamUtil__m_get_3__pOOA (this : jl, p_inputStream : jl, p_outputStream : j
       let val l_len = ref 0w0 in
       ((while (0w1 <> 0w0) do (
           (
-            l_len := (jm_read_3__hAII (!l_inputStream, !l_buffer, 0w0, jr_alen (!l_buffer)));
+            l_len := (jm_read_3__hAII__xbyteA_int_int (!l_inputStream, !l_buffer, 0w0, jr_alen (!l_buffer)));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -123,7 +123,7 @@ fun StreamUtil__m_get_3__pOOA (this : jl, p_inputStream : jl, p_outputStream : j
             ) else (
               raise JBreak
             ));
-            ignore (jm_write_3__hAII (!l_outputStream, !l_buffer, 0w0, !l_len));
+            ignore (jm_write_3__hAII__xbyteA_int_int (!l_outputStream, !l_buffer, 0w0, !l_len));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ())
@@ -137,7 +137,7 @@ fun StreamUtil__m_get_3__pOOA (this : jl, p_inputStream : jl, p_outputStream : j
       end end end end
     )
   end
-fun StreamUtil__m_getByteArray_3__pOOA (this : jl, p_inputStream : jl, p_outputStream2 : jl, p_byteArray : jl) : jl =
+fun StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA (this : jl, p_inputStream : jl, p_outputStream2 : jl, p_byteArray : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream
@@ -152,7 +152,7 @@ fun StreamUtil__m_getByteArray_3__pOOA (this : jl, p_inputStream : jl, p_outputS
       let val l_outputStream = ref (!l_outputStream2) in
       ((while true do (
           (
-            ignore (jm_get_3__hOOA (!this, !l_inputStream, !l_outputStream, !l_byteArray));
+            ignore (jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (!this, !l_inputStream, !l_outputStream, !l_byteArray));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -170,7 +170,7 @@ fun StreamUtil__m_getByteArray_3__pOOA (this : jl, p_inputStream : jl, p_outputS
       ) else ());
       let val jsave_N69233 = ref (!jexc) in
       jexc := 0w0;
-      ignore (jm_close_1__hO (!this, !l_outputStream));
+      ignore (jm_close_1__hO__xByteArrayOutputStream (!this, !l_outputStream));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -188,7 +188,7 @@ fun StreamUtil__m_getByteArray_3__pOOA (this : jl, p_inputStream : jl, p_outputS
     )) handle JRet => ();
     !jres
   end
-fun StreamUtil__m_close_1__pO (this : jl, p_closeable : jl) : jl =
+fun StreamUtil__m_close_1__pO__xCloseable (this : jl, p_closeable : jl) : jl =
   let
     val this = ref this
     val p_closeable = ref p_closeable

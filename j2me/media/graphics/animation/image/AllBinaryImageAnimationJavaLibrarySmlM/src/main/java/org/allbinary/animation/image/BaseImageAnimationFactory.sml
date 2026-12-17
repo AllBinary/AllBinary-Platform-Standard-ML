@@ -157,7 +157,7 @@ fun BaseImageAnimationFactory__m_getSequenceArray_0 (this : jl) : jl =
       (BaseImageAnimationFactory__uget_sequenceArray (!this))
     )
   end
-fun BaseImageAnimationFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

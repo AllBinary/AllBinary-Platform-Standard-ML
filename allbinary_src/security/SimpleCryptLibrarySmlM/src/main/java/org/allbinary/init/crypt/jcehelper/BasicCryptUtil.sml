@@ -109,7 +109,7 @@ fun BasicCryptUtil__s_getInstance_0 () : jl =
       (BasicCryptUtil__sget_instance ())
     )
   end
-fun BasicCryptUtil__m_getDecryptedInputStream_2__pOO (this : jl, p_inputStream : jl, p_cryptInterface : jl) : jl =
+fun BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface (this : jl, p_inputStream : jl, p_cryptInterface : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream

@@ -120,7 +120,7 @@ fun CombatGameCanvas__m_CombatGameCanvas_init_0 (this : jl) : jl =
       )
     )
   end
-fun CombatGameCanvas__m_initApp_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -131,7 +131,7 @@ fun CombatGameCanvas__m_initApp_1__pO (this : jl, p_abeClientInformation : jl) :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (AllBinaryGameCanvas__m_initApp_1__hO (!this, !l_abeClientInformation));
+        ignore (AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -210,10 +210,10 @@ fun CombatGameCanvas__m_processPlayingGame_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (jr_alen (CombatGameCanvas__sget_basicLayerProcessor ())) in
-          let val jfirst_N84425 = ref true in
+          let val jfirst_N84503 = ref true in
           ((while true do (
               (
-                jfirst_N84425 := false;
+                jfirst_N84503 := false;
                 (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -244,10 +244,10 @@ fun CombatGameCanvas__m_cleanupGame_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (jr_alen (CombatGameCanvas__sget_basicLayerProcessor ())) in
-          let val jfirst_N84620 = ref true in
+          let val jfirst_N84698 = ref true in
           ((while true do (
               (
-                jfirst_N84620 := false;
+                jfirst_N84698 := false;
                 (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                   raise JBreak
                 ) else ());

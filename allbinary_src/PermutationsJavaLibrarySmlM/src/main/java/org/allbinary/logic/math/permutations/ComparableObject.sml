@@ -65,17 +65,17 @@ fun ComparableObject__new_0 () : jl =
       end
     )
   end
-fun ComparableObject__m_compareTo_1__pO (this : jl, p_anyType : jl) : jl =
+fun ComparableObject__m_compareTo_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
   in
     (
       let val l_anyType = ref (!p_anyType) in
-      if jlt (jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this), jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !l_anyType)) then (
+      if jlt (jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this), jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0 (), !l_anyType)) then (
         0wxFFFFFFFFFFFFFFFF
       ) else (
-        if jgt (jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this), jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !l_anyType)) then (
+        if jgt (jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this), jm_hashCode_1__hO__xAny (TsUtil__s_getInstance_0 (), !l_anyType)) then (
           0w1
         ) else (
           0w0

@@ -76,7 +76,7 @@ fun PropsTileMapPlacementVisitor__new_0 () : jl =
       end
     )
   end
-fun PropsTileMapPlacementVisitor__m_visit_2__pOA (this : jl, p_lastMap : jl, p_mapData : jl) : jl =
+fun PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this : jl, p_lastMap : jl, p_mapData : jl) : jl =
   let
     val this = ref this
     val p_lastMap = ref p_lastMap
@@ -101,32 +101,32 @@ fun PropsTileMapPlacementVisitor__m_visit_2__pOA (this : jl, p_lastMap : jl, p_m
           ) else (
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N70340 = ref true in
+              let val jfirst_N70367 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N70340) then (
+                    (if not (!jfirst_N70367) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N70340 := false;
+                    jfirst_N70367 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
                     (
                       let val l_index2 = ref 0w0 in
-                      let val jfirst_N70348 = ref true in
+                      let val jfirst_N70375 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N70348) then (
+                            (if not (!jfirst_N70375) then (
                               l_index2 := (ji (((!l_index2) + 0w1)))
                             ) else ());
-                            jfirst_N70348 := false;
+                            jfirst_N70375 := false;
                             (if not (jlt (!l_index2, !l_size2)) then (
                               raise JBreak
                             ) else ());
                             (if ((jr_aget (jr_aget (!l_mapArray, !l_index), !l_index2)) = 0w14) then (
                               ()
                             ) else (
-                              ignore (jm_visit2_4__hAAII (!this, !l_mapArray, !l_mapData, !l_index, !l_index2));
+                              ignore (jm_visit2_4__hAAII__xintAA_intAA_int_int (!this, !l_mapArray, !l_mapData, !l_index, !l_index2));
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ())
@@ -248,7 +248,7 @@ fun PropsTileMapPlacementVisitor__m_visit_2__pOA (this : jl, p_lastMap : jl, p_m
       end end end end
     )
   end
-fun PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this : jl, p_mapArray : jl, p_mapData : jl, p_index : jl, p_index2 : jl) : jl =
+fun PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int (this : jl, p_mapArray : jl, p_mapData : jl, p_index : jl, p_index2 : jl) : jl =
   let
     val this = ref this
     val p_mapArray = ref p_mapArray
@@ -270,13 +270,13 @@ fun PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this : jl, p_mapArray : jl,
         let val l_countY = ref 0w0 in
         let val l_index3 = ref (ji (((!l_index) - 0w1))) in
         let val l_index4 = ref (ji (((!l_index2) - 0w1))) in
-        let val jfirst_N71962 = ref true in
+        let val jfirst_N71989 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N71962) then (
+              (if not (!jfirst_N71989) then (
                 l_index4 := (ji (((!l_index4) - 0w1)))
               ) else ());
-              jfirst_N71962 := false;
+              jfirst_N71989 := false;
               (if not (jgt (!l_index4, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -288,25 +288,25 @@ fun PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this : jl, p_mapArray : jl,
                 (if (jgt (!l_countX, 0w10) andalso jgt (!l_countY, 0w10)) then (
                   (
                     let val l_index5 = ref (ji (((!l_index3) + 0w1))) in
-                    let val jfirst_N72182 = ref true in
+                    let val jfirst_N72209 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N72182) then (
+                          (if not (!jfirst_N72209) then (
                             l_index5 := (ji (((!l_index5) + 0w1)))
                           ) else ());
-                          jfirst_N72182 := false;
+                          jfirst_N72209 := false;
                           (if not (jlt (!l_index5, ji (((!l_index) - 0w1)))) then (
                             raise JBreak
                           ) else ());
                           (
                             let val l_index6 = ref (ji (((!l_index4) + 0w1))) in
-                            let val jfirst_N72190 = ref true in
+                            let val jfirst_N72217 = ref true in
                             ((while true do (
                                 (
-                                  (if not (!jfirst_N72190) then (
+                                  (if not (!jfirst_N72217) then (
                                     l_index6 := (ji (((!l_index6) + 0w1)))
                                   ) else ());
-                                  jfirst_N72190 := false;
+                                  jfirst_N72217 := false;
                                   (if not (jlt (!l_index6, ji (((!l_index2) - 0w1)))) then (
                                     raise JBreak
                                   ) else ());

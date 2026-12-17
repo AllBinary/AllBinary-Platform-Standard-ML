@@ -95,7 +95,7 @@ fun UpDownVectorAI__new_2 (p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
       end
     )
   end
-fun UpDownVectorAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -140,7 +140,7 @@ fun UpDownVectorAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) 
             end
           ) else (
             ignore (UpDownVectorAI__uset_index (!this, 0w0));
-            ignore (jm_processAI_1__hO (!this, !l_allBinaryLayerManager));
+            ignore (jm_processAI_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())

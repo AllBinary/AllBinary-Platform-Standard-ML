@@ -76,14 +76,14 @@ fun BasicGravityConstantVelocityMovement__new_1 (p_speedBasicDecimal : jl) : jl 
       end
     )
   end
-fun BasicGravityConstantVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
   in
     (
       let val l_layer = ref (!p_layer) in
-      ignore (BasicConstantVelocityMovement__m_process_1__hO (!this, !l_layer));
+      ignore (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer (!this, !l_layer));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

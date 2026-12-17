@@ -119,7 +119,7 @@ fun GameFeatureUtil__s_getInstance_0 () : jl =
       (GameFeatureUtil__sget_instance ())
     )
   end
-fun GameFeatureUtil__m_setDefault_1__pO (this : jl, p_choiceGroup : jl) : jl =
+fun GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup (this : jl, p_choiceGroup : jl) : jl =
   let
     val this = ref this
     val p_choiceGroup = ref p_choiceGroup
@@ -137,7 +137,7 @@ fun GameFeatureUtil__m_setDefault_1__pO (this : jl, p_choiceGroup : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_total = ref (jm_getSelectedFlags_1__hA (!l_choiceGroup, !l_selectedArray_return)) in
+          let val l_total = ref (jm_getSelectedFlags_1__hA__xbooleanA (!l_choiceGroup, !l_selectedArray_return)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -159,13 +159,13 @@ fun GameFeatureUtil__m_setDefault_1__pO (this : jl, p_choiceGroup : jl) : jl =
                   ) else (
                     (
                       let val l_index = ref 0w0 in
-                      let val jfirst_N75207 = ref true in
+                      let val jfirst_N75258 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N75207) then (
+                            (if not (!jfirst_N75258) then (
                               l_index := (ji (((!l_index) + 0w1)))
                             ) else ());
-                            jfirst_N75207 := false;
+                            jfirst_N75258 := false;
                             (if not (jlt (!l_index, jr_alen (!l_selectedArray_return))) then (
                               raise JBreak
                             ) else ());
@@ -205,8 +205,8 @@ fun GameFeatureUtil__m_setDefault_1__pO (this : jl, p_choiceGroup : jl) : jl =
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
-                            (if (jm_isDefault_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
-                              ignore (jm_add_1__hO (!l_features, !l_gameFeature));
+                            (if (jm_isDefault_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
+                              ignore (jm_add_1__hO__xFeature (!l_features, !l_gameFeature));
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
@@ -215,7 +215,7 @@ fun GameFeatureUtil__m_setDefault_1__pO (this : jl, p_choiceGroup : jl) : jl =
                                 raise JBreak
                               ) else ())
                             ) else (
-                              ignore (jm_remove_1__hO (!l_features, !l_gameFeature));
+                              ignore (jm_remove_1__hO__xFeature (!l_features, !l_gameFeature));
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ());
@@ -247,7 +247,7 @@ fun GameFeatureUtil__m_setDefault_1__pO (this : jl, p_choiceGroup : jl) : jl =
       end end
     )
   end
-fun GameFeatureUtil__m_updateMultiple_1__pO (this : jl, p_choiceGroup : jl) : jl =
+fun GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup (this : jl, p_choiceGroup : jl) : jl =
   let
     val this = ref this
     val p_choiceGroup = ref p_choiceGroup
@@ -265,7 +265,7 @@ fun GameFeatureUtil__m_updateMultiple_1__pO (this : jl, p_choiceGroup : jl) : jl
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_total = ref (jm_getSelectedFlags_1__hA (!l_choiceGroup, !l_selectedArray_return)) in
+          let val l_total = ref (jm_getSelectedFlags_1__hA__xbooleanA (!l_choiceGroup, !l_selectedArray_return)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -287,13 +287,13 @@ fun GameFeatureUtil__m_updateMultiple_1__pO (this : jl, p_choiceGroup : jl) : jl
                   ) else (
                     (
                       let val l_index = ref 0w0 in
-                      let val jfirst_N76309 = ref true in
+                      let val jfirst_N76360 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N76309) then (
+                            (if not (!jfirst_N76360) then (
                               l_index := (ji (((!l_index) + 0w1)))
                             ) else ());
-                            jfirst_N76309 := false;
+                            jfirst_N76360 := false;
                             (if not (jlt (!l_index, jr_alen (!l_selectedArray_return))) then (
                               raise JBreak
                             ) else ());
@@ -333,14 +333,14 @@ fun GameFeatureUtil__m_updateMultiple_1__pO (this : jl, p_choiceGroup : jl) : jl
                             (if ((!jexc) <> 0w0) then (
                               raise JBreak
                             ) else ());
-                            (if (((!l_isSelected) = 0w0) andalso (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0)) then (
-                              ignore (jm_remove_1__hO (!l_features, !l_gameFeature));
+                            (if (((!l_isSelected) = 0w0) andalso (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0)) then (
+                              ignore (jm_remove_1__hO__xFeature (!l_features, !l_gameFeature));
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ())
                             ) else (
-                              (if ((!l_isSelected <> 0w0) andalso ((jm_isFeature_1__hO (!l_features, !l_gameFeature)) = 0w0)) then (
-                                ignore (jm_add_1__hO (!l_features, !l_gameFeature));
+                              (if ((!l_isSelected <> 0w0) andalso ((jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature)) = 0w0)) then (
+                                ignore (jm_add_1__hO__xFeature (!l_features, !l_gameFeature));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ())
@@ -369,7 +369,7 @@ fun GameFeatureUtil__m_updateMultiple_1__pO (this : jl, p_choiceGroup : jl) : jl
       end end
     )
   end
-fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this : jl, p_choiceGroup : jl) : jl =
+fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup (this : jl, p_choiceGroup : jl) : jl =
   let
     val this = ref this
     val p_choiceGroup = ref p_choiceGroup
@@ -387,7 +387,7 @@ fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this : jl, p_choiceG
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_total = ref (jm_getSelectedFlags_1__hA (!l_choiceGroup, !l_selectedArray_return)) in
+          let val l_total = ref (jm_getSelectedFlags_1__hA__xbooleanA (!l_choiceGroup, !l_selectedArray_return)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -405,13 +405,13 @@ fun GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this : jl, p_choiceG
                 ) else (
                   (
                     let val l_index = ref 0w0 in
-                    let val jfirst_N77365 = ref true in
+                    let val jfirst_N77416 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N77365) then (
+                          (if not (!jfirst_N77416) then (
                             l_index := (ji (((!l_index) + 0w1)))
                           ) else ());
-                          jfirst_N77365 := false;
+                          jfirst_N77416 := false;
                           (if not (jlt (!l_index, jr_alen (!l_selectedArray_return))) then (
                             raise JBreak
                           ) else ());
@@ -488,9 +488,9 @@ fun GameFeatureUtil__m_isExclusive_1__pS (this : jl, p_itemLabel : jl) : jl =
         0w0
       ) else (
         let val l_name = ref 0w0 in
-        ((while (jm_hasMoreElements_1__hO (GameFeatureUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+        ((while (jm_hasMoreElements_1__hO__xEnumeration (GameFeatureUtil__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
             (
-              l_name := (jm_nextElement_1__hO (GameFeatureUtil__uget_enumerationUtil (!this), !l_enumeration));
+              l_name := (jm_nextElement_1__hO__xEnumeration (GameFeatureUtil__uget_enumerationUtil (!this), !l_enumeration));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -529,7 +529,7 @@ fun GameFeatureUtil__m_updateExclusive_1__pS (this : jl, p_selectedChoiceLabel :
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            let val l_objectArray = ref (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
+            let val l_objectArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -538,13 +538,13 @@ fun GameFeatureUtil__m_updateExclusive_1__pS (this : jl, p_selectedChoiceLabel :
               let val l_size = ref (jr_alen (!l_objectArray)) in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N78590 = ref true in
+                let val jfirst_N78641 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N78590) then (
+                      (if not (!jfirst_N78641) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N78590 := false;
+                      jfirst_N78641 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -552,11 +552,11 @@ fun GameFeatureUtil__m_updateExclusive_1__pS (this : jl, p_selectedChoiceLabel :
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      l_basicArrayList := (jm_get_1__hO (!l_hashtable, !l_anyType));
+                      l_basicArrayList := (jm_get_1__hO__xAny (!l_hashtable, !l_anyType));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_updateExclusiveList_2__hOO (!this, !l_gameFeature, !l_basicArrayList));
+                      ignore (jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList (!this, !l_gameFeature, !l_basicArrayList));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
@@ -580,7 +580,7 @@ fun GameFeatureUtil__m_updateExclusive_1__pS (this : jl, p_selectedChoiceLabel :
       end
     )
   end
-fun GameFeatureUtil__m_updateExclusiveList_2__pOO (this : jl, p_gameFeature : jl, p_list : jl) : jl =
+fun GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList (this : jl, p_gameFeature : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -590,12 +590,12 @@ fun GameFeatureUtil__m_updateExclusiveList_2__pOO (this : jl, p_gameFeature : jl
     (jres := (
       let val l_gameFeature = ref (!p_gameFeature) in
       let val l_list = ref (!p_list) in
-      (if (jm_contains_1__hO (!l_list, !l_gameFeature) <> 0w0) then (
+      (if (jm_contains_1__hO__xFeature (!l_list, !l_gameFeature) <> 0w0) then (
         let val l_features = ref (Features__s_getInstance_0 ()) in
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        let val l_addIndex = ref (jm_indexOf_1__hO (!l_list, !l_gameFeature)) in
+        let val l_addIndex = ref (jm_indexOf_1__hO__xFeature (!l_list, !l_gameFeature)) in
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -605,23 +605,23 @@ fun GameFeatureUtil__m_updateExclusiveList_2__pOO (this : jl, p_gameFeature : jl
         ) else ());
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N79033 = ref true in
+          let val jfirst_N79084 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N79033) then (
+                (if not (!jfirst_N79084) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N79033 := false;
+                jfirst_N79084 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
                 (if ((!l_addIndex) <> (!l_index)) then (
-                  ignore (jm_remove_1__hO (!l_features, jr_aget (jgetf_objectArray (!l_list), !l_index)));
+                  ignore (jm_remove_1__hO__xFeature (!l_features, jr_aget (jgetf_objectArray (!l_list), !l_index)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
                 ) else (
-                  ignore (jm_add_1__hO (!l_features, jr_aget (jgetf_objectArray (!l_list), !l_index)));
+                  ignore (jm_add_1__hO__xFeature (!l_features, jr_aget (jgetf_objectArray (!l_list), !l_index)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

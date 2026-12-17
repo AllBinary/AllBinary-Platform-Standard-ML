@@ -93,7 +93,7 @@ fun PreResourceImageUtil__s_getInstance_0 () : jl =
       (PreResourceImageUtil__sget_instance ())
     )
   end
-fun PreResourceImageUtil__m_encapsulate_1__pO (this : jl, p_image : jl) : jl =
+fun PreResourceImageUtil__m_encapsulate_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -104,7 +104,7 @@ fun PreResourceImageUtil__m_encapsulate_1__pO (this : jl, p_image : jl) : jl =
       end
     )
   end
-fun PreResourceImageUtil__m_updateGL_2__pOO (this : jl, p_gl : jl, p_image : jl) : jl =
+fun PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image (this : jl, p_gl : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -117,7 +117,7 @@ fun PreResourceImageUtil__m_updateGL_2__pOO (this : jl, p_gl : jl, p_image : jl)
       end end
     )
   end
-fun PreResourceImageUtil__m_update_2__pOO (this : jl, p_graphics : jl, p_image : jl) : jl =
+fun PreResourceImageUtil__m_update_2__pOO__xGraphics_Image (this : jl, p_graphics : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

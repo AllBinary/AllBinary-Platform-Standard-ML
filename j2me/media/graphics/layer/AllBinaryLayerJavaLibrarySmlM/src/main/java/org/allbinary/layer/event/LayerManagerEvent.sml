@@ -88,7 +88,7 @@ fun LayerManagerEvent__m_getLayerInterface_0 (this : jl) : jl =
       (LayerManagerEvent__uget_layerInterface (!this))
     )
   end
-fun LayerManagerEvent__m_setLayerInterface_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

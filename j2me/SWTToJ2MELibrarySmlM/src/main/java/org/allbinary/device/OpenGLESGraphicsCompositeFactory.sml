@@ -99,7 +99,7 @@ fun OpenGLESGraphicsCompositeFactory__s_getInstance_0 () : jl =
       (OpenGLESGraphicsCompositeFactory__sget_instance ())
     )
   end
-fun OpenGLESGraphicsCompositeFactory__m_set_1__pO (this : jl, p_openGLESGraphicsFactory : jl) : jl =
+fun OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory (this : jl, p_openGLESGraphicsFactory : jl) : jl =
   let
     val this = ref this
     val p_openGLESGraphicsFactory = ref p_openGLESGraphicsFactory

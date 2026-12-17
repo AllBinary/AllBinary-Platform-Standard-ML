@@ -164,7 +164,7 @@ fun LayerManagerLogging__s_getInstance_0 () : jl =
       (LayerManagerLogging__sget_instance ())
     )
   end
-fun LayerManagerLogging__m_append_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManagerLogging__m_append_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -185,7 +185,7 @@ fun LayerManagerLogging__m_append_1__pO (this : jl, p_layerInterface : jl) : jl 
       end
     )
   end
-fun LayerManagerLogging__m_appendAt_2__pOI (this : jl, p_layerInterface : jl, p_index : jl) : jl =
+fun LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int (this : jl, p_layerInterface : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -208,7 +208,7 @@ fun LayerManagerLogging__m_appendAt_2__pOI (this : jl, p_layerInterface : jl, p_
       end end
     )
   end
-fun LayerManagerLogging__m_remove_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -221,7 +221,7 @@ fun LayerManagerLogging__m_remove_1__pO (this : jl, p_layerInterface : jl) : jl 
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder (!this), jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_ (!this)), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_layerInterface))), !this, LayerManagerLogging__uget_REMOVE (!this)));
+        ignore (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder (!this), jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_ (!this)), jm_toString_1__hO__xAllBinaryLayer (StringUtil__s_getInstance_0 (), !l_layerInterface))), !this, LayerManagerLogging__uget_REMOVE (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -240,7 +240,7 @@ fun LayerManagerLogging__m_remove_1__pO (this : jl, p_layerInterface : jl) : jl 
     )) handle JRet => ();
     !jres
   end
-fun LayerManagerLogging__m_removeResult_3__pOOZ (this : jl, p_layerManager : jl, p_layerInterface : jl, p_result : jl) : jl =
+fun LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean (this : jl, p_layerManager : jl, p_layerInterface : jl, p_result : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -257,7 +257,7 @@ fun LayerManagerLogging__m_removeResult_3__pOOZ (this : jl, p_layerManager : jl,
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder (!this), jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this)), LayerManagerLogging__uget_REMOVE_ (!this)), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_layerInterface))), !this, LayerManagerLogging__uget_REMOVE (!this)));
+        ignore (jm_putF_3__hSOS (LayerManagerLogging__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (LayerManagerLogging__uget_stringBuilder (!this), jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !this)), LayerManagerLogging__uget_REMOVE_ (!this)), jm_toString_1__hO__xAllBinaryLayer (StringUtil__s_getInstance_0 (), !l_layerInterface))), !this, LayerManagerLogging__uget_REMOVE (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -290,7 +290,7 @@ fun LayerManagerLogging__m_removeResult_3__pOOZ (this : jl, p_layerManager : jl,
     )) handle JRet => ();
     !jres
   end
-fun LayerManagerLogging__m_log_1__pO (this : jl, p_layerManager : jl) : jl =
+fun LayerManagerLogging__m_log_1__pO__xLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -309,7 +309,7 @@ fun LayerManagerLogging__m_log_1__pO (this : jl, p_layerManager : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_append_1__hS (jm_append_1__hS (LayerManagerLogging__uget_stringBuilder (!this), Integer__s_toHexString_1__hI (jm_hashCode_1__hO (TsUtil__s_getInstance_0 (), !l_layerManager))), jgetf_COLON_SEP (!l_commonSeps)));
+            ignore (jm_append_1__hS (jm_append_1__hS (LayerManagerLogging__uget_stringBuilder (!this), Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xLayerManager (TsUtil__s_getInstance_0 (), !l_layerManager))), jgetf_COLON_SEP (!l_commonSeps)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -320,13 +320,13 @@ fun LayerManagerLogging__m_log_1__pO (this : jl, p_layerManager : jl) : jl =
                 let val l_allBinaryLayer = ref 0w0 in
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N72931 = ref true in
+                  let val jfirst_N72946 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N72931) then (
+                        (if not (!jfirst_N72946) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N72931 := false;
+                        jfirst_N72946 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());

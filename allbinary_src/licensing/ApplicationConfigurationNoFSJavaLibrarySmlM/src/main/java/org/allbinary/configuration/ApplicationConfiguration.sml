@@ -173,7 +173,7 @@ fun ApplicationConfiguration__m_write_0 (this : jl) : jl =
       0w0
     )
   end
-fun ApplicationConfiguration__m_update_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun ApplicationConfiguration__m_update_1__pO__xFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -186,7 +186,7 @@ fun ApplicationConfiguration__m_update_1__pO (this : jl, p_gameFeature : jl) : j
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        (if (jm_isFeature_1__hO (!l_features, !l_gameFeature) <> 0w0) then (
+        (if (jm_isFeature_1__hO__xFeature (!l_features, !l_gameFeature) <> 0w0) then (
           (if ((jm_isFullscreen_0 (!this)) = 0w0) then (
             ignore (jm_setFullscreen_1__hZ (!this, 0w1));
             (if ((!jexc) <> 0w0) then (

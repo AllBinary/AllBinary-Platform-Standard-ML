@@ -83,7 +83,7 @@ fun TempExplosionWeaponLayer__new_6 (p_name : jl, p_movement : jl, p_animationIn
       end
     )
   end
-fun TempExplosionWeaponLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -101,7 +101,7 @@ fun TempExplosionWeaponLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerMa
           (jres := 0w0; raise JRet)
         ) else ())
       ) else ());
-      ignore (SimpleWeaponLayer__m_processTick_1__hO (!this, !l_allBinaryLayerManager));
+      ignore (SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

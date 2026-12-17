@@ -70,7 +70,7 @@ fun RTSPlayerFireGameInputProcessor__new_1 (p_rtsPlayerGameInput : jl) : jl =
       end
     )
   end
-fun RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -79,7 +79,7 @@ fun RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbina
     (
       let val l_allbinaryLayerManager = ref (!p_allbinaryLayerManager) in
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_addForRemoval_1__hO (RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput (!this), !l_gameKeyEvent));
+      ignore (jm_addForRemoval_1__hO__xGameKeyEvent (RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput (!this), !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

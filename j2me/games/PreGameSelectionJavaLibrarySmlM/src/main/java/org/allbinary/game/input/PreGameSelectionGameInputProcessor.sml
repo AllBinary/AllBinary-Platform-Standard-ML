@@ -117,7 +117,7 @@ fun PreGameSelectionGameInputProcessor__m_process_0 (this : jl) : jl =
       )
     )
   end
-fun PreGameSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl) : jl =
+fun PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -144,7 +144,7 @@ fun PreGameSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl)
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO (!l_anyType)) in
+                let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO__xAny (!l_anyType)) in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -172,7 +172,7 @@ fun PreGameSelectionGameInputProcessor__m_onInput_1__pO (this : jl, p_list : jl)
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        ignore (jm_processThread_1__hO (ThreadObjectUtil__s_getInstance_0 (), PreGameSelectionGameInputProcessor__uget_abRunnable (!this)));
+                        ignore (jm_processThread_1__hO__xABRunnable (ThreadObjectUtil__s_getInstance_0 (), PreGameSelectionGameInputProcessor__uget_abRunnable (!this)));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ())
@@ -214,7 +214,7 @@ fun PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0 (this : 
       (PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable (!this))
     )
   end
-fun PreGameSelectionGameInputProcessor__m_processInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -249,7 +249,7 @@ fun PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0 (this : jl) : jl 
       (PreGameSelectionGameInputProcessor__uget_playerGameInput (!this))
     )
   end
-(* jclass PreGameSelectionRunnable extends Processor *)
+(* jclass PreGameSelectionRunnable extends ABRunnable *)
 (* jfield PreGameSelectionRunnable jouter inputProcessor *)
 (* jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor *)
 val PreGameSelectionRunnable__sinit : jl ref = ref 0w0
@@ -261,7 +261,7 @@ fun PreGameSelectionRunnable__clinit () : jl =
         0w0
       ) else (
         PreGameSelectionRunnable__sinit := 0w1;
-        ignore (Processor__clinit ());
+        ignore (ABRunnable__clinit ());
         0w0
       )
     )
@@ -274,32 +274,35 @@ fun PreGameSelectionRunnable__initFields (this : jl) : jl =
       0w0
     )
   end
-fun PreGameSelectionGameInputProcessor__init_1 (this : jl, p_inputProcessor : jl) : jl =
+fun PreGameSelectionRunnable__init_2 (this : jl, p_jouter : jl, p_inputProcessor : jl) : jl =
   let
     val this = ref this
+    val p_jouter = ref p_jouter
     val p_inputProcessor = ref p_inputProcessor
   in
     (
+      ignore (PreGameSelectionRunnable__uset_jouter (!this, !p_jouter));
       let val l_inputProcessor = ref (!p_inputProcessor) in
-      ignore (Processor__init_0 (!this));
+      ignore (ABRunnable__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (PreGameSelectionGameInputProcessor__initFields (!this));
-        ignore (PreGameSelectionGameInputProcessor__uset_inputProcessor (!this, !l_inputProcessor));
+        ignore (PreGameSelectionRunnable__initFields (!this));
+        ignore (PreGameSelectionRunnable__uset_inputProcessor (!this, !l_inputProcessor));
         0w0
       )
       end
     )
   end
-fun PreGameSelectionGameInputProcessor__new_1 (p_inputProcessor : jl) : jl =
+fun PreGameSelectionRunnable__new_2 (p_jouter : jl, p_inputProcessor : jl) : jl =
   let
+    val p_jouter = ref p_jouter
     val p_inputProcessor = ref p_inputProcessor
   in
     (
-      ignore (PreGameSelectionGameInputProcessor__clinit ());
-      let val this = ref (jnew (jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)) in
-      ignore (PreGameSelectionGameInputProcessor__init_1 (!this, !p_inputProcessor));
+      ignore (PreGameSelectionRunnable__clinit ());
+      let val this = ref (jnew (jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)) in
+      ignore (PreGameSelectionRunnable__init_2 (!this, !p_jouter, !p_inputProcessor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -308,7 +311,7 @@ fun PreGameSelectionGameInputProcessor__new_1 (p_inputProcessor : jl) : jl =
       end
     )
   end
-fun PreGameSelectionGameInputProcessor__m_run_0 (this : jl) : jl =
+fun PreGameSelectionRunnable__m_run_0 (this : jl) : jl =
   let
     val this = ref this
     val jres = ref 0w0
@@ -324,11 +327,11 @@ fun PreGameSelectionGameInputProcessor__m_run_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_setGameState_1__hU (jgetf_gameCanvas (PreGameSelectionGameInputProcessor__uget_inputProcessor (!this)), jgetf_nextGameState (PreGameSelectionGameInputProcessor__uget_inputProcessor (!this))));
+            ignore (jm_setGameState_1__hU (jgetf_gameCanvas (PreGameSelectionRunnable__uget_inputProcessor (!this)), jgetf_nextGameState (PreGameSelectionRunnable__uget_inputProcessor (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0 (), jm_getPlayerGameInput_0 (PreGameSelectionGameInputProcessor__uget_inputProcessor (!this))));
+            ignore (jm_removeListener_1__hU (GameKeyEventHandler__s_getInstance_0 (), jm_getPlayerGameInput_0 (PreGameSelectionRunnable__uget_inputProcessor (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

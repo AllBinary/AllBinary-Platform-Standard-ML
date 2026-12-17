@@ -97,14 +97,14 @@ fun SequenceAI__new_3 (p_artificialIntelligenceInterfaceArray : jl, p_ownerLayer
       end
     )
   end
-fun SequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
   in
     (
       let val l_allBinaryLayerManager = ref (!p_allBinaryLayerManager) in
-      ignore (jm_processAI_1__hO (jr_aget (jm_getArtificialIntelligenceInterface_0 (!this), SequenceAI__uget_index (!this)), !l_allBinaryLayerManager));
+      ignore (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (jm_getArtificialIntelligenceInterface_0 (!this), SequenceAI__uget_index (!this)), !l_allBinaryLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -183,7 +183,7 @@ fun BasicGeographicMapCellPositionFactory__m_init_0 (this : jl) : jl =
       end end
     )
   end
-fun BasicGeographicMapCellPositionFactory__m_visit_1__pO (this : jl, p_geographicMapCelPositionFactoryInitVisitorInterface : jl) : jl =
+fun BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface (this : jl, p_geographicMapCelPositionFactoryInitVisitorInterface : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCelPositionFactoryInitVisitorInterface = ref p_geographicMapCelPositionFactoryInitVisitorInterface
@@ -231,7 +231,7 @@ fun BasicGeographicMapCellPositionFactory__m_visit_1__pO (this : jl, p_geographi
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ());
-                                ignore (jm_visit_2__hOO (!l_geographicMapCelPositionFactoryInitVisitorInterface, !l_tiledLayer, !l_cellPosition));
+                                ignore (jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition (!l_geographicMapCelPositionFactoryInitVisitorInterface, !l_tiledLayer, !l_cellPosition));
                                 (if ((!jexc) <> 0w0) then (
                                   raise JBreak
                                 ) else ())
@@ -295,7 +295,7 @@ fun BasicGeographicMapCellPositionFactory__m_getAt_2__pII (this : jl, p_i_column
       end end
     )
   end
-fun BasicGeographicMapCellPositionFactory__m_getInstance_1__pO (this : jl, p_anotherMapGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition (this : jl, p_anotherMapGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_anotherMapGeographicMapCellPosition = ref p_anotherMapGeographicMapCellPosition

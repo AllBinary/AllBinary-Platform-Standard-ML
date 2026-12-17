@@ -77,7 +77,7 @@ fun Intermission__new_0 () : jl =
       end
     )
   end
-fun Intermission__m_setListener_1__pO (this : jl, p_enableListener : jl) : jl =
+fun Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface (this : jl, p_enableListener : jl) : jl =
   let
     val this = ref this
     val p_enableListener = ref p_enableListener

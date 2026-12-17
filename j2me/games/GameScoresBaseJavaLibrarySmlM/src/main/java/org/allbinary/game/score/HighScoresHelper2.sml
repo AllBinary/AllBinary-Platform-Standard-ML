@@ -76,7 +76,7 @@ fun HighScoresHelper2__new_0 () : jl =
       end
     )
   end
-fun HighScoresHelper2__m_setSelectedHighScores_1__pO (this : jl, p_selectedHighScores : jl) : jl =
+fun HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores (this : jl, p_selectedHighScores : jl) : jl =
   let
     val this = ref this
     val p_selectedHighScores = ref p_selectedHighScores
@@ -96,14 +96,14 @@ fun HighScoresHelper2__m_getSelectedHighScores_0 (this : jl) : jl =
       (HighScoresHelper2__uget_selectedHighScores (!this))
     )
   end
-fun HighScoresHelper2__m_setHighScoresArray_1__pA (this : jl, p_highScoresArrayP : jl) : jl =
+fun HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA (this : jl, p_highScoresArrayP : jl) : jl =
   let
     val this = ref this
     val p_highScoresArrayP = ref p_highScoresArrayP
   in
     (
       let val l_highScoresArrayP = ref (!p_highScoresArrayP) in
-      ignore (HighScoresHelperBase__m_setHighScoresArray_1__hA (!this, !l_highScoresArrayP));
+      ignore (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA (!this, !l_highScoresArrayP));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -156,7 +156,7 @@ fun HighScoresHelper2__m_selectHighScores_0 (this : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setSelectedHighScores_1__hO (!this, !l_highScores));
+              ignore (jm_setSelectedHighScores_1__hO__xHighScores (!this, !l_highScores));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (

@@ -73,7 +73,7 @@ fun UniformTextureOpenGLProcessor__new_2 (p_shaderComposite : jl, p_handleIndex 
       end
     )
   end
-fun UniformTextureOpenGLProcessor__m_process_3__pOOI (this : jl, p_gl : jl, p_unused : jl, p_index : jl) : jl =
+fun UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int (this : jl, p_gl : jl, p_unused : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

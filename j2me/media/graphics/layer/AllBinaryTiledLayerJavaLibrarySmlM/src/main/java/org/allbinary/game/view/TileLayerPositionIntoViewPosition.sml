@@ -96,7 +96,7 @@ fun TileLayerPositionIntoViewPosition__m_getZ_0 (this : jl) : jl =
       (ji (((ViewPosition__m_getZ_0 (!this)) - (jm_getZP_0 (TileLayerPositionIntoViewPosition__uget_tiledLayer (!this))))))
     )
   end
-fun TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO (this : jl, p_tiledLayer : jl) : jl =
+fun TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (this : jl, p_tiledLayer : jl) : jl =
   let
     val this = ref this
     val p_tiledLayer = ref p_tiledLayer

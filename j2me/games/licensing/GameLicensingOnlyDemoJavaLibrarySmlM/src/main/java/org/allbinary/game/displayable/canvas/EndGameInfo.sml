@@ -91,7 +91,7 @@ fun EndGameInfo__new_0 () : jl =
       end
     )
   end
-fun EndGameInfo__m_update_2__pOO (this : jl, p_gameInfo : jl, p_myCanvas : jl) : jl =
+fun EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas (this : jl, p_gameInfo : jl, p_myCanvas : jl) : jl =
   let
     val this = ref this
     val p_gameInfo = ref p_gameInfo

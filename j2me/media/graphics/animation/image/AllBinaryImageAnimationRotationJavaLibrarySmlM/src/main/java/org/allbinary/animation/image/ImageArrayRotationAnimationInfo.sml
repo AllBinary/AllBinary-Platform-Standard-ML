@@ -88,7 +88,7 @@ fun ImageArrayRotationAnimationInfo__new_5 (p_imageArray : jl, p_angleIncrement 
       end
     )
   end
-fun ImageArrayRotationAnimationInfo__m_setImageArray_1__pA (this : jl, p_imageArray : jl) : jl =
+fun ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA (this : jl, p_imageArray : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray

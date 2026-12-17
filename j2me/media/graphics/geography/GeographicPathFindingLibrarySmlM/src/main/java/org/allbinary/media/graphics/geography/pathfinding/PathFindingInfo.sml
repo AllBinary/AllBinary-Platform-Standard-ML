@@ -129,14 +129,14 @@ fun PathFindingInfo__m_getPathFinder_0 (this : jl) : jl =
       (PathFindingInfo__uget_pathFinder (!this))
     )
   end
-fun PathFindingInfo__m_addStartPathFindingNode_1__pO (this : jl, p_startPathFindingNode : jl) : jl =
+fun PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode (this : jl, p_startPathFindingNode : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNode = ref p_startPathFindingNode
   in
     (
       let val l_startPathFindingNode = ref (!p_startPathFindingNode) in
-      ignore (jm_add_1__hO (PathFindingInfo__uget_startPathFindingNodeList (!this), !l_startPathFindingNode));
+      ignore (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_startPathFindingNodeList (!this), !l_startPathFindingNode));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -145,14 +145,14 @@ fun PathFindingInfo__m_addStartPathFindingNode_1__pO (this : jl, p_startPathFind
       end
     )
   end
-fun PathFindingInfo__m_addEndPathFindingNode_1__pO (this : jl, p_endPathFindingNode : jl) : jl =
+fun PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode (this : jl, p_endPathFindingNode : jl) : jl =
   let
     val this = ref this
     val p_endPathFindingNode = ref p_endPathFindingNode
   in
     (
       let val l_endPathFindingNode = ref (!p_endPathFindingNode) in
-      ignore (jm_add_1__hO (PathFindingInfo__uget_endPathFindingNodeList (!this), !l_endPathFindingNode));
+      ignore (jm_add_1__hO__xPathFindingNode (PathFindingInfo__uget_endPathFindingNodeList (!this), !l_endPathFindingNode));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -161,7 +161,7 @@ fun PathFindingInfo__m_addEndPathFindingNode_1__pO (this : jl, p_endPathFindingN
       end
     )
   end
-fun PathFindingInfo__m_setPathFinder_1__pO (this : jl, p_pathFinder : jl) : jl =
+fun PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase (this : jl, p_pathFinder : jl) : jl =
   let
     val this = ref this
     val p_pathFinder = ref p_pathFinder

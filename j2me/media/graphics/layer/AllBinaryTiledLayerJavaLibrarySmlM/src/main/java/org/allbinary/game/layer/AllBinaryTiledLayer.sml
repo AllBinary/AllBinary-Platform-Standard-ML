@@ -113,7 +113,7 @@ fun AllBinaryTiledLayer__new_5 (p_dataId : jl, p_width : jl, p_height : jl, p_ce
       end
     )
   end
-fun AllBinaryTiledLayer__m_setCells_1__pA (this : jl, p_mapTwoDArray : jl) : jl =
+fun AllBinaryTiledLayer__m_setCells_1__pA__xintAA (this : jl, p_mapTwoDArray : jl) : jl =
   let
     val this = ref this
     val p_mapTwoDArray = ref p_mapTwoDArray
@@ -229,7 +229,7 @@ fun AllBinaryTiledLayer__m_setCells_1__pA (this : jl, p_mapTwoDArray : jl) : jl 
       end end
     )
   end
-fun AllBinaryTiledLayer__m_updateCells_3__pAII (this : jl, p_mapTwoDArray : jl, p_fromTileId : jl, p_toTileId : jl) : jl =
+fun AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int (this : jl, p_mapTwoDArray : jl, p_fromTileId : jl, p_toTileId : jl) : jl =
   let
     val this = ref this
     val p_mapTwoDArray = ref p_mapTwoDArray
@@ -312,7 +312,7 @@ fun AllBinaryTiledLayer__m_getName_0 (this : jl) : jl =
       (jr_classNameOf (!this))
     )
   end
-fun AllBinaryTiledLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryTiledLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -323,7 +323,7 @@ fun AllBinaryTiledLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryTiledLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

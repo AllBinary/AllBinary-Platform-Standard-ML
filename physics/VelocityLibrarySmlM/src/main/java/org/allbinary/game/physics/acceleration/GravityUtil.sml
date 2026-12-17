@@ -104,7 +104,7 @@ fun GravityUtil__s_getInstance_0 () : jl =
       (GravityUtil__sget_instance ())
     )
   end
-fun GravityUtil__m_process_2__pOI (this : jl, p_velocityProperties : jl, p_customGravity : jl) : jl =
+fun GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int (this : jl, p_velocityProperties : jl, p_customGravity : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties

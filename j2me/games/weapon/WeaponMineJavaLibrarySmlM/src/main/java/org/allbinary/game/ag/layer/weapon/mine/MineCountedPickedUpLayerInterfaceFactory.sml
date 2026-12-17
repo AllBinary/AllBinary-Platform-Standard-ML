@@ -131,7 +131,7 @@ fun MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 (this : jl) : jl =
       0w3
     )
   end
-fun MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -144,11 +144,11 @@ fun MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this :
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
       let val l_z = ref (!p_z) in
-      let val l_sourceLayerInterface = ref (jm_get_1__hO (!l_hashtable, jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory (!this), 0w0))) in
+      let val l_sourceLayerInterface = ref (jm_get_1__hO__xAny (!l_hashtable, jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory (!this), 0w0))) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_angle = ref (jm_get_1__hO (!l_hashtable, jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory (!this), 0w1))) in
+        let val l_angle = ref (jm_get_1__hO__xAny (!l_hashtable, jm_getAt_1__hI (MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory (!this), 0w1))) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

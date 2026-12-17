@@ -99,7 +99,7 @@ fun AnimationFactoryImageScaleUtil__s_getInstance_0 () : jl =
       (AnimationFactoryImageScaleUtil__sget_instance ())
     )
   end
-fun AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this : jl, p_image : jl, p_width : jl, p_height : jl, p_scaleWidth : jl, p_scaleHeight : jl) : jl =
+fun AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (this : jl, p_image : jl, p_width : jl, p_height : jl, p_scaleWidth : jl, p_scaleHeight : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -124,7 +124,7 @@ fun AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this : jl, p_image 
         ) else (
           let val l_scaledWidth = ref (jr_d2i (jd2f (jd (((jf (!l_scaleX)) * (jf (jd2f (jl2d (!l_width))))))))) in
           let val l_scaledHeight = ref (jr_d2i (jd2f (jd (((jf (!l_scaleY)) * (jf (jd2f (jl2d (!l_height))))))))) in
-          l_scaledImage := (jm_scale_3__hOII (AnimationFactoryImageScaleUtil__uget_imageScaleUtil (!this), !l_image, !l_scaledWidth, !l_scaledHeight));
+          l_scaledImage := (jm_scale_3__hOII__xImage_int_int (AnimationFactoryImageScaleUtil__uget_imageScaleUtil (!this), !l_image, !l_scaledWidth, !l_scaledHeight));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -139,7 +139,7 @@ fun AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this : jl, p_image 
     )) handle JRet => ();
     !jres
   end
-fun AnimationFactoryImageScaleUtil__m_processAdjust_1__pO (this : jl, p_baseImageAnimationFactory : jl) : jl =
+fun AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory (this : jl, p_baseImageAnimationFactory : jl) : jl =
   let
     val this = ref this
     val p_baseImageAnimationFactory = ref p_baseImageAnimationFactory

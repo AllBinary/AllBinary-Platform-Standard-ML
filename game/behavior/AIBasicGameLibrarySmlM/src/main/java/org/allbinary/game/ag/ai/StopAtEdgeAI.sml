@@ -73,7 +73,7 @@ fun StopAtEdgeAI__new_2 (p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
       end
     )
   end
-fun StopAtEdgeAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

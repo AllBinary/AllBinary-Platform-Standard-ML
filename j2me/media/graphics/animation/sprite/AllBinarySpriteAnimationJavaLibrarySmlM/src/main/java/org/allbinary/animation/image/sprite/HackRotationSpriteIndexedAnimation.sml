@@ -90,7 +90,7 @@ fun HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 (this : jl) : jl =
       (jm_getSize_0 (!this))
     )
   end
-fun HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_g : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
+fun HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this : jl, p_g : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
@@ -107,7 +107,7 @@ fun HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_g : 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintXY_3__hOII (!this, !l_g, !l_x, !l_y));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (!this, !l_g, !l_x, !l_y));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -117,7 +117,7 @@ fun HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_g : 
       end end end end
     )
   end
-fun HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
+fun HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
@@ -132,7 +132,7 @@ fun HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (!this, !l_g));
+        ignore (jm_paint_1__hO__xGraphics (!this, !l_g));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -142,14 +142,14 @@ fun HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, 
       end end end
     )
   end
-fun HackRotationSpriteIndexedAnimation__m_paint_1__pO (this : jl, p_g : jl) : jl =
+fun HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics (this : jl, p_g : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
   in
     (
       let val l_g = ref (!p_g) in
-      ignore (jm_paint_1__hO (HackRotationSpriteIndexedAnimation__uget_sprite (!this), !l_g));
+      ignore (jm_paint_1__hO__xGraphics (HackRotationSpriteIndexedAnimation__uget_sprite (!this), !l_g));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -216,7 +216,7 @@ fun HackRotationSpriteIndexedAnimation__m_getFrame_0 (this : jl) : jl =
       (jm_getFrame_0 (HackRotationSpriteIndexedAnimation__uget_sprite (!this)))
     )
   end
-fun HackRotationSpriteIndexedAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence

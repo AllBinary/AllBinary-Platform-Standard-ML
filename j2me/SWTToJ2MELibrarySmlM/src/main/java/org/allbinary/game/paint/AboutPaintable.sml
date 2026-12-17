@@ -124,7 +124,7 @@ fun AboutPaintable__new_2 (p_info : jl, p_developers : jl) : jl =
       end
     )
   end
-fun AboutPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun AboutPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -215,14 +215,14 @@ fun AboutPaintable__m_getPaintableArrayInstance_0 (this : jl) : jl =
       (AboutPaintable__uget_paintableArray (!this))
     )
   end
-fun AboutPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AboutPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (AboutPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (AboutPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

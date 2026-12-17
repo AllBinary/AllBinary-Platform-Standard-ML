@@ -92,14 +92,14 @@ fun AdvancedRTSLayerUtil__s_getInstance_0 () : jl =
       (AdvancedRTSLayerUtil__sget_instance ())
     )
   end
-fun AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this : jl, p_baseRaceTrackGeographicMap : jl) : jl =
+fun AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (this : jl, p_baseRaceTrackGeographicMap : jl) : jl =
   let
     val this = ref this
     val p_baseRaceTrackGeographicMap = ref p_baseRaceTrackGeographicMap
   in
     (
       let val l_baseRaceTrackGeographicMap = ref (!p_baseRaceTrackGeographicMap) in
-      let val l_hashtable = ref (jm_createFakeRTSLayerHashtable_1__hO (RTSLayerUtil__s_getInstance_0 (), !l_baseRaceTrackGeographicMap)) in
+      let val l_hashtable = ref (jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap (RTSLayerUtil__s_getInstance_0 (), !l_baseRaceTrackGeographicMap)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

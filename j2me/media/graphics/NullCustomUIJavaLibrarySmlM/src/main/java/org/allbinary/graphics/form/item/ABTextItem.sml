@@ -79,7 +79,7 @@ fun ABTextItem__m_keyPressed_1__pI (this : jl, p_keyCode : jl) : jl =
       end
     )
   end
-fun ABTextItem__m_paintUnselected_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -126,7 +126,7 @@ fun ABTextItem__m_getLabel_0 (this : jl) : jl =
       (CustomCustomItem__m_getLabel_0 (!this))
     )
   end
-fun ABTextItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ABTextItem__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -137,7 +137,7 @@ fun ABTextItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : j
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (CustomCustomItem__m_paintXY_3__hOII (!this, !l_graphics, !l_x, !l_y));
+      ignore (CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

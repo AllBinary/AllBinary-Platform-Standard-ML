@@ -165,14 +165,14 @@ fun IndexedBasicArrayListCache__m_addDefault_0 (this : jl) : jl =
       0w0
     )
   end
-fun IndexedBasicArrayListCache__m_addObject_1__pO (this : jl, p_anyType : jl) : jl =
+fun IndexedBasicArrayListCache__m_addObject_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
   in
     (
       let val l_anyType = ref (!p_anyType) in
-      ignore (jm_add_1__hO (IndexedBasicArrayListCache__uget_list (!this), !l_anyType));
+      ignore (jm_add_1__hO__xAny (IndexedBasicArrayListCache__uget_list (!this), !l_anyType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -181,14 +181,14 @@ fun IndexedBasicArrayListCache__m_addObject_1__pO (this : jl, p_anyType : jl) : 
       end
     )
   end
-fun IndexedBasicArrayListCache__m_add_1__pO (this : jl, p_cacheableInterface : jl) : jl =
+fun IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface (this : jl, p_cacheableInterface : jl) : jl =
   let
     val this = ref this
     val p_cacheableInterface = ref p_cacheableInterface
   in
     (
       let val l_cacheableInterface = ref (!p_cacheableInterface) in
-      ignore (jm_add_1__hO (IndexedBasicArrayListCache__uget_list (!this), !l_cacheableInterface));
+      ignore (jm_add_1__hO__xCacheableInterface (IndexedBasicArrayListCache__uget_list (!this), !l_cacheableInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -197,7 +197,7 @@ fun IndexedBasicArrayListCache__m_add_1__pO (this : jl, p_cacheableInterface : j
       end
     )
   end
-fun IndexedBasicArrayListCache__m_addArray_1__pA (this : jl, p_cacheableInterfaces : jl) : jl =
+fun IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA (this : jl, p_cacheableInterfaces : jl) : jl =
   let
     val this = ref this
     val p_cacheableInterfaces = ref p_cacheableInterfaces

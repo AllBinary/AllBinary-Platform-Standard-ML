@@ -95,7 +95,7 @@ fun AbstractArrayListPool__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun AbstractArrayListPool__m_remove_1__pO (this : jl, p_key : jl) : jl =
+fun AbstractArrayListPool__m_remove_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -111,14 +111,14 @@ fun AbstractArrayListPool__m_remove_1__pO (this : jl, p_key : jl) : jl =
       end
     )
   end
-fun AbstractArrayListPool__m_add_1__pO (this : jl, p_cacheableInterface : jl) : jl =
+fun AbstractArrayListPool__m_add_1__pO__xCacheableInterface (this : jl, p_cacheableInterface : jl) : jl =
   let
     val this = ref this
     val p_cacheableInterface = ref p_cacheableInterface
   in
     (
       let val l_cacheableInterface = ref (!p_cacheableInterface) in
-      ignore (jm_add_1__hO (AbstractArrayListPool__uget_buffers (!this), !l_cacheableInterface));
+      ignore (jm_add_1__hO__xCacheableInterface (AbstractArrayListPool__uget_buffers (!this), !l_cacheableInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -127,7 +127,7 @@ fun AbstractArrayListPool__m_add_1__pO (this : jl, p_cacheableInterface : jl) : 
       end
     )
   end
-fun AbstractArrayListPool__m_addArray_1__pA (this : jl, p_cacheableInterfaces : jl) : jl =
+fun AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA (this : jl, p_cacheableInterfaces : jl) : jl =
   let
     val this = ref this
     val p_cacheableInterfaces = ref p_cacheableInterfaces

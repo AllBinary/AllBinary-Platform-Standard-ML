@@ -66,7 +66,7 @@ fun CollidableInterfaceLayerProcessor__new_0 () : jl =
       end
     )
   end
-fun CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_index : jl) : jl =
+fun CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -79,7 +79,7 @@ fun CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this : jl, p_allBina
       let val l_layerInterface = ref (!p_layerInterface) in
       let val l_index = ref (!p_index) in
       let val l_collidableInterfaceCompositeInterface = ref (!l_layerInterface) in
-      (if (jm_isCollidable_1__hO (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_collidableInterfaceCompositeInterface) <> 0w0) then (
+      (if (jm_isCollidable_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_collidableInterfaceCompositeInterface) <> 0w0) then (
         ignore (jm_process_3__hUOI (AllBinaryCollisionManager__s_getInstance_0 (), jm_getLayerManager_0 (!this), !l_collidableInterfaceCompositeInterface, !l_index));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
@@ -90,7 +90,7 @@ fun CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this : jl, p_allBina
     )) handle JRet => ();
     !jres
   end
-fun CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

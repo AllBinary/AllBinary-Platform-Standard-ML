@@ -93,14 +93,14 @@ fun ChangedGameFeatureListener__s_getInstance_0 () : jl =
       (ChangedGameFeatureListener__sget_gameFeatureListener ())
     )
   end
-fun ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO (this : jl, p_gameConfiguration : jl) : jl =
+fun ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration (this : jl, p_gameConfiguration : jl) : jl =
   let
     val this = ref this
     val p_gameConfiguration = ref p_gameConfiguration
   in
     (
       let val l_gameConfiguration = ref (!p_gameConfiguration) in
-      (jm_contains_1__hO (ChangedGameFeatureListener__uget_list (!this), !l_gameConfiguration))
+      (jm_contains_1__hO__xGameConfiguration (ChangedGameFeatureListener__uget_list (!this), !l_gameConfiguration))
       end
     )
   end

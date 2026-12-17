@@ -57,7 +57,7 @@ fun OpenGLObject3dProcessor__new_0 () : jl =
       end
     )
   end
-fun OpenGLObject3dProcessor__m_process_2__pOO (this : jl, p_gl : jl, p_object3d : jl) : jl =
+fun OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any (this : jl, p_gl : jl, p_object3d : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -70,7 +70,7 @@ fun OpenGLObject3dProcessor__m_process_2__pOO (this : jl, p_gl : jl, p_object3d 
       end end
     )
   end
-fun OpenGLObject3dProcessor__m_process_3__pOOI (this : jl, p_gl : jl, p_object3d : jl, p_index : jl) : jl =
+fun OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int (this : jl, p_gl : jl, p_object3d : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

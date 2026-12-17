@@ -99,7 +99,7 @@ fun DisposalUtil__s_getInstance_0 () : jl =
       (DisposalUtil__sget_instance ())
     )
   end
-fun DisposalUtil__m_disposeImage_1__pO (this : jl, p_image : jl) : jl =
+fun DisposalUtil__m_disposeImage_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -112,7 +112,7 @@ fun DisposalUtil__m_disposeImage_1__pO (this : jl, p_image : jl) : jl =
       ) else (
         (if (jm_isMutable_0 (!l_image) <> 0w0) then (
           let val l_mutableImage = ref (!l_image) in
-          ignore (jm_disposeResource_1__hO (!this, jm_getImage_0 (!l_mutableImage)));
+          ignore (jm_disposeResource_1__hO__xResource (!this, jm_getImage_0 (!l_mutableImage)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -126,7 +126,7 @@ fun DisposalUtil__m_disposeImage_1__pO (this : jl, p_image : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun DisposalUtil__m_disposeResource_1__pO (this : jl, p_resource : jl) : jl =
+fun DisposalUtil__m_disposeResource_1__pO__xResource (this : jl, p_resource : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource

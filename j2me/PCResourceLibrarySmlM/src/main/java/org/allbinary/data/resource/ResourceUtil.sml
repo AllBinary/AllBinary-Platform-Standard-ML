@@ -125,7 +125,7 @@ fun ResourceUtil__m_setLoadingPaths_2__pSS (this : jl, p_path : jl, p_ext : jl) 
       end end
     )
   end
-fun ResourceUtil__m_setClassLoader_1__pO (this : jl, p_classLoader : jl) : jl =
+fun ResourceUtil__m_setClassLoader_1__pO__xClassLoader (this : jl, p_classLoader : jl) : jl =
   let
     val this = ref this
     val p_classLoader = ref p_classLoader
@@ -184,7 +184,7 @@ fun ResourceUtil__m_getResourceAsStreamAtStart_2__pSI (this : jl, p_resource : j
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_getByteArray_3__hOOA (StreamUtil__s_getInstance_0 (), !l_inputStream, ByteArrayOutputStream__new_0 (), !l_byteArray));
+            ignore (jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (StreamUtil__s_getInstance_0 (), !l_inputStream, ByteArrayOutputStream__new_0 (), !l_byteArray));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -199,7 +199,7 @@ fun ResourceUtil__m_getResourceAsStreamAtStart_2__pSI (this : jl, p_resource : j
       end end end
     )
   end
-fun ResourceUtil__m_addResource_2__pSO (this : jl, p_resource : jl, p_value : jl) : jl =
+fun ResourceUtil__m_addResource_2__pSO__xString_Integer (this : jl, p_resource : jl, p_value : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource

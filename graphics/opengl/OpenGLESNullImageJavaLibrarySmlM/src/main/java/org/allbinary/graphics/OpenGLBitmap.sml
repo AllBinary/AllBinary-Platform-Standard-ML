@@ -58,7 +58,7 @@ fun OpenGLBitmap__new_1 (p_bitmap : jl) : jl =
       end
     )
   end
-fun OpenGLBitmap__m_getPixels_7__pAIIIIII (this : jl, p_pixels : jl, p_offset : jl, p_stride : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl) : jl =
+fun OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (this : jl, p_pixels : jl, p_offset : jl, p_stride : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_pixels = ref p_pixels
@@ -81,7 +81,7 @@ fun OpenGLBitmap__m_getPixels_7__pAIIIIII (this : jl, p_pixels : jl, p_offset : 
       end end end end end end end
     )
   end
-fun OpenGLBitmap__m_setPixels_7__pAIIIIII (this : jl, p_pixels : jl, p_offset : jl, p_stride : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl) : jl =
+fun OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (this : jl, p_pixels : jl, p_offset : jl, p_stride : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_pixels = ref p_pixels

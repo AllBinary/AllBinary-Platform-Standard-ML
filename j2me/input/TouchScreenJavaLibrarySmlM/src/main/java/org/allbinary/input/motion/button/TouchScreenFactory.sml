@@ -197,7 +197,7 @@ fun TouchScreenFactory__m_isMultiTouchDistinct_0 (this : jl) : jl =
       (TouchScreenFactory__uget_multiTouchDistinct (!this))
     )
   end
-fun TouchScreenFactory__m_setTouchScreenType_1__pO (this : jl, p_touchScreenType : jl) : jl =
+fun TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType (this : jl, p_touchScreenType : jl) : jl =
   let
     val this = ref this
     val p_touchScreenType = ref p_touchScreenType

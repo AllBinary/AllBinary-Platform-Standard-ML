@@ -61,7 +61,7 @@ fun ResolveCompleteMotionGestureListener__init_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_addListener_1__hO (CompleteMotionGestureInputEventHandler__s_getInstance_0 (), GameKeyFromMotionGestureEventListener__new_0 ()));
+            ignore (jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener (CompleteMotionGestureInputEventHandler__s_getInstance_0 (), GameKeyFromMotionGestureEventListener__new_0 ()));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -88,7 +88,7 @@ fun ResolveCompleteMotionGestureListener__new_0 () : jl =
       end
     )
   end
-fun ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO (this : jl, p_list : jl) : jl =
+fun ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -123,12 +123,12 @@ fun ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO (this
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    (if ((jm_isMotionGestureArrayEquals_1__hO (!l_association, !l_list)) = 0w1) then (
+                    (if ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList (!l_association, !l_list)) = 0w1) then (
                       let val l_completeMotionGestureInputEvent = ref (jm_getCommandAction_0 (!l_association)) in
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_fireEvent_1__hO (CompleteMotionGestureInputEventHandler__s_getInstance_0 (), !l_completeMotionGestureInputEvent));
+                      ignore (jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent (CompleteMotionGestureInputEventHandler__s_getInstance_0 (), !l_completeMotionGestureInputEvent));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());

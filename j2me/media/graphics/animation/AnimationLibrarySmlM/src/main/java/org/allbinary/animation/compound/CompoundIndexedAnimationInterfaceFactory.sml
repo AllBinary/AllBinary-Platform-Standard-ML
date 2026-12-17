@@ -84,7 +84,7 @@ fun CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI (this : jl, p_
       end
     )
   end
-fun CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA (this : jl, p_animationArray : jl) : jl =
+fun CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this : jl, p_animationArray : jl) : jl =
   let
     val this = ref this
     val p_animationArray = ref p_animationArray

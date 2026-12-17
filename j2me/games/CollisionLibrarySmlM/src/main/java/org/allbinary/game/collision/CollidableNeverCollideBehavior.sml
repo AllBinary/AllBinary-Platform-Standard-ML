@@ -70,7 +70,7 @@ fun CollidableNeverCollideBehavior__new_1 (p_isCollidable : jl) : jl =
       end
     )
   end
-fun CollidableNeverCollideBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p_allbinaryCollidableLayer : jl) : jl =
+fun CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_allbinaryCollidableLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -83,7 +83,7 @@ fun CollidableNeverCollideBehavior__m_isCollision_2__pOO (this : jl, p_ownerLaye
       end end
     )
   end
-fun CollidableNeverCollideBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_allbinaryCollidableLayer : jl) : jl =
+fun CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_allbinaryCollidableLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -96,7 +96,7 @@ fun CollidableNeverCollideBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : 
       end end
     )
   end
-fun CollidableNeverCollideBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -109,7 +109,7 @@ fun CollidableNeverCollideBehavior__m_collideInterface_2__pOO (this : jl, p_owne
       end end
     )
   end
-fun CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer

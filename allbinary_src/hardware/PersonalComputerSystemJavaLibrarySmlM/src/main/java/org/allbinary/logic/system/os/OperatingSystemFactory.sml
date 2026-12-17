@@ -200,7 +200,7 @@ fun OperatingSystemFactory__m_getOperatingSystemInstance_0 (this : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_putL_1__hO (OperatingSystemFactory__uget_logUtil (!this), !l_log));
+              ignore (jm_putL_1__hO__xLog (OperatingSystemFactory__uget_logUtil (!this), !l_log));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

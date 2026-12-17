@@ -93,7 +93,7 @@ fun FontDebugFactory__s_getInstance_0 () : jl =
       (FontDebugFactory__sget_instance ())
     )
   end
-fun FontDebugFactory__m_setFont_2__pOO (this : jl, p_font : jl, p_graphics : jl) : jl =
+fun FontDebugFactory__m_setFont_2__pOO__xFont_Graphics (this : jl, p_font : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_font = ref p_font
@@ -102,7 +102,7 @@ fun FontDebugFactory__m_setFont_2__pOO (this : jl, p_font : jl, p_graphics : jl)
     (
       let val l_font = ref (!p_font) in
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_setFont_1__hO (!l_graphics, !l_font));
+      ignore (jm_setFont_1__hO__xFont (!l_graphics, !l_font));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

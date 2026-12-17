@@ -158,7 +158,7 @@ fun CancelTouchButtonInputFactory__new_0 () : jl =
       end
     )
   end
-fun CancelTouchButtonInputFactory__m_getCancel_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput

@@ -83,7 +83,7 @@ fun BasicArrayListPool__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun BasicArrayListPool__m_remove_1__pO (this : jl, p_key : jl) : jl =
+fun BasicArrayListPool__m_remove_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -97,13 +97,13 @@ fun BasicArrayListPool__m_remove_1__pO (this : jl, p_key : jl) : jl =
         if jgt (!l_size, 0w0) then (
           (jm_removeAt_1__hI (BasicArrayListPool__uget_buffers (!this), ji (((!l_size) - 0w1))))
         ) else (
-          (jm_getInstance_1__hO (BasicArrayListPool__uget_cacheableInterfaceFactoryInterface (!this), !l_key))
+          (jm_getInstance_1__hO__xAny (BasicArrayListPool__uget_cacheableInterfaceFactoryInterface (!this), !l_key))
         )
       )
       end end
     )
   end
-fun BasicArrayListPool__m_addAll_1__pO (this : jl, p_usedList : jl) : jl =
+fun BasicArrayListPool__m_addAll_1__pO__xBasicArrayList (this : jl, p_usedList : jl) : jl =
   let
     val this = ref this
     val p_usedList = ref p_usedList
@@ -123,7 +123,7 @@ fun BasicArrayListPool__m_addAll_1__pO (this : jl, p_usedList : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_add_1__hO (!this, !l_anyType));
+              ignore (jm_add_1__hO__xCacheableInterface (!this, !l_anyType));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -145,7 +145,7 @@ fun BasicArrayListPool__m_addAll_1__pO (this : jl, p_usedList : jl) : jl =
       end
     )
   end
-fun BasicArrayListPool__m_releaseUsedBackToPool_1__pO (this : jl, p_usedList : jl) : jl =
+fun BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList (this : jl, p_usedList : jl) : jl =
   let
     val this = ref this
     val p_usedList = ref p_usedList
@@ -170,7 +170,7 @@ fun BasicArrayListPool__m_releaseUsedBackToPool_1__pO (this : jl, p_usedList : j
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_add_1__hO (!this, !l_list));
+                ignore (jm_add_1__hO__xBasicArrayListCacheable (!this, !l_list));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

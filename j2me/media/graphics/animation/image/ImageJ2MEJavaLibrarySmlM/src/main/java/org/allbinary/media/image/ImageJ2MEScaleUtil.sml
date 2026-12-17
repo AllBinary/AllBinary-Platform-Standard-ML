@@ -94,7 +94,7 @@ fun ImageJ2MEScaleUtil__new_0 () : jl =
       end
     )
   end
-fun ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this : jl, p_images : jl, p_width : jl, p_height : jl) : jl =
+fun ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int (this : jl, p_images : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_images = ref p_images
@@ -111,10 +111,10 @@ fun ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this : jl, p_images : jl, p_width 
       ) else (
         (
           let val l_index = ref (jr_alen (!l_images)) in
-          let val jfirst_N70315 = ref true in
+          let val jfirst_N70342 = ref true in
           ((while true do (
               (
-                jfirst_N70315 := false;
+                jfirst_N70342 := false;
                 (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -135,7 +135,7 @@ fun ImageJ2MEScaleUtil__m_scaleArray_3__pAII (this : jl, p_images : jl, p_width 
       end end end end
     )
   end
-fun ImageJ2MEScaleUtil__m_scale_3__pOII (this : jl, p_image : jl, p_width : jl, p_height : jl) : jl =
+fun ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int (this : jl, p_image : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -158,7 +158,7 @@ fun ImageJ2MEScaleUtil__m_scale_3__pOII (this : jl, p_image : jl, p_width : jl, 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_getRGB_7__hAIIIIII (!l_image, !l_originalData, 0w0, jm_getWidth_0 (!l_image), 0w0, 0w0, jm_getWidth_0 (!l_image), jm_getHeight_0 (!l_image)));
+            ignore (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int (!l_image, !l_originalData, 0w0, jm_getWidth_0 (!l_image), 0w0, 0w0, jm_getWidth_0 (!l_image), jm_getHeight_0 (!l_image)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -173,20 +173,20 @@ fun ImageJ2MEScaleUtil__m_scale_3__pOII (this : jl, p_image : jl, p_width : jl, 
                 let val l_dy = ref 0w0 in
                 (
                   let val l_index = ref (!l_height) in
-                  let val jfirst_N71158 = ref true in
+                  let val jfirst_N71185 = ref true in
                   ((while true do (
                       (
-                        jfirst_N71158 := false;
+                        jfirst_N71185 := false;
                         (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                           raise JBreak
                         ) else ());
                         l_dy := (jishr (ji (((!l_index) * (!l_heightRatioFactor))), 0w3));
                         (
                           let val l_index2 = ref (!l_width) in
-                          let val jfirst_N71217 = ref true in
+                          let val jfirst_N71244 = ref true in
                           ((while true do (
                               (
-                                jfirst_N71217 := false;
+                                jfirst_N71244 := false;
                                 (if not (jge ((let val jt2 = ji (!l_index2 - 0w1) in l_index2 := jt2; jt2 end), 0w0)) then (
                                   raise JBreak
                                 ) else ());
@@ -209,7 +209,7 @@ fun ImageJ2MEScaleUtil__m_scale_3__pOII (this : jl, p_image : jl, p_width : jl, 
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  let val l_scaledImage = ref (Image__s_createRGBImage_4__hAIIZ (!l_scaledData, !l_width, !l_height, 0w1)) in
+                  let val l_scaledImage = ref (Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean (!l_scaledData, !l_width, !l_height, 0w1)) in
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (

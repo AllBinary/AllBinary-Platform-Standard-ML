@@ -76,7 +76,7 @@ fun AnyRandomDropCellPositionGenerator__new_0 () : jl =
       end
     )
   end
-fun AnyRandomDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryGameLayerManager : jl, p_geographicMapInterface : jl) : jl =
+fun AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this : jl, p_allBinaryGameLayerManager : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -126,8 +126,8 @@ fun AnyRandomDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryG
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      (if (jm_isDropAllowedAt_1__hO (!this, !l_geographicMapCellPosition) <> 0w0) then (
-                        ignore (jm_add_1__hO (AnyRandomDropCellPositionGenerator__uget_list (!this), !l_geographicMapCellPosition));
+                      (if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition (!this, !l_geographicMapCellPosition) <> 0w0) then (
+                        ignore (jm_add_1__hO__xGeographicMapCellPosition (AnyRandomDropCellPositionGenerator__uget_list (!this), !l_geographicMapCellPosition));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ())
@@ -152,7 +152,7 @@ fun AnyRandomDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryG
       end end end
     )
   end
-fun AnyRandomDropCellPositionGenerator__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

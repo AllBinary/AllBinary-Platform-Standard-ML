@@ -109,7 +109,7 @@ fun ImageArrayAnimationFactory__m_getInstance_1__pI (this : jl, p_instanceId : j
       end
     )
   end
-fun ImageArrayAnimationFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

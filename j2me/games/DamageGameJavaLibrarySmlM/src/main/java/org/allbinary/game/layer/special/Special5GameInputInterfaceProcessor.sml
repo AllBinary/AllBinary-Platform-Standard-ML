@@ -70,7 +70,7 @@ fun Special5GameInputInterfaceProcessor__new_1 (p_collidableDestroyableDamageabl
       end
     )
   end
-fun Special5GameInputInterfaceProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun Special5GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -79,7 +79,7 @@ fun Special5GameInputInterfaceProcessor__m_processEvent_2__pOO (this : jl, p_all
     (
       let val l_allbinaryLayerManager = ref (!p_allbinaryLayerManager) in
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_special5_2__hOO (Special5GameInputInterfaceProcessor__uget_specialGameInputInterface (!this), !l_allbinaryLayerManager, !l_gameKeyEvent));
+      ignore (jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent (Special5GameInputInterfaceProcessor__uget_specialGameInputInterface (!this), !l_allbinaryLayerManager, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

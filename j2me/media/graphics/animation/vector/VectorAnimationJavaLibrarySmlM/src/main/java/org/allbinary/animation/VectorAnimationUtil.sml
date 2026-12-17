@@ -94,7 +94,7 @@ fun VectorAnimationUtil__new_0 () : jl =
       end
     )
   end
-fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI (this : jl, p_vector : jl, p_pointsPerFrame : jl) : jl =
+fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int (this : jl, p_vector : jl, p_pointsPerFrame : jl) : jl =
   let
     val this = ref this
     val p_vector = ref p_vector
@@ -129,7 +129,7 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO (!this, !l_nextBasicArrayList));
+                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList (!this, !l_nextBasicArrayList));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -176,7 +176,7 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
       end end end
     )
   end
-fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this : jl, p_vector : jl) : jl =
+fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList (this : jl, p_vector : jl) : jl =
   let
     val this = ref this
     val p_vector = ref p_vector
@@ -209,7 +209,7 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this : jl,
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO (!this, !l_nextBasicArrayList));
+                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList (!this, !l_nextBasicArrayList));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -260,7 +260,7 @@ fun VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this : jl,
       end end
     )
   end
-fun VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO (this : jl, p_list : jl) : jl =
+fun VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list

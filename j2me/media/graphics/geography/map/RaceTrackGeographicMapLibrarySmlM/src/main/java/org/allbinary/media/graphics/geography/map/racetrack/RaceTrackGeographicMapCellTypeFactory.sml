@@ -148,7 +148,7 @@ fun RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 (this : jl) : jl =
       (jm_getType_0 (RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE (!this)))
     )
   end
-fun RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO (this : jl, p_cellType : jl) : jl =
+fun RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this : jl, p_cellType : jl) : jl =
   let
     val this = ref this
     val p_cellType = ref p_cellType

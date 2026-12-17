@@ -125,7 +125,7 @@ fun TouchButtonsPaintableComposite__new_2 (p_inputMappingInterface : jl, p_basic
       end
     )
   end
-fun TouchButtonsPaintableComposite__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -141,7 +141,7 @@ fun TouchButtonsPaintableComposite__m_onEvent_1__pO (this : jl, p_eventObject : 
       end
     )
   end
-fun TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
+fun TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
   let
     val this = ref this
     val p_completeMotionGestureInputEvent = ref p_completeMotionGestureInputEvent
@@ -191,11 +191,11 @@ fun TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO (t
               (jres := 0w0; raise JRet)
             ) else ());
             ignore (TouchButtonsPaintableComposite__uset_released (!this, 0w0));
-            ignore (jm_putF_3__hSOS (TouchButtonsPaintableComposite__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("GameKey: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_gameKey)), jr_str (" MotionGestureInput: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_motionGestureInput))), !this, TouchButtonsPaintableComposite__uget_METHOD_NAME (!this)));
+            ignore (jm_putF_3__hSOS (TouchButtonsPaintableComposite__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("GameKey: ")), jm_toString_1__hO__xGameKey (StringUtil__s_getInstance_0 (), !l_gameKey)), jr_str (" MotionGestureInput: ")), jm_toString_1__hO__xMotionGestureInput (StringUtil__s_getInstance_0 (), !l_motionGestureInput))), !this, TouchButtonsPaintableComposite__uget_METHOD_NAME (!this)));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_processInputMapping_2__hOO (TouchButtonsPaintableComposite__uget_inputMappingInterface (!this), !l_gameKey, !l_motionGestureInput));
+            ignore (jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput (TouchButtonsPaintableComposite__uget_inputMappingInterface (!this), !l_gameKey, !l_motionGestureInput));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

@@ -93,7 +93,7 @@ fun PointsUtil__s_getInstance_0 () : jl =
       (PointsUtil__sget_instance ())
     )
   end
-fun PointsUtil__m_adjustXY_3__pAII (this : jl, p_points : jl, p_x : jl, p_y : jl) : jl =
+fun PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int (this : jl, p_points : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_points = ref p_points
@@ -181,7 +181,7 @@ fun PointsUtil__m_adjustXY_3__pAII (this : jl, p_points : jl, p_x : jl, p_y : jl
       end end end end end
     )
   end
-fun PointsUtil__m_adjust_2__pAI (this : jl, p_points : jl, p_both : jl) : jl =
+fun PointsUtil__m_adjust_2__pAI__xintAA_int (this : jl, p_points : jl, p_both : jl) : jl =
   let
     val this = ref this
     val p_points = ref p_points
@@ -190,11 +190,11 @@ fun PointsUtil__m_adjust_2__pAI (this : jl, p_points : jl, p_both : jl) : jl =
     (
       let val l_points = ref (!p_points) in
       let val l_both = ref (!p_both) in
-      (jm_adjust_3__hAII (!this, !l_points, !l_both, !l_both))
+      (jm_adjust_3__hAII__xintAA_int_int (!this, !l_points, !l_both, !l_both))
       end end
     )
   end
-fun PointsUtil__m_adjust_3__pAII (this : jl, p_points : jl, p_x : jl, p_y : jl) : jl =
+fun PointsUtil__m_adjust_3__pAII__xintAA_int_int (this : jl, p_points : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_points = ref p_points

@@ -66,7 +66,7 @@ fun HealLayer__new_0 () : jl =
       end
     )
   end
-fun HealLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HealLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -77,7 +77,7 @@ fun HealLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun HealLayer__m_visit_1__pO (this : jl, p_healthInterface : jl) : jl =
+fun HealLayer__m_visit_1__pO__xHealthInterface (this : jl, p_healthInterface : jl) : jl =
   let
     val this = ref this
     val p_healthInterface = ref p_healthInterface

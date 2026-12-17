@@ -111,13 +111,13 @@ fun PtsDamageFloaters__init_1 (this : jl, p_layerInterface : jl) : jl =
           ) else (
             (
               let val l_index = ref (ji (((jr_alen (PtsDamageFloaters__uget_lastDamageString (!this))) - 0w1))) in
-              let val jfirst_N70656 = ref true in
+              let val jfirst_N70671 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N70656) then (
+                    (if not (!jfirst_N70671) then (
                       l_index := (ji (((!l_index) - 0w1)))
                     ) else ());
-                    jfirst_N70656 := false;
+                    jfirst_N70671 := false;
                     (if not (jge (!l_index, 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -193,7 +193,7 @@ fun PtsDamageFloaters__m_add_1__pI (this : jl, p_damage : jl) : jl =
       end end
     )
   end
-fun PtsDamageFloaters__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PtsDamageFloaters__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -214,13 +214,13 @@ fun PtsDamageFloaters__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           ) else (
             (
               let val l_index = ref (ji (((jr_alen (PtsDamageFloaters__uget_lastDamage (!this))) - 0w1))) in
-              let val jfirst_N71316 = ref true in
+              let val jfirst_N71331 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N71316) then (
+                    (if not (!jfirst_N71331) then (
                       l_index := (ji (((!l_index) - 0w1)))
                     ) else ());
-                    jfirst_N71316 := false;
+                    jfirst_N71331 := false;
                     (if not (jge (!l_index, 0w0)) then (
                       raise JBreak
                     ) else ());

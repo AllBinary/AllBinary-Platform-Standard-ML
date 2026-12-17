@@ -105,7 +105,7 @@ fun OrderedIntArrayPermutationUtil__new_0 () : jl =
       end
     )
   end
-fun OrderedIntArrayPermutationUtil__m_getNext_1__pA (this : jl, p_data : jl) : jl =
+fun OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA (this : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_data = ref p_data
@@ -131,7 +131,7 @@ fun OrderedIntArrayPermutationUtil__m_getNext_1__pA (this : jl, p_data : jl) : j
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_swap_3__hAII (!this, !l_data, ji (((!l_i) - 0w1)), ji (((!l_j) - 0w1))));
+          ignore (jm_swap_3__hAII__xintA_int_int (!this, !l_data, ji (((!l_i) - 0w1)), ji (((!l_j) - 0w1))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -139,7 +139,7 @@ fun OrderedIntArrayPermutationUtil__m_getNext_1__pA (this : jl, p_data : jl) : j
             l_j := (!l_length);
             ((while jlt (!l_i, !l_j) do (
                 (
-                  ignore (jm_swap_3__hAII (!this, !l_data, ji (((!l_i) - 0w1)), ji (((!l_j) - 0w1))));
+                  ignore (jm_swap_3__hAII__xintA_int_int (!this, !l_data, ji (((!l_i) - 0w1)), ji (((!l_j) - 0w1))));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -159,7 +159,7 @@ fun OrderedIntArrayPermutationUtil__m_getNext_1__pA (this : jl, p_data : jl) : j
       end end end
     )
   end
-fun OrderedIntArrayPermutationUtil__m_swap_3__pAII (this : jl, p_data : jl, p_a : jl, p_b : jl) : jl =
+fun OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int (this : jl, p_data : jl, p_a : jl, p_b : jl) : jl =
   let
     val this = ref this
     val p_data = ref p_data
@@ -200,13 +200,13 @@ fun OrderedIntArrayPermutationUtil__m_factorial_1__pI (this : jl, p_dataLength :
       (if jgt (!l_dataLength, 0w1) then (
         (
           let val l_i = ref 0w1 in
-          let val jfirst_N67704 = ref true in
+          let val jfirst_N67690 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N67704) then (
+                (if not (!jfirst_N67690) then (
                   l_i := (ji (((!l_i) + 0w1)))
                 ) else ());
-                jfirst_N67704 := false;
+                jfirst_N67690 := false;
                 (if not (jle (!l_i, !l_dataLength)) then (
                   raise JBreak
                 ) else ());
@@ -220,7 +220,7 @@ fun OrderedIntArrayPermutationUtil__m_factorial_1__pI (this : jl, p_dataLength :
       end end
     )
   end
-fun OrderedIntArrayPermutationUtil__m_generate_2__pAO (this : jl, p_data : jl, p_visitor : jl) : jl =
+fun OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor (this : jl, p_data : jl, p_visitor : jl) : jl =
   let
     val this = ref this
     val p_data = ref p_data
@@ -243,17 +243,17 @@ fun OrderedIntArrayPermutationUtil__m_generate_2__pAO (this : jl, p_data : jl, p
           ) else (
             (
               let val l_count = ref 0w0 in
-              let val jfirst_N67994 = ref true in
+              let val jfirst_N67980 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N67994) then (
+                    (if not (!jfirst_N67980) then (
                       l_count := (jladd (!l_count, 0w1))
                     ) else ());
-                    jfirst_N67994 := false;
+                    jfirst_N67980 := false;
                     (if not (jlt (!l_count, jlsub (!l_iterations, 0w1))) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_getNext_1__hA (!this, !l_data));
+                    ignore (jm_getNext_1__hA__xintA (!this, !l_data));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -295,13 +295,13 @@ fun OrderedIntArrayPermutationUtil__s_main_1__pA (p_args : jl) : jl =
       ) else (
         (
           let val l_i = ref 0w0 in
-          let val jfirst_N68330 = ref true in
+          let val jfirst_N68316 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N68330) then (
+                (if not (!jfirst_N68316) then (
                   l_i := (ji (((!l_i) + 0w1)))
                 ) else ());
-                jfirst_N68330 := false;
+                jfirst_N68316 := false;
                 (if not (jlt (!l_i, !l_TOTAL)) then (
                   raise JBreak
                 ) else ());
@@ -325,11 +325,11 @@ fun OrderedIntArrayPermutationUtil__s_main_1__pA (p_args : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_print_2__hAO (!l_permutationVisitor, !l_data, StringMaker__new_0 ()));
+              ignore (jm_print_2__hAO__xintA_StringMaker (!l_permutationVisitor, !l_data, StringMaker__new_0 ()));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_generate_2__hAO (OrderedIntArrayPermutationUtil__s_getInstance_0 (), !l_data, !l_permutationVisitor));
+                ignore (jm_generate_2__hAO__xintA_IntPermutationVisitor (OrderedIntArrayPermutationUtil__s_getInstance_0 (), !l_data, !l_permutationVisitor));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (

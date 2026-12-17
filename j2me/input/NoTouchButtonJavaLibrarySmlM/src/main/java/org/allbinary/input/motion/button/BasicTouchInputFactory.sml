@@ -172,7 +172,7 @@ fun BasicTouchInputFactory__s_getInstance_0 () : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicTouchInputFactory__m_init_1__pO (this : jl, p_inputToGameKeyMapping : jl) : jl =
+fun BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping (this : jl, p_inputToGameKeyMapping : jl) : jl =
   let
     val this = ref this
     val p_inputToGameKeyMapping = ref p_inputToGameKeyMapping
@@ -198,27 +198,27 @@ fun BasicTouchInputFactory__m_init_1__pO (this : jl, p_inputToGameKeyMapping : j
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO (!this)));
+        ignore (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR (!this)));
+        ignore (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE (!this)));
+        ignore (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE (!this)));
+        ignore (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE (!this)));
+        ignore (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX (!this)));
+        ignore (jm_add_1__hO__xTouchButtonInput (BasicTouchInputFactory__uget_list (!this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX (!this)));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -232,7 +232,7 @@ fun BasicTouchInputFactory__m_init_1__pO (this : jl, p_inputToGameKeyMapping : j
     )) handle JRet => ();
     !jres
   end
-fun BasicTouchInputFactory__m_updateAll_1__pO (this : jl, p_inputToGameKeyMapping : jl) : jl =
+fun BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping (this : jl, p_inputToGameKeyMapping : jl) : jl =
   let
     val this = ref this
     val p_inputToGameKeyMapping = ref p_inputToGameKeyMapping
@@ -248,7 +248,7 @@ fun BasicTouchInputFactory__m_updateAll_1__pO (this : jl, p_inputToGameKeyMappin
       end
     )
   end
-fun BasicTouchInputFactory__m_updateAllList_2__pOO (this : jl, p_list : jl, p_inputToGameKeyMapping : jl) : jl =
+fun BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping (this : jl, p_list : jl, p_inputToGameKeyMapping : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -277,7 +277,7 @@ fun BasicTouchInputFactory__m_updateAllList_2__pOO (this : jl, p_list : jl, p_in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_update_1__hO (!l_touchButtonInput, !l_inputToGameKeyMapping));
+                ignore (jm_update_1__hO__xInputToGameKeyMapping (!l_touchButtonInput, !l_inputToGameKeyMapping));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

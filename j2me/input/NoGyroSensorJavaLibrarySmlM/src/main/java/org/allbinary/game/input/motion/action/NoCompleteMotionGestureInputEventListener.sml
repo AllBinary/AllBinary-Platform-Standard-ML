@@ -86,7 +86,7 @@ fun NoCompleteMotionGestureInputEventListener__new_0 () : jl =
       end
     )
   end
-fun NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -102,7 +102,7 @@ fun NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO (this : jl, p_eve
       end
     )
   end
-fun NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
+fun NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
   let
     val this = ref this
     val p_completeMotionGestureInputEvent = ref p_completeMotionGestureInputEvent

@@ -65,7 +65,7 @@ fun Paintable__new_0 () : jl =
       end
     )
   end
-fun Paintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun Paintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -76,7 +76,7 @@ fun Paintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
       end
     )
   end
-fun Paintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun Paintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -87,7 +87,7 @@ fun Paintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun Paintable__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun Paintable__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

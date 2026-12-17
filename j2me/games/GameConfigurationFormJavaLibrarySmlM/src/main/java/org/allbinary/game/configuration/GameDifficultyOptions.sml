@@ -72,7 +72,7 @@ fun GameDifficultyOptions__init_5 (this : jl, p_commandListener : jl, p_title : 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_initCommands_1__hO (!this, !l_commandListener));
+            ignore (jm_initCommands_1__hO__xCommandListener (!this, !l_commandListener));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -165,7 +165,7 @@ fun GameDifficultyOptions__m_save_0 (this : jl) : jl =
       end
     )
   end
-fun GameDifficultyOptions__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun GameDifficultyOptions__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -184,7 +184,7 @@ fun GameDifficultyOptions__m_initCommands_1__pO (this : jl, p_cmdListener : jl) 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+            ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -219,7 +219,7 @@ fun GameDifficultyOptions__m_update_0 (this : jl) : jl =
       )
     )
   end
-fun GameDifficultyOptions__m_add_3__pOSI (this : jl, p_list : jl, p_name : jl, p_option : jl) : jl =
+fun GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int (this : jl, p_list : jl, p_name : jl, p_option : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -231,7 +231,7 @@ fun GameDifficultyOptions__m_add_3__pOSI (this : jl, p_list : jl, p_name : jl, p
       let val l_list = ref (!p_list) in
       let val l_name = ref (!p_name) in
       let val l_option = ref (!p_option) in
-      let val l_choiceGroup = ref (jm_getChoiceGroup_3__hOSI (!this, !l_list, !l_name, !l_option)) in
+      let val l_choiceGroup = ref (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int (!this, !l_list, !l_name, !l_option)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -252,7 +252,7 @@ fun GameDifficultyOptions__m_add_3__pOSI (this : jl, p_list : jl, p_name : jl, p
     )) handle JRet => ();
     !jres
   end
-fun GameDifficultyOptions__m_getChoiceGroup_3__pOSI (this : jl, p_list : jl, p_name : jl, p_option : jl) : jl =
+fun GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (this : jl, p_list : jl, p_name : jl, p_option : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -276,13 +276,13 @@ fun GameDifficultyOptions__m_getChoiceGroup_3__pOSI (this : jl, p_list : jl, p_n
           let val l_anyType = ref 0w0 in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N80069 = ref true in
+            let val jfirst_N80178 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N80069) then (
+                  (if not (!jfirst_N80178) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N80069 := false;
+                  jfirst_N80178 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());

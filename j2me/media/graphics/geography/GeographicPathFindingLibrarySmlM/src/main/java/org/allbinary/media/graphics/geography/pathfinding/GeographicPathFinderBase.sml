@@ -91,7 +91,7 @@ fun GeographicPathFinderBase__new_0 () : jl =
       end
     )
   end
-fun GeographicPathFinderBase__m_searchTotalPath_3__pOOI (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl) : jl =
+fun GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNodeList = ref p_startPathFindingNodeList
@@ -111,7 +111,7 @@ fun GeographicPathFinderBase__m_searchTotalPath_3__pOOI (this : jl, p_startPathF
       end end end
     )
   end
-fun GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl, p_multipassState : jl) : jl =
+fun GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_totalPaths : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNodeList = ref p_startPathFindingNodeList

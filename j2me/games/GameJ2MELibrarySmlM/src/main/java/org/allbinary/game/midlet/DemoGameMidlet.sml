@@ -109,7 +109,7 @@ fun DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 (this : jl) : jl =
       )
     )
   end
-fun DemoGameMidlet__m_createGameCanvasRunnable_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -166,7 +166,7 @@ fun DemoGameMidlet__m_setDemo_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0 (), DemoRunnable__new_1 (!this)));
+            ignore (jm_runTask_1__hO__xDemoRunnable (PrimaryThreadPool__s_getInstance_0 (), DemoRunnable__new_1 (!this)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -204,7 +204,7 @@ fun DemoGameMidlet__m_createGame_0 (this : jl) : jl =
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_runTask_1__hO (PrimaryThreadPool__s_getInstance_0 (), CreateGameRunnable__new_2 (!this, !l_hashtable)));
+                ignore (jm_runTask_1__hO__xCreateGameRunnable (PrimaryThreadPool__s_getInstance_0 (), CreateGameRunnable__new_2 (!this, !l_hashtable)));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (

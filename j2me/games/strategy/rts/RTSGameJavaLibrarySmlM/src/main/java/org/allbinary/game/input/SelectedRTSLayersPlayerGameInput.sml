@@ -147,7 +147,7 @@ fun SelectedRTSLayersPlayerGameInput__new_5 (p_towerInfoPaintable : jl, p_rtsPla
       end
     )
   end
-fun SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -179,14 +179,14 @@ fun SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this
       end end end
     )
   end
-fun SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
   in
     (
       let val l_rtsLayer = ref (!p_rtsLayer) in
-      if (jm_contains_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_rtsLayer) <> 0w0) then (
+      if (jm_contains_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_rtsLayer) <> 0w0) then (
         0w1
       ) else (
         0w0
@@ -203,13 +203,13 @@ fun SelectedRTSLayersPlayerGameInput__m_upgrade_0 (this : jl) : jl =
       let val l_anyChanged = ref 0w0 in
       (
         let val l_index = ref (ji (((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this))) - 0w1))) in
-        let val jfirst_N90781 = ref true in
+        let val jfirst_N90874 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N90781) then (
+              (if not (!jfirst_N90874) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N90781 := false;
+              jfirst_N90874 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -294,10 +294,10 @@ fun SelectedRTSLayersPlayerGameInput__m_downgrade_0 (this : jl) : jl =
       let val l_anyChanged = ref 0w0 in
       (
         let val l_index = ref (jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this))) in
-        let val jfirst_N91596 = ref true in
+        let val jfirst_N91689 = ref true in
         ((while true do (
             (
-              jfirst_N91596 := false;
+              jfirst_N91689 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -402,7 +402,7 @@ fun SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI (this : jl, p_key 
     )) handle JRet => ();
     !jres
   end
-fun SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -419,13 +419,13 @@ fun SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this : jl, p_layerMa
             let val l_key = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N92598 = ref true in
+              let val jfirst_N92691 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N92598) then (
+                    (if not (!jfirst_N92691) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N92598 := false;
+                    jfirst_N92691 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -490,7 +490,7 @@ fun SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0 (this : jl) 
       (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this))
     )
   end
-fun SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this : jl, p_selectedLayer : jl) : jl =
+fun SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer (this : jl, p_selectedLayer : jl) : jl =
   let
     val this = ref this
     val p_selectedLayer = ref p_selectedLayer
@@ -512,8 +512,8 @@ fun SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this : jl, p_
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
-          (if ((jm_contains_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_selectedLayer)) = 0w0) then (
-            ignore (jm_add_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_selectedLayer));
+          (if ((jm_contains_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_selectedLayer)) = 0w0) then (
+            ignore (jm_add_1__hO__xRTSLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_selectedLayer));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -526,7 +526,7 @@ fun SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this : jl, p_
     )) handle JRet => ();
     !jres
   end
-fun SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this : jl, p_selectedLayer : jl) : jl =
+fun SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer (this : jl, p_selectedLayer : jl) : jl =
   let
     val this = ref this
     val p_selectedLayer = ref p_selectedLayer
@@ -556,7 +556,7 @@ fun SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this : jl, p_
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_visit_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface (!this), !l_selectedLayer));
+              ignore (jm_visit_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface (!this), !l_selectedLayer));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -582,7 +582,7 @@ fun SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this : jl, p_
                     end
                   ) else ());
                   (if ((!l_selectedLayer) <> (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) then (
-                    ignore (jm_add_1__hO (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_selectedLayer));
+                    ignore (jm_add_1__hO__xCollidableDestroyableDamageableLayer (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this), !l_selectedLayer));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ())
@@ -634,13 +634,13 @@ fun SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 (this : jl) : jl 
             ) else (
               (
                 let val l_index = ref (ji (((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList (!this))) - 0w1))) in
-                let val jfirst_N94374 = ref true in
+                let val jfirst_N94467 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N94374) then (
+                      (if not (!jfirst_N94467) then (
                         l_index := (ji (((!l_index) - 0w1)))
                       ) else ());
-                      jfirst_N94374 := false;
+                      jfirst_N94467 := false;
                       (if not (jge (!l_index, 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -692,13 +692,13 @@ fun SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 (this : jl) : j
             ) else (
               (
                 let val l_index = ref (ji (((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList (!this))) - 0w1))) in
-                let val jfirst_N94746 = ref true in
+                let val jfirst_N94839 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N94746) then (
+                      (if not (!jfirst_N94839) then (
                         l_index := (ji (((!l_index) - 0w1)))
                       ) else ());
-                      jfirst_N94746 := false;
+                      jfirst_N94839 := false;
                       (if not (jge (!l_index, 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -739,13 +739,13 @@ fun SelectedRTSLayersPlayerGameInput__m_deselectAll_0 (this : jl) : jl =
     (
       (
         let val l_index = ref (ji (((jm_size_0 (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList (!this))) - 0w1))) in
-        let val jfirst_N94977 = ref true in
+        let val jfirst_N95070 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N94977) then (
+              (if not (!jfirst_N95070) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N94977 := false;
+              jfirst_N95070 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());

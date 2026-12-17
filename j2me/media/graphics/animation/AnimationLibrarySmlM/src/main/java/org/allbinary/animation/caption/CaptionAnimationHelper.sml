@@ -131,7 +131,7 @@ fun CaptionAnimationHelper__m_tick_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun CaptionAnimationHelper__m_update_2__pSO (this : jl, p_message : jl, p_basicColor : jl) : jl =
+fun CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor (this : jl, p_message : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_message = ref p_message
@@ -140,7 +140,7 @@ fun CaptionAnimationHelper__m_update_2__pSO (this : jl, p_message : jl, p_basicC
     (
       let val l_message = ref (!p_message) in
       let val l_basicColor = ref (!p_basicColor) in
-      ignore (jm_setBasicColorP_1__hO (CaptionAnimationHelper__uget_textAnimation (!this), !l_basicColor));
+      ignore (jm_setBasicColorP_1__hO__xBasicColor (CaptionAnimationHelper__uget_textAnimation (!this), !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -160,7 +160,7 @@ fun CaptionAnimationHelper__m_update_2__pSO (this : jl, p_message : jl, p_basicC
       end end
     )
   end
-fun CaptionAnimationHelper__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -171,7 +171,7 @@ fun CaptionAnimationHelper__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x :
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (CaptionAnimationHelper__uget_animation (!this), !l_graphics, !l_x, !l_y));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (CaptionAnimationHelper__uget_animation (!this), !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

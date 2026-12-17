@@ -106,7 +106,7 @@ fun StringMaker__m_appendchar_1__pC (this : jl, p_c : jl) : jl =
       end
     )
   end
-fun StringMaker__m_appendCharArray_3__pAII (this : jl, p_charArray : jl, p_start : jl, p_end : jl) : jl =
+fun StringMaker__m_appendCharArray_3__pAII__xcharA_int_int (this : jl, p_charArray : jl, p_start : jl, p_end : jl) : jl =
   let
     val this = ref this
     val p_charArray = ref p_charArray

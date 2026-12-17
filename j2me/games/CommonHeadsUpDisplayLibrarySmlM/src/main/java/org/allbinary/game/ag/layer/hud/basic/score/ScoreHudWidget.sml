@@ -98,7 +98,7 @@ fun ScoreHudWidget__new_5 (p_maxscore : jl, p_location : jl, p_direction : jl, p
       end
     )
   end
-fun ScoreHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -113,7 +113,7 @@ fun ScoreHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (NumberStringHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+          ignore (NumberStringHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

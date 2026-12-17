@@ -93,7 +93,7 @@ fun BasicTopViewGeographicMapCellTypeFactory__init_2 (this : jl, p_tileTypeToTil
                     let val l_STAIRS_UP_CELL_TYPE = ref (!l_BLOCK_CELL_TYPE) in
                     let val l_STAIRS_DOWN_CELL_TYPE = ref (!l_BLOCK_CELL_TYPE) in
                     let val l_OTHER_CELL_TYPE = ref (!l_BLOCK_CELL_TYPE) in
-                    let val l_keyArray = ref (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0 (), !l_tileTypeToTileIdsMap)) in
+                    let val l_keyArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0 (), !l_tileTypeToTileIdsMap)) in
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -103,13 +103,13 @@ fun BasicTopViewGeographicMapCellTypeFactory__init_2 (this : jl, p_tileTypeToTil
                       let val l_basicPlatormGeographicMapCellType = ref 0w0 in
                       (
                         let val l_index = ref 0w0 in
-                        let val jfirst_N69310 = ref true in
+                        let val jfirst_N69353 = ref true in
                         ((while true do (
                             (
-                              (if not (!jfirst_N69310) then (
+                              (if not (!jfirst_N69353) then (
                                 l_index := (ji (((!l_index) + 0w1)))
                               ) else ());
-                              jfirst_N69310 := false;
+                              jfirst_N69353 := false;
                               (if not (jlt (!l_index, !l_size)) then (
                                 raise JBreak
                               ) else ());
@@ -270,14 +270,14 @@ fun BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 (this : jl) : jl 
       (jr_aget (jm_getTypes_0 (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (!this)), 0w0))
     )
   end
-fun BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (this : jl, p_cellType : jl) : jl =
+fun BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this : jl, p_cellType : jl) : jl =
   let
     val this = ref this
     val p_cellType = ref p_cellType
   in
     (
       let val l_cellType = ref (!p_cellType) in
-      if (jm_isType_1__hO (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (!this), !l_cellType) <> 0w0) then (
+      if (jm_isType_1__hO__xGeographicMapCellType (BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE (!this), !l_cellType) <> 0w0) then (
         0w1
       ) else (
         0w0

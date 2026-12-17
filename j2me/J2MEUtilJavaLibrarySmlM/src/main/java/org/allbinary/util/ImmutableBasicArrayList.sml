@@ -75,7 +75,7 @@ fun ImmutableBasicArrayList__new_2 (p_name : jl, p_size : jl) : jl =
       end
     )
   end
-fun ImmutableBasicArrayList__m_add_1__pO (this : jl, p_e : jl) : jl =
+fun ImmutableBasicArrayList__m_add_1__pO__xAny (this : jl, p_e : jl) : jl =
   let
     val this = ref this
     val p_e = ref p_e
@@ -91,7 +91,7 @@ fun ImmutableBasicArrayList__m_add_1__pO (this : jl, p_e : jl) : jl =
       end
     )
   end
-fun ImmutableBasicArrayList__m_addAt_2__pIO (this : jl, p_index : jl, p_element : jl) : jl =
+fun ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any (this : jl, p_index : jl, p_element : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index

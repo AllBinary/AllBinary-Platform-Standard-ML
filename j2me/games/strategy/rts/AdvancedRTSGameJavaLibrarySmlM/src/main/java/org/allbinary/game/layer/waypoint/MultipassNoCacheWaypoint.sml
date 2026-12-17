@@ -80,14 +80,14 @@ fun MultipassNoCacheWaypoint__new_2 (p_ownerLayer : jl, p_sound : jl) : jl =
       end
     )
   end
-fun MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (WaypointBase__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -104,7 +104,7 @@ fun MultipassNoCacheWaypoint__m_releaseCachedPaths_0 (this : jl) : jl =
       0w0
     )
   end
-fun MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -113,7 +113,7 @@ fun MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (this : jl, p_geographi
     (jres := (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
       let val l_startGeographicMapCellPosition = ref (!l_geographicMapCellPosition) in
-      let val l_endGeographicMapCellPosition = ref (jm_getEndGeographicMapCellPosition_1__hO (!this, !l_startGeographicMapCellPosition)) in
+      let val l_endGeographicMapCellPosition = ref (jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition (!this, !l_startGeographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -160,7 +160,7 @@ fun MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (this : jl, p_geographi
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
-                        let val l_pathFindingInfo = ref (jm_getInstancePathFindingInfo_2__hOA (PathFindingInfoFactory__s_getInstance_0 (), !l_raceTrackGeographicMap, !l_customMapArray)) in
+                        let val l_pathFindingInfo = ref (jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA (PathFindingInfoFactory__s_getInstance_0 (), !l_raceTrackGeographicMap, !l_customMapArray)) in
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
@@ -184,7 +184,7 @@ fun MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO (this : jl, p_geographi
     )) handle JRet => ();
     !jres
   end
-fun MultipassNoCacheWaypoint__m_getPathsList_3__pOOO (this : jl, p_geographicMapCellPosition : jl, p_pathFindingInfo : jl, p_multipassState : jl) : jl =
+fun MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (this : jl, p_geographicMapCellPosition : jl, p_pathFindingInfo : jl, p_multipassState : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -210,7 +210,7 @@ fun MultipassNoCacheWaypoint__m_getPathsList_3__pOOO (this : jl, p_geographicMap
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_list = ref (jm_createN_4__hOOIO (PathGenerator__s_getInstance_0 (), !l_geographicMapInterface, !l_pathFindingInfo, 0w2, !l_multipassState)) in
+            let val l_list = ref (jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState (PathGenerator__s_getInstance_0 (), !l_geographicMapInterface, !l_pathFindingInfo, 0w2, !l_multipassState)) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -253,7 +253,7 @@ fun MultipassNoCacheWaypoint__m_getPathsList_3__pOOO (this : jl, p_geographicMap
     )) handle JRet => ();
     !jres
   end
-fun MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (this : jl, p_startGeographicMapCellPosition : jl) : jl =
+fun MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_startGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_startGeographicMapCellPosition = ref p_startGeographicMapCellPosition
@@ -265,20 +265,20 @@ fun MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (this : jl
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_endGeographicMapCellPosition = ref (jm_getRandom_1__hO (BasicArrayListUtil__s_getInstance_0 (), !l_endList)) in
+        let val l_endGeographicMapCellPosition = ref (jm_getRandom_1__hO__xBasicArrayList (BasicArrayListUtil__s_getInstance_0 (), !l_endList)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
           (if ((!l_startGeographicMapCellPosition) = (!l_endGeographicMapCellPosition)) then (
             (
               let val l_index = ref (ji (((jm_size_0 (!l_endList)) - 0w1))) in
-              let val jfirst_N82012 = ref true in
+              let val jfirst_N82027 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N82012) then (
+                    (if not (!jfirst_N82027) then (
                       l_index := (ji (((!l_index) - 0w1)))
                     ) else ());
-                    jfirst_N82012 := false;
+                    jfirst_N82027 := false;
                     (if not (jge (!l_index, 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -305,7 +305,7 @@ fun MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO (this : jl
     )) handle JRet => ();
     !jres
   end
-fun MultipassNoCacheWaypoint__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -321,7 +321,7 @@ fun MultipassNoCacheWaypoint__m_onEvent_1__pO (this : jl, p_eventObject : jl) : 
       end
     )
   end
-fun MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO (this : jl, p_event : jl) : jl =
+fun MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -345,7 +345,7 @@ fun MultipassNoCacheWaypoint__m_reset_0 (this : jl) : jl =
       )
     )
   end
-fun MultipassNoCacheWaypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
+fun MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface (this : jl, p_unitLayer : jl) : jl =
   let
     val this = ref this
     val p_unitLayer = ref p_unitLayer
@@ -372,7 +372,7 @@ fun MultipassNoCacheWaypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
                     raise JBreak
                   ) else ());
                   (if (jm_isDestroyed_0 (!l_rtsLayer) <> 0w0) then (
-                    ignore (jm_remove_1__hO (jm_getConnectedWaypointList_0 (!this), !l_rtsLayer));
+                    ignore (jm_remove_1__hO__xCollidableDestroyableDamageableLayer (jm_getConnectedWaypointList_0 (!this), !l_rtsLayer));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -381,7 +381,7 @@ fun MultipassNoCacheWaypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_insertWaypoint_2__hIO (!l_unitWaypointBehavior, 0w0, !l_rtsLayer));
+                    ignore (jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer (!l_unitWaypointBehavior, 0w0, !l_rtsLayer));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());

@@ -94,7 +94,7 @@ fun GameMidletEventHandler__s_getInstance_0 () : jl =
       (GameMidletEventHandler__sget_gameKeyEventHandler ())
     )
   end
-fun GameMidletEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun GameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -104,7 +104,7 @@ fun GameMidletEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_e
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_gameMidletEventListener = ref (!l_eventListenerInterface) in
-      ignore (jm_onGameEnd_1__hO (!l_gameMidletEventListener, !l_eventObject));
+      ignore (jm_onGameEnd_1__hO__xAllBinaryEventObject (!l_gameMidletEventListener, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

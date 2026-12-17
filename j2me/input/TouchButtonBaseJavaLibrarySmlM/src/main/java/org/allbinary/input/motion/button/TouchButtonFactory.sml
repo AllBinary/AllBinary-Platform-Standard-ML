@@ -129,7 +129,7 @@ fun TouchButtonFactory__m_defaultList_0 (this : jl) : jl =
       )
     )
   end
-fun TouchButtonFactory__m_toggle_2__pZO (this : jl, p_save : jl, p_list : jl) : jl =
+fun TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList (this : jl, p_save : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_save = ref p_save
@@ -161,7 +161,7 @@ fun TouchButtonFactory__m_toggle_2__pZO (this : jl, p_save : jl, p_list : jl) : 
       end end
     )
   end
-fun TouchButtonFactory__m_setList_1__pO (this : jl, p_list : jl) : jl =
+fun TouchButtonFactory__m_setList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list

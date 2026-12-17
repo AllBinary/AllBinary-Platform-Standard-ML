@@ -105,7 +105,7 @@ fun PathUtil__new_0 () : jl =
       end
     )
   end
-fun PathUtil__m_getExtensionWithAbFilePath_1__pO (this : jl, p_abFilePath : jl) : jl =
+fun PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath (this : jl, p_abFilePath : jl) : jl =
   let
     val this = ref this
     val p_abFilePath = ref p_abFilePath
@@ -116,7 +116,7 @@ fun PathUtil__m_getExtensionWithAbFilePath_1__pO (this : jl, p_abFilePath : jl) 
       end
     )
   end
-fun PathUtil__m_getExtensionWithAbPath_1__pO (this : jl, p_abPath : jl) : jl =
+fun PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath (this : jl, p_abPath : jl) : jl =
   let
     val this = ref this
     val p_abPath = ref p_abPath
@@ -127,7 +127,7 @@ fun PathUtil__m_getExtensionWithAbPath_1__pO (this : jl, p_abPath : jl) : jl =
       end
     )
   end
-fun PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO (this : jl, p_abFilePath : jl) : jl =
+fun PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath (this : jl, p_abFilePath : jl) : jl =
   let
     val this = ref this
     val p_abFilePath = ref p_abFilePath
@@ -138,7 +138,7 @@ fun PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO (this : jl, p_abFilePath
       end
     )
   end
-fun PathUtil__m_getWithoutExtensionWithAbPath_1__pO (this : jl, p_abPath : jl) : jl =
+fun PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath (this : jl, p_abPath : jl) : jl =
   let
     val this = ref this
     val p_abPath = ref p_abPath

@@ -77,7 +77,7 @@ fun BasicGraphicsPipeline__new_1 (p_points : jl) : jl =
       end
     )
   end
-fun BasicGraphicsPipeline__m_setInitMatrix_1__pO (this : jl, p_points : jl) : jl =
+fun BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList (this : jl, p_points : jl) : jl =
   let
     val this = ref this
     val p_points = ref p_points
@@ -141,7 +141,7 @@ fun BasicGraphicsPipeline__m_translate_2__pII (this : jl, p_x : jl, p_y : jl) : 
                         raise JBreak
                       ) else ())
                     ) else (
-                      ignore (jm_add_1__hO (!l_newBasicArrayList, !l_secondPoint));
+                      ignore (jm_add_1__hO__xGPoint (!l_newBasicArrayList, !l_secondPoint));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
@@ -165,7 +165,7 @@ fun BasicGraphicsPipeline__m_translate_2__pII (this : jl, p_x : jl, p_y : jl) : 
       end end end
     )
   end
-fun BasicGraphicsPipeline__m_rotateToAngle_1__pO (this : jl, p_angle : jl) : jl =
+fun BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle (this : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_angle = ref p_angle
@@ -248,12 +248,12 @@ fun BasicGraphicsPipeline__m_rotate_1__pI (this : jl, p_angle : jl) : jl =
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_add_1__hO (!l_newBasicArrayList, !l_point));
+                      ignore (jm_add_1__hO__xGPoint (!l_newBasicArrayList, !l_point));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
                     ) else (
-                      ignore (jm_add_1__hO (!l_newBasicArrayList, !l_secondPoint));
+                      ignore (jm_add_1__hO__xGPoint (!l_newBasicArrayList, !l_secondPoint));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
@@ -333,12 +333,12 @@ fun BasicGraphicsPipeline__m_mirror_1__pI (this : jl, p_width : jl) : jl =
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_add_1__hO (!l_newBasicArrayList, !l_point));
+                      ignore (jm_add_1__hO__xGPoint (!l_newBasicArrayList, !l_point));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())
                     ) else (
-                      ignore (jm_add_1__hO (!l_newBasicArrayList, !l_secondPoint));
+                      ignore (jm_add_1__hO__xGPoint (!l_newBasicArrayList, !l_secondPoint));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())

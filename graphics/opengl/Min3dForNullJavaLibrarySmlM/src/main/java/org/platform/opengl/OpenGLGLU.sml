@@ -79,7 +79,7 @@ fun OpenGLGLU__s_getInstance_0 () : jl =
       (OpenGLGLU__sget_instance ())
     )
   end
-fun OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD (this : jl, p_gl : jl, p_eyeX : jl, p_eyeY : jl, p_eyeZ : jl, p_centerX : jl, p_centerY : jl, p_centerZ : jl, p_upX : jl, p_upY : jl, p_upZ : jl) : jl =
+fun OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float (this : jl, p_gl : jl, p_eyeX : jl, p_eyeY : jl, p_eyeZ : jl, p_centerX : jl, p_centerY : jl, p_centerZ : jl, p_upX : jl, p_upY : jl, p_upZ : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -113,7 +113,7 @@ fun OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD (this : jl, p_gl : jl, p_eyeX : jl, p
       end end end end end end end end end end
     )
   end
-fun OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI (this : jl, p_gl : jl, p_objX : jl, p_objY : jl, p_objZ : jl, p_model : jl, p_modelOffset : jl, p_project : jl, p_projectOffset : jl, p_view : jl, p_viewOffset : jl, p_win : jl, p_winOffset : jl) : jl =
+fun OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int (this : jl, p_gl : jl, p_objX : jl, p_objY : jl, p_objZ : jl, p_model : jl, p_modelOffset : jl, p_project : jl, p_projectOffset : jl, p_view : jl, p_viewOffset : jl, p_win : jl, p_winOffset : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -151,7 +151,7 @@ fun OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI (this : jl, p_gl : jl, p_objX : jl
       end end end end end end end end end end end end
     )
   end
-fun OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI (this : jl, p_gl : jl, p_winX : jl, p_winY : jl, p_winZ : jl, p_model : jl, p_modelOffset : jl, p_project : jl, p_projectOffset : jl, p_view : jl, p_viewOffset : jl, p_obj : jl, p_objOffset : jl) : jl =
+fun OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int (this : jl, p_gl : jl, p_winX : jl, p_winY : jl, p_winZ : jl, p_model : jl, p_modelOffset : jl, p_project : jl, p_projectOffset : jl, p_view : jl, p_viewOffset : jl, p_obj : jl, p_objOffset : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -189,7 +189,7 @@ fun OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI (this : jl, p_gl : jl, p_winX : 
       end end end end end end end end end end end end
     )
   end
-fun OpenGLGLU__m_glFrustumf_7__pODDDDDD (this : jl, p_gl : jl, p_lt : jl, p_rt : jl, p_btm : jl, p_top : jl, p_zNear : jl, p_zFar : jl) : jl =
+fun OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float (this : jl, p_gl : jl, p_lt : jl, p_rt : jl, p_btm : jl, p_top : jl, p_zNear : jl, p_zFar : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

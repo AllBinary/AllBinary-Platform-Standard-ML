@@ -71,7 +71,7 @@ fun SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 () : jl =
       end
     )
   end
-fun SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -87,7 +87,7 @@ fun SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this :
       end
     )
   end
-fun SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
+fun SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
   let
     val this = ref this
     val p_completeMotionGestureInputEvent = ref p_completeMotionGestureInputEvent
@@ -102,7 +102,7 @@ fun SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestu
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_fireEvent_1__hO (PressGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
+            ignore (jm_fireEvent_1__hO__xGameKeyEvent (PressGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

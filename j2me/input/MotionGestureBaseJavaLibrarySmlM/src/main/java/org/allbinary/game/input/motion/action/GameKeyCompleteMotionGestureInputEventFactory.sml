@@ -104,14 +104,14 @@ fun GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0 () : jl =
       (GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON ())
     )
   end
-fun GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO (this : jl, p_gameKeyCompleteMotionGestureInputEvent : jl) : jl =
+fun GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent (this : jl, p_gameKeyCompleteMotionGestureInputEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyCompleteMotionGestureInputEvent = ref p_gameKeyCompleteMotionGestureInputEvent
   in
     (
       let val l_gameKeyCompleteMotionGestureInputEvent = ref (!p_gameKeyCompleteMotionGestureInputEvent) in
-      ignore (jm_add_1__hO (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList (!this), !l_gameKeyCompleteMotionGestureInputEvent));
+      ignore (jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent (GameKeyCompleteMotionGestureInputEventFactory__uget_eventList (!this), !l_gameKeyCompleteMotionGestureInputEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -71,7 +71,7 @@ fun NullCommandListener__new_0 () : jl =
       end
     )
   end
-fun NullCommandListener__m_commandAction_2__pOO (this : jl, p_c : jl, p_d : jl) : jl =
+fun NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable (this : jl, p_c : jl, p_d : jl) : jl =
   let
     val this = ref this
     val p_c = ref p_c

@@ -125,7 +125,7 @@ fun PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 (this : jl) : jl =
       (PathFindingNodeCost__uget_pathFindingNodeCostInfoP (!this))
     )
   end
-fun PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO (this : jl, p_pathFindingNodeCostInfo : jl) : jl =
+fun PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo (this : jl, p_pathFindingNodeCostInfo : jl) : jl =
   let
     val this = ref this
     val p_pathFindingNodeCostInfo = ref p_pathFindingNodeCostInfo
@@ -137,7 +137,7 @@ fun PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO (this : jl, p_pathFi
       end
     )
   end
-fun PathFindingNodeCost__m_compareTo_1__pO (this : jl, p_pathFindingNodeCost : jl) : jl =
+fun PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost (this : jl, p_pathFindingNodeCost : jl) : jl =
   let
     val this = ref this
     val p_pathFindingNodeCost = ref p_pathFindingNodeCost

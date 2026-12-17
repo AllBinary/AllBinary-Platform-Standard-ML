@@ -124,14 +124,14 @@ fun GameConfigurationSingleton__m_getOptionsBasicArrayList_0 (this : jl) : jl =
       (GameConfigurationSingleton__uget_list (!this))
     )
   end
-fun GameConfigurationSingleton__m_add_1__pO (this : jl, p_gameConfiguration : jl) : jl =
+fun GameConfigurationSingleton__m_add_1__pO__xGameConfiguration (this : jl, p_gameConfiguration : jl) : jl =
   let
     val this = ref this
     val p_gameConfiguration = ref p_gameConfiguration
   in
     (
       let val l_gameConfiguration = ref (!p_gameConfiguration) in
-      ignore (jm_add_1__hO (GameConfigurationSingleton__uget_list (!this), !l_gameConfiguration));
+      ignore (jm_add_1__hO__xGameConfiguration (GameConfigurationSingleton__uget_list (!this), !l_gameConfiguration));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

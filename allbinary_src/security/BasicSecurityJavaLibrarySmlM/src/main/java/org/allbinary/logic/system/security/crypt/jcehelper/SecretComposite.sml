@@ -85,14 +85,14 @@ fun SecretComposite__new_3 (p_secretKey : jl, p_cipher : jl, p_key : jl) : jl =
       end
     )
   end
-fun SecretComposite__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
+fun SecretComposite__m_encrypt_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
   in
     (
       let val l_array = ref (!p_array) in
-      l_array := (jm_mutilate_1__hA (!this, !l_array));
+      l_array := (jm_mutilate_1__hA__xbyteA (!this, !l_array));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -100,13 +100,13 @@ fun SecretComposite__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (jm_doFinal_1__hA (SecretComposite__uget_cipher (!this), !l_array))
+          (jm_doFinal_1__hA__xbyteA (SecretComposite__uget_cipher (!this), !l_array))
         )
       )
       end
     )
   end
-fun SecretComposite__m_decrypt_1__pA (this : jl, p_array : jl) : jl =
+fun SecretComposite__m_decrypt_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -117,12 +117,12 @@ fun SecretComposite__m_decrypt_1__pA (this : jl, p_array : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_mutilate_1__hU (!this, jm_doFinal_1__hA (SecretComposite__uget_cipher (!this), !l_array)))
+        (jm_mutilate_1__hU (!this, jm_doFinal_1__hA__xbyteA (SecretComposite__uget_cipher (!this), !l_array)))
       )
       end
     )
   end
-fun SecretComposite__m_mutilate_1__pA (this : jl, p_array : jl) : jl =
+fun SecretComposite__m_mutilate_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -146,7 +146,7 @@ fun SecretComposite__m_mutilate_1__pA (this : jl, p_array : jl) : jl =
                 raise JBreak
               ) else ());
               (if (jlt (!l_value, 0w8) andalso jgt (!l_value, 0w0)) then (
-                l_array := (jm_xorByte_2__hAI (SecretComposite__uget_byteUtil (!this), !l_array, !l_value));
+                l_array := (jm_xorByte_2__hAI__xbyteA_int (SecretComposite__uget_byteUtil (!this), !l_array, !l_value));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

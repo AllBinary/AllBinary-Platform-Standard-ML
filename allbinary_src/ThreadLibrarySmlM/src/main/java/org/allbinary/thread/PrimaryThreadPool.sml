@@ -104,18 +104,18 @@ fun PrimaryThreadPool__new_3 (p_poolName : jl, p_numThreads : jl, p_priority : j
       end
     )
   end
-fun PrimaryThreadPool__m_runTask_1__pO (this : jl, p_task : jl) : jl =
+fun PrimaryThreadPool__m_runTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
   in
     (
       let val l_task = ref (!p_task) in
-      ignore (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil (!this), jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (StringMaker__new_0 (), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_task)), System__s_currentTimeMillis_0 ())), !this, jgetf_ADD_TASK (PrimaryThreadPool__uget_threadPoolStrings (!this))));
+      ignore (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil (!this), jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (StringMaker__new_0 (), jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0 (), !l_task)), System__s_currentTimeMillis_0 ())), !this, jgetf_ADD_TASK (PrimaryThreadPool__uget_threadPoolStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (ThreadPool__m_runTask_1__hO (!this, !l_task));
+        ignore (ThreadPool__m_runTask_1__hO__xRunnable (!this, !l_task));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -125,14 +125,14 @@ fun PrimaryThreadPool__m_runTask_1__pO (this : jl, p_task : jl) : jl =
       end
     )
   end
-fun PrimaryThreadPool__m_startTask_1__pO (this : jl, p_task : jl) : jl =
+fun PrimaryThreadPool__m_startTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
   in
     (
       let val l_task = ref (!p_task) in
-      ignore (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_TASK (PrimaryThreadPool__uget_threadPoolStrings (!this))), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_task))), !this, jgetf_RUN (PrimaryThreadPool__uget_commonStrings (!this))));
+      ignore (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_TASK (PrimaryThreadPool__uget_threadPoolStrings (!this))), jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0 (), !l_task))), !this, jgetf_RUN (PrimaryThreadPool__uget_commonStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -141,14 +141,14 @@ fun PrimaryThreadPool__m_startTask_1__pO (this : jl, p_task : jl) : jl =
       end
     )
   end
-fun PrimaryThreadPool__m_completedTask_1__pO (this : jl, p_task : jl) : jl =
+fun PrimaryThreadPool__m_completedTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
   in
     (
       let val l_task = ref (!p_task) in
-      ignore (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_COMPLETE_TASK (PrimaryThreadPool__uget_threadPoolStrings (!this))), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_task))), !this, jgetf_RUN (PrimaryThreadPool__uget_commonStrings (!this))));
+      ignore (jm_putF_3__hSOS (PrimaryThreadPool__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_COMPLETE_TASK (PrimaryThreadPool__uget_threadPoolStrings (!this))), jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0 (), !l_task))), !this, jgetf_RUN (PrimaryThreadPool__uget_commonStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

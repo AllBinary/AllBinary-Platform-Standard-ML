@@ -65,7 +65,7 @@ fun DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 () : jl =
       end
     )
   end
-fun DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO (this : jl, p_diveBombAI : jl) : jl =
+fun DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI (this : jl, p_diveBombAI : jl) : jl =
   let
     val this = ref this
     val p_diveBombAI = ref p_diveBombAI

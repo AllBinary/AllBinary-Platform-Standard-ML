@@ -57,7 +57,7 @@ fun TrackingEvent__init_1 (this : jl, p_allBinaryLayerInterface : jl) : jl =
       ) else (
         ignore (TrackingEvent__initFields (!this));
         (if ((!l_allBinaryLayerInterface) <> (TrackingEventHandler__s_getInstance_0 ())) then (
-          ignore (jm_setLayerInterface_1__hO (!this, !l_allBinaryLayerInterface));
+          ignore (jm_setLayerInterface_1__hO__xAllBinaryLayer (!this, !l_allBinaryLayerInterface));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -84,14 +84,14 @@ fun TrackingEvent__new_1 (p_allBinaryLayerInterface : jl) : jl =
       end
     )
   end
-fun TrackingEvent__m_init_1__pO (this : jl, p_anyType : jl) : jl =
+fun TrackingEvent__m_init_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
   in
     (
       let val l_anyType = ref (!p_anyType) in
-      ignore (jm_setSource_1__hO (!this, !l_anyType));
+      ignore (jm_setSource_1__hO__xAny (!this, !l_anyType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -108,7 +108,7 @@ fun TrackingEvent__m_getLayerInterface_0 (this : jl) : jl =
       (TrackingEvent__uget_layerInterface (!this))
     )
   end
-fun TrackingEvent__m_setLayerInterface_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -120,7 +120,7 @@ fun TrackingEvent__m_setLayerInterface_1__pO (this : jl, p_layerInterface : jl) 
       end
     )
   end
-fun TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

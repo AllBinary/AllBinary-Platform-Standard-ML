@@ -189,7 +189,7 @@ fun ScrollSelectionForm__s_createForm_6__pSAOIOO (p_title : jl, p_items : jl, p_
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_putF_3__hSOS (!l_logUtil, jgetf_EXCEPTION (!l_commonStrings), !l_logUtil, jgetf_EXCEPTION (!l_commonStrings)));
+              ignore (jm_putF_3__hSOS__xString_LogUtil_String (!l_logUtil, jgetf_EXCEPTION (!l_commonStrings), !l_logUtil, jgetf_EXCEPTION (!l_commonStrings)));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -323,7 +323,7 @@ fun ScrollSelectionForm__new_7 (p_title : jl, p_items : jl, p_formPaintableFacto
       end
     )
   end
-fun ScrollSelectionForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_formType : jl) : jl =
+fun ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType (this : jl, p_rectangle : jl, p_formType : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle
@@ -333,7 +333,7 @@ fun ScrollSelectionForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_formType 
     (jres := (
       let val l_rectangle = ref (!p_rectangle) in
       let val l_formType = ref (!p_formType) in
-      ignore (PaintableForm__m_init_2__hOO (!this, !l_rectangle, !l_formType));
+      ignore (PaintableForm__m_init_2__hOO__xRectangle_FormType (!this, !l_rectangle, !l_formType));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -390,7 +390,7 @@ fun ScrollSelectionForm__m_init_2__pOO (this : jl, p_rectangle : jl, p_formType 
     )) handle JRet => ();
     !jres
   end
-fun ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -414,7 +414,7 @@ fun ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII (this : jl, p_graphics 
       end end end end end end
     )
   end
-fun ScrollSelectionForm__m_paintItemVertical_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -438,7 +438,7 @@ fun ScrollSelectionForm__m_paintItemVertical_5__pOIOII (this : jl, p_graphics : 
       end end end end end end
     )
   end
-fun ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -457,7 +457,7 @@ fun ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII (this : jl, p_graph
       end end end end end
     )
   end
-fun ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -474,7 +474,7 @@ fun ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII (this :
       end end end end
     )
   end
-fun ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -487,11 +487,11 @@ fun ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII (this : j
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      (ji (((!l_dx) + (jm_getDiffX_1__hO (!this, !l_item)))))
+      (ji (((!l_dx) + (jm_getDiffX_1__hO__xABCustomItem (!this, !l_item)))))
       end end end end
     )
   end
-fun ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -504,29 +504,29 @@ fun ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII (th
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      (ji (((!l_dx) + (jm_getDiffX_1__hO (!this, !l_item)))))
+      (ji (((!l_dx) + (jm_getDiffX_1__hO__xABCustomItem (!this, !l_item)))))
       end end end end
     )
   end
-fun ScrollSelectionForm__m_append_1__pO (this : jl, p_item : jl) : jl =
+fun ScrollSelectionForm__m_append_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
   in
     (
       let val l_item = ref (!p_item) in
-      (PaintableForm__m_append_1__hO (!this, !l_item))
+      (PaintableForm__m_append_1__hO__xABCustomItem (!this, !l_item))
       end
     )
   end
-fun ScrollSelectionForm__m_getSelectedItem_1__pO (this : jl, p_point : jl) : jl =
+fun ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint (this : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_point = ref p_point
   in
     (
       let val l_point = ref (!p_point) in
-      let val l_index = ref (jm_getSelectedIndexForPoint_1__hO (!this, !l_point)) in
+      let val l_index = ref (jm_getSelectedIndexForPoint_1__hO__xGPoint (!this, !l_point)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -539,7 +539,7 @@ fun ScrollSelectionForm__m_getSelectedItem_1__pO (this : jl, p_point : jl) : jl 
       end end
     )
   end
-fun ScrollSelectionForm__m_getItemIndex_1__pO (this : jl, p_item : jl) : jl =
+fun ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -553,13 +553,13 @@ fun ScrollSelectionForm__m_getItemIndex_1__pO (this : jl, p_item : jl) : jl =
         0w0
       ) else (
         let val l_index = ref 0w0 in
-        let val jfirst_N84409 = ref true in
+        let val jfirst_N84507 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N84409) then (
+              (if not (!jfirst_N84507) then (
                 l_index := (ji (((!l_index) + 0w1)))
               ) else ());
-              jfirst_N84409 := false;
+              jfirst_N84507 := false;
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
@@ -591,7 +591,7 @@ fun ScrollSelectionForm__m_getStartIndex_0 (this : jl) : jl =
       0w0
     )
   end
-fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (this : jl, p_point : jl) : jl =
+fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint (this : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_point = ref p_point
@@ -656,13 +656,13 @@ fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (this : jl, p_point : 
                                 let val l_height = ref 0w0 in
                                 let val l_diffX = ref 0w0 in
                                 let val l_index = ref (!l_start) in
-                                let val jfirst_N85371 = ref true in
+                                let val jfirst_N85469 = ref true in
                                 ((while true do (
                                     (
-                                      (if not (!jfirst_N85371) then (
+                                      (if not (!jfirst_N85469) then (
                                         l_index := (ji (((!l_index) + 0w1)))
                                       ) else ());
-                                      jfirst_N85371 := false;
+                                      jfirst_N85469 := false;
                                       (if not (jlt (!l_index, !l_size)) then (
                                         raise JBreak
                                       ) else ());
@@ -678,7 +678,7 @@ fun ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (this : jl, p_point : 
                                       (if ((!jexc) <> 0w0) then (
                                         raise JBreak
                                       ) else ());
-                                      l_diffX := (jm_getDx_4__hIOII (ScrollSelectionForm__uget_formTypeItemIndexDx (!this), !l_index, !l_item, !l_dx, !l_dy));
+                                      l_diffX := (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (ScrollSelectionForm__uget_formTypeItemIndexDx (!this), !l_index, !l_item, !l_dx, !l_dy));
                                       (if ((!jexc) <> 0w0) then (
                                         raise JBreak
                                       ) else ());
@@ -847,7 +847,7 @@ fun ScrollSelectionForm__m_processInputKey_1__pI (this : jl, p_gameKeyCode : jl)
     )) handle JRet => ();
     !jres
   end
-fun ScrollSelectionForm__m_isInForm_1__pO (this : jl, p_point : jl) : jl =
+fun ScrollSelectionForm__m_isInForm_1__pO__xGPoint (this : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_point = ref p_point
@@ -855,7 +855,7 @@ fun ScrollSelectionForm__m_isInForm_1__pO (this : jl, p_point : jl) : jl =
     (
       let val l_point = ref (!p_point) in
       if (jm_isInside_6__hUUIIII (ScrollSelectionForm__uget_rectangleCollisionUtil (!this), ScrollSelectionForm__uget_x (!this), ji (((ScrollSelectionForm__uget_y (!this)) - (ScrollSelectionForm__uget_halfBorder (!this)))), ji (((jm_getMaxX_0 (ScrollSelectionForm__uget_rectangle (!this))) + (ScrollSelectionForm__uget_border (!this)))), ji (((jm_getMaxY_0 (ScrollSelectionForm__uget_rectangle (!this))) + (ScrollSelectionForm__uget_border (!this)))), jm_getX_0 (!l_point), jm_getY_0 (!l_point)) <> 0w0) then (
-        ignore (jm_putF_3__hSOS (ScrollSelectionForm__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_point)), ScrollSelectionForm__sget_INSIDE_FORM ())), !this, ScrollSelectionForm__sget_IS_IN_FORM ()));
+        ignore (jm_putF_3__hSOS (ScrollSelectionForm__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_toString_1__hO__xGPoint (StringUtil__s_getInstance_0 (), !l_point)), ScrollSelectionForm__sget_INSIDE_FORM ())), !this, ScrollSelectionForm__sget_IS_IN_FORM ()));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -867,7 +867,7 @@ fun ScrollSelectionForm__m_isInForm_1__pO (this : jl, p_point : jl) : jl =
       end
     )
   end
-fun ScrollSelectionForm__m_paintItem_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -882,7 +882,7 @@ fun ScrollSelectionForm__m_paintItem_5__pOIOII (this : jl, p_graphics : jl, p_in
       let val l_item = ref (!p_item) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (!l_item, !l_graphics, !l_x, !l_y));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (!l_item, !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -903,7 +903,7 @@ fun ScrollSelectionForm__m_paintItem_5__pOIOII (this : jl, p_graphics : jl, p_in
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                (jm_paint_5__hOIOII (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable (!this), !l_graphics, !l_index, !l_item, !l_x, !l_y))
+                (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable (!this), !l_graphics, !l_index, !l_item, !l_x, !l_y))
               )
               end
             )
@@ -915,7 +915,7 @@ fun ScrollSelectionForm__m_paintItem_5__pOIOII (this : jl, p_graphics : jl, p_in
       end end end end end
     )
   end
-fun ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -934,17 +934,17 @@ fun ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII (this : jl, p_graphics 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintUnselected_3__hOII (!l_item, !l_graphics, !l_x, !l_y));
+        ignore (jm_paintUnselected_3__hOII__xGraphics_int_int (!l_item, !l_graphics, !l_x, !l_y));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          (jm_paint_5__hOIOII (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable (!this), !l_graphics, !l_index, !l_item, !l_x, !l_y))
+          (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable (!this), !l_graphics, !l_index, !l_item, !l_x, !l_y))
         )
       )
       end end end end end
     )
   end
-fun ScrollSelectionForm__m_getDiffX_1__pO (this : jl, p_item : jl) : jl =
+fun ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -971,7 +971,7 @@ fun ScrollSelectionForm__m_getDy_0 (this : jl) : jl =
       (ScrollSelectionForm__uget_y (!this))
     )
   end
-fun ScrollSelectionForm__m_setButtonBasicColor_1__pO (this : jl, p_buttonBasicColor : jl) : jl =
+fun ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor (this : jl, p_buttonBasicColor : jl) : jl =
   let
     val this = ref this
     val p_buttonBasicColor = ref p_buttonBasicColor

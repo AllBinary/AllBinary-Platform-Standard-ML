@@ -62,7 +62,7 @@ fun NoZBasicConstantVelocityMovement__init_2 (this : jl, p_basicDecimal : jl, p_
         0w0
       ) else (
         ignore (NoZBasicConstantVelocityMovement__initFields (!this));
-        ignore (jm_setSpeedBasicDecimal_1__hO (!this, !l_basicDecimal));
+        ignore (jm_setSpeedBasicDecimal_1__hO__xBasicDecimal (!this, !l_basicDecimal));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -90,7 +90,7 @@ fun NoZBasicConstantVelocityMovement__new_2 (p_basicDecimal : jl, p_velocityProp
       end
     )
   end
-fun NoZBasicConstantVelocityMovement__m_init_3__pOII (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_speedBasicDecimal = ref p_speedBasicDecimal
@@ -116,7 +116,7 @@ fun NoZBasicConstantVelocityMovement__m_init_3__pOII (this : jl, p_speedBasicDec
       end end end end
     )
   end
-fun NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (this : jl, p_layer : jl, p_radius : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (this : jl, p_layer : jl, p_radius : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -155,7 +155,7 @@ fun NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (this : jl, p
       end end end end end
     )
   end
-fun NoZBasicConstantVelocityMovement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -200,7 +200,7 @@ fun NoZBasicConstantVelocityMovement__m_getVelocityProperties_0 (this : jl) : jl
       (NoZBasicConstantVelocityMovement__uget_velocityProperties (!this))
     )
   end
-fun NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO (this : jl, p_velocityProperties : jl) : jl =
+fun NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties (this : jl, p_velocityProperties : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -212,7 +212,7 @@ fun NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO (this : jl, 
       end
     )
   end
-fun NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO (this : jl, p_speedBasicDecimal : jl) : jl =
+fun NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal (this : jl, p_speedBasicDecimal : jl) : jl =
   let
     val this = ref this
     val p_speedBasicDecimal = ref p_speedBasicDecimal

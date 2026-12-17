@@ -117,14 +117,14 @@ fun UnitRTSFormInput__new_1 (p_groupInterface : jl) : jl =
       end
     )
   end
-fun UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -150,7 +150,7 @@ fun UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBina
       end
     )
   end
-fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
+fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_associatedRtsLayer = ref p_associatedRtsLayer
@@ -166,7 +166,7 @@ fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRt
       let val l_layerManager = ref (!p_layerManager) in
       let val l_item = ref (!p_item) in
       let val l_itemIndex = ref (!p_itemIndex) in
-      ignore (RTSFormInput__m_process_1__hO (!this, !l_layerManager));
+      ignore (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager (!this, !l_layerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -185,7 +185,7 @@ fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRt
               0w0
             ) else (
               (if ((jr_aget (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex)) = (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) then (
-                ignore (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex, jm_getInstance_3__hOOO (!this, !l_layerManager, !l_item, !l_geographicMapCellPosition)));
+                ignore (jr_aset (UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition (!this, !l_layerManager, !l_item, !l_geographicMapCellPosition)));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -207,7 +207,7 @@ fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRt
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
-                ignore (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase (!l_positionedLayer), !l_geographicMapInterface));
+                ignore (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase (!l_positionedLayer), !l_geographicMapInterface));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -225,7 +225,7 @@ fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRt
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_attemptBuild_5__hOOOOI (!this, !l_associatedRtsLayer2, !l_rtsPlayerLayerInterface, !l_layerManager, !l_rtsLayer, !l_itemIndex));
+                    ignore (jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (!this, !l_associatedRtsLayer2, !l_rtsPlayerLayerInterface, !l_layerManager, !l_rtsLayer, !l_itemIndex));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -245,7 +245,7 @@ fun UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRt
     )) handle JRet => ();
     !jres
   end
-fun UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl, p_itemIndex : jl) : jl =
+fun UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_associatedRtsLayer = ref p_associatedRtsLayer
@@ -302,7 +302,7 @@ fun UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this : jl, p_associatedRtsLayer 
                           0w0
                         ) else (
                           (if jle (!l_cost, jm_getTotalMoney_0 (!l_capital)) then (
-                            ignore (jm_construct_1__hO (!l_layerInterface, !l_rtsPlayerLayerInterface));
+                            ignore (jm_construct_1__hO__xRTSPlayerLayerInterface (!l_layerInterface, !l_rtsPlayerLayerInterface));
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ());
@@ -318,11 +318,11 @@ fun UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this : jl, p_associatedRtsLayer 
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ());
-                            ignore (jm_set_2__hOO (AssignWaypointsUtil__s_getInstance_0 (), !l_layerInterface, !l_associatedRtsLayer));
+                            ignore (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (AssignWaypointsUtil__s_getInstance_0 (), !l_layerInterface, !l_associatedRtsLayer));
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ());
-                            ignore (jm_appendAt_2__hOI (!l_layerManager, !l_layerInterface, PlayersSingletonFactory__sget_total ()));
+                            ignore (jm_appendAt_2__hOI__xRTSLayer_int (!l_layerManager, !l_layerInterface, PlayersSingletonFactory__sget_total ()));
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ());
@@ -331,7 +331,7 @@ fun UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this : jl, p_associatedRtsLayer 
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ());
-                            ignore (jm_addUnit_1__hO (!l_advancedPlayerOwnedRTSLayers, !l_layerInterface));
+                            ignore (jm_addUnit_1__hO__xRTSLayer (!l_advancedPlayerOwnedRTSLayers, !l_layerInterface));
                             (if ((!jexc) <> 0w0) then (
                               (jres := 0w0; raise JRet)
                             ) else ());

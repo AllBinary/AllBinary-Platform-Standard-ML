@@ -65,7 +65,7 @@ fun OpenGLVUtilBase__new_0 () : jl =
       end
     )
   end
-fun OpenGLVUtilBase__m_glTexEnvix_4__pOIII (this : jl, p_gl : jl, p_target : jl, p_pname : jl, p_param : jl) : jl =
+fun OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int (this : jl, p_gl : jl, p_target : jl, p_pname : jl, p_param : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -82,7 +82,7 @@ fun OpenGLVUtilBase__m_glTexEnvix_4__pOIII (this : jl, p_gl : jl, p_target : jl,
       end end end end
     )
   end
-fun OpenGLVUtilBase__m_glTexParameterix_4__pOIII (this : jl, p_gl : jl, p_target : jl, p_pname : jl, p_param : jl) : jl =
+fun OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int (this : jl, p_gl : jl, p_target : jl, p_pname : jl, p_param : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -99,7 +99,7 @@ fun OpenGLVUtilBase__m_glTexParameterix_4__pOIII (this : jl, p_gl : jl, p_target
       end end end end
     )
   end
-fun OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ (this : jl, p_gl : jl, p_textureId : jl, p_target : jl, p_generateMipMap : jl) : jl =
+fun OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean (this : jl, p_gl : jl, p_textureId : jl, p_target : jl, p_generateMipMap : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

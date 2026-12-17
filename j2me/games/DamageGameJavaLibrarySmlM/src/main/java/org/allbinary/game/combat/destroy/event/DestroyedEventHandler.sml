@@ -100,7 +100,7 @@ fun DestroyedEventHandler__new_0 () : jl =
       end
     )
   end
-fun DestroyedEventHandler__m_addListener_1__pO (this : jl, p_collidableDestroyableDamageableLayer : jl) : jl =
+fun DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer (this : jl, p_collidableDestroyableDamageableLayer : jl) : jl =
   let
     val this = ref this
     val p_collidableDestroyableDamageableLayer = ref p_collidableDestroyableDamageableLayer
@@ -108,8 +108,8 @@ fun DestroyedEventHandler__m_addListener_1__pO (this : jl, p_collidableDestroyab
   in
     (jres := (
       let val l_collidableDestroyableDamageableLayer = ref (!p_collidableDestroyableDamageableLayer) in
-      (if ((jm_contains_1__hO (DestroyedEventHandler__uget_list (!this), !l_collidableDestroyableDamageableLayer)) = 0w0) then (
-        ignore (jm_add_1__hO (DestroyedEventHandler__uget_list (!this), !l_collidableDestroyableDamageableLayer));
+      (if ((jm_contains_1__hO__xCollidableDestroyableDamageableLayer (DestroyedEventHandler__uget_list (!this), !l_collidableDestroyableDamageableLayer)) = 0w0) then (
+        ignore (jm_add_1__hO__xCollidableDestroyableDamageableLayer (DestroyedEventHandler__uget_list (!this), !l_collidableDestroyableDamageableLayer));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -137,18 +137,18 @@ fun DestroyedEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun DestroyedEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (DestroyedEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (DestroyedEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -158,7 +158,7 @@ fun DestroyedEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInt
       end
     )
   end
-fun DestroyedEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -167,10 +167,10 @@ fun DestroyedEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : j
       let val l_eventObject = ref (!p_eventObject) in
       (
         let val l_index = ref (jm_size_0 (DestroyedEventHandler__uget_list (!this))) in
-        let val jfirst_N74330 = ref true in
+        let val jfirst_N74345 = ref true in
         ((while true do (
             (
-              jfirst_N74330 := false;
+              jfirst_N74345 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -180,7 +180,7 @@ fun DestroyedEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : j
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onDestroyed_1__hO (!l_collidableDestroyableDamageableLayer, !l_eventObject));
+                    ignore (jm_onDestroyed_1__hO__xDestroyedEvent (!l_collidableDestroyableDamageableLayer, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -207,7 +207,7 @@ fun DestroyedEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : j
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -217,7 +217,7 @@ fun DestroyedEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : j
       end
     )
   end
-fun DestroyedEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -227,7 +227,7 @@ fun DestroyedEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_ev
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_destroyedEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onDestroyed_1__hO (!l_destroyedEventListenerInterface, !l_eventObject));
+      ignore (jm_onDestroyed_1__hO__xDestroyedEvent (!l_destroyedEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

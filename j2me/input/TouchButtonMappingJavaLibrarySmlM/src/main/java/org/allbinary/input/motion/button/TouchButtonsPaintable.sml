@@ -87,7 +87,7 @@ fun TouchButtonsPaintable__new_1 (p_basicColor : jl) : jl =
       end
     )
   end
-fun TouchButtonsPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun TouchButtonsPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -105,10 +105,10 @@ fun TouchButtonsPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           let val l_touchButton = ref 0w0 in
           (
             let val l_index = ref (jm_size_0 (!l_list)) in
-            let val jfirst_N68955 = ref true in
+            let val jfirst_N68982 = ref true in
             ((while true do (
                 (
-                  jfirst_N68955 := false;
+                  jfirst_N68982 := false;
                   (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -116,7 +116,7 @@ fun TouchButtonsPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_paint_1__hO (!l_touchButton, !l_graphics));
+                  ignore (jm_paint_1__hO__xGraphics (!l_touchButton, !l_graphics));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -129,10 +129,10 @@ fun TouchButtonsPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           ) else (
             (
               let val l_index = ref (jm_size_0 (!l_list)) in
-              let val jfirst_N69114 = ref true in
+              let val jfirst_N69141 = ref true in
               ((while true do (
                   (
-                    jfirst_N69114 := false;
+                    jfirst_N69141 := false;
                     (if not (jge ((let val jt2 = ji (!l_index - 0w1) in l_index := jt2; jt2 end), 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -140,7 +140,7 @@ fun TouchButtonsPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_paintHint_1__hO (!l_touchButton, !l_graphics));
+                    ignore (jm_paintHint_1__hO__xGraphics (!l_touchButton, !l_graphics));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())

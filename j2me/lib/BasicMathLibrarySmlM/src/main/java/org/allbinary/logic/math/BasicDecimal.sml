@@ -152,7 +152,7 @@ fun BasicDecimal__m_setlong_1__pL (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun BasicDecimal__m_set_1__pO (this : jl, p_bigDecimal : jl) : jl =
+fun BasicDecimal__m_set_1__pO__xBasicDecimal (this : jl, p_bigDecimal : jl) : jl =
   let
     val this = ref this
     val p_bigDecimal = ref p_bigDecimal
@@ -207,7 +207,7 @@ fun BasicDecimal__m_addlong_1__pL (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun BasicDecimal__m_add_1__pO (this : jl, p_bigDecimal : jl) : jl =
+fun BasicDecimal__m_add_1__pO__xBasicDecimal (this : jl, p_bigDecimal : jl) : jl =
   let
     val this = ref this
     val p_bigDecimal = ref p_bigDecimal
@@ -262,7 +262,7 @@ fun BasicDecimal__m_subtractlong_1__pL (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun BasicDecimal__m_subtract_1__pO (this : jl, p_bigDecimal : jl) : jl =
+fun BasicDecimal__m_subtract_1__pO__xBasicDecimal (this : jl, p_bigDecimal : jl) : jl =
   let
     val this = ref this
     val p_bigDecimal = ref p_bigDecimal
@@ -317,7 +317,7 @@ fun BasicDecimal__m_multiplylong_1__pL (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun BasicDecimal__m_multiply_1__pO (this : jl, p_bigDecimal : jl) : jl =
+fun BasicDecimal__m_multiply_1__pO__xBasicDecimal (this : jl, p_bigDecimal : jl) : jl =
   let
     val this = ref this
     val p_bigDecimal = ref p_bigDecimal
@@ -372,7 +372,7 @@ fun BasicDecimal__m_dividelong_1__pL (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun BasicDecimal__m_divide_1__pO (this : jl, p_bigDecimal : jl) : jl =
+fun BasicDecimal__m_divide_1__pO__xBasicDecimal (this : jl, p_bigDecimal : jl) : jl =
   let
     val this = ref this
     val p_bigDecimal = ref p_bigDecimal

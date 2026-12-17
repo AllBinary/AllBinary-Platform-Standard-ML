@@ -433,7 +433,7 @@ fun PCKeyFactory__s_getInstance_0 () : jl =
       (PCKeyFactory__sget_SINGLETON ())
     )
   end
-fun PCKeyFactory__m_isSubmission_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isSubmission_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -448,7 +448,7 @@ fun PCKeyFactory__m_isSubmission_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isDelete_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -463,7 +463,7 @@ fun PCKeyFactory__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isBackSpace_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isBackSpace_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -478,7 +478,7 @@ fun PCKeyFactory__m_isBackSpace_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isUp_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isUp_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -493,7 +493,7 @@ fun PCKeyFactory__m_isUp_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isDown_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isDown_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -508,7 +508,7 @@ fun PCKeyFactory__m_isDown_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isLeft_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isLeft_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -523,7 +523,7 @@ fun PCKeyFactory__m_isLeft_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isRight_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isRight_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -538,7 +538,7 @@ fun PCKeyFactory__m_isRight_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCKeyFactory__m_isEnter_1__pO (this : jl, p_input : jl) : jl =
+fun PCKeyFactory__m_isEnter_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input

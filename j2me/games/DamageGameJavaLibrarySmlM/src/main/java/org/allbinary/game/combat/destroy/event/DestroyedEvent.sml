@@ -60,7 +60,7 @@ fun DestroyedEvent__init_1 (this : jl, p_combatGameCanvas : jl) : jl =
         0w0
       ) else (
         ignore (DestroyedEvent__initFields (!this));
-        ignore (jm_setAllBinaryGameCanvas_1__hO (!this, !l_combatGameCanvas));
+        ignore (jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas (!this, !l_combatGameCanvas));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -102,7 +102,7 @@ fun DestroyedEvent__m_getLayerInterface_0 (this : jl) : jl =
       (DestroyedEvent__uget_allBinaryLayerInterface (!this))
     )
   end
-fun DestroyedEvent__m_setAllBinaryGameCanvas_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -114,7 +114,7 @@ fun DestroyedEvent__m_setAllBinaryGameCanvas_1__pO (this : jl, p_allBinaryGameCa
       end
     )
   end
-fun DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (this : jl, p_allBinaryLayerInterface : jl) : jl =
+fun DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (this : jl, p_allBinaryLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerInterface = ref p_allBinaryLayerInterface

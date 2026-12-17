@@ -86,7 +86,7 @@ fun TileLayerPositionIntoViewPositionUtil__s_init_2__pOO (p_gameCanvasInterface 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setTiledLayer_1__hO (!l_viewPosition, !l_tiledLayer));
+            ignore (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (!l_viewPosition, !l_tiledLayer));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

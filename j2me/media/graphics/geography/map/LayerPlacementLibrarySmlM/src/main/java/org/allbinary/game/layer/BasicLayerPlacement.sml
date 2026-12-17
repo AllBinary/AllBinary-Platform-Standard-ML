@@ -104,7 +104,7 @@ fun BasicLayerPlacement__m_getLayerType_0 (this : jl) : jl =
       (BasicLayerPlacement__uget_layerType (!this))
     )
   end
-fun BasicLayerPlacement__m_setLayerType_1__pO (this : jl, p_layerType : jl) : jl =
+fun BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType (this : jl, p_layerType : jl) : jl =
   let
     val this = ref this
     val p_layerType = ref p_layerType

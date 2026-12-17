@@ -127,7 +127,7 @@ fun BasicGeographicMap__new_9 (p_id : jl, p_name : jl, p_cellTypeIdToGeographicM
       end
     )
   end
-fun BasicGeographicMap__m_getCellPosition_2__pIO (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
@@ -174,7 +174,7 @@ fun BasicGeographicMap__m_getCellPosition_2__pIO (this : jl, p_direction : jl, p
     )) handle JRet => ();
     !jres
   end
-fun BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
@@ -234,7 +234,7 @@ fun BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (this : jl, p_direction 
     )) handle JRet => ();
     !jres
   end
-fun BasicGeographicMap__m_isOfFourDirections_2__pOO (this : jl, p_oldGeographicMapCellPosition : jl, p_newGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_oldGeographicMapCellPosition : jl, p_newGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_oldGeographicMapCellPosition = ref p_oldGeographicMapCellPosition
@@ -255,7 +255,7 @@ fun BasicGeographicMap__m_isOfFourDirections_2__pOO (this : jl, p_oldGeographicM
             (if not (jlt (!l_index, 0w4)) then (
               raise JBreak
             ) else ());
-            (if ((!l_newGeographicMapCellPosition) = (jm_getCellPositionNoThrow_2__hIO (!this, !l_index, !l_oldGeographicMapCellPosition))) then (
+            (if ((!l_newGeographicMapCellPosition) = (jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition (!this, !l_index, !l_oldGeographicMapCellPosition))) then (
               (jres := 0w1; raise JRet)
             ) else ())
           )
@@ -352,7 +352,7 @@ fun BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII (this : jl, p_x : jl
     )) handle JRet => ();
     !jres
   end
-fun BasicGeographicMap__m_isOnMap_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -384,7 +384,7 @@ fun BasicGeographicMap__m_isOnMap_1__pO (this : jl, p_geographicMapCellPosition 
       end end
     )
   end
-fun BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (this : jl, p_x : jl, p_y : jl, p_x2 : jl, p_y2 : jl, p_geographicMapCellPositionList : jl) : jl =
+fun BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList (this : jl, p_x : jl, p_y : jl, p_x2 : jl, p_y2 : jl, p_geographicMapCellPositionList : jl) : jl =
   let
     val this = ref this
     val p_x = ref p_x
@@ -483,7 +483,7 @@ fun BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (this : jl, p_x : j
       end end end end end
     )
   end
-fun BasicGeographicMap__m_getCellPositionsAt_3__pOAA (this : jl, p_layer : jl, p_currentCellPositionArray : jl, p_cellPositionArray : jl) : jl =
+fun BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (this : jl, p_layer : jl, p_currentCellPositionArray : jl, p_cellPositionArray : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer
@@ -579,7 +579,7 @@ fun BasicGeographicMap__m_getCellTypeAtXY_2__pII (this : jl, p_x : jl, p_y : jl)
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_getCellTypeAt_1__hO (!this, !l_cellPosition))
+        (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (!this, !l_cellPosition))
       )
       end end end
     )
@@ -656,14 +656,14 @@ fun BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this : jl, p_cell
       end
     )
   end
-fun BasicGeographicMap__m_getCellTypeAt_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
   in
     (
       let val l_cellPosition = ref (!p_cellPosition) in
-      (SimpleGeographicMap__m_getCellTypeAt_1__hO (!this, !l_cellPosition))
+      (SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition (!this, !l_cellPosition))
       end
     )
   end

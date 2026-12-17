@@ -99,7 +99,7 @@ fun ScreenListenerHandler__s_getInstance_0 () : jl =
       (ScreenListenerHandler__sget_instance ())
     )
   end
-fun ScreenListenerHandler__m_setListener_1__pO (this : jl, p_screenListenerInterface : jl) : jl =
+fun ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface (this : jl, p_screenListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_screenListenerInterface = ref p_screenListenerInterface

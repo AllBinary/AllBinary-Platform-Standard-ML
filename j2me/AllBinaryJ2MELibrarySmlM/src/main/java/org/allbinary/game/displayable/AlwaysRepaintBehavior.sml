@@ -99,7 +99,7 @@ fun AlwaysRepaintBehavior__s_getInstance_0 () : jl =
       (AlwaysRepaintBehavior__sget_instanceC ())
     )
   end
-fun AlwaysRepaintBehavior__m_repaint_1__pO (this : jl, p_canvas : jl) : jl =
+fun AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -139,7 +139,7 @@ fun AlwaysRepaintBehavior__m_repaint_1__pO (this : jl, p_canvas : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun AlwaysRepaintBehavior__m_onChangeRepaint_1__pO (this : jl, p_canvas : jl) : jl =
+fun AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas

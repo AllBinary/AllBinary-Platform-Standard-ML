@@ -316,7 +316,7 @@ fun ResourceUtil__m_getResourceAsStreamAtStart_2__pSI (this : jl, p_resource : j
       end end end
     )
   end
-fun ResourceUtil__m_addResource_2__pSO (this : jl, p_resource : jl, p_value : jl) : jl =
+fun ResourceUtil__m_addResource_2__pSO__xString_Integer (this : jl, p_resource : jl, p_value : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource

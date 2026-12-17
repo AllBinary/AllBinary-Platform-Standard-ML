@@ -348,7 +348,7 @@ fun Health__m_getHealth_0 (this : jl) : jl =
       (Health__uget_health (!this))
     )
   end
-fun Health__m_addListener_1__pO (this : jl, p_healthGraphic : jl) : jl =
+fun Health__m_addListener_1__pO__xHealthListenerInterface (this : jl, p_healthGraphic : jl) : jl =
   let
     val this = ref this
     val p_healthGraphic = ref p_healthGraphic

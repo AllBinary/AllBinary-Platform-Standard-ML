@@ -134,7 +134,7 @@ fun VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0 (this : jl
       (VectorToImageArrayRotationAnimationFactory__uget_angleIncrement (!this))
     )
   end
-fun VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

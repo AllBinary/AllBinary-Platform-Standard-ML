@@ -104,7 +104,7 @@ fun RepaintBehavior__s_getInstance_0 () : jl =
       (RepaintBehavior__sget_instance ())
     )
   end
-fun RepaintBehavior__m_repaint_1__pO (this : jl, p_canvas : jl) : jl =
+fun RepaintBehavior__m_repaint_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -115,7 +115,7 @@ fun RepaintBehavior__m_repaint_1__pO (this : jl, p_canvas : jl) : jl =
       end
     )
   end
-fun RepaintBehavior__m_onChangeRepaint_1__pO (this : jl, p_canvas : jl) : jl =
+fun RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (this : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas

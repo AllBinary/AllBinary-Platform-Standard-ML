@@ -95,7 +95,7 @@ fun CompositeGroup__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun CompositeGroup__m_add_1__pO (this : jl, p_groupInterface : jl) : jl =
+fun CompositeGroup__m_add_1__pO__xGroup (this : jl, p_groupInterface : jl) : jl =
   let
     val this = ref this
     val p_groupInterface = ref p_groupInterface
@@ -134,7 +134,7 @@ fun CompositeGroup__m_add_1__pO (this : jl, p_groupInterface : jl) : jl =
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_add_1__hO (CompositeGroup__uget_list (!this), !l_groupInterface));
+                      ignore (jm_add_1__hO__xGroup (CompositeGroup__uget_list (!this), !l_groupInterface));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
@@ -153,14 +153,14 @@ fun CompositeGroup__m_add_1__pO (this : jl, p_groupInterface : jl) : jl =
       end end
     )
   end
-fun CompositeGroup__m_isInGroup_1__pO (this : jl, p_groupInterface : jl) : jl =
+fun CompositeGroup__m_isInGroup_1__pO__xGroup (this : jl, p_groupInterface : jl) : jl =
   let
     val this = ref this
     val p_groupInterface = ref p_groupInterface
   in
     (
       let val l_groupInterface = ref (!p_groupInterface) in
-      if (jm_contains_1__hO (CompositeGroup__uget_list (!this), !l_groupInterface) <> 0w0) then (
+      if (jm_contains_1__hO__xGroup (CompositeGroup__uget_list (!this), !l_groupInterface) <> 0w0) then (
         0w1
       ) else (
         0w0

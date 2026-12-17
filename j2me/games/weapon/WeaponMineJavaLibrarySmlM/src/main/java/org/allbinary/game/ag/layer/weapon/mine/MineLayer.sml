@@ -111,7 +111,7 @@ fun MineLayer__m_initXYZ_3__pIII (this : jl, p_x : jl, p_y : jl, p_z : jl) : jl 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addListener_1__hO (MineLayer__uget_viewPositionEventHandler (!this), !this));
+        ignore (jm_addListener_1__hO__xAllBinaryLayer (MineLayer__uget_viewPositionEventHandler (!this), !this));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

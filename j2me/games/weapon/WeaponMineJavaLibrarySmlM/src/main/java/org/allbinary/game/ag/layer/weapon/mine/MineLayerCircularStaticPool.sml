@@ -96,7 +96,7 @@ fun MineLayerCircularStaticPool__s_init_1__pO (p_viewPositionFactoryInterface : 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_initAllBinaryLayerCircularPool_2__hOI (MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL (), MineLayerFactory__new_1 (!l_viewPositionFactoryInterface), 0w20));
+        ignore (jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int (MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL (), MineLayerFactory__new_1 (!l_viewPositionFactoryInterface), 0w20));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

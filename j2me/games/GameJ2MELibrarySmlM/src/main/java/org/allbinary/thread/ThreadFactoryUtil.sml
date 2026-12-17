@@ -99,29 +99,29 @@ fun ThreadFactoryUtil__s_getInstance_0 () : jl =
       (ThreadFactoryUtil__sget_instance ())
     )
   end
-fun ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO (this : jl, p_runnable : jl) : jl =
+fun ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable
   in
     (
       let val l_runnable = ref (!p_runnable) in
-      (jm_getInstanceType_2__hOI (!this, !l_runnable, jm_getType_0 (!l_runnable)))
+      (jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int (!this, !l_runnable, jm_getType_0 (!l_runnable)))
       end
     )
   end
-fun ThreadFactoryUtil__m_getInstanceForRunnable_1__pO (this : jl, p_runnable : jl) : jl =
+fun ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable
   in
     (
       let val l_runnable = ref (!p_runnable) in
-      (jm_getInstanceType_2__hOI (!this, !l_runnable, jm_getType_0 (!l_runnable)))
+      (jm_getInstanceType_2__hOI__xABRunnable_int (!this, !l_runnable, jm_getType_0 (!l_runnable)))
       end
     )
   end
-fun ThreadFactoryUtil__m_getInstanceType_2__pOI (this : jl, p_runnable : jl, p_type : jl) : jl =
+fun ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int (this : jl, p_runnable : jl, p_type : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable
@@ -141,7 +141,7 @@ fun ThreadFactoryUtil__m_getInstanceType_2__pOI (this : jl, p_runnable : jl, p_t
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_runnable))), !this, jgetf_CONSTRUCTOR (!l_commonStrings)));
+            ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0 (), !l_runnable))), !this, jgetf_CONSTRUCTOR (!l_commonStrings)));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -149,13 +149,13 @@ fun ThreadFactoryUtil__m_getInstanceType_2__pOI (this : jl, p_runnable : jl, p_t
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_runTask_1__hO (!l_primaryThreadPool, !l_demoGameSingleThreadStartRunnable));
+            ignore (jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable (!l_primaryThreadPool, !l_demoGameSingleThreadStartRunnable));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
             end end
           ) else (
-            ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_runnable))), !this, jgetf_CONSTRUCTOR (!l_commonStrings)));
+            ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable (StringUtil__s_getInstance_0 (), !l_runnable))), !this, jgetf_CONSTRUCTOR (!l_commonStrings)));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -163,7 +163,7 @@ fun ThreadFactoryUtil__m_getInstanceType_2__pOI (this : jl, p_runnable : jl, p_t
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_runTask_1__hO (!l_primaryThreadPool, !l_runnable));
+            ignore (jm_runTask_1__hO__xRunnable (!l_primaryThreadPool, !l_runnable));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -187,7 +187,7 @@ fun ThreadFactoryUtil__m_getInstanceType_2__pOI (this : jl, p_runnable : jl, p_t
     )) handle JRet => ();
     !jres
   end
-fun ThreadFactoryUtil__m_start_1__pO (this : jl, p_thread : jl) : jl =
+fun ThreadFactoryUtil__m_start_1__pO__xThread (this : jl, p_thread : jl) : jl =
   let
     val this = ref this
     val p_thread = ref p_thread

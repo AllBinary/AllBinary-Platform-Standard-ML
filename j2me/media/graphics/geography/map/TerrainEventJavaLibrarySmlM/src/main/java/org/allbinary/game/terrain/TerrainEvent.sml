@@ -118,7 +118,7 @@ fun TerrainEvent__m_getBasicTerrainInfo_0 (this : jl) : jl =
       (TerrainEvent__uget_basicTerrainInfo (!this))
     )
   end
-fun TerrainEvent__m_setBasicTerrainInfo_1__pO (this : jl, p_basicTerrainInfo : jl) : jl =
+fun TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo (this : jl, p_basicTerrainInfo : jl) : jl =
   let
     val this = ref this
     val p_basicTerrainInfo = ref p_basicTerrainInfo
@@ -130,7 +130,7 @@ fun TerrainEvent__m_setBasicTerrainInfo_1__pO (this : jl, p_basicTerrainInfo : j
       end
     )
   end
-fun TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO (this : jl, p_basicTerrainInfo : jl) : jl =
+fun TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo (this : jl, p_basicTerrainInfo : jl) : jl =
   let
     val this = ref this
     val p_basicTerrainInfo = ref p_basicTerrainInfo

@@ -140,7 +140,7 @@ fun OpenGLUtil__s_getInstance_0 () : jl =
       (OpenGLUtil__sget_instance ())
     )
   end
-fun OpenGLUtil__m_onSurfaceCreated_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -178,7 +178,7 @@ fun OpenGLUtil__m_onSurfaceCreated_1__pO (this : jl, p_gl : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun OpenGLUtil__m_onSurfaceCreated_2__pOO (this : jl, p_gl : jl, p_loadTextures : jl) : jl =
+fun OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures (this : jl, p_gl : jl, p_loadTextures : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -190,11 +190,11 @@ fun OpenGLUtil__m_onSurfaceCreated_2__pOO (this : jl, p_gl : jl, p_loadTextures 
       let val l_loadTextures = ref (!p_loadTextures) in
       ((while true do (
           (
-            ignore (jm_load_1__hO (!l_loadTextures, !l_gl));
+            ignore (jm_load_1__hO__xGL10 (!l_loadTextures, !l_gl));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_logError_1__hO (OpenGLLogUtil__s_getInstance_0 (), !l_gl));
+            ignore (jm_logError_1__hO__xGL10 (OpenGLLogUtil__s_getInstance_0 (), !l_gl));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -219,7 +219,7 @@ fun OpenGLUtil__m_onSurfaceCreated_2__pOO (this : jl, p_gl : jl, p_loadTextures 
     )) handle JRet => ();
     !jres
   end
-fun OpenGLUtil__m_onSurfaceChanged_2__pOO (this : jl, p_gl : jl, p_graphics : jl) : jl =
+fun OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics (this : jl, p_gl : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -244,11 +244,11 @@ fun OpenGLUtil__m_onSurfaceChanged_2__pOO (this : jl, p_gl : jl, p_graphics : jl
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_update_1__hO (!l_progressCanvas, !l_graphics));
+          ignore (jm_update_1__hO__xOpenGLESGraphics (!l_progressCanvas, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_update_1__hO (OpenGLImageCacheFactory__s_getInstance_0 (), !l_gl));
+            ignore (jm_update_1__hO__xGL10 (OpenGLImageCacheFactory__s_getInstance_0 (), !l_gl));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -256,7 +256,7 @@ fun OpenGLUtil__m_onSurfaceChanged_2__pOO (this : jl, p_gl : jl, p_graphics : jl
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_set_1__hO (!this, !l_gl));
+                ignore (jm_set_1__hO__xGL10 (!this, !l_gl));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -272,19 +272,19 @@ fun OpenGLUtil__m_onSurfaceChanged_2__pOO (this : jl, p_gl : jl, p_graphics : jl
     )) handle JRet => ();
     !jres
   end
-fun OpenGLUtil__m_addImage_1__pO (this : jl, p_image : jl) : jl =
+fun OpenGLUtil__m_addImage_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
   in
     (
       let val l_image = ref (!p_image) in
-      let val l_encapsulateImage = ref (jm_encapsulate_1__hO (OpenGLUtil__uget_preResourceImageUtil (!this), !l_image)) in
+      let val l_encapsulateImage = ref (jm_encapsulate_1__hO__xImage (OpenGLUtil__uget_preResourceImageUtil (!this), !l_image)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         if ((!l_encapsulateImage) <> (!l_image)) then (
-          ignore (jm_add_1__hO (OpenGLUtil__uget_list (!this), !l_encapsulateImage));
+          ignore (jm_add_1__hO__xImage (OpenGLUtil__uget_list (!this), !l_encapsulateImage));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -310,7 +310,7 @@ fun OpenGLUtil__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun OpenGLUtil__m_addRunnable_1__pO (this : jl, p_runnable : jl) : jl =
+fun OpenGLUtil__m_addRunnable_1__pO__xRunnable (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable
@@ -318,8 +318,8 @@ fun OpenGLUtil__m_addRunnable_1__pO (this : jl, p_runnable : jl) : jl =
   in
     (jres := (
       let val l_runnable = ref (!p_runnable) in
-      (if ((jm_contains_1__hO (OpenGLUtil__uget_runnableList (!this), !l_runnable)) = 0w0) then (
-        ignore (jm_add_1__hO (OpenGLUtil__uget_runnableList (!this), !l_runnable));
+      (if ((jm_contains_1__hO__xRunnable (OpenGLUtil__uget_runnableList (!this), !l_runnable)) = 0w0) then (
+        ignore (jm_add_1__hO__xRunnable (OpenGLUtil__uget_runnableList (!this), !l_runnable));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -345,13 +345,13 @@ fun OpenGLUtil__m_processRunnables_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N88818 = ref true in
+          let val jfirst_N88931 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N88818) then (
+                (if not (!jfirst_N88931) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N88818 := false;
+                jfirst_N88931 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -381,7 +381,7 @@ fun OpenGLUtil__m_processRunnables_0 (this : jl) : jl =
       end end
     )
   end
-fun OpenGLUtil__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLUtil__m_set_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -395,13 +395,13 @@ fun OpenGLUtil__m_set_1__pO (this : jl, p_gl : jl) : jl =
         let val l_image = ref 0w0 in
         (
           let val l_index2 = ref 0w0 in
-          let val jfirst_N89117 = ref true in
+          let val jfirst_N89230 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N89117) then (
+                (if not (!jfirst_N89230) then (
                   l_index2 := (ji (((!l_index2) + 0w1)))
                 ) else ());
-                jfirst_N89117 := false;
+                jfirst_N89230 := false;
                 (if not (jlt (!l_index2, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -409,7 +409,7 @@ fun OpenGLUtil__m_set_1__pO (this : jl, p_gl : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_set_1__hO (!l_image, !l_gl));
+                ignore (jm_set_1__hO__xGL10 (!l_image, !l_gl));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

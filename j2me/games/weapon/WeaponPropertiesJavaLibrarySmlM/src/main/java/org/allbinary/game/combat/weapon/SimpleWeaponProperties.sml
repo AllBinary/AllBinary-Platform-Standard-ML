@@ -66,7 +66,7 @@ fun SimpleWeaponProperties__new_0 () : jl =
       end
     )
   end
-fun SimpleWeaponProperties__m_set_1__pO (this : jl, p_simpleWeaponProperties : jl) : jl =
+fun SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties (this : jl, p_simpleWeaponProperties : jl) : jl =
   let
     val this = ref this
     val p_simpleWeaponProperties = ref p_simpleWeaponProperties

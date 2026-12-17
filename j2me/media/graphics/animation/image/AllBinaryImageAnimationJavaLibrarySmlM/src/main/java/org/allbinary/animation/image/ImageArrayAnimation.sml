@@ -67,7 +67,7 @@ fun ImageArrayAnimation__init_2 (this : jl, p_imageArray : jl, p_animationBehavi
         0w0
       ) else (
         ignore (ImageArrayAnimation__initFields (!this));
-        ignore (jm_setImageArray_1__hA (!this, !l_imageArray));
+        ignore (jm_setImageArray_1__hA__xImageA (!this, !l_imageArray));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -160,7 +160,7 @@ fun ImageArrayAnimation__m_getSize_0 (this : jl) : jl =
       (ImageArrayAnimation__uget_totalFrames (!this))
     )
   end
-fun ImageArrayAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun ImageArrayAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -198,7 +198,7 @@ fun ImageArrayAnimation__m_getImageArray_0 (this : jl) : jl =
       (ImageArrayAnimation__uget_imageArray (!this))
     )
   end
-fun ImageArrayAnimation__m_setImageArray_1__pA (this : jl, p_imageArray : jl) : jl =
+fun ImageArrayAnimation__m_setImageArray_1__pA__xImageA (this : jl, p_imageArray : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray
@@ -216,7 +216,7 @@ fun ImageArrayAnimation__m_setImageArray_1__pA (this : jl, p_imageArray : jl) : 
       end
     )
   end
-fun ImageArrayAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

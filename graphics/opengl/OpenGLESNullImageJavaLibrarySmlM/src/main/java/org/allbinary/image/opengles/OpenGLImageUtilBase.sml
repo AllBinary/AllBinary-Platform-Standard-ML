@@ -65,7 +65,7 @@ fun OpenGLImageUtilBase__new_0 () : jl =
       end
     )
   end
-fun OpenGLImageUtilBase__m_paint_3__pOOI (this : jl, p_alphaBitmap : jl, p_originalBitmap : jl, p_index : jl) : jl =
+fun OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int (this : jl, p_alphaBitmap : jl, p_originalBitmap : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_alphaBitmap = ref p_alphaBitmap
@@ -85,7 +85,7 @@ fun OpenGLImageUtilBase__m_paint_3__pOOI (this : jl, p_alphaBitmap : jl, p_origi
       end end end
     )
   end
-fun OpenGLImageUtilBase__m_paint_4__pOOIO (this : jl, p_colorBitmap : jl, p_originalBitmap : jl, p_alpha : jl, p_basicColor : jl) : jl =
+fun OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor (this : jl, p_colorBitmap : jl, p_originalBitmap : jl, p_alpha : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_colorBitmap = ref p_colorBitmap
@@ -123,7 +123,7 @@ fun OpenGLImageUtilBase__m_createImage_1__pS (this : jl, p_name : jl) : jl =
       end
     )
   end
-fun OpenGLImageUtilBase__m_createImageFromInputStream_1__pO (this : jl, p_inputStream : jl) : jl =
+fun OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream (this : jl, p_inputStream : jl) : jl =
   let
     val this = ref this
     val p_inputStream = ref p_inputStream

@@ -92,7 +92,7 @@ fun OpenGLESGL11ExtImage__new_3 (p_image : jl, p_bitmapFactory : jl, p_textureFa
       end
     )
   end
-fun OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChangeEvent : jl) : jl =
+fun OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEvent = ref p_displayChangeEvent
@@ -131,7 +131,7 @@ fun OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChan
     )) handle JRet => ();
     !jres
   end
-fun OpenGLESGL11ExtImage__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLESGL11ExtImage__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -144,7 +144,7 @@ fun OpenGLESGL11ExtImage__m_set_1__pO (this : jl, p_gl : jl) : jl =
         0w0
       ) else (
         let val l_gl11 = ref (!l_gl) in
-        (if (OpenGLESImage__m_initTexture_1__hO (!this, !l_gl11) <> 0w0) then (
+        (if (OpenGLESImage__m_initTexture_1__hO__xGL11 (!this, !l_gl11) <> 0w0) then (
           ignore (jm_load_6__hOIIOIZ (OpenGLESGL11ExtImage__uget_textureFactory (!this), !l_gl11, GL10__sget_GL_TEXTURE_2D (), 0w0, !this, 0w0, 0w1));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
@@ -169,7 +169,7 @@ fun OpenGLESGL11ExtImage__m_set_1__pO (this : jl, p_gl : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun OpenGLESGL11ExtImage__m_draw_4__pOIII (this : jl, p_gl : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int (this : jl, p_gl : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

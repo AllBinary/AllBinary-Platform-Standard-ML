@@ -210,7 +210,7 @@ fun SVGAsJSONSimpleLoader__m_load_1__pS (this : jl, p_svgAsJson : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              let val l_svg = ref (if ((!l_svgValue) = 0w0) then (!l_root) else (jm_asObject_2__hOS (!this, !l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG (!this)))) in
+              let val l_svg = ref (if ((!l_svgValue) = 0w0) then (!l_root) else (jm_asObject_2__hOS__xAny_String (!this, !l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG (!this)))) in
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -225,13 +225,13 @@ fun SVGAsJSONSimpleLoader__m_load_1__pS (this : jl, p_svgAsJson : jl) : jl =
               let val l_size = ref (jr_alen (!l_objectArray)) in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N70533 = ref true in
+                let val jfirst_N71140 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N70533) then (
+                      (if not (!jfirst_N71140) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N70533 := false;
+                      jfirst_N71140 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -271,7 +271,7 @@ fun SVGAsJSONSimpleLoader__m_load_1__pS (this : jl, p_svgAsJson : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              (jres := (jm_toPoints_1__hO (!this, !l_pointVector)); raise JRet)
+              (jres := (jm_toPoints_1__hO__xBasicArrayList (!this, !l_pointVector)); raise JRet)
               end end end end end end
             )
           )) handle JBreak => ());
@@ -294,7 +294,7 @@ fun SVGAsJSONSimpleLoader__m_load_1__pS (this : jl, p_svgAsJson : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this : jl, p_pointVector : jl, p_value : jl, p_shapeType : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType (this : jl, p_pointVector : jl, p_value : jl, p_shapeType : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -314,13 +314,13 @@ fun SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this : jl, p_pointVector : jl, p
         ) else ());
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N71428 = ref true in
+          let val jfirst_N72035 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N71428) then (
+                (if not (!jfirst_N72035) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N71428 := false;
+                jfirst_N72035 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -337,7 +337,7 @@ fun SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this : jl, p_pointVector : jl, p
         ) else ())
         end end
       ) else (
-        ignore (jm_addShape_3__hOOO (!this, !l_pointVector, !l_value, !l_shapeType));
+        ignore (jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType (!this, !l_pointVector, !l_value, !l_shapeType));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -347,7 +347,7 @@ fun SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this : jl, p_pointVector : jl, p
     )) handle JRet => ();
     !jres
   end
-fun SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this : jl, p_pointVector : jl, p_value : jl, p_shapeType : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType (this : jl, p_pointVector : jl, p_value : jl, p_shapeType : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -359,23 +359,23 @@ fun SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this : jl, p_pointVector : jl, p_
       let val l_pointVector = ref (!p_pointVector) in
       let val l_value = ref (!p_value) in
       let val l_shapeType = ref (!p_shapeType) in
-      let val l_shape = ref (jm_asObject_2__hOS (!this, !l_value, jm_getName_0 (!l_shapeType))) in
+      let val l_shape = ref (jm_asObject_2__hOS__xAny_String (!this, !l_value, jm_getName_0 (!l_shapeType))) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (if ((!l_shapeType) = (jgetf_LINE (SVGAsJSONSimpleLoader__uget_shapeTypeFactory (!this)))) then (
-          ignore (jm_addLine_2__hOO (!this, !l_pointVector, !l_shape));
+          ignore (jm_addLine_2__hOO__xBasicArrayList_JSONObject (!this, !l_pointVector, !l_shape));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
           (if ((!l_shapeType) = (jgetf_CIRCLE (SVGAsJSONSimpleLoader__uget_shapeTypeFactory (!this)))) then (
-            ignore (jm_addCircle_2__hOO (!this, !l_pointVector, !l_shape));
+            ignore (jm_addCircle_2__hOO__xBasicArrayList_JSONObject (!this, !l_pointVector, !l_shape));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
           ) else (
-            ignore (jm_addRectangle_2__hOO (!this, !l_pointVector, !l_shape));
+            ignore (jm_addRectangle_2__hOO__xBasicArrayList_JSONObject (!this, !l_pointVector, !l_shape));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -387,7 +387,7 @@ fun SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this : jl, p_pointVector : jl, p_
     )) handle JRet => ();
     !jres
   end
-fun SVGAsJSONSimpleLoader__m_addLine_2__pOO (this : jl, p_pointVector : jl, p_line : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject (this : jl, p_pointVector : jl, p_line : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -396,15 +396,15 @@ fun SVGAsJSONSimpleLoader__m_addLine_2__pOO (this : jl, p_pointVector : jl, p_li
     (
       let val l_pointVector = ref (!p_pointVector) in
       let val l_line = ref (!p_line) in
-      ignore (jm_addPoint_3__hOII (!this, !l_pointVector, jm_readInt_2__hOS (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_X1 (!this)), jm_readInt_2__hOS (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1 (!this))));
+      ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, jm_readInt_2__hOS__xJSONObject_String (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_X1 (!this)), jm_readInt_2__hOS__xJSONObject_String (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1 (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addPoint_3__hOII (!this, !l_pointVector, jm_readInt_2__hOS (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_X2 (!this)), jm_readInt_2__hOS (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2 (!this))));
+        ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, jm_readInt_2__hOS__xJSONObject_String (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_X2 (!this)), jm_readInt_2__hOS__xJSONObject_String (!this, !l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2 (!this))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addSeparator_1__hO (!this, !l_pointVector));
+          ignore (jm_addSeparator_1__hO__xBasicArrayList (!this, !l_pointVector));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -415,7 +415,7 @@ fun SVGAsJSONSimpleLoader__m_addLine_2__pOO (this : jl, p_pointVector : jl, p_li
       end end
     )
   end
-fun SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this : jl, p_pointVector : jl, p_circle : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject (this : jl, p_pointVector : jl, p_circle : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -424,27 +424,27 @@ fun SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this : jl, p_pointVector : jl, p_
     (
       let val l_pointVector = ref (!p_pointVector) in
       let val l_circle = ref (!p_circle) in
-      let val l_cx = ref (jm_readInt_2__hOS (!this, !l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX (!this))) in
+      let val l_cx = ref (jm_readInt_2__hOS__xJSONObject_String (!this, !l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX (!this))) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_cy = ref (jm_readInt_2__hOS (!this, !l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY (!this))) in
+        let val l_cy = ref (jm_readInt_2__hOS__xJSONObject_String (!this, !l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY (!this))) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_radius = ref (jm_readInt_2__hOS (!this, !l_circle, SVGAsJSONSimpleLoader__uget_KEY_R (!this))) in
+          let val l_radius = ref (jm_readInt_2__hOS__xJSONObject_String (!this, !l_circle, SVGAsJSONSimpleLoader__uget_KEY_R (!this))) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N72520 = ref true in
+              let val jfirst_N73127 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N72520) then (
+                    (if not (!jfirst_N73127) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N72520 := false;
+                    jfirst_N73127 := false;
                     (if not (jle (!l_index, SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS (!this))) then (
                       raise JBreak
                     ) else ());
@@ -457,7 +457,7 @@ fun SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this : jl, p_pointVector : jl, p_
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_addPoint_3__hOII (!this, !l_pointVector, !l_x, !l_y));
+                    ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, !l_x, !l_y));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -469,7 +469,7 @@ fun SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this : jl, p_pointVector : jl, p_
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_addSeparator_1__hO (!this, !l_pointVector));
+              ignore (jm_addSeparator_1__hO__xBasicArrayList (!this, !l_pointVector));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -484,7 +484,7 @@ fun SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this : jl, p_pointVector : jl, p_
       end end end
     )
   end
-fun SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (this : jl, p_pointVector : jl, p_rectangle : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject (this : jl, p_pointVector : jl, p_rectangle : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -493,43 +493,43 @@ fun SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (this : jl, p_pointVector : jl,
     (
       let val l_pointVector = ref (!p_pointVector) in
       let val l_rectangle = ref (!p_rectangle) in
-      let val l_x = ref (jm_readInt_3__hOSI (!this, !l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X (!this), 0w0)) in
+      let val l_x = ref (jm_readInt_3__hOSI__xJSONObject_String_int (!this, !l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X (!this), 0w0)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_y = ref (jm_readInt_3__hOSI (!this, !l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y (!this), 0w0)) in
+        let val l_y = ref (jm_readInt_3__hOSI__xJSONObject_String_int (!this, !l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y (!this), 0w0)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_width = ref (jm_readInt_2__hOS (!this, !l_rectangle, jgetf_WIDTH (SVGAsJSONSimpleLoader__uget_graphicsStrings (!this)))) in
+          let val l_width = ref (jm_readInt_2__hOS__xJSONObject_String (!this, !l_rectangle, jgetf_WIDTH (SVGAsJSONSimpleLoader__uget_graphicsStrings (!this)))) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            let val l_height = ref (jm_readInt_2__hOS (!this, !l_rectangle, jgetf_HEIGHT (SVGAsJSONSimpleLoader__uget_graphicsStrings (!this)))) in
+            let val l_height = ref (jm_readInt_2__hOS__xJSONObject_String (!this, !l_rectangle, jgetf_HEIGHT (SVGAsJSONSimpleLoader__uget_graphicsStrings (!this)))) in
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_addPoint_3__hOII (!this, !l_pointVector, !l_x, !l_y));
+              ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, !l_x, !l_y));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_addPoint_3__hOII (!this, !l_pointVector, ji (((!l_x) + (!l_width))), !l_y));
+                ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, ji (((!l_x) + (!l_width))), !l_y));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_addPoint_3__hOII (!this, !l_pointVector, ji (((!l_x) + (!l_width))), ji (((!l_y) + (!l_height)))));
+                  ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, ji (((!l_x) + (!l_width))), ji (((!l_y) + (!l_height)))));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_addPoint_3__hOII (!this, !l_pointVector, !l_x, ji (((!l_y) + (!l_height)))));
+                    ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, !l_x, ji (((!l_y) + (!l_height)))));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_addPoint_3__hOII (!this, !l_pointVector, !l_x, !l_y));
+                      ignore (jm_addPoint_3__hOII__xBasicArrayList_int_int (!this, !l_pointVector, !l_x, !l_y));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (
-                        ignore (jm_addSeparator_1__hO (!this, !l_pointVector));
+                        ignore (jm_addSeparator_1__hO__xBasicArrayList (!this, !l_pointVector));
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
@@ -550,7 +550,7 @@ fun SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (this : jl, p_pointVector : jl,
       end end end
     )
   end
-fun SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this : jl, p_pointVector : jl, p_x : jl, p_y : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int (this : jl, p_pointVector : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -561,7 +561,7 @@ fun SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this : jl, p_pointVector : jl, p_
       let val l_pointVector = ref (!p_pointVector) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_add_1__hA (!l_pointVector, jr_arrayOf [!l_x, !l_y]));
+      ignore (jm_add_1__hA__xintA (!l_pointVector, jr_arrayOf [!l_x, !l_y]));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -570,14 +570,14 @@ fun SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this : jl, p_pointVector : jl, p_
       end end end
     )
   end
-fun SVGAsJSONSimpleLoader__m_addSeparator_1__pO (this : jl, p_pointVector : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList (this : jl, p_pointVector : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
   in
     (
       let val l_pointVector = ref (!p_pointVector) in
-      ignore (jm_add_1__hA (!l_pointVector, jr_arrayOf [jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR (!this), 0w0), jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR (!this), 0w1)]));
+      ignore (jm_add_1__hA__xintA (!l_pointVector, jr_arrayOf [jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR (!this), 0w0), jr_aget (SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR (!this), 0w1)]));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -586,7 +586,7 @@ fun SVGAsJSONSimpleLoader__m_addSeparator_1__pO (this : jl, p_pointVector : jl) 
       end
     )
   end
-fun SVGAsJSONSimpleLoader__m_readInt_2__pOS (this : jl, p_anyType : jl, p_key : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String (this : jl, p_anyType : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -606,13 +606,13 @@ fun SVGAsJSONSimpleLoader__m_readInt_2__pOS (this : jl, p_anyType : jl, p_key : 
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        (jm_toInt_2__hOS (!this, !l_value, !l_key))
+        (jm_toInt_2__hOS__xAny_String (!this, !l_value, !l_key))
       )
       end end end
     )) handle JRet => ();
     !jres
   end
-fun SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this : jl, p_anyType : jl, p_key : jl, p_defaultValue : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int (this : jl, p_anyType : jl, p_key : jl, p_defaultValue : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -631,7 +631,7 @@ fun SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this : jl, p_anyType : jl, p_key :
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              (jres := (jm_toInt_2__hOS (!this, !l_value, !l_key)); raise JRet)
+              (jres := (jm_toInt_2__hOS__xAny_String (!this, !l_value, !l_key)); raise JRet)
               end
             ) else ());
             raise JBreak
@@ -655,7 +655,7 @@ fun SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this : jl, p_anyType : jl, p_key :
     )) handle JRet => ();
     !jres
   end
-fun SVGAsJSONSimpleLoader__m_toInt_2__pOS (this : jl, p_value : jl, p_key : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String (this : jl, p_value : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_value = ref p_value
@@ -668,7 +668,7 @@ fun SVGAsJSONSimpleLoader__m_toInt_2__pOS (this : jl, p_value : jl, p_key : jl) 
         (ji (Math__s_round_1 (jm_doubleValue_0 (!l_value))))
       ) else (
         if jisa (jclass (!l_value), jcid_String) then (
-          (ji (Math__s_round_1 (Double__s_parseDouble_1__hO (!l_value))))
+          (ji (Math__s_round_1 (Double__s_parseDouble_1__hO__xString (!l_value))))
         ) else (
           ignore (jthrow (IllegalArgumentException__new_1 (jr_concat (SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX (!this), !l_key))));
           if ((!jexc) <> 0w0) then (
@@ -681,7 +681,7 @@ fun SVGAsJSONSimpleLoader__m_toInt_2__pOS (this : jl, p_value : jl, p_key : jl) 
       end end
     )
   end
-fun SVGAsJSONSimpleLoader__m_asObject_2__pOS (this : jl, p_value : jl, p_name : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String (this : jl, p_value : jl, p_name : jl) : jl =
   let
     val this = ref this
     val p_value = ref p_value
@@ -703,7 +703,7 @@ fun SVGAsJSONSimpleLoader__m_asObject_2__pOS (this : jl, p_value : jl, p_name : 
       end end
     )
   end
-fun SVGAsJSONSimpleLoader__m_toPoints_1__pO (this : jl, p_pointVector : jl) : jl =
+fun SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList (this : jl, p_pointVector : jl) : jl =
   let
     val this = ref this
     val p_pointVector = ref p_pointVector
@@ -719,13 +719,13 @@ fun SVGAsJSONSimpleLoader__m_toPoints_1__pO (this : jl, p_pointVector : jl) : jl
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N75150 = ref true in
+            let val jfirst_N75757 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N75150) then (
+                  (if not (!jfirst_N75757) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N75150 := false;
+                  jfirst_N75757 := false;
                   (if not (jlt (!l_index, jm_size_0 (!l_pointVector))) then (
                     raise JBreak
                   ) else ());
@@ -772,13 +772,13 @@ fun SVGAsJSONSimpleLoader__s_main_1__pA (p_args : jl) : jl =
           let val l_size = ref (jr_alen (!l_points)) in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N75709 = ref true in
+            let val jfirst_N76316 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N75709) then (
+                  (if not (!jfirst_N76316) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N75709 := false;
+                  jfirst_N76316 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -788,13 +788,13 @@ fun SVGAsJSONSimpleLoader__s_main_1__pA (p_args : jl) : jl =
                   ) else ());
                   (
                     let val l_index2 = ref 0w0 in
-                    let val jfirst_N75775 = ref true in
+                    let val jfirst_N76382 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N75775) then (
+                          (if not (!jfirst_N76382) then (
                             l_index2 := (ji (((!l_index2) + 0w1)))
                           ) else ());
-                          jfirst_N75775 := false;
+                          jfirst_N76382 := false;
                           (if not (jlt (!l_index2, !l_size2)) then (
                             raise JBreak
                           ) else ());

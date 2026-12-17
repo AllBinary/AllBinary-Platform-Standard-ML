@@ -117,7 +117,7 @@ fun LevelHudWidget__new_3 (p_maxlevel : jl, p_location : jl, p_direction : jl) :
       end
     )
   end
-fun LevelHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun LevelHudWidget__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -136,7 +136,7 @@ fun LevelHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl 
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (BasicHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+            ignore (BasicHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -226,7 +226,7 @@ fun LevelHudWidget__m_isComplete_0 (this : jl) : jl =
       )
     )
   end
-fun LevelHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun LevelHudWidget__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -242,7 +242,7 @@ fun LevelHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun LevelHudWidget__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun LevelHudWidget__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

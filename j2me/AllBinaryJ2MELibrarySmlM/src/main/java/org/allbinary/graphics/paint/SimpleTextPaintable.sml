@@ -106,7 +106,7 @@ fun SimpleTextPaintable__new_2 (p_text : jl, p_basicColor : jl) : jl =
       end
     )
   end
-fun SimpleTextPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -137,14 +137,14 @@ fun SimpleTextPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) 
       end end
     )
   end
-fun SimpleTextPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun SimpleTextPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (SimpleTextPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (SimpleTextPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -169,7 +169,7 @@ fun SimpleTextPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun SimpleTextPaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

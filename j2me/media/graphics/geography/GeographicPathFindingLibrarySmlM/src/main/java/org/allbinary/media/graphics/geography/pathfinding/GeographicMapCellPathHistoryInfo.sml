@@ -99,7 +99,7 @@ fun GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 (
       (GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition (!this))
     )
   end
-fun GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO (this : jl, p_previousGeographicMapCellPosition : jl) : jl =
+fun GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_previousGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_previousGeographicMapCellPosition = ref p_previousGeographicMapCellPosition
@@ -119,7 +119,7 @@ fun GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPositi
       (GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition (!this))
     )
   end
-fun GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO (this : jl, p_previousOnPathGeographicMapCellPosition : jl) : jl =
+fun GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_previousOnPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_previousOnPathGeographicMapCellPosition = ref p_previousOnPathGeographicMapCellPosition
@@ -139,7 +139,7 @@ fun GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellP
       (GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition (!this))
     )
   end
-fun GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO (this : jl, p_nextUnvisitedOnPathGeographicMapCellPosition : jl) : jl =
+fun GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_nextUnvisitedOnPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_nextUnvisitedOnPathGeographicMapCellPosition = ref p_nextUnvisitedOnPathGeographicMapCellPosition
@@ -159,7 +159,7 @@ fun GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0
       (GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition (!this))
     )
   end
-fun GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO (this : jl, p_nextOnPathGeographicMapCellPosition : jl) : jl =
+fun GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_nextOnPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_nextOnPathGeographicMapCellPosition = ref p_nextOnPathGeographicMapCellPosition
@@ -179,7 +179,7 @@ fun GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosi
       (GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition (!this))
     )
   end
-fun GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO (this : jl, p_nextChosenOnPathGeographicMapCellPosition : jl) : jl =
+fun GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_nextChosenOnPathGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_nextChosenOnPathGeographicMapCellPosition = ref p_nextChosenOnPathGeographicMapCellPosition

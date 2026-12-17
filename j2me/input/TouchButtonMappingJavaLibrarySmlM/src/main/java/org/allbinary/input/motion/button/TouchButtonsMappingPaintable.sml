@@ -159,25 +159,25 @@ fun TouchButtonsMappingPaintable__m_createPaintableTable_0 (this : jl) : jl =
               ) else (
                 (
                   let val l_index = ref (ji (((!l_totalColumns) - 0w1))) in
-                  let val jfirst_N70377 = ref true in
+                  let val jfirst_N70404 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N70377) then (
+                        (if not (!jfirst_N70404) then (
                           l_index := (ji (((!l_index) - 0w1)))
                         ) else ());
-                        jfirst_N70377 := false;
+                        jfirst_N70404 := false;
                         (if not (jge (!l_index, 0w0)) then (
                           raise JBreak
                         ) else ());
                         (
                           let val l_rowIndex = ref (ji (((!l_totalRows) - 0w1))) in
-                          let val jfirst_N70385 = ref true in
+                          let val jfirst_N70412 = ref true in
                           ((while true do (
                               (
-                                (if not (!jfirst_N70385) then (
+                                (if not (!jfirst_N70412) then (
                                   l_rowIndex := (ji (((!l_rowIndex) - 0w1)))
                                 ) else ());
-                                jfirst_N70385 := false;
+                                jfirst_N70412 := false;
                                 (if not (jge (!l_rowIndex, 0w0)) then (
                                   raise JBreak
                                 ) else ());
@@ -213,7 +213,7 @@ fun TouchButtonsMappingPaintable__m_createPaintableTable_0 (this : jl) : jl =
       end
     )
   end
-fun TouchButtonsMappingPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -230,29 +230,29 @@ fun TouchButtonsMappingPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : j
         ) else (
           (
             let val l_index = ref (ji (((!l_totalColumns) - 0w1))) in
-            let val jfirst_N70882 = ref true in
+            let val jfirst_N70909 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N70882) then (
+                  (if not (!jfirst_N70909) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N70882 := false;
+                  jfirst_N70909 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
                   (
                     let val l_rowIndex = ref (ji (((!l_totalRows) - 0w1))) in
-                    let val jfirst_N70890 = ref true in
+                    let val jfirst_N70917 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N70890) then (
+                          (if not (!jfirst_N70917) then (
                             l_rowIndex := (ji (((!l_rowIndex) - 0w1)))
                           ) else ());
-                          jfirst_N70890 := false;
+                          jfirst_N70917 := false;
                           (if not (jge (!l_rowIndex, 0w0)) then (
                             raise JBreak
                           ) else ());
-                          ignore (jm_paint_1__hO (jr_aget (jr_aget (TouchButtonsMappingPaintable__uget_paintableTable (!this), !l_index), !l_rowIndex), !l_graphics));
+                          ignore (jm_paint_1__hO__xGraphics (jr_aget (jr_aget (TouchButtonsMappingPaintable__uget_paintableTable (!this), !l_index), !l_rowIndex), !l_graphics));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
                           ) else ())

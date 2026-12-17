@@ -88,7 +88,7 @@ fun AdjustedSpriteIndexedAnimation__new_6 (p_sprite : jl, p_image : jl, p_basicC
       end
     )
   end
-fun AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_graphics : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
+fun AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -109,7 +109,7 @@ fun AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_graphics
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (SpriteIndexedAnimation__m_paint_1__hO (!this, !l_graphics));
+          ignore (SpriteIndexedAnimation__m_paint_1__hO__xGraphics (!this, !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -120,7 +120,7 @@ fun AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this : jl, p_graphics
       end end end end
     )
   end
-fun AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
+fun AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
@@ -135,7 +135,7 @@ fun AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, p_x 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (SpriteIndexedAnimation__m_paint_1__hO (!this, !l_g));
+        ignore (SpriteIndexedAnimation__m_paint_1__hO__xGraphics (!this, !l_g));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -145,7 +145,7 @@ fun AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, p_x 
       end end end
     )
   end
-fun AdjustedSpriteIndexedAnimation__m_paint_1__pO (this : jl, p_g : jl) : jl =
+fun AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics (this : jl, p_g : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
@@ -156,7 +156,7 @@ fun AdjustedSpriteIndexedAnimation__m_paint_1__pO (this : jl, p_g : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (SpriteIndexedAnimation__m_paint_1__hO (!this, !l_g));
+        ignore (SpriteIndexedAnimation__m_paint_1__hO__xGraphics (!this, !l_g));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

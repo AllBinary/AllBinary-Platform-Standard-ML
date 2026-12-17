@@ -71,7 +71,7 @@ fun SimpleWeaponLayer__init_8 (this : jl, p_name : jl, p_remoteInfo : jl, p_mult
         0w0
       ) else (
         ignore (SimpleWeaponLayer__initFields (!this));
-        ignore (jm_setCollidableInferface_1__hO (!this, CollidableWeaponBehavior__new_1 (0w1)));
+        ignore (jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior (!this, CollidableWeaponBehavior__new_1 (0w1)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

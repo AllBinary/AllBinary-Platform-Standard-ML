@@ -163,7 +163,7 @@ fun TweenedImageAnimation__m_getSize_0 (this : jl) : jl =
       (TweenedImageAnimation__uget_totalFrames (!this))
     )
   end
-fun TweenedImageAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun TweenedImageAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -182,7 +182,7 @@ fun TweenedImageAnimation__m_getSequence_0 (this : jl) : jl =
       (PrimitiveIntUtil__s_getArrayInstance_0 ())
     )
   end
-fun TweenedImageAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

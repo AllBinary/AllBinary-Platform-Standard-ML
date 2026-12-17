@@ -100,7 +100,7 @@ fun FeaturedResourceRelativeRelationshipFactory__s_getInstance_0 () : jl =
       (FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE ())
     )
   end
-fun FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO (this : jl, p_resource : jl, p_layer : jl) : jl =
+fun FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer (this : jl, p_resource : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource
@@ -119,13 +119,13 @@ fun FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2
           0w0
         ) else (
           let val l_index = ref 0w0 in
-          let val jfirst_N69844 = ref true in
+          let val jfirst_N69859 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N69844) then (
+                (if not (!jfirst_N69859) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N69844 := false;
+                jfirst_N69859 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -139,7 +139,7 @@ fun FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2
                     raise JBreak
                   ) else ());
                   (if ((!l_list) <> (jm_getImmutableInstance_0 (FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil (!this)))) then (
-                    (jres := (jm_duplicate_2__hOO (!this, !l_list, !l_layer)); raise JRet)
+                    (jres := (jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer (!this, !l_list, !l_layer)); raise JRet)
                   ) else ())
                   end
                 ) else ())
@@ -164,7 +164,7 @@ fun FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2
     )) handle JRet => ();
     !jres
   end
-fun FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this : jl, p_list : jl, p_layer : jl) : jl =
+fun FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer (this : jl, p_list : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -187,13 +187,13 @@ fun FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this : jl, 
           ) else (
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N70436 = ref true in
+              let val jfirst_N70451 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N70436) then (
+                    (if not (!jfirst_N70451) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N70436 := false;
+                    jfirst_N70451 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -201,7 +201,7 @@ fun FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this : jl, 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_add_1__hO (!l_newList, RelativeLayerRelationship__new_3 (!l_layer, jm_createXY_2__hII (!l_pointFactory, jm_getX_0 (!l_relativeRelationship), jm_getY_0 (!l_relativeRelationship)), jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0 ()))));
+                    ignore (jm_add_1__hO__xRelativeLayerRelationship (!l_newList, RelativeLayerRelationship__new_3 (!l_layer, jm_createXY_2__hII (!l_pointFactory, jm_getX_0 (!l_relativeRelationship), jm_getY_0 (!l_relativeRelationship)), jm_getImmutableInstance_0 (BasicArrayListUtil__s_getInstance_0 ()))));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())

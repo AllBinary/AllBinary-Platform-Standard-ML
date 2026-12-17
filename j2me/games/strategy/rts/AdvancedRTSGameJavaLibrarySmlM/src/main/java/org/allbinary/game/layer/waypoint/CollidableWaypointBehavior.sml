@@ -70,7 +70,7 @@ fun CollidableWaypointBehavior__new_1 (p_collidable : jl) : jl =
       end
     )
   end
-fun CollidableWaypointBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
+fun CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -83,7 +83,7 @@ fun CollidableWaypointBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : 
       end end
     )
   end
-fun CollidableWaypointBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
+fun CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -96,7 +96,7 @@ fun CollidableWaypointBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, 
       end end
     )
   end
-fun CollidableWaypointBehavior__m_isCollisionInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterface : jl) : jl =
+fun CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -109,7 +109,7 @@ fun CollidableWaypointBehavior__m_isCollisionInterface_2__pOO (this : jl, p_owne
       end end
     )
   end
-fun CollidableWaypointBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterface : jl) : jl =
+fun CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer

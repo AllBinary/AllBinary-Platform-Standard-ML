@@ -104,14 +104,14 @@ fun PathFindingThreadPool__new_3 (p_poolName : jl, p_numThreads : jl, p_priority
       end
     )
   end
-fun PathFindingThreadPool__m_runTaskWithPriority_1__pO (this : jl, p_task : jl) : jl =
+fun PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
   in
     (
       let val l_task = ref (!p_task) in
-      ignore (ThreadPool__m_runTaskWithPriority_1__hO (!this, !l_task));
+      ignore (ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable (!this, !l_task));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -120,14 +120,14 @@ fun PathFindingThreadPool__m_runTaskWithPriority_1__pO (this : jl, p_task : jl) 
       end
     )
   end
-fun PathFindingThreadPool__m_runTask_1__pO (this : jl, p_task : jl) : jl =
+fun PathFindingThreadPool__m_runTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
   in
     (
       let val l_task = ref (!p_task) in
-      ignore (ThreadPool__m_runTask_1__hO (!this, !l_task));
+      ignore (ThreadPool__m_runTask_1__hO__xRunnable (!this, !l_task));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -136,7 +136,7 @@ fun PathFindingThreadPool__m_runTask_1__pO (this : jl, p_task : jl) : jl =
       end
     )
   end
-fun PathFindingThreadPool__m_startTask_1__pO (this : jl, p_task : jl) : jl =
+fun PathFindingThreadPool__m_startTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
@@ -147,7 +147,7 @@ fun PathFindingThreadPool__m_startTask_1__pO (this : jl, p_task : jl) : jl =
       end
     )
   end
-fun PathFindingThreadPool__m_completedTask_1__pO (this : jl, p_task : jl) : jl =
+fun PathFindingThreadPool__m_completedTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task

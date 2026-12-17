@@ -104,7 +104,7 @@ fun AssignWaypointsUtil__s_getInstance_0 () : jl =
       (AssignWaypointsUtil__sget_instance ())
     )
   end
-fun AssignWaypointsUtil__m_set_2__pOO (this : jl, p_unitLayer : jl, p_ownerAdvancedRTSGameLayer : jl) : jl =
+fun AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer (this : jl, p_unitLayer : jl, p_ownerAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_unitLayer = ref p_unitLayer
@@ -126,13 +126,13 @@ fun AssignWaypointsUtil__m_set_2__pOO (this : jl, p_unitLayer : jl, p_ownerAdvan
             ) else ());
             (
               let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-              let val jfirst_N79143 = ref true in
+              let val jfirst_N79158 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N79143) then (
+                    (if not (!jfirst_N79158) then (
                       l_index := (ji (((!l_index) - 0w1)))
                     ) else ());
-                    jfirst_N79143 := false;
+                    jfirst_N79158 := false;
                     (if not (jge (!l_index, 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -140,7 +140,7 @@ fun AssignWaypointsUtil__m_set_2__pOO (this : jl, p_unitLayer : jl, p_ownerAdvan
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_setRtsLayer_1__hO (AssignWaypointsUtil__uget_WAYPOINT_EVENT (!this), !l_ownedWaypointLayer));
+                    ignore (jm_setRtsLayer_1__hO__xRTSLayer (AssignWaypointsUtil__uget_WAYPOINT_EVENT (!this), !l_ownedWaypointLayer));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -161,7 +161,7 @@ fun AssignWaypointsUtil__m_set_2__pOO (this : jl, p_unitLayer : jl, p_ownerAdvan
               raise JBreak
             ) else ());
             (if ((!l_waypointLayer) <> (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER ())) then (
-              ignore (jm_setRtsLayer_1__hO (AssignWaypointsUtil__uget_WAYPOINT_EVENT (!this), !l_waypointLayer));
+              ignore (jm_setRtsLayer_1__hO__xPathFindingLayerInterface (AssignWaypointsUtil__uget_WAYPOINT_EVENT (!this), !l_waypointLayer));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());

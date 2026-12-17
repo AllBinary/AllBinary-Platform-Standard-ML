@@ -109,7 +109,7 @@ fun DropCellPositionHistory__s_getInstance_0 () : jl =
       (DropCellPositionHistory__sget_SINGLETON ())
     )
   end
-fun DropCellPositionHistory__m_add_2__pOO (this : jl, p_cellPosition : jl, p_layerInterface : jl) : jl =
+fun DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer (this : jl, p_cellPosition : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
@@ -118,11 +118,11 @@ fun DropCellPositionHistory__m_add_2__pOO (this : jl, p_cellPosition : jl, p_lay
     (
       let val l_cellPosition = ref (!p_cellPosition) in
       let val l_layerInterface = ref (!p_layerInterface) in
-      ignore (jm_add_1__hO (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition));
+      ignore (jm_add_1__hO__xCellPosition (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (DropCellPositionHistory__uget_layerList (!this), !l_layerInterface));
+        ignore (jm_add_1__hO__xAllBinaryLayer (DropCellPositionHistory__uget_layerList (!this), !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -132,7 +132,7 @@ fun DropCellPositionHistory__m_add_2__pOO (this : jl, p_cellPosition : jl, p_lay
       end end
     )
   end
-fun DropCellPositionHistory__m_addAll_2__pOO (this : jl, p_list : jl, p_layerInterface : jl) : jl =
+fun DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer (this : jl, p_list : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -143,17 +143,17 @@ fun DropCellPositionHistory__m_addAll_2__pOO (this : jl, p_list : jl, p_layerInt
       let val l_layerInterface = ref (!p_layerInterface) in
       (
         let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-        let val jfirst_N69148 = ref true in
+        let val jfirst_N69163 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N69148) then (
+              (if not (!jfirst_N69163) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N69148 := false;
+              jfirst_N69163 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_add_2__hOO (!this, jm_get_1__hI (!l_list, !l_index), !l_layerInterface));
+              ignore (jm_add_2__hOO__xCellPosition_AllBinaryLayer (!this, jm_get_1__hI (!l_list, !l_index), !l_layerInterface));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -169,7 +169,7 @@ fun DropCellPositionHistory__m_addAll_2__pOO (this : jl, p_list : jl, p_layerInt
       end end
     )
   end
-fun DropCellPositionHistory__m_remove_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun DropCellPositionHistory__m_remove_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
@@ -177,7 +177,7 @@ fun DropCellPositionHistory__m_remove_1__pO (this : jl, p_cellPosition : jl) : j
   in
     (jres := (
       let val l_cellPosition = ref (!p_cellPosition) in
-      let val l_index = ref (jm_indexOf_1__hO (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xCellPosition (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -197,7 +197,7 @@ fun DropCellPositionHistory__m_remove_1__pO (this : jl, p_cellPosition : jl) : j
     )) handle JRet => ();
     !jres
   end
-fun DropCellPositionHistory__m_removeAll_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -207,7 +207,7 @@ fun DropCellPositionHistory__m_removeAll_1__pO (this : jl, p_layerInterface : jl
       let val l_index = ref 0w0 in
       ((while ((!l_index) <> 0wxFFFFFFFFFFFFFFFF) do (
           (
-            l_index := (jm_indexOf_1__hO (DropCellPositionHistory__uget_layerList (!this), !l_layerInterface));
+            l_index := (jm_indexOf_1__hO__xAllBinaryLayer (DropCellPositionHistory__uget_layerList (!this), !l_layerInterface));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -249,18 +249,18 @@ fun DropCellPositionHistory__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun DropCellPositionHistory__m_isCellPositionWithDrop_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
   in
     (
       let val l_cellPosition = ref (!p_cellPosition) in
-      (jm_contains_1__hO (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition))
+      (jm_contains_1__hO__xCellPosition (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition))
       end
     )
   end
-fun DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this : jl, p_list : jl) : jl =
+fun DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -269,17 +269,17 @@ fun DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this : jl, p_list 
     (jres := (
       let val l_list = ref (!p_list) in
       let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-      let val jfirst_N69994 = ref true in
+      let val jfirst_N70009 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N69994) then (
+            (if not (!jfirst_N70009) then (
               l_index := (ji (((!l_index) - 0w1)))
             ) else ());
-            jfirst_N69994 := false;
+            jfirst_N70009 := false;
             (if not (jge (!l_index, 0w0)) then (
               raise JBreak
             ) else ());
-            (if (jm_isCellPositionWithDrop_1__hO (!this, jm_get_1__hI (!l_list, !l_index)) <> 0w0) then (
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition (!this, jm_get_1__hI (!l_list, !l_index)) <> 0w0) then (
               (jres := 0w1; raise JRet)
             ) else ())
           )
@@ -294,7 +294,7 @@ fun DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this : jl, p_list 
     )) handle JRet => ();
     !jres
   end
-fun DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this : jl, p_list : jl) : jl =
+fun DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -304,13 +304,13 @@ fun DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this : jl, p_list 
       let val l_list = ref (!p_list) in
       let val l_cellPosition = ref 0w0 in
       let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-      let val jfirst_N70245 = ref true in
+      let val jfirst_N70260 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N70245) then (
+            (if not (!jfirst_N70260) then (
               l_index := (ji (((!l_index) - 0w1)))
             ) else ());
-            jfirst_N70245 := false;
+            jfirst_N70260 := false;
             (if not (jge (!l_index, 0w0)) then (
               raise JBreak
             ) else ());
@@ -318,7 +318,7 @@ fun DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this : jl, p_list 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            (if (jm_isCellPositionWithDrop_1__hO (!this, !l_cellPosition) <> 0w0) then (
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition (!this, !l_cellPosition) <> 0w0) then (
               (jres := (!l_cellPosition); raise JRet)
             ) else ())
           )
@@ -333,14 +333,14 @@ fun DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this : jl, p_list 
     )) handle JRet => ();
     !jres
   end
-fun DropCellPositionHistory__m_getLayerInterface_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
   in
     (
       let val l_cellPosition = ref (!p_cellPosition) in
-      let val l_index = ref (jm_indexOf_1__hO (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xCellPosition (DropCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

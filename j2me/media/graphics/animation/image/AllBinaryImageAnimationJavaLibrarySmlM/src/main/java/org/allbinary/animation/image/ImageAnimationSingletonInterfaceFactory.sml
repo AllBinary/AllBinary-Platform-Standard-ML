@@ -48,7 +48,7 @@ fun ImageAnimationSingletonInterfaceFactory__init_3 (this : jl, p_animationInter
       let val l_animationInterface = ref (!p_animationInterface) in
       let val l_width = ref (!p_width) in
       let val l_height = ref (!p_height) in
-      ignore (SingletonAnimationInterfaceFactory__init_1 (!this, ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO (AnimationFrameToImageUtil__s_getInstance_0 (), !l_width, !l_height, !l_animationInterface), AnimationBehavior__s_getInstance_0 ())));
+      ignore (SingletonAnimationInterfaceFactory__init_1 (!this, ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO__xint_int_Animation (AnimationFrameToImageUtil__s_getInstance_0 (), !l_width, !l_height, !l_animationInterface), AnimationBehavior__s_getInstance_0 ())));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

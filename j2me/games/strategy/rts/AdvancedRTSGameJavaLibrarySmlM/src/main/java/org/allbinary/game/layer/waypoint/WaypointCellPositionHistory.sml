@@ -104,7 +104,7 @@ fun WaypointCellPositionHistory__s_getInstance_0 () : jl =
       (WaypointCellPositionHistory__sget_SINGLETON ())
     )
   end
-fun WaypointCellPositionHistory__m_add_2__pOO (this : jl, p_cellPosition : jl, p_layerInterface : jl) : jl =
+fun WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer (this : jl, p_cellPosition : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
@@ -113,11 +113,11 @@ fun WaypointCellPositionHistory__m_add_2__pOO (this : jl, p_cellPosition : jl, p
     (
       let val l_cellPosition = ref (!p_cellPosition) in
       let val l_layerInterface = ref (!p_layerInterface) in
-      ignore (jm_add_1__hO (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition));
+      ignore (jm_add_1__hO__xCellPosition (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (WaypointCellPositionHistory__uget_layerList (!this), !l_layerInterface));
+        ignore (jm_add_1__hO__xAllBinaryLayer (WaypointCellPositionHistory__uget_layerList (!this), !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -127,7 +127,7 @@ fun WaypointCellPositionHistory__m_add_2__pOO (this : jl, p_cellPosition : jl, p
       end end
     )
   end
-fun WaypointCellPositionHistory__m_addList_2__pOO (this : jl, p_list : jl, p_layerInterface : jl) : jl =
+fun WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer (this : jl, p_list : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -138,17 +138,17 @@ fun WaypointCellPositionHistory__m_addList_2__pOO (this : jl, p_list : jl, p_lay
       let val l_layerInterface = ref (!p_layerInterface) in
       (
         let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-        let val jfirst_N68961 = ref true in
+        let val jfirst_N68976 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N68961) then (
+              (if not (!jfirst_N68976) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N68961 := false;
+              jfirst_N68976 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_add_2__hOO (!this, jm_get_1__hI (!l_list, !l_index), !l_layerInterface));
+              ignore (jm_add_2__hOO__xCellPosition_AllBinaryLayer (!this, jm_get_1__hI (!l_list, !l_index), !l_layerInterface));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -164,7 +164,7 @@ fun WaypointCellPositionHistory__m_addList_2__pOO (this : jl, p_list : jl, p_lay
       end end
     )
   end
-fun WaypointCellPositionHistory__m_remove_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun WaypointCellPositionHistory__m_remove_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
@@ -172,7 +172,7 @@ fun WaypointCellPositionHistory__m_remove_1__pO (this : jl, p_cellPosition : jl)
   in
     (jres := (
       let val l_cellPosition = ref (!p_cellPosition) in
-      let val l_index = ref (jm_indexOf_1__hO (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xCellPosition (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -192,7 +192,7 @@ fun WaypointCellPositionHistory__m_remove_1__pO (this : jl, p_cellPosition : jl)
     )) handle JRet => ();
     !jres
   end
-fun WaypointCellPositionHistory__m_removeLayer_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -202,7 +202,7 @@ fun WaypointCellPositionHistory__m_removeLayer_1__pO (this : jl, p_layerInterfac
       let val l_index = ref 0w0 in
       ((while ((!l_index) <> 0wxFFFFFFFFFFFFFFFF) do (
           (
-            l_index := (jm_indexOf_1__hO (WaypointCellPositionHistory__uget_layerList (!this), !l_layerInterface));
+            l_index := (jm_indexOf_1__hO__xAllBinaryLayer (WaypointCellPositionHistory__uget_layerList (!this), !l_layerInterface));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -244,18 +244,18 @@ fun WaypointCellPositionHistory__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
   in
     (
       let val l_cellPosition = ref (!p_cellPosition) in
-      (jm_contains_1__hO (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition))
+      (jm_contains_1__hO__xCellPosition (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition))
       end
     )
   end
-fun WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this : jl, p_list : jl) : jl =
+fun WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -264,17 +264,17 @@ fun WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this : jl, p_l
     (jres := (
       let val l_list = ref (!p_list) in
       let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-      let val jfirst_N69772 = ref true in
+      let val jfirst_N69787 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N69772) then (
+            (if not (!jfirst_N69787) then (
               l_index := (ji (((!l_index) - 0w1)))
             ) else ());
-            jfirst_N69772 := false;
+            jfirst_N69787 := false;
             (if not (jge (!l_index, 0w0)) then (
               raise JBreak
             ) else ());
-            (if (jm_isCellPositionWithDrop_1__hO (!this, jm_get_1__hI (!l_list, !l_index)) <> 0w0) then (
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition (!this, jm_get_1__hI (!l_list, !l_index)) <> 0w0) then (
               (jres := 0w1; raise JRet)
             ) else ())
           )
@@ -289,14 +289,14 @@ fun WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this : jl, p_l
     )) handle JRet => ();
     !jres
   end
-fun WaypointCellPositionHistory__m_getLayerInterface_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
   in
     (
       let val l_cellPosition = ref (!p_cellPosition) in
-      let val l_index = ref (jm_indexOf_1__hO (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
+      let val l_index = ref (jm_indexOf_1__hO__xCellPosition (WaypointCellPositionHistory__uget_positionList (!this), !l_cellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

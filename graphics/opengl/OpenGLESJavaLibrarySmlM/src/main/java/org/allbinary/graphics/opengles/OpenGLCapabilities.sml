@@ -218,7 +218,7 @@ fun OpenGLCapabilities__m_requireInitialization_0 (this : jl) : jl =
       0w0
     )
   end
-fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -380,7 +380,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
             ) else ());
             (if (jm_isDefault_1__hU (!l_features, jgetf_OPENGL_AUTO_SELECT (!l_openGLFeatureFactory)) <> 0w0) then (
               (if (OpenGLCapabilities__uget_vertexBufferObjectSupport (!this) <> 0w0) then (
-                ignore (jm_setImageFactory_1__hO (!l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0 ()));
+                ignore (jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory (!l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0 ()));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -401,7 +401,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_setImageFactory_1__hO (!l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0 ()));
+                ignore (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory (!l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0 ()));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -419,7 +419,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_setImageFactory_1__hO (!l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0 ()));
+              ignore (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory (!l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0 ()));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -428,7 +428,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_glGetIntegerv_3__hIAI (!l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE (), !l_maxTextureSizeArray, 0w0));
+            ignore (jm_glGetIntegerv_3__hIAI__xint_intA_int (!l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE (), !l_maxTextureSizeArray, 0w0));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -463,7 +463,7 @@ fun OpenGLCapabilities__m_initCapabilities_1__pO (this : jl, p_gl : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun OpenGLCapabilities__m_isExtension_1__pO (this : jl, p_gameFeature : jl) : jl =
+fun OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature (this : jl, p_gameFeature : jl) : jl =
   let
     val this = ref this
     val p_gameFeature = ref p_gameFeature
@@ -711,7 +711,7 @@ fun OpenGLCapabilities__m_toString_0 (this : jl) : jl =
                                                       (if ((!jexc) <> 0w0) then (
                                                         raise JBreak
                                                       ) else ());
-                                                      let val l_list = ref (jm_getTokensFromString_2__hSO (!l_tokenizer, OpenGLCapabilities__uget_glExtensions (!this), BasicArrayListD__new_0 ())) in
+                                                      let val l_list = ref (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (!l_tokenizer, OpenGLCapabilities__uget_glExtensions (!this), BasicArrayListD__new_0 ())) in
                                                       (if ((!jexc) <> 0w0) then (
                                                         raise JBreak
                                                       ) else ());
@@ -721,13 +721,13 @@ fun OpenGLCapabilities__m_toString_0 (this : jl) : jl =
                                                       ) else ());
                                                       (
                                                         let val l_index = ref 0w0 in
-                                                        let val jfirst_N79144 = ref true in
+                                                        let val jfirst_N80327 = ref true in
                                                         ((while true do (
                                                             (
-                                                              (if not (!jfirst_N79144) then (
+                                                              (if not (!jfirst_N80327) then (
                                                                 l_index := (ji (((!l_index) + 0w1)))
                                                               ) else ());
-                                                              jfirst_N79144 := false;
+                                                              jfirst_N80327 := false;
                                                               (if not (jlt (!l_index, !l_size)) then (
                                                                 raise JBreak
                                                               ) else ());

@@ -94,7 +94,7 @@ fun ImageScaleUtil__new_0 () : jl =
       end
     )
   end
-fun ImageScaleUtil__m_createImage2_7__pOODDDDZ (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl) : jl =
+fun ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache
@@ -113,11 +113,11 @@ fun ImageScaleUtil__m_createImage2_7__pOODDDDZ (this : jl, p_imageCache : jl, p_
       let val l_scaleNominatorY = ref (!p_scaleNominatorY) in
       let val l_scaleDenominatorY = ref (!p_scaleDenominatorY) in
       let val l_cached = ref (!p_cached) in
-      (jm_createImage3_8__hOODDDDZZ (!this, !l_imageCache, !l_originalImage, !l_scaleNominatorX, !l_scaleDenominatorX, !l_scaleNominatorY, !l_scaleDenominatorY, !l_cached, 0w1))
+      (jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (!this, !l_imageCache, !l_originalImage, !l_scaleNominatorX, !l_scaleDenominatorX, !l_scaleNominatorY, !l_scaleDenominatorY, !l_cached, 0w1))
       end end end end end end end
     )
   end
-fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl, p_mutable : jl) : jl =
+fun ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (this : jl, p_imageCache : jl, p_originalImage : jl, p_scaleNominatorX : jl, p_scaleDenominatorX : jl, p_scaleNominatorY : jl, p_scaleDenominatorY : jl, p_cached : jl, p_mutable : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache

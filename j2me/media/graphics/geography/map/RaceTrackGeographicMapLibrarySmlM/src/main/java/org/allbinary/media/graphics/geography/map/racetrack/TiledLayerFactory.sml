@@ -65,7 +65,7 @@ fun TiledLayerFactory__new_0 () : jl =
       end
     )
   end
-fun TiledLayerFactory__m_getInstance_1__pO (this : jl, p_raceTrackData : jl) : jl =
+fun TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData (this : jl, p_raceTrackData : jl) : jl =
   let
     val this = ref this
     val p_raceTrackData = ref p_raceTrackData
@@ -81,7 +81,7 @@ fun TiledLayerFactory__m_getInstance_1__pO (this : jl, p_raceTrackData : jl) : j
       end end
     )
   end
-fun TiledLayerFactory__m_getMiniInstance_1__pO (this : jl, p_raceTrackData : jl) : jl =
+fun TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (this : jl, p_raceTrackData : jl) : jl =
   let
     val this = ref this
     val p_raceTrackData = ref p_raceTrackData

@@ -99,7 +99,7 @@ fun PlatformRecordIdUtil__s_getInstance_0 () : jl =
       (PlatformRecordIdUtil__sget_instance ())
     )
   end
-fun PlatformRecordIdUtil__m_getRecordId_2__pOS (this : jl, p_abeClientInformation : jl, p_baseRecordId : jl) : jl =
+fun PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String (this : jl, p_abeClientInformation : jl, p_baseRecordId : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation

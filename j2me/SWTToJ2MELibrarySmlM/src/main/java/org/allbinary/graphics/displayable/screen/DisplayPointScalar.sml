@@ -116,7 +116,7 @@ fun DisplayPointScalar__m_processY_1__pI (this : jl, p_value : jl) : jl =
       end
     )
   end
-fun DisplayPointScalar__m_process_1__pO (this : jl, p_point : jl) : jl =
+fun DisplayPointScalar__m_process_1__pO__xGPoint (this : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_point = ref p_point

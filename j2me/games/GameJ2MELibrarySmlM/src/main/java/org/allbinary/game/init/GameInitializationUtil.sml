@@ -91,7 +91,7 @@ fun GameInitializationUtil__new_0 () : jl =
       end
     )
   end
-fun GameInitializationUtil__m_initDemo_3__pOOO (this : jl, p_abeClientInformation : jl, p_canvas : jl, p_gameInitializationInterfaceFactoryInterface : jl) : jl =
+fun GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (this : jl, p_abeClientInformation : jl, p_canvas : jl, p_gameInitializationInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -117,7 +117,7 @@ fun GameInitializationUtil__m_initDemo_3__pOOO (this : jl, p_abeClientInformatio
             (jres := 0w0; raise JRet)
           ) else ());
           (if (jm_isFeature_1__hU (!l_features, jgetf_LOAD_ALL (!l_mainFeatureFactory)) <> 0w0) then (
-            ignore (jm_initGame_3__hOOO (!this, !l_abeClientInformation, !l_canvas, !l_gameInitializationInterfaceFactoryInterface));
+            ignore (jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (!this, !l_abeClientInformation, !l_canvas, !l_gameInitializationInterfaceFactoryInterface));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -155,7 +155,7 @@ fun GameInitializationUtil__m_initDemo_3__pOOO (this : jl, p_abeClientInformatio
     )) handle JRet => ();
     !jres
   end
-fun GameInitializationUtil__m_initGame_3__pOOO (this : jl, p_abeClientInformation : jl, p_canvas : jl, p_gameInitializationInterfaceFactoryInterface : jl) : jl =
+fun GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (this : jl, p_abeClientInformation : jl, p_canvas : jl, p_gameInitializationInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation

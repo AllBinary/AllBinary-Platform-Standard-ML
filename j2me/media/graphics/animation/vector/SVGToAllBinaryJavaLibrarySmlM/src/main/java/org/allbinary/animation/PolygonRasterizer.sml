@@ -79,7 +79,7 @@ fun PolygonRasterizer__s_getInstance_0 () : jl =
       (PolygonRasterizer__sget_instance ())
     )
   end
-fun PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this : jl, p_svgPath : jl, p_pathX : jl, p_pathY : jl, p_pixelBuffer : jl, p_width : jl, p_height : jl) : jl =
+fun PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int (this : jl, p_svgPath : jl, p_pathX : jl, p_pathY : jl, p_pixelBuffer : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_svgPath = ref p_svgPath
@@ -96,19 +96,19 @@ fun PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this : jl, p_svgPath : jl, p
       let val l_pixelBuffer = ref (!p_pixelBuffer) in
       let val l_width = ref (!p_width) in
       let val l_height = ref (!p_height) in
-      let val l_pointCount = ref (PathParser__s_parsePath_4__hSAAI (!l_svgPath, !l_pathX, !l_pathY, jr_alen (!l_pathX))) in
+      let val l_pointCount = ref (PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int (!l_svgPath, !l_pathX, !l_pathY, jr_alen (!l_pathX))) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (
           let val l_i = ref 0w0 in
-          let val jfirst_N66171 = ref true in
+          let val jfirst_N66157 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N66171) then (
+                (if not (!jfirst_N66157) then (
                   l_i := (ji (((!l_i) + 0w1)))
                 ) else ());
-                jfirst_N66171 := false;
+                jfirst_N66157 := false;
                 (if not (jlt (!l_i, jr_alen (!l_pixelBuffer))) then (
                   raise JBreak
                 ) else ());
@@ -123,7 +123,7 @@ fun PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this : jl, p_svgPath : jl, p
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_fillPolygon_7__hAAIAIII (PolygonRasterizer__s_getInstance_0 (), !l_pathX, !l_pathY, !l_pointCount, !l_pixelBuffer, !l_width, !l_height, ji (0w4294902015)));
+          ignore (jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int (PolygonRasterizer__s_getInstance_0 (), !l_pathX, !l_pathY, !l_pointCount, !l_pixelBuffer, !l_width, !l_height, ji (0w4294902015)));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -134,7 +134,7 @@ fun PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this : jl, p_svgPath : jl, p
       end end end end end end end
     )
   end
-fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_polyY : jl, p_numPoints : jl, p_buffer : jl, p_width : jl, p_height : jl, p_colorRGB : jl) : jl =
+fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int (this : jl, p_polyX : jl, p_polyY : jl, p_numPoints : jl, p_buffer : jl, p_width : jl, p_height : jl, p_colorRGB : jl) : jl =
   let
     val this = ref this
     val p_polyX = ref p_polyX
@@ -172,13 +172,13 @@ fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_pol
               let val l_maxY = ref 0w0 in
               (
                 let val l_i = ref 0w0 in
-                let val jfirst_N66781 = ref true in
+                let val jfirst_N66767 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N66781) then (
+                      (if not (!jfirst_N66767) then (
                         l_i := (ji (((!l_i) + 0w1)))
                       ) else ());
-                      jfirst_N66781 := false;
+                      jfirst_N66767 := false;
                       (if not (jlt (!l_i, !l_numPoints)) then (
                         raise JBreak
                       ) else ());
@@ -221,26 +221,26 @@ fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_pol
                 ) else (
                   (
                     let val l_scanY = ref (!l_minY) in
-                    let val jfirst_N67299 = ref true in
+                    let val jfirst_N67285 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N67299) then (
+                          (if not (!jfirst_N67285) then (
                             l_scanY := (ji (((!l_scanY) + 0w1)))
                           ) else ());
-                          jfirst_N67299 := false;
+                          jfirst_N67285 := false;
                           (if not (jle (!l_scanY, !l_maxY)) then (
                             raise JBreak
                           ) else ());
                           let val l_intersectCount = ref 0w0 in
                           (
                             let val l_i = ref 0w0 in
-                            let val jfirst_N67334 = ref true in
+                            let val jfirst_N67320 = ref true in
                             ((while true do (
                                 (
-                                  (if not (!jfirst_N67334) then (
+                                  (if not (!jfirst_N67320) then (
                                     l_i := (ji (((!l_i) + 0w1)))
                                   ) else ());
-                                  jfirst_N67334 := false;
+                                  jfirst_N67320 := false;
                                   (if not (jlt (!l_i, !l_numPoints)) then (
                                     raise JBreak
                                   ) else ());
@@ -275,25 +275,25 @@ fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_pol
                           ) else ());
                           (
                             let val l_i = ref 0w0 in
-                            let val jfirst_N67936 = ref true in
+                            let val jfirst_N67922 = ref true in
                             ((while true do (
                                 (
-                                  (if not (!jfirst_N67936) then (
+                                  (if not (!jfirst_N67922) then (
                                     l_i := (ji (((!l_i) + 0w1)))
                                   ) else ());
-                                  jfirst_N67936 := false;
+                                  jfirst_N67922 := false;
                                   (if not (jlt (!l_i, ji (((!l_intersectCount) - 0w1)))) then (
                                     raise JBreak
                                   ) else ());
                                   (
                                     let val l_j = ref (ji (((!l_i) + 0w1))) in
-                                    let val jfirst_N67944 = ref true in
+                                    let val jfirst_N67930 = ref true in
                                     ((while true do (
                                         (
-                                          (if not (!jfirst_N67944) then (
+                                          (if not (!jfirst_N67930) then (
                                             l_j := (ji (((!l_j) + 0w1)))
                                           ) else ());
-                                          jfirst_N67944 := false;
+                                          jfirst_N67930 := false;
                                           (if not (jlt (!l_j, !l_intersectCount)) then (
                                             raise JBreak
                                           ) else ());
@@ -328,13 +328,13 @@ fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_pol
                           ) else ());
                           (
                             let val l_i = ref 0w0 in
-                            let val jfirst_N68295 = ref true in
+                            let val jfirst_N68281 = ref true in
                             ((while true do (
                                 (
-                                  (if not (!jfirst_N68295) then (
+                                  (if not (!jfirst_N68281) then (
                                     l_i := (ji (((!l_i) + 0w2)))
                                   ) else ());
-                                  jfirst_N68295 := false;
+                                  jfirst_N68281 := false;
                                   (if not (jlt (!l_i, !l_intersectCount)) then (
                                     raise JBreak
                                   ) else ());
@@ -358,13 +358,13 @@ fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_pol
                                   let val l_rowOffset = ref (ji (((!l_scanY) * (!l_width)))) in
                                   (
                                     let val l_pixelX = ref (!l_startX) in
-                                    let val jfirst_N68580 = ref true in
+                                    let val jfirst_N68566 = ref true in
                                     ((while true do (
                                         (
-                                          (if not (!jfirst_N68580) then (
+                                          (if not (!jfirst_N68566) then (
                                             l_pixelX := (ji (((!l_pixelX) + 0w1)))
                                           ) else ());
-                                          jfirst_N68580 := false;
+                                          jfirst_N68566 := false;
                                           (if not (jle (!l_pixelX, !l_endX)) then (
                                             raise JBreak
                                           ) else ());
@@ -411,7 +411,7 @@ fun PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this : jl, p_polyX : jl, p_pol
       end end end end end end end
     )
   end
-fun PolygonRasterizer__m_main_1__pA (this : jl, p_args : jl) : jl =
+fun PolygonRasterizer__m_main_1__pA__xStringA (this : jl, p_args : jl) : jl =
   let
     val this = ref this
     val p_args = ref p_args
@@ -433,7 +433,7 @@ fun PolygonRasterizer__m_main_1__pA (this : jl, p_args : jl) : jl =
             0w0
           ) else (
             let val l_svgPath = ref (jr_str ("M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z")) in
-            ignore (jm_getPixelBuffer_6__hSAAAII (PolygonRasterizer__s_getInstance_0 (), !l_svgPath, !l_pathX, !l_pathY, !l_pixelBuffer, !l_width, !l_height));
+            ignore (jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int (PolygonRasterizer__s_getInstance_0 (), !l_svgPath, !l_pathX, !l_pathY, !l_pixelBuffer, !l_width, !l_height));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

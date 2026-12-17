@@ -119,19 +119,19 @@ fun BasicNeededTouchButtonsBuilder__m_getList_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_add_1__hO (!l_list, !l_UP));
+            ignore (jm_add_1__hO__xTouchButton (!l_list, !l_UP));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_add_1__hO (!l_list, !l_DOWN));
+            ignore (jm_add_1__hO__xTouchButton (!l_list, !l_DOWN));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_add_1__hO (!l_list, !l_LEFT));
+            ignore (jm_add_1__hO__xTouchButton (!l_list, !l_LEFT));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_add_1__hO (!l_list, !l_RIGHT));
+            ignore (jm_add_1__hO__xTouchButton (!l_list, !l_RIGHT));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

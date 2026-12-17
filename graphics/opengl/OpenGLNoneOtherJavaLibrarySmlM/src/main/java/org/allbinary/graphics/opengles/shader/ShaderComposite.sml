@@ -170,7 +170,7 @@ fun ShaderComposite__new_8 (p_requiresOpenGLVersion : jl, p_shaderArray : jl, p_
       end
     )
   end
-fun ShaderComposite__m_init_1__pO (this : jl, p_gl : jl) : jl =
+fun ShaderComposite__m_init_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

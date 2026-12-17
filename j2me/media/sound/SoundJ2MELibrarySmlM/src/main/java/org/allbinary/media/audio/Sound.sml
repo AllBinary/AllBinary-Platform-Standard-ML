@@ -93,7 +93,7 @@ fun Sound__m_getPlayerP_0 (this : jl) : jl =
       (Sound__uget_player (!this))
     )
   end
-fun Sound__m_setPlayerP_1__pO (this : jl, p_player : jl) : jl =
+fun Sound__m_setPlayerP_1__pO__xPlayer (this : jl, p_player : jl) : jl =
   let
     val this = ref this
     val p_player = ref p_player

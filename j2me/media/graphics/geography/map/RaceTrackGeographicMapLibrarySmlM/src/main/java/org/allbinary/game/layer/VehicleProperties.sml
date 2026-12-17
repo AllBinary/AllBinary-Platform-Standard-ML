@@ -84,7 +84,7 @@ fun VehicleProperties__m_getVehicleFrictionProperties_0 (this : jl) : jl =
       (VehicleProperties__uget_vehicleFrictionProperties (!this))
     )
   end
-fun VehicleProperties__m_setVehicleFrictionProperties_1__pO (this : jl, p_vehicleFrictionProperties : jl) : jl =
+fun VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties (this : jl, p_vehicleFrictionProperties : jl) : jl =
   let
     val this = ref this
     val p_vehicleFrictionProperties = ref p_vehicleFrictionProperties

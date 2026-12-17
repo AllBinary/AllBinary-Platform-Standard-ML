@@ -65,7 +65,7 @@ fun BasicRandomAIFactory__new_0 () : jl =
       end
     )
   end
-fun BasicRandomAIFactory__m_getInstance_3__pOOO (this : jl, p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
+fun BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this : jl, p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -77,7 +77,7 @@ fun BasicRandomAIFactory__m_getInstance_3__pOOO (this : jl, p_hashtable : jl, p_
       let val l_hashtable = ref (!p_hashtable) in
       let val l_ownerLayerInterface = ref (!p_ownerLayerInterface) in
       let val l_gameInput = ref (!p_gameInput) in
-      let val l_visitor = ref (jm_get_1__hO (!l_hashtable, BasicAI__sget_AI_VISITOR ())) in
+      let val l_visitor = ref (jm_get_1__hO__xAny (!l_hashtable, BasicAI__sget_AI_VISITOR ())) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -87,7 +87,7 @@ fun BasicRandomAIFactory__m_getInstance_3__pOOO (this : jl, p_hashtable : jl, p_
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        let val l_inputProbability = ref (jm_get_1__hO (!l_hashtable, InputProbability__sget_INPUT_PROBABILITY ())) in
+        let val l_inputProbability = ref (jm_get_1__hO__xAny (!l_hashtable, InputProbability__sget_INPUT_PROBABILITY ())) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

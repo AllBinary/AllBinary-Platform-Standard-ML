@@ -79,7 +79,7 @@ fun CommonGameInitialization__new_2 (p_resourceInitializationArray : jl, p_porti
       end
     )
   end
-fun CommonGameInitialization__m_init_3__pOOI (this : jl, p_abeClientInformation : jl, p_commandListener : jl, p_level : jl) : jl =
+fun CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (this : jl, p_abeClientInformation : jl, p_commandListener : jl, p_level : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -91,7 +91,7 @@ fun CommonGameInitialization__m_init_3__pOOI (this : jl, p_abeClientInformation 
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
       let val l_commandListener = ref (!p_commandListener) in
       let val l_level = ref (!p_level) in
-      ignore (BaseGameInitialization__m_init_3__hOOI (!this, !l_abeClientInformation, !l_commandListener, !l_level));
+      ignore (BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int (!this, !l_abeClientInformation, !l_commandListener, !l_level));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

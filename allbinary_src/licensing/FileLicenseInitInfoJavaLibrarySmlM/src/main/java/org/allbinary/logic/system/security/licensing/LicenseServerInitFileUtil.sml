@@ -204,14 +204,14 @@ fun LicenseServerInitFileUtil__m_write_0 (this : jl) : jl =
         ) else ())
         end
       ) else ());
-      let val jsave_N71670 = ref (!jexc) in
+      let val jsave_N72461 = ref (!jexc) in
       jexc := 0w0;
-      ignore (jm_close_1__hO (StreamUtil__s_getInstance_0 (), !l_fileOutputStream));
+      ignore (jm_close_1__hO__xOutputStream (StreamUtil__s_getInstance_0 (), !l_fileOutputStream));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (if ((!jexc) = 0w0) then (
-          jexc := (!jsave_N71670)
+          jexc := (!jsave_N72461)
         ) else ());
         if ((!jexc) <> 0w0) then (
           0w0

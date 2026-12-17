@@ -65,7 +65,7 @@ fun PlatformImage__new_0 () : jl =
       end
     )
   end
-fun PlatformImage__m_getImage_1__pO (this : jl, p_graphicsSurface2 : jl) : jl =
+fun PlatformImage__m_getImage_1__pO__xAny (this : jl, p_graphicsSurface2 : jl) : jl =
   let
     val this = ref this
     val p_graphicsSurface2 = ref p_graphicsSurface2
@@ -76,7 +76,7 @@ fun PlatformImage__m_getImage_1__pO (this : jl, p_graphicsSurface2 : jl) : jl =
       end
     )
   end
-fun PlatformImage__m_getSurfaceWidth_2__pOI (this : jl, p_graphicsSurface2 : jl, p_width : jl) : jl =
+fun PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int (this : jl, p_graphicsSurface2 : jl, p_width : jl) : jl =
   let
     val this = ref this
     val p_graphicsSurface2 = ref p_graphicsSurface2
@@ -89,7 +89,7 @@ fun PlatformImage__m_getSurfaceWidth_2__pOI (this : jl, p_graphicsSurface2 : jl,
       end end
     )
   end
-fun PlatformImage__m_getSurfaceHeight_2__pOI (this : jl, p_graphicsSurface2 : jl, p_height : jl) : jl =
+fun PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int (this : jl, p_graphicsSurface2 : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_graphicsSurface2 = ref p_graphicsSurface2
@@ -102,7 +102,7 @@ fun PlatformImage__m_getSurfaceHeight_2__pOI (this : jl, p_graphicsSurface2 : jl
       end end
     )
   end
-fun PlatformImage__m_getWidth_2__pOI (this : jl, p_image : jl, p_width : jl) : jl =
+fun PlatformImage__m_getWidth_2__pOI__xImage_int (this : jl, p_image : jl, p_width : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -115,7 +115,7 @@ fun PlatformImage__m_getWidth_2__pOI (this : jl, p_image : jl, p_width : jl) : j
       end end
     )
   end
-fun PlatformImage__m_getHeight_2__pOI (this : jl, p_image : jl, p_height : jl) : jl =
+fun PlatformImage__m_getHeight_2__pOI__xImage_int (this : jl, p_image : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -128,7 +128,7 @@ fun PlatformImage__m_getHeight_2__pOI (this : jl, p_image : jl, p_height : jl) :
       end end
     )
   end
-fun PlatformImage__m_getGraphics_4__pOIIO (this : jl, p_graphicsSurface : jl, p_width : jl, p_height : jl, p_image : jl) : jl =
+fun PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image (this : jl, p_graphicsSurface : jl, p_width : jl, p_height : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_graphicsSurface = ref p_graphicsSurface
@@ -150,7 +150,7 @@ fun PlatformImage__m_getGraphics_4__pOIIO (this : jl, p_graphicsSurface : jl, p_
       end end end end
     )
   end
-fun PlatformImage__m_drawImage_6__pOIIIOO (this : jl, p_image : jl, p_x : jl, p_y : jl, p_anchor : jl, p_g2 : jl, p_g : jl) : jl =
+fun PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any (this : jl, p_image : jl, p_x : jl, p_y : jl, p_anchor : jl, p_g2 : jl, p_g : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -171,7 +171,7 @@ fun PlatformImage__m_drawImage_6__pOIIIOO (this : jl, p_image : jl, p_x : jl, p_
       end end end end end end
     )
   end
-fun PlatformImage__m_drawRegion_10__pOIIIIIIIIO (this : jl, p_image : jl, p_x_src : jl, p_y_src : jl, p_width : jl, p_height : jl, p_transform : jl, p_x_dst : jl, p_y_dst : jl, p_anchor : jl, p_g : jl) : jl =
+fun PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics (this : jl, p_image : jl, p_x_src : jl, p_y_src : jl, p_width : jl, p_height : jl, p_transform : jl, p_x_dst : jl, p_y_dst : jl, p_anchor : jl, p_g : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -200,7 +200,7 @@ fun PlatformImage__m_drawRegion_10__pOIIIIIIIIO (this : jl, p_image : jl, p_x_sr
       end end end end end end end end end end
     )
   end
-fun PlatformImage__m_getRGB_8__pAIIIIIIO (this : jl, p_argb : jl, p_offset : jl, p_scanlength : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl, p_image : jl) : jl =
+fun PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image (this : jl, p_argb : jl, p_offset : jl, p_scanlength : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_argb = ref p_argb
@@ -225,7 +225,7 @@ fun PlatformImage__m_getRGB_8__pAIIIIIIO (this : jl, p_argb : jl, p_offset : jl,
       end end end end end end end end
     )
   end
-fun PlatformImage__m_setRGB_8__pAIIIIIIO (this : jl, p_argb : jl, p_offset : jl, p_scanlength : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl, p_image : jl) : jl =
+fun PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image (this : jl, p_argb : jl, p_offset : jl, p_scanlength : jl, p_x : jl, p_y : jl, p_width : jl, p_height : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_argb = ref p_argb
@@ -250,7 +250,7 @@ fun PlatformImage__m_setRGB_8__pAIIIIIIO (this : jl, p_argb : jl, p_offset : jl,
       end end end end end end end end
     )
   end
-fun PlatformImage__m_getData_1__pO (this : jl, p_image : jl) : jl =
+fun PlatformImage__m_getData_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

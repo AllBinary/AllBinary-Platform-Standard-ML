@@ -1,18 +1,27 @@
 #!/usr/bin/env bash
 
-# Checks the Standard ML files the SML converter generated with SML/NJ (110.99.8, 32 bit). The SML files are the Goose
-# converter's output translated to SML (GooseToSmlTranslator), so a project is one program like Goose: the hand written
-# runtime, the SML sources of the dependencies (META-INF/sml/src of their jars) and this project are copied to one tree
-# and SmlProgramGenerator writes jprogram.sml: the runtime prelude, the class ids and field counts, the top level
+# Own converter and runtime (2026-12): the SML files come from the SML converter's own XSL (converter/sml), and the runtime
+# class files in worksml J2SEForSmlLibrarySmlM are SML source (the Goose route that first made them is retired).
+# Checks the Standard ML files the SML converter generated with SML/NJ (110.99.8, 32 bit). A project is one program: the
+# hand written runtime, the SML sources of the dependencies (META-INF/sml/src of their jars) and this project are copied to
+# one tree and SmlProgramGenerator writes jprogram.sml: the runtime prelude, the class ids and field counts, the top level
 # variables of every file, a typed forward reference cell and wrapper of every function (so calls in cycles need no
 # fun ... and ... group), the bodies of the runtime, the files and the generated method dispatchers, field accessors and
-# stubs for classes of dependencies Maven does not add (which are reported), and a main that runs every static
-# initializer.
+# stubs, and jmain, which runs every static initializer.
 # SML/NJ loads the program (use) through a driver: SML type checks every declaration before it runs it, so a name no file
-# defines, a call with the wrong number or types of arguments and a syntax error fail it; then every static initializer
-# runs: a Java exception one leaves pending is reported ("SML static initializer X left exception E", every such line is
-# printed) and reset (SML Tier 3, as Terra and V), an uncaught SML exception fails it, and the run must end with
-# "SML static initializers run: N (K left an exception)". No game is started.
+# defines, a call with the wrong number or types of arguments and a syntax error fail it; then jmain runs every static
+# initializer: a Java exception one leaves pending is reported ("SML static initializer X left exception E", every such line
+# is printed) and reset (SML Tier 3, as Terra and V); an uncaught SML exception fails the module.
+# SML integration s1 (2026-12-17, F* s1 / Teal / C3 / Kit / Icon check standard): the generator's output goes to a file and
+# its exit status counts; it must print "SML generator findings: 0" (missing classes, unresolved members, duplicates and
+# anything that would weaken the check: Unsafe, SMLofNJ, Compiler, CM, Control, use), "SML static initializers to run: N"
+# and a random "SML check key:" line (a new key per generation). The load + run output (stdout and stderr) goes to run.out
+# with CRs stripped; SML/NJ must exit 0 within SML_TIMEOUT (default 3000 s), print no " Error: " line, and the last two
+# non-empty lines must be exactly the key line and "SML static initializers run: N (K left an exception)" with N = the
+# generator's to-run count and K = the report lines printed. jmain exits 0 itself right after the count line, so nothing
+# SML/NJ prints (top level bindings) can follow it. A static initializer that prints a count line and exits, an SML
+# exception, a crash, an exit inside an initializer or a timeout fail the module; only Java exceptions are reported and
+# reset. No retries.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # The compiler is sml.bat of SML/NJ: the check runs its runtime (bin/.run/run.x86-win32.exe) with the sml heap
@@ -36,11 +45,21 @@ generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/ma
 smlnj_home="${SMLNJ_HOME:-$(dirname "$(dirname "$compiler")")}"
 smlnj_home="$(cygpath -m "$smlnj_home")"
 sml_run="$(cygpath -u "$smlnj_home")/bin/.run/run.x86-win32.exe"
+sml_timeout="${SML_TIMEOUT:-3000}"
 
 if [ ! -d "$source_dir" ]; then
     echo "No SML sources: $source_dir"
     exit 0
 fi
+
+failed() {
+    echo "SML errors: $1"
+    echo "SML build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
 
 rm -rf "$output_dir" "$object_dir"
 tree="$object_dir/tree"
@@ -112,46 +131,103 @@ short_tree="$(mktemp -d /tmp/smlXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.sml -clinits)" || { echo "$generated"; exit 1; }
-echo "$generated"
+# -split: SML/NJ is 32 bit, and a program of 47681 functions (SWT) failed with "VirtualAlloc failed" at ~1.1 GB, so a
+# program of more than SML_SPLIT_ABOVE functions (default 25000: every root module of 2026-12 stays whole) is split: the
+# run program jprogram.sml has the static initializers and what they reach (SmlProgramGenerator.runPart), and every other
+# function (and the full form of every dispatcher the run program has with fewer arms) is in the check parts jcheck1.sml
+# .. jcheckM.sml, which are only loaded (type checked, same strictness), SML_CHECK_JOBS (default 2) at a time
+java -Xmx2g "$generator" . jprogram.sml -clinits "-split=${SML_SPLIT_ABOVE:-25000}" > "$object_dir/generator.raw" 2>&1 < /dev/null
+generator_status=$?
+tr -d '\r' < "$object_dir/generator.raw" > "$object_dir/generator.out"
+grep -v -E '^SML check key: ' "$object_dir/generator.out" | head -300
+if [ "$generator_status" != "0" ]; then
+    failed "generator exit $generator_status"
+fi
+findings="$(grep -c -E '^Sml (missing class|unresolved|duplicate|forbidden)' "$object_dir/generator.out")"
+findings_line="$(grep -c -x -E 'SML generator findings: 0' "$object_dir/generator.out")"
+to_run="$(grep -x -E 'SML static initializers to run: [0-9]+' "$object_dir/generator.out")"
+key_line="$(grep -x -E 'SML check key: [0-9a-f]{32}' "$object_dir/generator.out")"
+if [ "$findings" != "0" ] || [ "$findings_line" != "1" ] || [ "$(echo "$to_run" | grep -c .)" != "1" ] || [ "$(echo "$key_line" | grep -c .)" != "1" ] || [ ! -s jprogram.sml ]; then
+    failed "generator findings $findings, findings line $findings_line, to-run line '${to_run}'"
+fi
+to_run="${to_run##* }"
+echo "SML static initializers to run: $to_run"
+parts="$(grep -x -E 'SML check parts: [0-9]+' "$object_dir/generator.out" | head -1)"
+parts="${parts##* }"
+if [ -z "$parts" ]; then
+    failed "no check parts line"
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E '^\(\* j(class|interface) [A-Za-z0-9_$]+' -r --include='*.sml' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E '^\(\* j(class|interface) [A-Za-z0-9_$]+' -r --include='*.sml' . | while IFS= read -r line; do echo "${line##* }"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.sml "$object_dir/"
 
-# The driver loads the program; a compile error makes use raise (CompileError), the driver then exits 1. stdin is a
-# line that exits 1, so SML/NJ never waits for input
-cat > jcheck_driver.sml <<'EOF'
-val _ = (use "jprogram.sml"; print "SML program loaded\n"; OS.Process.exit OS.Process.success) handle e => (print ("SML check failed: " ^ exnMessage e ^ "\n"); OS.Process.exit OS.Process.failure);
-EOF
-echo 'val _ = OS.Process.exit OS.Process.failure;' > jcheck_stdin.sml
+# The driver loads the program; a compile error makes use raise (CompileError) and an uncaught SML exception of jmain (the
+# last declaration of the program) leaves use too: the driver then exits 1. jmain exits 0 itself after the count line.
+# stdin is a line that exits 1, so SML/NJ never waits for input
+printf '%s\n' 'val _ = (use "jprogram.sml"; print "\nSML program ended without its count line\n"; OS.Process.exit OS.Process.failure) handle e => (print ("\nSML check failed: " ^ exnMessage e ^ "\n"); OS.Process.exit OS.Process.failure);' > jcheck_driver.sml
+printf '%s\n' 'val _ = OS.Process.exit OS.Process.failure;' > jcheck_stdin.sml
+# The check parts of a split program: each is loaded by its own driver and must print its loaded line last, exit 0 and
+# report no error
+check_part() {
+    printf '%s\n' "val _ = (use \"jcheck$1.sml\"; print \"\\nSML check part $1 loaded\\n\"; OS.Process.exit OS.Process.success) handle e => (print (\"\\nSML check failed: \" ^ exnMessage e ^ \"\\n\"); OS.Process.exit OS.Process.failure);" > "jcheck_part$1.sml"
+    SMLNJ_HOME="$smlnj_home" CM_PATHCONFIG="$smlnj_home/lib/pathconfig" timeout -k 10 "$sml_timeout" "$sml_run" "@SMLload=$smlnj_home/bin/.heap/sml" "${compiler_flags[@]}" "jcheck_part$1.sml" < jcheck_stdin.sml > "$object_dir/check$1.raw" 2>&1
+    echo $? > "$object_dir/check$1.status"
+}
+if [ "$parts" != "0" ]; then
+    start=$(date +%s)
+    part=1
+    while [ "$part" -le "$parts" ]; do
+        job=0
+        while [ "$job" -lt "${SML_CHECK_JOBS:-2}" ] && [ "$part" -le "$parts" ]; do
+            check_part "$part" &
+            part=$((part + 1))
+            job=$((job + 1))
+        done
+        wait
+    done
+    part_errors=0
+    part=1
+    while [ "$part" -le "$parts" ]; do
+        tr -d '\r' < "$object_dir/check$part.raw" > "$object_dir/check$part.out"
+        part_status="$(cat "$object_dir/check$part.status" 2>/dev/null)"
+        part_last="$(grep -v -x -E '[[:space:]]*' "$object_dir/check$part.out" | tail -1)"
+        if [ "$part_status" != "0" ] || [ "$part_last" != "SML check part $part loaded" ] || grep -q -E ' Error: |^SML check failed' "$object_dir/check$part.out"; then
+            part_errors=$((part_errors + 1))
+            echo "SML check part $part of $parts: sml exit ${part_status:-none}"
+            grep -A6 -E ' Error: |^SML check failed' "$object_dir/check$part.out" | head -100
+            grep -v -x -E '[[:space:]]*' "$object_dir/check$part.out" | tail -5
+        fi
+        part=$((part + 1))
+    done
+    echo "SML check parts loaded: $((parts - part_errors)) of $parts in $(( $(date +%s) - start )) s"
+    if [ "$part_errors" != "0" ]; then
+        failed "$part_errors of $parts check parts failed"
+    fi
+fi
 start=$(date +%s)
-output="$(SMLNJ_HOME="$smlnj_home" CM_PATHCONFIG="$smlnj_home/lib/pathconfig" timeout 3600 "$sml_run" "@SMLload=$smlnj_home/bin/.heap/sml" "${compiler_flags[@]}" jcheck_driver.sml < jcheck_stdin.sml 2>&1)"
+SMLNJ_HOME="$smlnj_home" CM_PATHCONFIG="$smlnj_home/lib/pathconfig" timeout -k 10 "$sml_timeout" "$sml_run" "@SMLload=$smlnj_home/bin/.heap/sml" "${compiler_flags[@]}" jcheck_driver.sml < jcheck_stdin.sml > "$object_dir/run.raw" 2>&1
 status=$?
 echo "SML time: $(( $(date +%s) - start )) s"
+tr -d '\r' < "$object_dir/run.raw" > "$object_dir/run.out"
 # SML/NJ reports file:line.col Error: ... with the detail on the next lines
-echo "$output" | grep -A6 -E ' Error: |^SML check failed|uncaught exception|static initializer: ' | head -200
-# Every static initializer that left a Java exception (reported and reset by the program, SML Tier 3), all of them
-echo "$output" | grep -E '^SML static initializer .* left exception '
-echo "$output" | grep -E '^SML (static initializers run|program loaded)' | head -5
-errors="$(echo "$output" | grep -c -E ' Error: |^SML check failed')"
-loaded="$(echo "$output" | grep -c -E '^SML program loaded')"
-# The run of every static initializer must end with its count line (a run that stopped early has none)
-counted="$(echo "$output" | grep -c -E '^SML static initializers run: [0-9]+ \([0-9]+ left an exception\)')"
-if [ "$counted" != "1" ]; then
-    echo "SML static initializers count line missing"
-    errors=$((errors + 1))
+grep -A6 -E ' Error: |^SML check failed|uncaught exception|^SML program ended' "$object_dir/run.out" | head -200
+errors="$(grep -c -E ' Error: |^SML check failed' "$object_dir/run.out")"
+if [ "$status" != "0" ] || [ "$errors" != "0" ]; then
+    grep -v -x -E '[[:space:]]*' "$object_dir/run.out" | tail -20
+    failed "$errors (sml exit $status)"
 fi
-# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
-# does not have), a member the program does not have (stubbed) or a function or global defined twice fails the module
-stubbed="$(echo "$generated" | grep -c -E '^Sml (missing class|unresolved|duplicate)')"
-errors=$((errors + stubbed))
-if [ "$status" = "0" ] && [ "$errors" = "0" ] && [ "$loaded" = "1" ]; then
-    echo "SML checked: $artifact"
-    exit 0
+# The lines shown name the module (a parallel Maven build interleaves the output of modules)
+grep -E '^SML static initializer .* left exception ' "$object_dir/run.out" | head -200 | while IFS= read -r line; do echo "$line [$artifact]"; done
+resets="$(grep -c -E '^SML static initializer .* left exception ' "$object_dir/run.out")"
+last_two="$(grep -v -x -E '[[:space:]]*' "$object_dir/run.out" | tail -2)"
+second_last="$(echo "$last_two" | head -1)"
+last="$(echo "$last_two" | tail -1)"
+echo "SML last run lines: [${second_last:0:60}] [$last] [$artifact]"
+expected="SML static initializers run: $to_run ($resets left an exception)"
+if [ "$(echo "$last_two" | grep -c .)" != "2" ] || [ "$second_last" != "$key_line" ] || [ "$last" != "$expected" ]; then
+    grep -v -x -E '[[:space:]]*' "$object_dir/run.out" | tail -20
+    failed "run error: exit $status, expected last lines: key line + '$expected'"
 fi
-echo "SML errors: $errors (sml exit $status)"
-echo "SML build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
+echo "SML run checked: $artifact ($to_run static initializers, $resets left an exception)"
+echo "SML checked: $artifact"
 exit 0

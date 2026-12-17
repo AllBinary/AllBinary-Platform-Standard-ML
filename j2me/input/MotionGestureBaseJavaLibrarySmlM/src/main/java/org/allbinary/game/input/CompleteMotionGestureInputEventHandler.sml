@@ -100,7 +100,7 @@ fun CompleteMotionGestureInputEventHandler__new_0 () : jl =
       end
     )
   end
-fun CompleteMotionGestureInputEventHandler__m_addListener_1__pO (this : jl, p_completeMotionGestureInputEventListener : jl) : jl =
+fun CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener (this : jl, p_completeMotionGestureInputEventListener : jl) : jl =
   let
     val this = ref this
     val p_completeMotionGestureInputEventListener = ref p_completeMotionGestureInputEventListener
@@ -108,8 +108,8 @@ fun CompleteMotionGestureInputEventHandler__m_addListener_1__pO (this : jl, p_co
   in
     (jres := (
       let val l_completeMotionGestureInputEventListener = ref (!p_completeMotionGestureInputEventListener) in
-      (if ((jm_contains_1__hO (CompleteMotionGestureInputEventHandler__uget_list (!this), !l_completeMotionGestureInputEventListener)) = 0w0) then (
-        ignore (jm_add_1__hO (CompleteMotionGestureInputEventHandler__uget_list (!this), !l_completeMotionGestureInputEventListener));
+      (if ((jm_contains_1__hO__xCompleteMotionGestureInputEventListener (CompleteMotionGestureInputEventHandler__uget_list (!this), !l_completeMotionGestureInputEventListener)) = 0w0) then (
+        ignore (jm_add_1__hO__xCompleteMotionGestureInputEventListener (CompleteMotionGestureInputEventHandler__uget_list (!this), !l_completeMotionGestureInputEventListener));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -137,18 +137,18 @@ fun CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 (this : jl) :
       )
     )
   end
-fun CompleteMotionGestureInputEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (CompleteMotionGestureInputEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (CompleteMotionGestureInputEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -158,7 +158,7 @@ fun CompleteMotionGestureInputEventHandler__m_removeListener_1__pO (this : jl, p
       end
     )
   end
-fun CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -180,7 +180,7 @@ fun CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this : jl, p_even
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onCompleteMotionGestureInputEvent_1__hO (!l_completeMotionGestureInputEventListener, !l_eventObject));
+                    ignore (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent (!l_completeMotionGestureInputEventListener, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -207,7 +207,7 @@ fun CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this : jl, p_even
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -217,7 +217,7 @@ fun CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this : jl, p_even
       end
     )
   end
-fun CompleteMotionGestureInputEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -227,7 +227,7 @@ fun CompleteMotionGestureInputEventHandler__m_process_2__pOO (this : jl, p_event
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_completeMotionGestureInputEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onCompleteMotionGestureInputEvent_1__hO (!l_completeMotionGestureInputEventListenerInterface, !l_eventObject));
+      ignore (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent (!l_completeMotionGestureInputEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

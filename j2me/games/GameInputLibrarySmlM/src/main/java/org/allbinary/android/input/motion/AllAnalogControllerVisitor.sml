@@ -65,7 +65,7 @@ fun AllAnalogControllerVisitor__new_0 () : jl =
       end
     )
   end
-fun AllAnalogControllerVisitor__m_process_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_analogLocationInputProcessor : jl) : jl =
+fun AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this : jl, p_allbinaryLayerManager : jl, p_analogLocationInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -95,7 +95,7 @@ fun AllAnalogControllerVisitor__m_process_2__pOO (this : jl, p_allbinaryLayerMan
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_process_2__hOO (!l_analogLocationInputProcessor, !l_allbinaryLayerManager, !l_analogLocationInput));
+                ignore (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput (!l_analogLocationInputProcessor, !l_allbinaryLayerManager, !l_analogLocationInput));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

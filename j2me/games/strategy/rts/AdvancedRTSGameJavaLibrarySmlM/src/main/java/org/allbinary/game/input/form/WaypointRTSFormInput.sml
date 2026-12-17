@@ -127,14 +127,14 @@ fun WaypointRTSFormInput__new_2 (p_groupInterface : jl, p_isPrimaryWaypointCreat
       end
     )
   end
-fun WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -180,7 +180,7 @@ fun WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_all
       end
     )
   end
-fun WaypointRTSFormInput__m_processAtPoint_4__pOOOO (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_point : jl) : jl =
+fun WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_associatedRtsLayer = ref p_associatedRtsLayer
@@ -194,7 +194,7 @@ fun WaypointRTSFormInput__m_processAtPoint_4__pOOOO (this : jl, p_associatedRtsL
       let val l_rtsPlayerLayerInterface = ref (!p_rtsPlayerLayerInterface) in
       let val l_layerManager = ref (!p_layerManager) in
       let val l_point = ref (!p_point) in
-      ignore (RTSFormInput__m_process_1__hO (!this, !l_layerManager));
+      ignore (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager (!this, !l_layerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -221,7 +221,7 @@ fun WaypointRTSFormInput__m_processAtPoint_4__pOOOO (this : jl, p_associatedRtsL
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_processCellPosition_3__hOOO (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_geographicMapCellPosition));
+            ignore (jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_geographicMapCellPosition));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -248,7 +248,7 @@ fun WaypointRTSFormInput__m_processAtPoint_4__pOOOO (this : jl, p_associatedRtsL
     )) handle JRet => ();
     !jres
   end
-fun WaypointRTSFormInput__m_processCellPosition_3__pOOO (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_geographicMapCellPosition : jl) : jl =
+fun WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -287,13 +287,13 @@ fun WaypointRTSFormInput__m_processCellPosition_3__pOOO (this : jl, p_rtsPlayerL
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase (!l_rtsLayer), !l_geographicMapInterface));
+          ignore (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase (!l_rtsLayer), !l_geographicMapInterface));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
           end end end end
         ));
-        ignore (jm_attemptBuild_4__hOOOI (!this, !l_rtsPlayerLayerInterface, !l_layerManager, jr_aget (WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex), !l_itemIndex));
+        ignore (jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (!this, !l_rtsPlayerLayerInterface, !l_layerManager, jr_aget (WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex), !l_itemIndex));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -304,7 +304,7 @@ fun WaypointRTSFormInput__m_processCellPosition_3__pOOO (this : jl, p_rtsPlayerL
     )) handle JRet => ();
     !jres
   end
-fun WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_index : jl) : jl =
+fun WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_associatedRtsLayer = ref p_associatedRtsLayer
@@ -323,7 +323,7 @@ fun WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI (this : jl, p_as
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setSelectedStickyItem_1__hO (!this, !l_item));
+        ignore (jm_setSelectedStickyItem_1__hO__xABCustomItem (!this, !l_item));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -349,7 +349,7 @@ fun WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI (this : jl, p_as
       end end end end end
     )
   end
-fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl, p_itemIndex : jl) : jl =
+fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -380,7 +380,7 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            if ((jm_anyCellPositionWithDrop_1__hO (DropCellPositionHistory__s_getInstance_0 (), !l_list) <> 0w0) orelse (jm_anyCellPositionWithDrop_1__hO (WaypointCellPositionHistory__s_getInstance_0 (), !l_list) <> 0w0)) then (
+            if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (DropCellPositionHistory__s_getInstance_0 (), !l_list) <> 0w0) orelse (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (WaypointCellPositionHistory__s_getInstance_0 (), !l_list) <> 0w0)) then (
               ignore (jm_add_1__hU (!l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0 ()));
               if ((!jexc) <> 0w0) then (
                 0w0
@@ -405,18 +405,18 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                 ) else (
                   let val l_geographicMapCellType = ref 0w0 in
                   let val l_index = ref (jm_size_0 (!l_list)) in
-                  let val jfirst_N92894 = ref true in
+                  let val jfirst_N93658 = ref true in
                   ((while true do (
                       (
-                        jfirst_N92894 := false;
+                        jfirst_N93658 := false;
                         (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                           raise JBreak
                         ) else ());
-                        l_geographicMapCellType := (jm_getCellTypeAt_1__hO (!l_geographicMapInterface, jm_get_1__hI (!l_list, !l_index)));
+                        l_geographicMapCellType := (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (!l_geographicMapInterface, jm_get_1__hI (!l_list, !l_index)));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        (if (jm_isPath_1__hO (!l_raceTrackGeographicMapCellTypeFactory, !l_geographicMapCellType) <> 0w0) then (
+                        (if (jm_isPath_1__hO__xGeographicMapCellType (!l_raceTrackGeographicMapCellTypeFactory, !l_geographicMapCellType) <> 0w0) then (
                           ignore (jm_add_1__hU (!l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0 ()));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
@@ -475,7 +475,7 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                                         0w0
                                       ) else (
                                         if jle (!l_cost, jm_getTotalMoney_0 (!l_capital)) then (
-                                          ignore (jm_construct_1__hO (!l_layerInterface, !l_rtsPlayerLayerInterface));
+                                          ignore (jm_construct_1__hO__xRTSPlayerLayerInterface (!l_layerInterface, !l_rtsPlayerLayerInterface));
                                           if ((!jexc) <> 0w0) then (
                                             0w0
                                           ) else (
@@ -487,7 +487,7 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                                               if ((!jexc) <> 0w0) then (
                                                 0w0
                                               ) else (
-                                                ignore (jm_addList_2__hOO (WaypointCellPositionHistory__s_getInstance_0 (), !l_list, !l_layerInterface));
+                                                ignore (jm_addList_2__hOO__xBasicArrayList_RTSLayer (WaypointCellPositionHistory__s_getInstance_0 (), !l_list, !l_layerInterface));
                                                 (if ((!jexc) <> 0w0) then (
                                                   (jres := 0w0; raise JRet)
                                                 ) else ());
@@ -496,7 +496,7 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                                                   (jres := 0w0; raise JRet)
                                                 ) else ());
                                                 let val l_waypointLayer = ref (!l_layerInterface) in
-                                                ignore (jm_addWayPoint_1__hO (!this, !l_waypointLayer));
+                                                ignore (jm_addWayPoint_1__hO__xWaypointLayer (!this, !l_waypointLayer));
                                                 (if ((!jexc) <> 0w0) then (
                                                   (jres := 0w0; raise JRet)
                                                 ) else ());
@@ -504,12 +504,12 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                                                 (if ((!jexc) <> 0w0) then (
                                                   (jres := 0w0; raise JRet)
                                                 ) else ());
-                                                ignore (jm_setSelectedRTSLayer_2__hOO (!l_rtsPlayerGameInput, !l_layerInterface, !l_geographicMapCellPosition));
+                                                ignore (jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition (!l_rtsPlayerGameInput, !l_layerInterface, !l_geographicMapCellPosition));
                                                 (if ((!jexc) <> 0w0) then (
                                                   (jres := 0w0; raise JRet)
                                                 ) else ());
                                                 let val l_advancedRTSPlayerLayerInterface = ref (!l_rtsPlayerLayerInterface) in
-                                                ignore (jm_addWaypoint_1__hO (jm_getAdvancedPlayerOwnedRTSLayers_0 (!l_advancedRTSPlayerLayerInterface), !l_layerInterface));
+                                                ignore (jm_addWaypoint_1__hO__xRTSLayer (jm_getAdvancedPlayerOwnedRTSLayers_0 (!l_advancedRTSPlayerLayerInterface), !l_layerInterface));
                                                 (if ((!jexc) <> 0w0) then (
                                                   (jres := 0w0; raise JRet)
                                                 ) else ());
@@ -576,7 +576,7 @@ fun WaypointRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
     )) handle JRet => ();
     !jres
   end
-fun WaypointRTSFormInput__m_addWayPoint_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -589,21 +589,21 @@ fun WaypointRTSFormInput__m_addWayPoint_1__pO (this : jl, p_layerInterface : jl)
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_destroyAndClear_1__hO (RTSLayerUtil__s_getInstance_0 (), !l_list));
+        ignore (jm_destroyAndClear_1__hO__xBasicArrayList (RTSLayerUtil__s_getInstance_0 (), !l_list));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (!l_list, !l_layerInterface));
+          ignore (jm_add_1__hO__xWaypointLayer (!l_list, !l_layerInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
             (if (WaypointRTSFormInput__uget_isPrimaryWaypointCreator (!this) <> 0w0) then (
-              ignore (jm_setWaypointLayer_1__hO (PrimaryWaypointHelper__s_getInstance_0 (), !l_layerInterface));
+              ignore (jm_setWaypointLayer_1__hO__xWaypointLayer (PrimaryWaypointHelper__s_getInstance_0 (), !l_layerInterface));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
             ) else ());
-            ignore (jm_setRtsLayer_1__hO (WaypointRTSFormInput__uget_WAYPOINT_EVENT (!this), !l_layerInterface));
+            ignore (jm_setRtsLayer_1__hO__xWaypointLayer (WaypointRTSFormInput__uget_WAYPOINT_EVENT (!this), !l_layerInterface));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

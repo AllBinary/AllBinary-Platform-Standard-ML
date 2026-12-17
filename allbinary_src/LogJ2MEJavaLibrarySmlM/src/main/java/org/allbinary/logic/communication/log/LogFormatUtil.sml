@@ -160,7 +160,7 @@ fun LogFormatUtil__new_0 () : jl =
       end
     )
   end
-fun LogFormatUtil__m_get_4__pSSSO (this : jl, p_className : jl, p_functionName : jl, p_specialMessage : jl, p_exception : jl) : jl =
+fun LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (this : jl, p_className : jl, p_functionName : jl, p_specialMessage : jl, p_exception : jl) : jl =
   let
     val this = ref this
     val p_className = ref p_className
@@ -177,7 +177,7 @@ fun LogFormatUtil__m_get_4__pSSSO (this : jl, p_className : jl, p_functionName :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_append_1 (!l_stringBuffer, jr_strOf (jm_getO_1__hO (!this, !l_exception))));
+        ignore (jm_append_1 (!l_stringBuffer, jr_strOf (jm_getO_1__hO__xAny (!this, !l_exception))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -285,7 +285,7 @@ fun LogFormatUtil__m_getF_2__pSS (this : jl, p_className : jl, p_functionName : 
       end end end
     )
   end
-fun LogFormatUtil__m_getO_1__pO (this : jl, p_exception : jl) : jl =
+fun LogFormatUtil__m_getO_1__pO__xAny (this : jl, p_exception : jl) : jl =
   let
     val this = ref this
     val p_exception = ref p_exception
@@ -315,7 +315,7 @@ fun LogFormatUtil__m_getO_1__pO (this : jl, p_exception : jl) : jl =
                   0w0
                 ) else (
                   (if ((!l_exception) <> (jgetf_NULL_OBJECT (LogFormatUtil__uget_nullUtil (!this)))) then (
-                    ignore (jm_append_1__hS (!l_stringBuffer, jm_getStackTrace_1__hO (LogFormatUtil__uget_exceptionUtil (!this), !l_exception)));
+                    ignore (jm_append_1__hS (!l_stringBuffer, jm_getStackTrace_1__hO__xThrowable (LogFormatUtil__uget_exceptionUtil (!this), !l_exception)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ())

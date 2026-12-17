@@ -83,13 +83,13 @@ fun DatabaseEncoder__s_encode_1__pA (p_value : jl) : jl =
             ) else ());
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N67942 = ref true in
+              let val jfirst_N69125 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N67942) then (
+                    (if not (!jfirst_N69125) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N67942 := false;
+                    jfirst_N69125 := false;
                     (if not (jlt (!l_index, jr_alen (!l_array))) then (
                       raise JBreak
                     ) else ());
@@ -154,7 +154,7 @@ fun DatabaseEncoder__s_decode_1__pS (p_value : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_vector = ref (jm_getTokensFromString_2__hSO (!l_tokenizer, !l_value, BasicArrayListD__new_0 ())) in
+            let val l_vector = ref (jm_getTokensFromString_2__hSO__xString_BasicArrayListD (!l_tokenizer, !l_value, BasicArrayListD__new_0 ())) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -169,13 +169,13 @@ fun DatabaseEncoder__s_decode_1__pS (p_value : jl) : jl =
             let val l_byteOfData = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N68725 = ref true in
+              let val jfirst_N69908 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N68725) then (
+                    (if not (!jfirst_N69908) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N68725 := false;
+                    jfirst_N69908 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());

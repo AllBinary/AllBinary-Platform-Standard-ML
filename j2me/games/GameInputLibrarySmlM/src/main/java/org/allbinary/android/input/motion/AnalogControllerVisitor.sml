@@ -65,7 +65,7 @@ fun AnalogControllerVisitor__new_0 () : jl =
       end
     )
   end
-fun AnalogControllerVisitor__m_process_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_analogLocationInputProcessor : jl) : jl =
+fun AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this : jl, p_allbinaryLayerManager : jl, p_analogLocationInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

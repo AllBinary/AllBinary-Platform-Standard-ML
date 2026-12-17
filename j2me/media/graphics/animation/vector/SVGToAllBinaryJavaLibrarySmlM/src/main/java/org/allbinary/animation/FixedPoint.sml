@@ -85,7 +85,7 @@ fun FixedPoint__s_getInstance_0 () : jl =
       (FixedPoint__sget_instance ())
     )
   end
-fun FixedPoint__m_toFixed_1__pD (this : jl, p_val : jl) : jl =
+fun FixedPoint__m_toFixed_1__pD__xdouble (this : jl, p_val : jl) : jl =
   let
     val this = ref this
     val p_val = ref p_val
@@ -96,7 +96,7 @@ fun FixedPoint__m_toFixed_1__pD (this : jl, p_val : jl) : jl =
       end
     )
   end
-fun FixedPoint__m_toFixed_1__pD (this : jl, p_val : jl) : jl =
+fun FixedPoint__m_toFixed_1__pD__xfloat (this : jl, p_val : jl) : jl =
   let
     val this = ref this
     val p_val = ref p_val

@@ -127,7 +127,7 @@ fun TimeHudWidget__new_5 (p_location : jl, p_direction : jl, p_bufferZone : jl, 
       end
     )
   end
-fun TimeHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun TimeHudWidget__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -142,11 +142,11 @@ fun TimeHudWidget__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (TimeHudWidget__uset_offset (!this, ji (((jm_stringWidth_1__hS (!l_font, TimeHudWidget__uget_TIME_STRING (!this))) + (MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, 0w3))))));
+          ignore (TimeHudWidget__uset_offset (!this, ji (((jm_stringWidth_1__hS (!l_font, TimeHudWidget__uget_TIME_STRING (!this))) + (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, 0w3))))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (BasicHud__m_updateMeasurement_1__hO (!this, !l_graphics));
+            ignore (BasicHud__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -202,7 +202,7 @@ fun TimeHudWidget__m_getTimer_0 (this : jl) : jl =
       (TimeHudWidget__uget_timer (!this))
     )
   end
-fun TimeHudWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun TimeHudWidget__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

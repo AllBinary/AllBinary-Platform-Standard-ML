@@ -153,7 +153,7 @@ fun ImageSegmentAnimation__m_getSize_0 (this : jl) : jl =
       (jm_getSize_0 (ImageSegmentAnimation__uget_circularIndexUtil (!this)))
     )
   end
-fun ImageSegmentAnimation__m_setSequence_1__pA (this : jl, p_sequenceArray : jl) : jl =
+fun ImageSegmentAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequenceArray : jl) : jl =
   let
     val this = ref this
     val p_sequenceArray = ref p_sequenceArray
@@ -173,7 +173,7 @@ fun ImageSegmentAnimation__m_getSequence_0 (this : jl) : jl =
       (ImageSegmentAnimation__uget_sequenceArray (!this))
     )
   end
-fun ImageSegmentAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

@@ -102,7 +102,7 @@ fun PlayerQueue__new_1 (p_max : jl) : jl =
       end
     )
   end
-fun PlayerQueue__m_add_1__pO (this : jl, p_sound : jl) : jl =
+fun PlayerQueue__m_add_1__pO__xSound (this : jl, p_sound : jl) : jl =
   let
     val this = ref this
     val p_sound = ref p_sound
@@ -112,8 +112,8 @@ fun PlayerQueue__m_add_1__pO (this : jl, p_sound : jl) : jl =
       let val l_sound = ref (!p_sound) in
       ((while true do (
           (
-            (if ((jm_contains_1__hO (PlayerQueue__uget_list (!this), !l_sound)) = 0w0) then (
-              ignore (jm_add_1__hO (PlayerQueue__uget_list (!this), !l_sound));
+            (if ((jm_contains_1__hO__xSound (PlayerQueue__uget_list (!this), !l_sound)) = 0w0) then (
+              ignore (jm_add_1__hO__xSound (PlayerQueue__uget_list (!this), !l_sound));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

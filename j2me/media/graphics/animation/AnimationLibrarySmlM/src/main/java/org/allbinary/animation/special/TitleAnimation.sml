@@ -193,7 +193,7 @@ fun TitleAnimation__m_isComplete_0 (this : jl) : jl =
       end
     )
   end
-fun TitleAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun TitleAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -332,7 +332,7 @@ fun TitleAnimation__m_previousFrame_0 (this : jl) : jl =
       )
     )
   end
-fun TitleAnimation__m_paintFrameXY_4__pOIII (this : jl, p_graphics : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
+fun TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_frame : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -349,7 +349,7 @@ fun TitleAnimation__m_paintFrameXY_4__pOIII (this : jl, p_graphics : jl, p_frame
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintXY_3__hOII (!this, !l_graphics, !l_x, !l_y));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -359,7 +359,7 @@ fun TitleAnimation__m_paintFrameXY_4__pOIII (this : jl, p_graphics : jl, p_frame
       end end end end
     )
   end
-fun TitleAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_ax : jl, p_ay : jl) : jl =
+fun TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_ax : jl, p_ay : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -406,7 +406,7 @@ fun TitleAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_ax : jl, p_
                   raise JBreak
                 ) else ())
               ) else ());
-              ignore (jm_paintXY_3__hOII (jr_aget (TitleAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_deltaX, !l_deltaY));
+              ignore (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (TitleAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_deltaX, !l_deltaY));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

@@ -80,7 +80,7 @@ fun AllBinaryEventCircularPool__new_1 (p_max : jl) : jl =
       end
     )
   end
-fun AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO (this : jl, p_allBinaryEventObjectFactoryInterface : jl) : jl =
+fun AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface (this : jl, p_allBinaryEventObjectFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_allBinaryEventObjectFactoryInterface = ref p_allBinaryEventObjectFactoryInterface

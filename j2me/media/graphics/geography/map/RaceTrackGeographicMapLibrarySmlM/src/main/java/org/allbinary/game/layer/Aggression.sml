@@ -69,15 +69,15 @@ fun Aggression__init_3 (this : jl, p_ram : jl, p_projectile : jl, p_drops : jl) 
         0w0
       ) else (
         ignore (Aggression__initFields (!this));
-        ignore (jm_setRam_1__hO (!this, !l_ram));
+        ignore (jm_setRam_1__hO__xInteger (!this, !l_ram));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setProjectile_1__hO (!this, !l_projectile));
+          ignore (jm_setProjectile_1__hO__xInteger (!this, !l_projectile));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setDrops_1__hO (!this, !l_drops));
+            ignore (jm_setDrops_1__hO__xInteger (!this, !l_drops));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -115,7 +115,7 @@ fun Aggression__m_getRam_0 (this : jl) : jl =
       (Aggression__uget_ram (!this))
     )
   end
-fun Aggression__m_setRam_1__pO (this : jl, p_ram : jl) : jl =
+fun Aggression__m_setRam_1__pO__xInteger (this : jl, p_ram : jl) : jl =
   let
     val this = ref this
     val p_ram = ref p_ram
@@ -135,7 +135,7 @@ fun Aggression__m_getProjectile_0 (this : jl) : jl =
       (Aggression__uget_projectile (!this))
     )
   end
-fun Aggression__m_setProjectile_1__pO (this : jl, p_projectile : jl) : jl =
+fun Aggression__m_setProjectile_1__pO__xInteger (this : jl, p_projectile : jl) : jl =
   let
     val this = ref this
     val p_projectile = ref p_projectile
@@ -155,7 +155,7 @@ fun Aggression__m_getDrops_0 (this : jl) : jl =
       (Aggression__uget_drops (!this))
     )
   end
-fun Aggression__m_setDrops_1__pO (this : jl, p_drops : jl) : jl =
+fun Aggression__m_setDrops_1__pO__xInteger (this : jl, p_drops : jl) : jl =
   let
     val this = ref this
     val p_drops = ref p_drops

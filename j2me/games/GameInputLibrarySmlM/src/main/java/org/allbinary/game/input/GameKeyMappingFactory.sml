@@ -230,7 +230,7 @@ fun GameKeyMappingFactory__m_getGameKey_1__pI (this : jl, p_key : jl) : jl =
       end
     )
   end
-fun GameKeyMappingFactory__m_setGameKey_1__pO (this : jl, p_gameKey : jl) : jl =
+fun GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey (this : jl, p_gameKey : jl) : jl =
   let
     val this = ref this
     val p_gameKey = ref p_gameKey

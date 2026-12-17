@@ -88,7 +88,7 @@ fun FlockingAI__new_3 (p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput
       end
     )
   end
-fun FlockingAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -114,13 +114,13 @@ fun FlockingAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl
             let val l_ownerLayerInterface = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N80771 = ref true in
+              let val jfirst_N80907 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N80771) then (
+                    (if not (!jfirst_N80907) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N80771 := false;
+                    jfirst_N80907 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -129,7 +129,7 @@ fun FlockingAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl
                       raise JBreak
                     ) else ());
                     (if ((jm_getType_0 (!l_allBinaryLayer)) <> (WeaponLayer__s_getStaticType_0 ())) then (
-                      let val l_distance = ref (jm_getXYDistance_1__hO (!this, !l_allBinaryLayer)) in
+                      let val l_distance = ref (jm_getXYDistance_1__hO__xAllBinaryLayer (!this, !l_allBinaryLayer)) in
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
@@ -196,7 +196,7 @@ fun FlockingAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl
     )) handle JRet => ();
     !jres
   end
-fun FlockingAI__m_getXYDistance_1__pO (this : jl, p_allBinaryLayer : jl) : jl =
+fun FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer (this : jl, p_allBinaryLayer : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayer = ref p_allBinaryLayer

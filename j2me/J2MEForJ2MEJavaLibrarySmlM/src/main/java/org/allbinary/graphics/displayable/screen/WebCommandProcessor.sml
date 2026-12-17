@@ -109,7 +109,7 @@ fun WebCommandProcessor__s_getInstance_0 () : jl =
       (WebCommandProcessor__sget_instance ())
     )
   end
-fun WebCommandProcessor__m_process_3__pOOO (this : jl, p_midletCommandListener : jl, p_command : jl, p_canvas : jl) : jl =
+fun WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this : jl, p_midletCommandListener : jl, p_command : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_midletCommandListener = ref p_midletCommandListener

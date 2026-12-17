@@ -94,7 +94,7 @@ fun AdvancedRTSGameLayerPositionFinder__new_0 () : jl =
       end
     )
   end
-fun AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -102,12 +102,12 @@ fun AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO (this : jl, p_
   in
     (jres := (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      let val l_layerInterface = ref (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0 (), !l_geographicMapCellPosition)) in
+      let val l_layerInterface = ref (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0 (), !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (if ((!l_layerInterface) = (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER ())) then (
-          l_layerInterface := (jm_getLayerInterface_1__hO (WaypointCellPositionHistory__s_getInstance_0 (), !l_geographicMapCellPosition));
+          l_layerInterface := (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (WaypointCellPositionHistory__s_getInstance_0 (), !l_geographicMapCellPosition));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())

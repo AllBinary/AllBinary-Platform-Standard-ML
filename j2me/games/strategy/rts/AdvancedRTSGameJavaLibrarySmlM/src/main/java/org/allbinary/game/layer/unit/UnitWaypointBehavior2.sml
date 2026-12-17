@@ -253,7 +253,7 @@ fun UnitWaypointBehavior2__m_isRunning_0 (this : jl) : jl =
       )
     )
   end
-fun UnitWaypointBehavior2__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -274,7 +274,7 @@ fun UnitWaypointBehavior2__m_processTick_1__pO (this : jl, p_allBinaryLayerManag
             ) else ())
           ) else (
             (if (UnitWaypointBehavior2__uget_waitingOnWaypointPath (!this) <> 0w0) then (
-              ignore (jm_setWaypointPath_1__hO (!this, jm_getTargetLayer_0 (UnitWaypointBehavior2__uget_waypointPathRunnable (!this))));
+              ignore (jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer (!this, jm_getTargetLayer_0 (UnitWaypointBehavior2__uget_waypointPathRunnable (!this))));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -326,7 +326,7 @@ fun UnitWaypointBehavior2__m_processTick_1__pO (this : jl, p_allBinaryLayerManag
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_onEnemyMovement_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -344,7 +344,7 @@ fun UnitWaypointBehavior2__m_onEnemyMovement_1__pO (this : jl, p_layerInterface 
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
-          ignore (jm_processPossibleTarget_2__hOI (!this, !l_layerInterface, !l_anotherTargetDistance));
+          ignore (jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int (!this, !l_layerInterface, !l_anotherTargetDistance));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -355,7 +355,7 @@ fun UnitWaypointBehavior2__m_onEnemyMovement_1__pO (this : jl, p_layerInterface 
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_processPossibleTarget_2__pOI (this : jl, p_layerInterface : jl, p_anotherTargetDistance : jl) : jl =
+fun UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int (this : jl, p_layerInterface : jl, p_anotherTargetDistance : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -377,22 +377,22 @@ fun UnitWaypointBehavior2__m_processPossibleTarget_2__pOI (this : jl, p_layerInt
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            (if (((jm_isWaypointListEmptyOrOnlyTargets_0 (!this) <> 0w0) andalso (jm_isInSensorRange_2__hOI (!this, !l_layerInterface, !l_anotherTargetDistance) <> 0w0)) andalso ((!l_isShorterThanCurrentTargetDistance <> 0w0) orelse (!l_isCurrentTargetDestroyed <> 0w0))) then (
+            (if (((jm_isWaypointListEmptyOrOnlyTargets_0 (!this) <> 0w0) andalso (jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int (!this, !l_layerInterface, !l_anotherTargetDistance) <> 0w0)) andalso ((!l_isShorterThanCurrentTargetDistance <> 0w0) orelse (!l_isCurrentTargetDestroyed <> 0w0))) then (
               ignore (jm_processSetTarget_4__hUOOI (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !this, !l_layerInterface, !l_anotherTargetDistance));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_setTarget_2__hOI (!this, !l_layerInterface, !l_anotherTargetDistance));
+              ignore (jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int (!this, !l_layerInterface, !l_anotherTargetDistance));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
             ) else (
-              (if ((jm_isCloseRange_2__hOI (!this, !l_layerInterface, !l_anotherTargetDistance) <> 0w0) andalso ((!l_isShorterThanCurrentTargetDistance <> 0w0) orelse (!l_isCurrentTargetDestroyed <> 0w0))) then (
+              (if ((jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int (!this, !l_layerInterface, !l_anotherTargetDistance) <> 0w0) andalso ((!l_isShorterThanCurrentTargetDistance <> 0w0) orelse (!l_isCurrentTargetDestroyed <> 0w0))) then (
                 ignore (jm_processPossibleTargetCloser_4__hUOOI (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !this, !l_layerInterface, !l_anotherTargetDistance));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
-                ignore (jm_setTarget_2__hOI (!this, !l_layerInterface, !l_anotherTargetDistance));
+                ignore (jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int (!this, !l_layerInterface, !l_anotherTargetDistance));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -425,7 +425,7 @@ fun UnitWaypointBehavior2__m_teleportIfNoProgress_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_teleportTo_1__hO (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !l_geographicMapCellPosition));
+          ignore (jm_teleportTo_1__hO__xGeographicMapCellPosition (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !l_geographicMapCellPosition));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -436,7 +436,7 @@ fun UnitWaypointBehavior2__m_teleportIfNoProgress_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_setTarget_2__pOI (this : jl, p_layerInterface : jl, p_anotherTargetDistance : jl) : jl =
+fun UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int (this : jl, p_layerInterface : jl, p_anotherTargetDistance : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -462,7 +462,7 @@ fun UnitWaypointBehavior2__m_setTarget_2__pOI (this : jl, p_layerInterface : jl,
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setCurrentTargetLayerInterface_1__hO (!this, !l_layerInterface));
+              ignore (jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer (!this, !l_layerInterface));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -474,7 +474,7 @@ fun UnitWaypointBehavior2__m_setTarget_2__pOI (this : jl, p_layerInterface : jl,
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    (if (((jm_isCloseRange_2__hOI (!this, !l_layerInterface, !l_anotherTargetDistance)) = 0w0) andalso (jm_canInsertWaypoint_2__hIU (!this, 0w0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this)) <> 0w0)) then (
+                    (if (((jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int (!this, !l_layerInterface, !l_anotherTargetDistance)) = 0w0) andalso (jm_canInsertWaypoint_2__hIU (!this, 0w0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this)) <> 0w0)) then (
                       let val l_geographicMapCellPosition = ref (jm_getCurrentGeographicMapCellPosition_0 (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this))) in
                       (if ((!jexc) <> 0w0) then (
                         (jres := 0w0; raise JRet)
@@ -484,11 +484,11 @@ fun UnitWaypointBehavior2__m_setTarget_2__pOI (this : jl, p_layerInterface : jl,
                       (if ((!jexc) <> 0w0) then (
                         (jres := 0w0; raise JRet)
                       ) else ());
-                      let val l_list = ref (jm_getPathsListFromCacheOnly_1__hO (!l_waypoint, !l_geographicMapCellPosition)) in
+                      let val l_list = ref (jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (!l_waypoint, !l_geographicMapCellPosition)) in
                       (if ((!jexc) <> 0w0) then (
                         (jres := 0w0; raise JRet)
                       ) else ());
-                      ignore (jm_setWaypointPathsList_1__hO (!this, !l_list));
+                      ignore (jm_setWaypointPathsList_1__hO__xBasicArrayList (!this, !l_list));
                       (if ((!jexc) <> 0w0) then (
                         (jres := 0w0; raise JRet)
                       ) else ());
@@ -557,7 +557,7 @@ fun UnitWaypointBehavior2__m_setTargetPath_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO (this : jl, p_geographicMapCellPositionBasicArrayList : jl) : jl =
+fun UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList (this : jl, p_geographicMapCellPositionBasicArrayList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPositionBasicArrayList = ref p_geographicMapCellPositionBasicArrayList
@@ -569,7 +569,7 @@ fun UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO (this : jl, p
         0w0
       ) else (
         ignore (UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition (!this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ()));
-        ignore (UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO (!this, !l_geographicMapCellPositionBasicArrayList));
+        ignore (UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList (!this, !l_geographicMapCellPositionBasicArrayList));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -603,7 +603,7 @@ fun UnitWaypointBehavior2__m_processWaypoint_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_removeWaypoint_2__hOS (!this, !l_targetLayer, jgetf_WAYPOINT_DESTROYED (UnitWaypointBehavior2__uget_unitWaypointStrings (!this))));
+            ignore (jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String (!this, !l_targetLayer, jgetf_WAYPOINT_DESTROYED (UnitWaypointBehavior2__uget_unitWaypointStrings (!this))));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -617,7 +617,7 @@ fun UnitWaypointBehavior2__m_processWaypoint_0 (this : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              (if (jm_visitIfAtMidPoint_1__hO (!this, !l_geographicMapCellPosition) <> 0w0) then (
+              (if (jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition (!this, !l_geographicMapCellPosition) <> 0w0) then (
                 ignore (jm_processWaypointTrackedVisit_2__hUO (jgetf_waypoint2LogHelperP (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !l_geographicMapCellPosition));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
@@ -633,7 +633,7 @@ fun UnitWaypointBehavior2__m_processWaypoint_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
-                ignore (jm_removeWaypoint_2__hOS (!this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this), jgetf_ALL_VISITED (UnitWaypointBehavior2__uget_unitWaypointStrings (!this))));
+                ignore (jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String (!this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this), jgetf_ALL_VISITED (UnitWaypointBehavior2__uget_unitWaypointStrings (!this))));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -641,11 +641,11 @@ fun UnitWaypointBehavior2__m_processWaypoint_0 (this : jl) : jl =
               ) else ())
             ) else (
               (if (((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this)) = 0w0) orelse (UnitWaypointBehavior2__uget_waypointOverridesAttacking (!this) <> 0w0)) then (
-                let val l_list = ref (jm_getPathsListFromCacheOnly_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (!l_targetLayer)), !l_geographicMapCellPosition)) in
+                let val l_list = ref (jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (!l_targetLayer)), !l_geographicMapCellPosition)) in
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
-                ignore (jm_setWaypointPathsList_1__hO (!this, !l_list));
+                ignore (jm_setWaypointPathsList_1__hO__xBasicArrayList (!this, !l_list));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ());
@@ -655,13 +655,13 @@ fun UnitWaypointBehavior2__m_processWaypoint_0 (this : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  ignore (jm_runWaypointPathTask_1__hO (!this, !l_targetLayer));
+                  ignore (jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer (!this, !l_targetLayer));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
                   (jres := 0w0; raise JRet)
                 ) else ());
-                ignore (jm_setWaypointPath_1__hO (!this, !l_targetLayer));
+                ignore (jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer (!this, !l_targetLayer));
                 (if ((!jexc) <> 0w0) then (
                   (jres := 0w0; raise JRet)
                 ) else ())
@@ -725,7 +725,7 @@ fun UnitWaypointBehavior2__m_wander_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -771,7 +771,7 @@ fun UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO (this : jl, p_geographicMap
           ))
         ));
         (if (!l_beyondMidPoint <> 0w0) then (
-          (jres := (jm_visit_1__hO (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP (!this), !l_geographicMapCellPosition)); raise JRet)
+          (jres := (jm_visit_1__hO__xGeographicMapCellPosition (UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP (!this), !l_geographicMapCellPosition)); raise JRet)
         ) else ())
         end end end
       ) else ());
@@ -792,13 +792,13 @@ fun UnitWaypointBehavior2__m_processTargetList_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (ji (((jm_size_0 (jm_getPossibleTargetList_0 (!this))) - 0w1))) in
-          let val jfirst_N88514 = ref true in
+          let val jfirst_N88529 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N88514) then (
+                (if not (!jfirst_N88529) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N88514 := false;
+                jfirst_N88529 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -807,12 +807,12 @@ fun UnitWaypointBehavior2__m_processTargetList_0 (this : jl) : jl =
                   raise JBreak
                 ) else ());
                 (if (jm_isDestroyed_0 (!l_layerInterface) <> 0w0) then (
-                  ignore (jm_remove_1__hO (jm_getPossibleTargetList_0 (!this), !l_layerInterface));
+                  ignore (jm_remove_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (!this), !l_layerInterface));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
                 ) else (
-                  ignore (jm_onEnemyMovement_1__hO (!this, !l_layerInterface));
+                  ignore (jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer (!this, !l_layerInterface));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -831,7 +831,7 @@ fun UnitWaypointBehavior2__m_processTargetList_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_runWaypointPathTask_1__hO (!this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this)));
+            ignore (jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer (!this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP (!this)));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
@@ -971,7 +971,7 @@ fun UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0 (this 
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_setWaypointPath_1__pO (this : jl, p_waypointLayer : jl) : jl =
+fun UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer (this : jl, p_waypointLayer : jl) : jl =
   let
     val this = ref this
     val p_waypointLayer = ref p_waypointLayer
@@ -980,7 +980,7 @@ fun UnitWaypointBehavior2__m_setWaypointPath_1__pO (this : jl, p_waypointLayer :
     (jres := (
       let val l_waypointLayer = ref (!p_waypointLayer) in
       (if ((jm_size_0 (UnitWaypointBehavior2__uget_waypointPathsListP (!this))) <> 0w0) then (
-        ignore (jm_setCurrentTargetLayerInterface_1__hO (!this, !l_waypointLayer));
+        ignore (jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer (!this, !l_waypointLayer));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -1003,7 +1003,7 @@ fun UnitWaypointBehavior2__m_setWaypointPath_1__pO (this : jl, p_waypointLayer :
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_removeWaypoint_2__hOS (!this, !l_waypointLayer, jgetf_ALREADY_THERE (UnitWaypointBehavior2__uget_unitWaypointStrings (!this))));
+        ignore (jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String (!this, !l_waypointLayer, jgetf_ALREADY_THERE (UnitWaypointBehavior2__uget_unitWaypointStrings (!this))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -1013,7 +1013,7 @@ fun UnitWaypointBehavior2__m_setWaypointPath_1__pO (this : jl, p_waypointLayer :
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (this : jl, p_waypointLayer : jl) : jl =
+fun UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer (this : jl, p_waypointLayer : jl) : jl =
   let
     val this = ref this
     val p_waypointLayer = ref p_waypointLayer
@@ -1039,7 +1039,7 @@ fun UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (this : jl, p_waypointLay
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setTargetLayer_1__hO (UnitWaypointBehavior2__uget_waypointPathRunnable (!this), !l_waypointLayer));
+            ignore (jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior2__uget_waypointPathRunnable (!this), !l_waypointLayer));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -1057,7 +1057,7 @@ fun UnitWaypointBehavior2__m_runWaypointPathTask_1__pO (this : jl, p_waypointLay
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_removeWaypoint_2__pOS (this : jl, p_waypointLayer : jl, p_reason : jl) : jl =
+fun UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String (this : jl, p_waypointLayer : jl, p_reason : jl) : jl =
   let
     val this = ref this
     val p_waypointLayer = ref p_waypointLayer
@@ -1071,7 +1071,7 @@ fun UnitWaypointBehavior2__m_removeWaypoint_2__pOS (this : jl, p_waypointLayer :
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_remove_1__hO (UnitWaypointBehavior2__uget_targetList (!this), !l_waypointLayer));
+        ignore (jm_remove_1__hO__xRTSLayer (UnitWaypointBehavior2__uget_targetList (!this), !l_waypointLayer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -1143,13 +1143,13 @@ fun UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 (this : jl) : jl
         0w1
       ) else (
         let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-        let val jfirst_N91934 = ref true in
+        let val jfirst_N91949 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N91934) then (
+              (if not (!jfirst_N91949) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N91934 := false;
+              jfirst_N91949 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -1174,7 +1174,7 @@ fun UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 (this : jl) : jl
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_isCloseRange_2__pOI (this : jl, p_layerInterface : jl, p_targetDistance : jl) : jl =
+fun UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int (this : jl, p_layerInterface : jl, p_targetDistance : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -1187,7 +1187,7 @@ fun UnitWaypointBehavior2__m_isCloseRange_2__pOI (this : jl, p_layerInterface : 
       end end
     )
   end
-fun UnitWaypointBehavior2__m_isInSensorRange_2__pOI (this : jl, p_layerInterface : jl, p_targetDistance : jl) : jl =
+fun UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (this : jl, p_layerInterface : jl, p_targetDistance : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -1246,7 +1246,7 @@ fun UnitWaypointBehavior2__m_getCurrentTargetingStateString_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (this : jl, p_advancedRTSGameLayer : jl) : jl =
+fun UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer (this : jl, p_advancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_advancedRTSGameLayer = ref p_advancedRTSGameLayer
@@ -1268,7 +1268,7 @@ fun UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (this : jl, p_advancedRTS
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (UnitWaypointBehavior2__uget_targetList (!this), !l_advancedRTSGameLayer));
+          ignore (jm_add_1__hO__xAdvancedRTSGameLayer (UnitWaypointBehavior2__uget_targetList (!this), !l_advancedRTSGameLayer));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -1285,7 +1285,7 @@ fun UnitWaypointBehavior2__m_addWaypointFromUser_1__pO (this : jl, p_advancedRTS
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_addBuildingChase_2__pOO (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
+fun UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer
@@ -1295,12 +1295,12 @@ fun UnitWaypointBehavior2__m_addBuildingChase_2__pOO (this : jl, p_allbinaryLaye
     (jres := (
       let val l_allbinaryLayer = ref (!p_allbinaryLayer) in
       let val l_cellPosition = ref (!p_cellPosition) in
-      (if ((jm_contains_1__hO (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor (!this)), !l_allbinaryLayer)) = 0w0) then (
-        ignore (jm_add_1__hO (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor (!this)), !l_allbinaryLayer));
+      (if ((jm_contains_1__hO__xAllBinaryLayer (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor (!this)), !l_allbinaryLayer)) = 0w0) then (
+        ignore (jm_add_1__hO__xAllBinaryLayer (jm_getList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor (!this)), !l_allbinaryLayer));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (jm_getPositionList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor (!this)), !l_cellPosition));
+        ignore (jm_add_1__hO__xGeographicMapCellPosition (jm_getPositionList_0 (UnitWaypointBehavior2__uget_buildingSteeringVisitor (!this)), !l_cellPosition));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -1316,7 +1316,7 @@ fun UnitWaypointBehavior2__m_addBuildingChase_2__pOO (this : jl, p_allbinaryLaye
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_buildingChase_2__pOO (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
+fun UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer
@@ -1325,11 +1325,11 @@ fun UnitWaypointBehavior2__m_buildingChase_2__pOO (this : jl, p_allbinaryLayer :
     (
       let val l_allbinaryLayer = ref (!p_allbinaryLayer) in
       let val l_cellPosition = ref (!p_cellPosition) in
-      (jm_buildingChase_2__hOO (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !l_allbinaryLayer, !l_cellPosition))
+      (jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer (!this), !l_allbinaryLayer, !l_cellPosition))
       end end
     )
   end
-(* jclass BuildingSteeringVisitor extends UnitWaypointBehavior *)
+(* jclass BuildingSteeringVisitor extends SteeringVisitor *)
 (* jfield BuildingSteeringVisitor jouter positionList *)
 (* jouter BuildingSteeringVisitor UnitWaypointBehavior2 *)
 val BuildingSteeringVisitor__sinit : jl ref = ref 0w0
@@ -1341,7 +1341,7 @@ fun BuildingSteeringVisitor__clinit () : jl =
         0w0
       ) else (
         BuildingSteeringVisitor__sinit := 0w1;
-        ignore (UnitWaypointBehavior__clinit ());
+        ignore (SteeringVisitor__clinit ());
         0w0
       )
     )
@@ -1366,7 +1366,7 @@ fun BuildingSteeringVisitor__init_1 (this : jl, p_jouter : jl) : jl =
   in
     (
       ignore (BuildingSteeringVisitor__uset_jouter (!this, !p_jouter));
-      ignore (UnitWaypointBehavior__init_0 (!this));
+      ignore (SteeringVisitor__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -1390,7 +1390,7 @@ fun BuildingSteeringVisitor__new_1 (p_jouter : jl) : jl =
       end
     )
   end
-fun UnitWaypointBehavior2__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
+fun BuildingSteeringVisitor__m_visit_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -1413,7 +1413,7 @@ fun UnitWaypointBehavior2__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                let val l_clear = ref (jm_buildingChase_2__hOO (!this, !l_allbinaryLayer, !l_cellPosition)) in
+                let val l_clear = ref (jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (BuildingSteeringVisitor__uget_jouter (!this), !l_allbinaryLayer, !l_cellPosition)) in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -1422,7 +1422,7 @@ fun UnitWaypointBehavior2__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_clear_0 (UnitWaypointBehavior2__uget_positionList (!this)));
+                  ignore (jm_clear_0 (BuildingSteeringVisitor__uget_positionList (!this)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -1461,12 +1461,12 @@ fun UnitWaypointBehavior2__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun UnitWaypointBehavior2__m_getPositionList_0 (this : jl) : jl =
+fun BuildingSteeringVisitor__m_getPositionList_0 (this : jl) : jl =
   let
     val this = ref this
   in
     (
-      (UnitWaypointBehavior2__uget_positionList (!this))
+      (BuildingSteeringVisitor__uget_positionList (!this))
     )
   end
 

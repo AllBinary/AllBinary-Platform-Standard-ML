@@ -142,7 +142,7 @@ fun ABTextFieldItem__m_getFontHeight_0 (this : jl) : jl =
       (jm_getHeight_0 (ABTextFieldItem__uget_font (!this)))
     )
   end
-fun ABTextFieldItem__m_setBackgroundBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -153,7 +153,7 @@ fun ABTextFieldItem__m_setBackgroundBasicColorP_1__pO (this : jl, p_basicColor :
       end
     )
   end
-fun ABTextFieldItem__m_setForegroundBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

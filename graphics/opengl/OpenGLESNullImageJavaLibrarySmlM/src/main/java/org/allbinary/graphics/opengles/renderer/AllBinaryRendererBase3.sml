@@ -71,7 +71,7 @@ fun AllBinaryRendererBase3__new_0 () : jl =
       end
     )
   end
-fun AllBinaryRendererBase3__m_update_1__pO (this : jl, p_gl : jl) : jl =
+fun AllBinaryRendererBase3__m_update_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -85,7 +85,7 @@ fun AllBinaryRendererBase3__m_update_1__pO (this : jl, p_gl : jl) : jl =
               raise JBreak
             ) else ());
             (if ((!l_openGLESImage) <> 0w0) then (
-              ignore (jm_set_1__hO (!l_openGLESImage, !l_gl));
+              ignore (jm_set_1__hO__xGL10 (!l_openGLESImage, !l_gl));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -101,14 +101,14 @@ fun AllBinaryRendererBase3__m_update_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun AllBinaryRendererBase3__m_add_1__pO (this : jl, p_image : jl) : jl =
+fun AllBinaryRendererBase3__m_add_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
   in
     (
       let val l_image = ref (!p_image) in
-      ignore (jm_add_1__hO (AllBinaryRendererBase3__uget_list (!this), !l_image));
+      ignore (jm_add_1__hO__xImage (AllBinaryRendererBase3__uget_list (!this), !l_image));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

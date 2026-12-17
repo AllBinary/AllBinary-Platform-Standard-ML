@@ -109,7 +109,7 @@ fun RTSLayerUtil__s_getInstance_0 () : jl =
       (RTSLayerUtil__sget_instance ())
     )
   end
-fun RTSLayerUtil__m_createWeaponProperties_3__pOII (this : jl, p_weaponProperties : jl, p_currentLevel : jl, p_lastLevel : jl) : jl =
+fun RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int (this : jl, p_weaponProperties : jl, p_currentLevel : jl, p_lastLevel : jl) : jl =
   let
     val this = ref this
     val p_weaponProperties = ref p_weaponProperties
@@ -142,7 +142,7 @@ fun RTSLayerUtil__m_createWeaponProperties_3__pOII (this : jl, p_weaponPropertie
       end end end end
     )
   end
-fun RTSLayerUtil__m_downgrade_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerUtil__m_downgrade_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -161,10 +161,10 @@ fun RTSLayerUtil__m_downgrade_1__pO (this : jl, p_rtsLayer : jl) : jl =
           let val l_partInterface = ref 0w0 in
           (
             let val l_index = ref (!l_size) in
-            let val jfirst_N80758 = ref true in
+            let val jfirst_N80816 = ref true in
             ((while true do (
                 (
-                  jfirst_N80758 := false;
+                  jfirst_N80816 := false;
                   (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -197,7 +197,7 @@ fun RTSLayerUtil__m_downgrade_1__pO (this : jl, p_rtsLayer : jl) : jl =
       end
     )
   end
-fun RTSLayerUtil__m_upgrade_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerUtil__m_upgrade_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -216,10 +216,10 @@ fun RTSLayerUtil__m_upgrade_1__pO (this : jl, p_rtsLayer : jl) : jl =
           let val l_partInterface = ref 0w0 in
           (
             let val l_index = ref (!l_size) in
-            let val jfirst_N81212 = ref true in
+            let val jfirst_N81270 = ref true in
             ((while true do (
                 (
-                  jfirst_N81212 := false;
+                  jfirst_N81270 := false;
                   (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -263,7 +263,7 @@ fun RTSLayerUtil__m_getCostExponential_1__pL (this : jl, p_cost : jl) : jl =
       end
     )
   end
-fun RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (this : jl, p_weaponProperties : jl) : jl =
+fun RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties (this : jl, p_weaponProperties : jl) : jl =
   let
     val this = ref this
     val p_weaponProperties = ref p_weaponProperties
@@ -284,7 +284,7 @@ fun RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (this : jl, p_weaponProperties
       end end
     )
   end
-fun RTSLayerUtil__m_getCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerUtil__m_getCost_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -301,13 +301,13 @@ fun RTSLayerUtil__m_getCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
         let val l_weaponProperties = ref 0w0 in
         (
           let val l_index = ref (ji (((!l_size) - 0w1))) in
-          let val jfirst_N82102 = ref true in
+          let val jfirst_N82160 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N82102) then (
+                (if not (!jfirst_N82160) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N82102 := false;
+                jfirst_N82160 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -319,7 +319,7 @@ fun RTSLayerUtil__m_getCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_total := (ji (((!l_total) + (jm_getWeaponPropertiesCost_1__hO (!this, !l_weaponProperties)))));
+                l_total := (ji (((!l_total) + (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties (!this, !l_weaponProperties)))));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -337,7 +337,7 @@ fun RTSLayerUtil__m_getCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
       end end end
     )
   end
-fun RTSLayerUtil__m_getDowngradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -356,13 +356,13 @@ fun RTSLayerUtil__m_getDowngradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
         let val l_currentWeaponCost = ref 0w0 in
         (
           let val l_index = ref (ji (((!l_size) - 0w1))) in
-          let val jfirst_N82592 = ref true in
+          let val jfirst_N82650 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N82592) then (
+                (if not (!jfirst_N82650) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N82592 := false;
+                jfirst_N82650 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -374,11 +374,11 @@ fun RTSLayerUtil__m_getDowngradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_downgradeWeaponCost := (jm_getWeaponPropertiesCost_1__hO (!this, jm_createWeaponProperties_3__hOII (!this, !l_weaponProperties, ji (((jm_getLevel_0 (!l_rtsLayer)) - 0w1)), jm_getLevel_0 (!l_rtsLayer))));
+                l_downgradeWeaponCost := (jm_getWeaponPropertiesCost_1__hO (!this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int (!this, !l_weaponProperties, ji (((jm_getLevel_0 (!l_rtsLayer)) - 0w1)), jm_getLevel_0 (!l_rtsLayer))));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO (!this, !l_weaponProperties));
+                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties (!this, !l_weaponProperties));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -403,7 +403,7 @@ fun RTSLayerUtil__m_getDowngradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
       end end
     )
   end
-fun RTSLayerUtil__m_getUpgradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer
@@ -422,13 +422,13 @@ fun RTSLayerUtil__m_getUpgradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
         let val l_currentWeaponCost = ref 0w0 in
         (
           let val l_index = ref (ji (((!l_size) - 0w1))) in
-          let val jfirst_N83355 = ref true in
+          let val jfirst_N83413 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N83355) then (
+                (if not (!jfirst_N83413) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N83355 := false;
+                jfirst_N83413 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -440,11 +440,11 @@ fun RTSLayerUtil__m_getUpgradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_upgradedWeaponCost := (jm_getWeaponPropertiesCost_1__hO (!this, jm_createWeaponProperties_3__hOII (!this, !l_weaponProperties, ji (((jm_getLevel_0 (!l_rtsLayer)) + 0w1)), jm_getLevel_0 (!l_rtsLayer))));
+                l_upgradedWeaponCost := (jm_getWeaponPropertiesCost_1__hO (!this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int (!this, !l_weaponProperties, ji (((jm_getLevel_0 (!l_rtsLayer)) + 0w1)), jm_getLevel_0 (!l_rtsLayer))));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO (!this, !l_weaponProperties));
+                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties (!this, !l_weaponProperties));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -468,7 +468,7 @@ fun RTSLayerUtil__m_getUpgradeCost_1__pO (this : jl, p_rtsLayer : jl) : jl =
       end end end
     )
   end
-fun RTSLayerUtil__m_destroyAndClear_1__pO (this : jl, p_list : jl) : jl =
+fun RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -478,13 +478,13 @@ fun RTSLayerUtil__m_destroyAndClear_1__pO (this : jl, p_list : jl) : jl =
       let val l_rtsLayer = ref 0w0 in
       (
         let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-        let val jfirst_N83874 = ref true in
+        let val jfirst_N83932 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N83874) then (
+              (if not (!jfirst_N83932) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N83874 := false;
+              jfirst_N83932 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -513,7 +513,7 @@ fun RTSLayerUtil__m_destroyAndClear_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this : jl, p_baseRaceTrackGeographicMap : jl) : jl =
+fun RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (this : jl, p_baseRaceTrackGeographicMap : jl) : jl =
   let
     val this = ref this
     val p_baseRaceTrackGeographicMap = ref p_baseRaceTrackGeographicMap
@@ -528,7 +528,7 @@ fun RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this : jl, p_baseRaceTrac
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setGeographicMapInterface_1__hA (!l_layerManager, jr_arrayOf [!l_baseRaceTrackGeographicMap]));
+          ignore (jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA (!l_layerManager, jr_arrayOf [!l_baseRaceTrackGeographicMap]));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

@@ -76,14 +76,14 @@ fun HighScoresHelper__new_0 () : jl =
       end
     )
   end
-fun HighScoresHelper__m_setHighScoresArray_1__pA (this : jl, p_highScoresArrayP : jl) : jl =
+fun HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA (this : jl, p_highScoresArrayP : jl) : jl =
   let
     val this = ref this
     val p_highScoresArrayP = ref p_highScoresArrayP
   in
     (
       let val l_highScoresArrayP = ref (!p_highScoresArrayP) in
-      ignore (HighScoresHelperBase__m_setHighScoresArray_1__hA (!this, !l_highScoresArrayP));
+      ignore (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA (!this, !l_highScoresArrayP));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -120,7 +120,7 @@ fun ViewPositionBase__m_getZ2_0 (this : jl) : jl =
       (jm_getZ_0 (!this))
     )
   end
-fun ViewPositionBase__m_setAllbinaryLayer_1__pO (this : jl, p_allbinaryLayer : jl) : jl =
+fun ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny (this : jl, p_allbinaryLayer : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer

@@ -70,7 +70,7 @@ fun SourceCollisionHelper__new_1 (p_layerInterface : jl) : jl =
       end
     )
   end
-fun SourceCollisionHelper__m_isCollidable_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

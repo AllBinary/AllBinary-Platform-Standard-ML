@@ -93,7 +93,7 @@ fun InGameMenuBehavior__s_getInstance_0 () : jl =
       (InGameMenuBehavior__sget_instanceC ())
     )
   end
-fun InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO (this : jl, p_allBinaryGameCanvas : jl, p_displayChangeEvent : jl) : jl =
+fun InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent (this : jl, p_allBinaryGameCanvas : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -102,7 +102,7 @@ fun InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO (this : jl, p_allBinaryGam
     (
       let val l_allBinaryGameCanvas = ref (!p_allBinaryGameCanvas) in
       let val l_displayChangeEvent = ref (!p_displayChangeEvent) in
-      ignore (jm_updateMenuFromEvent_1__hO (!l_allBinaryGameCanvas, !l_displayChangeEvent));
+      ignore (jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent (!l_allBinaryGameCanvas, !l_displayChangeEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -111,14 +111,14 @@ fun InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO (this : jl, p_allBinaryGam
       end end
     )
   end
-fun InGameMenuBehavior__m_initSpecialPaint_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
   in
     (
       let val l_allBinaryGameCanvas = ref (!p_allBinaryGameCanvas) in
-      ignore (jm_setNonBotPaintableP_1__hO (!l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1 (!l_allBinaryGameCanvas)));
+      ignore (jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable (!l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1 (!l_allBinaryGameCanvas)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -127,23 +127,7 @@ fun InGameMenuBehavior__m_initSpecialPaint_1__pO (this : jl, p_allBinaryGameCanv
       end
     )
   end
-fun InGameMenuBehavior__m_initMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
-  let
-    val this = ref this
-    val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
-  in
-    (
-      let val l_allBinaryGameCanvas = ref (!p_allBinaryGameCanvas) in
-      ignore (jm_initMenu2_0 (!l_allBinaryGameCanvas));
-      if ((!jexc) <> 0w0) then (
-        0w0
-      ) else (
-        0w0
-      )
-      end
-    )
-  end
-fun InGameMenuBehavior__m_updateMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -159,7 +143,23 @@ fun InGameMenuBehavior__m_updateMenu_1__pO (this : jl, p_allBinaryGameCanvas : j
       end
     )
   end
-fun InGameMenuBehavior__m_popupMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
+  let
+    val this = ref this
+    val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
+  in
+    (
+      let val l_allBinaryGameCanvas = ref (!p_allBinaryGameCanvas) in
+      ignore (jm_initMenu2_0 (!l_allBinaryGameCanvas));
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        0w0
+      )
+      end
+    )
+  end
+fun InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -175,7 +175,7 @@ fun InGameMenuBehavior__m_popupMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl
       end
     )
   end
-fun InGameMenuBehavior__m_closeMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas

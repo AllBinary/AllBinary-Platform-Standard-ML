@@ -63,7 +63,7 @@ fun OpenGLESGraphics__new_0 () : jl =
       end
     )
   end
-fun OpenGLESGraphics__m_updateGL_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLESGraphics__m_updateGL_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -74,7 +74,7 @@ fun OpenGLESGraphics__m_updateGL_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun OpenGLESGraphics__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLESGraphics__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -125,7 +125,7 @@ fun OpenGLESGraphics__m_getGlP_0 (this : jl) : jl =
       (OpenGLESGraphics__uget_gl (!this))
     )
   end
-fun OpenGLESGraphics__m_setFontDebug_2__pOO (this : jl, p_font : jl, p_fontDebug : jl) : jl =
+fun OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase (this : jl, p_font : jl, p_fontDebug : jl) : jl =
   let
     val this = ref this
     val p_font = ref p_font

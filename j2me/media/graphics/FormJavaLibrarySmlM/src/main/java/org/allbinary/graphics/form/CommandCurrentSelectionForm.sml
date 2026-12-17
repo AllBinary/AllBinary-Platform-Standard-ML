@@ -74,7 +74,7 @@ fun CommandCurrentSelectionForm__init_6 (this : jl, p_title : jl, p_items : jl, 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addAll_1__hA (!this, !l_items));
+          ignore (jm_addAll_1__hA__xABCustomItemA (!this, !l_items));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -106,7 +106,7 @@ fun CommandCurrentSelectionForm__new_6 (p_title : jl, p_items : jl, p_border : j
       end
     )
   end
-fun CommandCurrentSelectionForm__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -117,7 +117,7 @@ fun CommandCurrentSelectionForm__m_updateMeasurement_1__pO (this : jl, p_graphic
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO (!this, !l_graphics));
+        ignore (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -138,10 +138,10 @@ fun CommandCurrentSelectionForm__m_initAnimations_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (jr_alen (CommandCurrentSelectionForm__uget_selectedAnimationArray (!this))) in
-          let val jfirst_N75324 = ref true in
+          let val jfirst_N75437 = ref true in
           ((while true do (
               (
-                jfirst_N75324 := false;
+                jfirst_N75437 := false;
                 (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -158,10 +158,10 @@ fun CommandCurrentSelectionForm__m_initAnimations_0 (this : jl) : jl =
         ) else (
           (
             let val l_index = ref (jr_alen (CommandCurrentSelectionForm__uget_unSelectedAnimationArray (!this))) in
-            let val jfirst_N75438 = ref true in
+            let val jfirst_N75551 = ref true in
             ((while true do (
                 (
-                  jfirst_N75438 := false;
+                  jfirst_N75551 := false;
                   (if not (jge ((let val jt2 = ji (!l_index - 0w1) in l_index := jt2; jt2 end), 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -183,7 +183,7 @@ fun CommandCurrentSelectionForm__m_initAnimations_0 (this : jl) : jl =
       end
     )
   end
-fun CommandCurrentSelectionForm__m_addAll_1__pA (this : jl, p_items : jl) : jl =
+fun CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA (this : jl, p_items : jl) : jl =
   let
     val this = ref this
     val p_items = ref p_items
@@ -192,10 +192,10 @@ fun CommandCurrentSelectionForm__m_addAll_1__pA (this : jl, p_items : jl) : jl =
       let val l_items = ref (!p_items) in
       (
         let val l_index = ref (jr_alen (!l_items)) in
-        let val jfirst_N75577 = ref true in
+        let val jfirst_N75690 = ref true in
         ((while true do (
             (
-              jfirst_N75577 := false;
+              jfirst_N75690 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -215,7 +215,7 @@ fun CommandCurrentSelectionForm__m_addAll_1__pA (this : jl, p_items : jl) : jl =
       end
     )
   end
-fun CommandCurrentSelectionForm__m_addAt_2__pIO (this : jl, p_index : jl, p_item : jl) : jl =
+fun CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem (this : jl, p_index : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -277,7 +277,7 @@ fun CommandCurrentSelectionForm__m_addAt_2__pIO (this : jl, p_index : jl, p_item
     )) handle JRet => ();
     !jres
   end
-fun CommandCurrentSelectionForm__m_updateAll_2__pOA (this : jl, p_graphics : jl, p_items : jl) : jl =
+fun CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA (this : jl, p_graphics : jl, p_items : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -288,14 +288,14 @@ fun CommandCurrentSelectionForm__m_updateAll_2__pOA (this : jl, p_graphics : jl,
       let val l_items = ref (!p_items) in
       (
         let val l_index = ref (jr_alen (!l_items)) in
-        let val jfirst_N76762 = ref true in
+        let val jfirst_N76875 = ref true in
         ((while true do (
             (
-              jfirst_N76762 := false;
+              jfirst_N76875 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_preMeasurement_1__hO (jr_aget (!l_items, !l_index), !l_graphics));
+              ignore (jm_preMeasurement_1__hO__xGraphics (jr_aget (!l_items, !l_index), !l_graphics));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -315,7 +315,7 @@ fun CommandCurrentSelectionForm__m_updateAll_2__pOA (this : jl, p_graphics : jl,
       end end
     )
   end
-fun CommandCurrentSelectionForm__m_updateAt_2__pIO (this : jl, p_index : jl, p_item : jl) : jl =
+fun CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem (this : jl, p_index : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -364,7 +364,7 @@ fun CommandCurrentSelectionForm__m_updateAt_2__pIO (this : jl, p_index : jl, p_i
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_setBasicColorP_1__hO (!l_rectangleAdjustedAnimation, !l_selectedButtonColor));
+              ignore (jm_setBasicColorP_1__hO__xBasicColor (!l_rectangleAdjustedAnimation, !l_selectedButtonColor));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -390,7 +390,7 @@ fun CommandCurrentSelectionForm__m_updateAt_2__pIO (this : jl, p_index : jl, p_i
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_setBasicColorP_1__hO (!l_rectangleAdjustedAnimation, !l_selectedButtonColor));
+              ignore (jm_setBasicColorP_1__hO__xBasicColor (!l_rectangleAdjustedAnimation, !l_selectedButtonColor));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -418,7 +418,7 @@ fun CommandCurrentSelectionForm__m_updateAt_2__pIO (this : jl, p_index : jl, p_i
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_setBasicColorP_1__hO (!l_rectangleAdjustedAnimation, !l_buttonColor));
+              ignore (jm_setBasicColorP_1__hO__xBasicColor (!l_rectangleAdjustedAnimation, !l_buttonColor));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -444,7 +444,7 @@ fun CommandCurrentSelectionForm__m_updateAt_2__pIO (this : jl, p_index : jl, p_i
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_setBasicColorP_1__hO (!l_rectangleAdjustedAnimation, !l_buttonColor));
+              ignore (jm_setBasicColorP_1__hO__xBasicColor (!l_rectangleAdjustedAnimation, !l_buttonColor));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -481,18 +481,18 @@ fun CommandCurrentSelectionForm__m_getSelectedCommand_0 (this : jl) : jl =
       end
     )
   end
-fun CommandCurrentSelectionForm__m_append_1__pO (this : jl, p_item : jl) : jl =
+fun CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
   in
     (
       let val l_item = ref (!p_item) in
-      let val l_result = ref (ScrollCurrentSelectionForm__m_append_1__hO (!this, !l_item)) in
+      let val l_result = ref (ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem (!this, !l_item)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addAt_2__hIO (!this, !l_result, !l_item));
+        ignore (jm_addAt_2__hIO__xint_ABCustomItem (!this, !l_result, !l_item));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -536,7 +536,7 @@ fun CommandCurrentSelectionForm__m_deleteAll_0 (this : jl) : jl =
       )
     )
   end
-fun CommandCurrentSelectionForm__m_insert_2__pIO (this : jl, p_itemNum : jl, p_item : jl) : jl =
+fun CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem (this : jl, p_itemNum : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_itemNum = ref p_itemNum
@@ -545,7 +545,7 @@ fun CommandCurrentSelectionForm__m_insert_2__pIO (this : jl, p_itemNum : jl, p_i
     (
       let val l_itemNum = ref (!p_itemNum) in
       let val l_item = ref (!p_item) in
-      ignore (ScrollCurrentSelectionForm__m_insert_2__hIO (!this, !l_itemNum, !l_item));
+      ignore (ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem (!this, !l_itemNum, !l_item));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -554,7 +554,7 @@ fun CommandCurrentSelectionForm__m_insert_2__pIO (this : jl, p_itemNum : jl, p_i
       end end
     )
   end
-fun CommandCurrentSelectionForm__m_set_2__pIO (this : jl, p_itemNum : jl, p_item : jl) : jl =
+fun CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem (this : jl, p_itemNum : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_itemNum = ref p_itemNum
@@ -563,7 +563,7 @@ fun CommandCurrentSelectionForm__m_set_2__pIO (this : jl, p_itemNum : jl, p_item
     (
       let val l_itemNum = ref (!p_itemNum) in
       let val l_item = ref (!p_item) in
-      ignore (ScrollCurrentSelectionForm__m_set_2__hIO (!this, !l_itemNum, !l_item));
+      ignore (ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem (!this, !l_itemNum, !l_item));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -572,18 +572,18 @@ fun CommandCurrentSelectionForm__m_set_2__pIO (this : jl, p_itemNum : jl, p_item
       end end
     )
   end
-fun CommandCurrentSelectionForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun CommandCurrentSelectionForm__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (CommandCurrentSelectionForm__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (CommandCurrentSelectionForm__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (ScrollCurrentSelectionForm__m_paint_1__hO (!this, !l_graphics));
+        ignore (ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics (!this, !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -593,7 +593,7 @@ fun CommandCurrentSelectionForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl
       end
     )
   end
-fun CommandCurrentSelectionForm__m_paintItem_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -608,16 +608,16 @@ fun CommandCurrentSelectionForm__m_paintItem_5__pOIOII (this : jl, p_graphics : 
       let val l_item = ref (!p_item) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray (!this), !l_index), !l_graphics, !l_x, !l_y));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_selectedAnimationArray (!this), !l_index), !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII (!this, !l_graphics, !l_index, !l_item, !l_x, !l_y))
+        (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (!this, !l_graphics, !l_index, !l_item, !l_x, !l_y))
       )
       end end end end end
     )
   end
-fun CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
+fun CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this : jl, p_graphics : jl, p_index : jl, p_item : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -632,11 +632,11 @@ fun CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (this : jl, p_g
       let val l_item = ref (!p_item) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray (!this), !l_index), !l_graphics, !l_x, !l_y));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (CommandCurrentSelectionForm__uget_unSelectedAnimationArray (!this), !l_index), !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII (!this, !l_graphics, !l_index, !l_item, !l_x, !l_y))
+        (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int (!this, !l_graphics, !l_index, !l_item, !l_x, !l_y))
       )
       end end end end end
     )

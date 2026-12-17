@@ -66,7 +66,7 @@ fun LifeLayer__new_0 () : jl =
       end
     )
   end
-fun LifeLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun LifeLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -77,7 +77,7 @@ fun LifeLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun LifeLayer__m_visit_1__pO (this : jl, p_lifeInterface : jl) : jl =
+fun LifeLayer__m_visit_1__pO__xLife (this : jl, p_lifeInterface : jl) : jl =
   let
     val this = ref this
     val p_lifeInterface = ref p_lifeInterface

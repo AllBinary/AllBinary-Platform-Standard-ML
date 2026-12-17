@@ -99,7 +99,7 @@ fun LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 (this 
       (LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface (!this))
     )
   end
-fun LayerInterfaceFactoryImageItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -110,20 +110,20 @@ fun LayerInterfaceFactoryImageItem__m_paintXY_3__pOII (this : jl, p_graphics : j
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (ABCustomImageItem__m_paintXY_3__hOII (!this, !l_graphics, !l_x, !l_y));
+      ignore (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         (
           let val l_index = ref (jr_alen (LayerInterfaceFactoryImageItem__uget_animationArray (!this))) in
-          let val jfirst_N75991 = ref true in
+          let val jfirst_N76026 = ref true in
           ((while true do (
               (
-                jfirst_N75991 := false;
+                jfirst_N76026 := false;
                 (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_paintXY_3__hOII (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray (!this), !l_index), !l_graphics, !l_x, !l_y));
+                ignore (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (LayerInterfaceFactoryImageItem__uget_animationArray (!this), !l_index), !l_graphics, !l_x, !l_y));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

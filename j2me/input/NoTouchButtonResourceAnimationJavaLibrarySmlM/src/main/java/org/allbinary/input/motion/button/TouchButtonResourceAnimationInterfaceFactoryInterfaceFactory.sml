@@ -94,7 +94,7 @@ fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (
       end
     )
   end
-fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this : jl, p_imageCache : jl, p_level : jl) : jl =
+fun TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this : jl, p_imageCache : jl, p_level : jl) : jl =
   let
     val this = ref this
     val p_imageCache = ref p_imageCache

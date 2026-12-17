@@ -110,7 +110,7 @@ fun GameConfiguration__init_4 (this : jl, p_name : jl, p_defaultValue : jl, p_mi
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setDefaultValue_1__hO (!this, !l_defaultValue));
+          ignore (jm_setDefaultValue_1__hO__xInteger (!this, !l_defaultValue));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -118,11 +118,11 @@ fun GameConfiguration__init_4 (this : jl, p_name : jl, p_defaultValue : jl, p_mi
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setMinValue_1__hO (!this, !l_minValue));
+              ignore (jm_setMinValue_1__hO__xInteger (!this, !l_minValue));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_setMaxValue_1__hO (!this, !l_maxValue));
+                ignore (jm_setMaxValue_1__hO__xInteger (!this, !l_maxValue));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -160,7 +160,7 @@ fun GameConfiguration__new_4 (p_name : jl, p_defaultValue : jl, p_minValue : jl,
       end
     )
   end
-fun GameConfiguration__m_setValue_1__pO (this : jl, p_value : jl) : jl =
+fun GameConfiguration__m_setValue_1__pO__xInteger (this : jl, p_value : jl) : jl =
   let
     val this = ref this
     val p_value = ref p_value
@@ -171,7 +171,7 @@ fun GameConfiguration__m_setValue_1__pO (this : jl, p_value : jl) : jl =
       (if ((GameConfiguration__uget_value (!this)) <> (!l_value)) then (
         let val l_oldValue = ref (GameConfiguration__uget_value (!this)) in
         ignore (GameConfiguration__uset_value (!this, !l_value));
-        ignore (jm_fireEvent_1__hO (GameFeatureEventHandler__s_getInstance_0 (), GameFeatureEvent__new_2 (!this, jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), GameConfiguration__uget_name (!this)), jr_str (" value: from: ")), jm_intValue_0 (!l_oldValue)), jr_str (" to ")), jm_intValue_0 (GameConfiguration__uget_value (!this)))))));
+        ignore (jm_fireEvent_1__hO__xGameFeatureEvent (GameFeatureEventHandler__s_getInstance_0 (), GameFeatureEvent__new_2 (!this, jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), GameConfiguration__uget_name (!this)), jr_str (" value: from: ")), jm_intValue_0 (!l_oldValue)), jr_str (" to ")), jm_intValue_0 (GameConfiguration__uget_value (!this)))))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -190,7 +190,7 @@ fun GameConfiguration__m_getValue_0 (this : jl) : jl =
       (GameConfiguration__uget_value (!this))
     )
   end
-fun GameConfiguration__m_setMaxValue_1__pO (this : jl, p_maxValue : jl) : jl =
+fun GameConfiguration__m_setMaxValue_1__pO__xInteger (this : jl, p_maxValue : jl) : jl =
   let
     val this = ref this
     val p_maxValue = ref p_maxValue
@@ -210,7 +210,7 @@ fun GameConfiguration__m_getMaxValue_0 (this : jl) : jl =
       (GameConfiguration__uget_maxValue (!this))
     )
   end
-fun GameConfiguration__m_setMinValue_1__pO (this : jl, p_minValue : jl) : jl =
+fun GameConfiguration__m_setMinValue_1__pO__xInteger (this : jl, p_minValue : jl) : jl =
   let
     val this = ref this
     val p_minValue = ref p_minValue
@@ -250,7 +250,7 @@ fun GameConfiguration__m_getName_0 (this : jl) : jl =
       (GameConfiguration__uget_name (!this))
     )
   end
-fun GameConfiguration__m_setDefaultValue_1__pO (this : jl, p_defaultValue : jl) : jl =
+fun GameConfiguration__m_setDefaultValue_1__pO__xInteger (this : jl, p_defaultValue : jl) : jl =
   let
     val this = ref this
     val p_defaultValue = ref p_defaultValue
@@ -357,7 +357,7 @@ fun GameConfiguration__m_toString_0 (this : jl) : jl =
       end
     )
   end
-fun GameConfiguration__m_setModifiable_1__pO (this : jl, p_modifiable : jl) : jl =
+fun GameConfiguration__m_setModifiable_1__pO__xBoolean (this : jl, p_modifiable : jl) : jl =
   let
     val this = ref this
     val p_modifiable = ref p_modifiable

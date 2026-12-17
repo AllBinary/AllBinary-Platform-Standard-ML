@@ -101,7 +101,7 @@ fun EndGameProcessor__m_process_0 (this : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas (!this)), !l_highScores));
+              ignore (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 (EndGameProcessor__uget_gameCanvas (!this)), !l_highScores));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());

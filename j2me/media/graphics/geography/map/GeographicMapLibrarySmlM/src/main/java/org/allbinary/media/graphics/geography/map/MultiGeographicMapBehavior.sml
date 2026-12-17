@@ -65,7 +65,7 @@ fun MultiGeographicMapBehavior__new_0 () : jl =
       end
     )
   end
-fun MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (this : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellTypeArray : jl, p_geographicMapCellPosition : jl) : jl =
+fun MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (this : jl, p_geographicMapInterfaceArray : jl, p_geographicMapCellTypeArray : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray
@@ -87,7 +87,7 @@ fun MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (this : jl, p_geographic
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              l_cellType := (jm_getCellTypeAt_1__hO (jr_aget (!l_geographicMapInterfaceArray, !l_index), !l_geographicMapCellPosition));
+              l_cellType := (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (jr_aget (!l_geographicMapInterfaceArray, !l_index), !l_geographicMapCellPosition));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());

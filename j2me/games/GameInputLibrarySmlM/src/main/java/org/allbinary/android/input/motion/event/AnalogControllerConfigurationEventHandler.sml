@@ -100,7 +100,7 @@ fun AnalogControllerConfigurationEventHandler__new_0 () : jl =
       end
     )
   end
-fun AnalogControllerConfigurationEventHandler__m_addListener_1__pO (this : jl, p_analogControllerConfigurationEventListenerInterface : jl) : jl =
+fun AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface (this : jl, p_analogControllerConfigurationEventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_analogControllerConfigurationEventListenerInterface = ref p_analogControllerConfigurationEventListenerInterface
@@ -108,8 +108,8 @@ fun AnalogControllerConfigurationEventHandler__m_addListener_1__pO (this : jl, p
   in
     (jres := (
       let val l_analogControllerConfigurationEventListenerInterface = ref (!p_analogControllerConfigurationEventListenerInterface) in
-      (if ((jm_contains_1__hO (AnalogControllerConfigurationEventHandler__uget_list (!this), !l_analogControllerConfigurationEventListenerInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (AnalogControllerConfigurationEventHandler__uget_list (!this), !l_analogControllerConfigurationEventListenerInterface));
+      (if ((jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list (!this), !l_analogControllerConfigurationEventListenerInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list (!this), !l_analogControllerConfigurationEventListenerInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -137,18 +137,18 @@ fun AnalogControllerConfigurationEventHandler__m_removeAllListeners_0 (this : jl
       )
     )
   end
-fun AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (AnalogControllerConfigurationEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (AnalogControllerConfigurationEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -158,7 +158,7 @@ fun AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (this : jl
       end
     )
   end
-fun AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -180,7 +180,7 @@ fun AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this : jl, p_e
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onAnalogControllerConfigurationEvent_1__hO (!l_playerGameInput, !l_eventObject));
+                    ignore (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent (!l_playerGameInput, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -207,7 +207,7 @@ fun AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this : jl, p_e
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -217,7 +217,7 @@ fun AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this : jl, p_e
       end
     )
   end
-fun AnalogControllerConfigurationEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -227,7 +227,7 @@ fun AnalogControllerConfigurationEventHandler__m_process_2__pOO (this : jl, p_ev
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_analogControllerConfigurationEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onAnalogControllerConfigurationEvent_1__hO (!l_analogControllerConfigurationEventListenerInterface, !l_eventObject));
+      ignore (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent (!l_analogControllerConfigurationEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

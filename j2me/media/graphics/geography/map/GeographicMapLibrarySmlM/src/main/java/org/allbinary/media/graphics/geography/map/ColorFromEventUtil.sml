@@ -104,7 +104,7 @@ fun ColorFromEventUtil__s_getInstance_0 () : jl =
       (ColorFromEventUtil__sget_instance ())
     )
   end
-fun ColorFromEventUtil__m_getForegroundColor_1__pO (this : jl, p_gameCanvasInterface : jl) : jl =
+fun ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas (this : jl, p_gameCanvasInterface : jl) : jl =
   let
     val this = ref this
     val p_gameCanvasInterface = ref p_gameCanvasInterface

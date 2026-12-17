@@ -85,7 +85,7 @@ fun NullInputMappingEventListener__new_0 () : jl =
       end
     )
   end
-fun NullInputMappingEventListener__m_onInputMappingEvent_1__pO (this : jl, p_inputMappingEvent : jl) : jl =
+fun NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent (this : jl, p_inputMappingEvent : jl) : jl =
   let
     val this = ref this
     val p_inputMappingEvent = ref p_inputMappingEvent
@@ -96,7 +96,7 @@ fun NullInputMappingEventListener__m_onInputMappingEvent_1__pO (this : jl, p_inp
       end
     )
   end
-fun NullInputMappingEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject

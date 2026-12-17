@@ -135,7 +135,7 @@ fun VisibleCellPositionsSingleton__new_0 () : jl =
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_init_1__pO (this : jl, p_simpleTiledLayer : jl) : jl =
+fun VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer (this : jl, p_simpleTiledLayer : jl) : jl =
   let
     val this = ref this
     val p_simpleTiledLayer = ref p_simpleTiledLayer
@@ -164,7 +164,7 @@ fun VisibleCellPositionsSingleton__m_init_1__pO (this : jl, p_simpleTiledLayer :
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_setSimpleTiledLayer_1__hO (!this, !l_simpleTiledLayer));
+                ignore (jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer (!this, !l_simpleTiledLayer));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -179,7 +179,7 @@ fun VisibleCellPositionsSingleton__m_init_1__pO (this : jl, p_simpleTiledLayer :
       end end
     )
   end
-fun VisibleCellPositionsSingleton__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -195,7 +195,7 @@ fun VisibleCellPositionsSingleton__m_onEvent_1__pO (this : jl, p_eventObject : j
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO (this : jl, p_event : jl) : jl =
+fun VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -207,7 +207,7 @@ fun VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO (this : jl, p_event :
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (this : jl, p_scrollMapEvent : jl) : jl =
+fun VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent (this : jl, p_scrollMapEvent : jl) : jl =
   let
     val this = ref this
     val p_scrollMapEvent = ref p_scrollMapEvent
@@ -223,7 +223,7 @@ fun VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (this : jl, p_scrollMapEv
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (this : jl, p_list : jl) : jl =
+fun VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -263,7 +263,7 @@ fun VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (this : jl
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO (this : jl, p_list : jl) : jl =
+fun VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -377,7 +377,7 @@ fun VisibleCellPositionsSingleton__m_shouldProcess_0 (this : jl) : jl =
       )
     )
   end
-fun VisibleCellPositionsSingleton__m_addCellPositions_1__pO (this : jl, p_list : jl) : jl =
+fun VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -417,7 +417,7 @@ fun VisibleCellPositionsSingleton__m_addCellPositions_1__pO (this : jl, p_list :
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_isVisible_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
@@ -450,7 +450,7 @@ fun VisibleCellPositionsSingleton__m_move_2__pII (this : jl, p_dx : jl, p_dy : j
       end end
     )
   end
-fun VisibleCellPositionsSingleton__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -466,7 +466,7 @@ fun VisibleCellPositionsSingleton__m_paint_1__pO (this : jl, p_graphics : jl) : 
       end
     )
   end
-fun VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO (this : jl, p_simpleTiledLayer : jl) : jl =
+fun VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer (this : jl, p_simpleTiledLayer : jl) : jl =
   let
     val this = ref this
     val p_simpleTiledLayer = ref p_simpleTiledLayer

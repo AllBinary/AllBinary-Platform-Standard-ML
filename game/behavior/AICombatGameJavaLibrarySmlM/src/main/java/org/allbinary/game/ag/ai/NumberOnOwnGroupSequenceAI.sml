@@ -81,7 +81,7 @@ fun NumberOnOwnGroupSequenceAI__new_4 (p_numberOnSameTeam : jl, p_artificialInte
       end
     )
   end
-fun NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -98,7 +98,7 @@ fun NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerMa
           0w0
         ) else (
           (if jgt (jr_alen (NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam (!this)), !l_index) then (
-            let val l_size = ref (jm_getGroupSizeFromInterface_1__hO (GroupLayerManagerListener__s_getInstance_0 (), !l_layerInterface)) in
+            let val l_size = ref (jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer (GroupLayerManagerListener__s_getInstance_0 (), !l_layerInterface)) in
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -110,7 +110,7 @@ fun NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerMa
             ) else ())
             end
           ) else ());
-          ignore (SequenceAI__m_processAI_1__hO (!this, !l_allBinaryLayerManager));
+          ignore (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

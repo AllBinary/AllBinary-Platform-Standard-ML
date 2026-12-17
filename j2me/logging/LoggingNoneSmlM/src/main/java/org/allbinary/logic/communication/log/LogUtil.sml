@@ -94,7 +94,7 @@ fun LogUtil__new_0 () : jl =
       end
     )
   end
-fun LogUtil__m_putP_1__pO (this : jl, p_log : jl) : jl =
+fun LogUtil__m_putP_1__pO__xLog (this : jl, p_log : jl) : jl =
   let
     val this = ref this
     val p_log = ref p_log
@@ -105,7 +105,7 @@ fun LogUtil__m_putP_1__pO (this : jl, p_log : jl) : jl =
       end
     )
   end
-fun LogUtil__m_putF_3__pSOS (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl) : jl =
+fun LogUtil__m_putF_3__pSOS__xString_Any_String (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl) : jl =
   let
     val this = ref this
     val p_specialMessage = ref p_specialMessage
@@ -135,7 +135,7 @@ fun LogUtil__m_putFS_3__pSSS (this : jl, p_specialMessage : jl, p_className : jl
       end end end
     )
   end
-fun LogUtil__m_put_4__pSOSO (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl, p_exception : jl) : jl =
+fun LogUtil__m_put_4__pSOSO__xString_Any_String_Any (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl, p_exception : jl) : jl =
   let
     val this = ref this
     val p_specialMessage = ref p_specialMessage

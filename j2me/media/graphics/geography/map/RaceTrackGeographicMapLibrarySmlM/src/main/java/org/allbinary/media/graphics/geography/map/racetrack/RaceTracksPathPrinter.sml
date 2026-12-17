@@ -65,7 +65,7 @@ fun RaceTracksPathPrinter__new_0 () : jl =
       end
     )
   end
-fun RaceTracksPathPrinter__m_printPath_1__pO (this : jl, p_list : jl) : jl =
+fun RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -110,7 +110,7 @@ fun RaceTracksPathPrinter__m_printPath_1__pO (this : jl, p_list : jl) : jl =
       end end
     )
   end
-fun RaceTracksPathPrinter__m_printPaths_1__pO (this : jl, p_list : jl) : jl =
+fun RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -137,7 +137,7 @@ fun RaceTracksPathPrinter__m_printPaths_1__pO (this : jl, p_list : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_printPath_1__hO (!this, jm_get_1__hI (!l_list, !l_index)));
+                ignore (jm_printPath_1__hO__xBasicArrayList (!this, jm_get_1__hI (!l_list, !l_index)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

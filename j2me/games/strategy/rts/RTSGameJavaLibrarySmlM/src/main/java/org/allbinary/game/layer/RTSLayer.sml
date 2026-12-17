@@ -373,14 +373,14 @@ fun RTSLayer__new_16 (p_remoteInfo : jl, p_groupInterface : jl, p_rootName : jl,
       end
     )
   end
-fun RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -397,11 +397,11 @@ fun RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLa
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setTiledLayer_1__hO (!l_viewPosition2, !l_tiledLayer));
+              ignore (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer (!l_viewPosition2, !l_tiledLayer));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_updateWaypointBehavior_1__hO (!this, !l_geographicMapInterface));
+                ignore (jm_updateWaypointBehavior_1__hO__xBasicGeographicMap (!this, !l_geographicMapInterface));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -418,14 +418,14 @@ fun RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLa
       end
     )
   end
-fun RTSLayer__m_updateWaypointBehavior_1__pO (this : jl, p_geographicMapInterface : jl) : jl =
+fun RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
   in
     (
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
-      ignore (jm_update_1__hO (RTSLayer__uget_geographicMapCellPositionAreaBase (!this), !l_geographicMapInterface));
+      ignore (jm_update_1__hO__xBasicGeographicMap (RTSLayer__uget_geographicMapCellPositionAreaBase (!this), !l_geographicMapInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -434,14 +434,14 @@ fun RTSLayer__m_updateWaypointBehavior_1__pO (this : jl, p_geographicMapInterfac
       end
     )
   end
-fun RTSLayer__m_construct_1__pO (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
+fun RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this : jl, p_rtsPlayerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
   in
     (
       let val l_rtsPlayerLayerInterface = ref (!p_rtsPlayerLayerInterface) in
-      ignore (jm_addListener_1__hO (ViewPositionEventHandler__s_getInstance_0 (), !this));
+      ignore (jm_addListener_1__hO__xAllBinaryLayer (ViewPositionEventHandler__s_getInstance_0 (), !this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -537,7 +537,7 @@ fun RTSLayer__m_initInputProcessors_0 (this : jl) : jl =
       )
     )
   end
-fun RTSLayer__m_processBuiltTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -549,7 +549,7 @@ fun RTSLayer__m_processBuiltTick_1__pO (this : jl, p_allBinaryLayerManager : jl)
       end
     )
   end
-fun RTSLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -560,7 +560,7 @@ fun RTSLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl
       ((while true do (
           (
             (if (jm_isCompleted_0 (!this) <> 0w0) then (
-              ignore (jm_processBuiltTick_1__hO (!this, !l_allBinaryLayerManager));
+              ignore (jm_processBuiltTick_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -591,7 +591,7 @@ fun RTSLayer__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl
     )) handle JRet => ();
     !jres
   end
-fun RTSLayer__m_processInput_1__pO (this : jl, p_layerManager : jl) : jl =
+fun RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_layerManager : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -610,7 +610,7 @@ fun RTSLayer__m_reload_0 (this : jl) : jl =
       0w0
     )
   end
-fun RTSLayer__m_onMovement_1__pO (this : jl, p_trackingEvent : jl) : jl =
+fun RTSLayer__m_onMovement_1__pO__xTrackingEvent (this : jl, p_trackingEvent : jl) : jl =
   let
     val this = ref this
     val p_trackingEvent = ref p_trackingEvent
@@ -621,7 +621,7 @@ fun RTSLayer__m_onMovement_1__pO (this : jl, p_trackingEvent : jl) : jl =
       end
     )
   end
-fun RTSLayer__m_onMovementFound_1__pO (this : jl, p_trackingEvent : jl) : jl =
+fun RTSLayer__m_onMovementFound_1__pO__xTrackingEvent (this : jl, p_trackingEvent : jl) : jl =
   let
     val this = ref this
     val p_trackingEvent = ref p_trackingEvent
@@ -632,14 +632,14 @@ fun RTSLayer__m_onMovementFound_1__pO (this : jl, p_trackingEvent : jl) : jl =
       end
     )
   end
-fun RTSLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun RTSLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (MultiPlayerGameLayer__m_paintFirst_1__hO (!this, !l_graphics));
+      ignore (MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -655,7 +655,7 @@ fun RTSLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_paintXY_3__hOII (jm_getAnimationInterface_0 (!this), !l_graphics, !l_viewX, !l_viewY));
+              ignore (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimationInterface_0 (!this), !l_graphics, !l_viewX, !l_viewY));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -846,7 +846,7 @@ fun RTSLayer__m_getAnimationInterface_0 (this : jl) : jl =
       (RTSLayer__uget_animationInterface (!this))
     )
   end
-fun RTSLayer__m_setAnimationInterface_1__pO (this : jl, p_animationInterface : jl) : jl =
+fun RTSLayer__m_setAnimationInterface_1__pO__xAnimation (this : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_animationInterface = ref p_animationInterface
@@ -858,14 +858,14 @@ fun RTSLayer__m_setAnimationInterface_1__pO (this : jl, p_animationInterface : j
       end
     )
   end
-fun RTSLayer__m_setTarget_1__pO (this : jl, p_targetGameLayer : jl) : jl =
+fun RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface (this : jl, p_targetGameLayer : jl) : jl =
   let
     val this = ref this
     val p_targetGameLayer = ref p_targetGameLayer
   in
     (
       let val l_targetGameLayer = ref (!p_targetGameLayer) in
-      let val l_anotherTargetDistance = ref (jm_getDistance_2__hOO (RTSLayer__uget_layerDistanceUtil (!this), !this, !l_targetGameLayer)) in
+      let val l_anotherTargetDistance = ref (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (RTSLayer__uget_layerDistanceUtil (!this), !this, !l_targetGameLayer)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -873,7 +873,7 @@ fun RTSLayer__m_setTarget_1__pO (this : jl, p_targetGameLayer : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setTargetWithDistance_2__hOI (!l_waypointBehaviorBase, !l_targetGameLayer, !l_anotherTargetDistance));
+          ignore (jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int (!l_waypointBehaviorBase, !l_targetGameLayer, !l_anotherTargetDistance));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -939,7 +939,7 @@ fun RTSLayer__m_getHealthInterface_0 (this : jl) : jl =
       (RTSLayer__uget_healthInterface (!this))
     )
   end
-fun RTSLayer__m_setHealthInterface_1__pO (this : jl, p_healthInterface : jl) : jl =
+fun RTSLayer__m_setHealthInterface_1__pO__xHealth (this : jl, p_healthInterface : jl) : jl =
   let
     val this = ref this
     val p_healthInterface = ref p_healthInterface
@@ -1015,7 +1015,7 @@ fun RTSLayer__m_shouldHandleStartSameAsEnd_0 (this : jl) : jl =
       0w1
     )
   end
-fun RTSLayer__m_handleCost_1__pO (this : jl, p_ownerLayer : jl) : jl =
+fun RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this : jl, p_ownerLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -1113,7 +1113,7 @@ fun RTSLayer__m_isShowMoreCaptionStates_0 (this : jl) : jl =
       (RTSLayer__uget_showMoreCaptionStates (!this))
     )
   end
-fun RTSLayer__m_init_2__pOO (this : jl, p_geographicMapCellHistory : jl, p_geographicMapCellPositionBasicArrayList : jl) : jl =
+fun RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this : jl, p_geographicMapCellHistory : jl, p_geographicMapCellPositionBasicArrayList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellHistory = ref p_geographicMapCellHistory
@@ -1152,7 +1152,7 @@ fun RTSLayer__m_getTopLeftGeographicMapCellPosition_0 (this : jl) : jl =
       )
     )
   end
-fun RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -1168,7 +1168,7 @@ fun RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO (this : jl, p_geographicMapCellP
       end
     )
   end
-fun RTSLayer__m_setClosestGeographicMapCellHistory_1__pO (this : jl, p_pathsList : jl) : jl =
+fun RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this : jl, p_pathsList : jl) : jl =
   let
     val this = ref this
     val p_pathsList = ref p_pathsList
@@ -1179,7 +1179,7 @@ fun RTSLayer__m_setClosestGeographicMapCellHistory_1__pO (this : jl, p_pathsList
       end
     )
   end
-fun RTSLayer__m_teleportTo_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -1259,7 +1259,7 @@ fun RTSLayer__m_getTrackingEvent_0 (this : jl) : jl =
       )
     )
   end
-fun RTSLayer__m_buildingChase_2__pOO (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
+fun RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this : jl, p_allbinaryLayer : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayer = ref p_allbinaryLayer
@@ -1359,7 +1359,7 @@ fun RTSLayer__m_setFrame_1__pI (this : jl, p_index : jl) : jl =
       end
     )
   end
-fun RTSLayer__m_setRotationAnimationInterface_1__pO (this : jl, p_rotationAnimationInterface : jl) : jl =
+fun RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation (this : jl, p_rotationAnimationInterface : jl) : jl =
   let
     val this = ref this
     val p_rotationAnimationInterface = ref p_rotationAnimationInterface

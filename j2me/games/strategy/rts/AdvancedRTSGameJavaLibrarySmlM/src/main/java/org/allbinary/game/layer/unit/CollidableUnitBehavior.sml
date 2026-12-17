@@ -81,7 +81,7 @@ fun CollidableUnitBehavior__new_1 (p_collidable : jl) : jl =
       end
     )
   end
-fun CollidableUnitBehavior__m_collideNone_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -91,13 +91,13 @@ fun CollidableUnitBehavior__m_collideNone_2__pOO (this : jl, p_ownerLayer : jl, 
     (jres := (
       let val l_ownerLayer = ref (!p_ownerLayer) in
       let val l_collidableInterfaceCompositeInterface = ref (!p_collidableInterfaceCompositeInterface) in
-      ignore (jm_chase_2__hOO (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
+      ignore (jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
         let val l_rtsLayer = ref (!l_collidableInterfaceCompositeInterface) in
         (if ((jm_getType_0 (!l_rtsLayer)) = (UnitLayer__s_getStaticType_0 ())) then (
-          ignore (jm_collideUnit_2__hOO (!this, !l_ownerLayer, !l_rtsLayer));
+          ignore (jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer (!this, !l_ownerLayer, !l_rtsLayer));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -109,7 +109,7 @@ fun CollidableUnitBehavior__m_collideNone_2__pOO (this : jl, p_ownerLayer : jl, 
     )) handle JRet => ();
     !jres
   end
-fun CollidableUnitBehavior__m_steer_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -159,7 +159,7 @@ fun CollidableUnitBehavior__m_steer_2__pOO (this : jl, p_ownerLayer : jl, p_coll
       end end end end end
     )
   end
-fun CollidableUnitBehavior__m_chase_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -171,8 +171,8 @@ fun CollidableUnitBehavior__m_chase_2__pOO (this : jl, p_ownerLayer : jl, p_coll
       let val l_collidableInterfaceCompositeInterface = ref (!p_collidableInterfaceCompositeInterface) in
       let val l_rtsLayer = ref (!l_collidableInterfaceCompositeInterface) in
       (if ((jm_getType_0 (!l_rtsLayer)) = (UnitLayer__s_getStaticType_0 ())) then (
-        (if ((jm_contains_1__hO (jm_getList_0 (CollidableUnitBehavior__uget_simpleSteeringVisitor (!this)), !l_collidableInterfaceCompositeInterface)) = 0w0) then (
-          ignore (jm_add_1__hO (jm_getList_0 (CollidableUnitBehavior__uget_simpleSteeringVisitor (!this)), !l_collidableInterfaceCompositeInterface));
+        (if ((jm_contains_1__hO__xCollidableCompositeLayer (jm_getList_0 (CollidableUnitBehavior__uget_simpleSteeringVisitor (!this)), !l_collidableInterfaceCompositeInterface)) = 0w0) then (
+          ignore (jm_add_1__hO__xCollidableCompositeLayer (jm_getList_0 (CollidableUnitBehavior__uget_simpleSteeringVisitor (!this)), !l_collidableInterfaceCompositeInterface));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -195,7 +195,7 @@ fun CollidableUnitBehavior__m_chase_2__pOO (this : jl, p_ownerLayer : jl, p_coll
     )) handle JRet => ();
     !jres
   end
-fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, p_unitLayer : jl) : jl =
+fun CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer (this : jl, p_ownerLayer : jl, p_unitLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -233,11 +233,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  ignore (jm_getAllDXY_5__hOOIIO (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_ownerLayer, ji ((0w0 - (!l_diff))), 0w0, !l_partialPositionList));
+                  ignore (jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_ownerLayer, ji ((0w0 - (!l_diff))), 0w0, !l_partialPositionList));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  (if ((jm_anyCellPositionWithDrop_1__hO (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
+                  (if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
                     let val l_x = ref (ji (((jm_getXP_0 (!l_unitLayer)) - (!l_diff)))) in
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
@@ -246,11 +246,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_x := (jm_keepOnMapX_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_ownerLayer)));
+                    l_x := (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_ownerLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_y := (jm_keepOnMapY_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_ownerLayer)));
+                    l_y := (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_ownerLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
@@ -260,11 +260,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                     ) else ())
                     end end
                   ) else ());
-                  ignore (jm_getAllDXY_5__hOOIIO (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_unitLayer, !l_diff, 0w0, !l_partialPositionList));
+                  ignore (jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_unitLayer, !l_diff, 0w0, !l_partialPositionList));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  (if ((jm_anyCellPositionWithDrop_1__hO (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
+                  (if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
                     let val l_x = ref (ji (((jm_getXP_0 (!l_unitLayer)) + (!l_diff)))) in
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
@@ -273,11 +273,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_x := (jm_keepOnMapX_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_unitLayer)));
+                    l_x := (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_unitLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_y := (jm_keepOnMapY_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_unitLayer)));
+                    l_y := (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_unitLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
@@ -294,11 +294,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  ignore (jm_getAllDXY_5__hOOIIO (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_ownerLayer, 0w0, ji ((0w0 - (!l_diff))), !l_partialPositionList));
+                  ignore (jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_ownerLayer, 0w0, ji ((0w0 - (!l_diff))), !l_partialPositionList));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  (if ((jm_anyCellPositionWithDrop_1__hO (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
+                  (if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
                     let val l_x = ref (jm_getXP_0 (!l_ownerLayer)) in
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
@@ -307,11 +307,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_x := (jm_keepOnMapX_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_ownerLayer)));
+                    l_x := (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_ownerLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_y := (jm_keepOnMapY_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_ownerLayer)));
+                    l_y := (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_ownerLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
@@ -321,11 +321,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                     ) else ())
                     end end
                   ) else ());
-                  ignore (jm_getAllDXY_5__hOOIIO (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_unitLayer, 0w0, !l_diff, !l_partialPositionList));
+                  ignore (jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList (CollidableUnitBehavior__uget_layerPartialCellPositionsUtil (!this), !l_basicGeographicMap, !l_unitLayer, 0w0, !l_diff, !l_partialPositionList));
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  (if ((jm_anyCellPositionWithDrop_1__hO (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
+                  (if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (!l_dropCellPositionHistory, !l_partialPositionList)) = 0w0) then (
                     let val l_x = ref (jm_getXP_0 (!l_unitLayer)) in
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
@@ -334,11 +334,11 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_x := (jm_keepOnMapX_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_unitLayer)));
+                    l_x := (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_x, jm_getWidth_0 (!l_unitLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    l_y := (jm_keepOnMapY_3__hOII (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_unitLayer)));
+                    l_y := (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int (!l_tiledLayerUtil, !l_tiledLayer, !l_y, jm_getHeight_0 (!l_unitLayer)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
@@ -364,7 +364,7 @@ fun CollidableUnitBehavior__m_collideUnit_2__pOO (this : jl, p_ownerLayer : jl, 
     )) handle JRet => ();
     !jres
   end
-(* jclass SimpleSteeringVisitor extends CollidableRTSBehavior *)
+(* jclass SimpleSteeringVisitor extends SteeringVisitor *)
 (* jfield SimpleSteeringVisitor jouter *)
 (* jouter SimpleSteeringVisitor CollidableUnitBehavior *)
 val SimpleSteeringVisitor__sinit : jl ref = ref 0w0
@@ -376,7 +376,7 @@ fun SimpleSteeringVisitor__clinit () : jl =
         0w0
       ) else (
         SimpleSteeringVisitor__sinit := 0w1;
-        ignore (CollidableRTSBehavior__clinit ());
+        ignore (SteeringVisitor__clinit ());
         0w0
       )
     )
@@ -396,7 +396,7 @@ fun SimpleSteeringVisitor__init_1 (this : jl, p_jouter : jl) : jl =
   in
     (
       ignore (SimpleSteeringVisitor__uset_jouter (!this, !p_jouter));
-      ignore (CollidableRTSBehavior__init_0 (!this));
+      ignore (SteeringVisitor__init_0 (!this));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -420,7 +420,7 @@ fun SimpleSteeringVisitor__new_1 (p_jouter : jl) : jl =
       end
     )
   end
-fun CollidableUnitBehavior__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
+fun SimpleSteeringVisitor__m_visit_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -440,7 +440,7 @@ fun CollidableUnitBehavior__m_visit_1__pO (this : jl, p_anyType : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                let val l_clear = ref (jm_steer_2__hOO (!this, !l_ownerLayer, !l_allbinaryLayer)) in
+                let val l_clear = ref (jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (SimpleSteeringVisitor__uget_jouter (!this), !l_ownerLayer, !l_allbinaryLayer)) in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());

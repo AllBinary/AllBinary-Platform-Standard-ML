@@ -65,7 +65,7 @@ fun DemoSetup__new_0 () : jl =
       end
     )
   end
-fun DemoSetup__m_init_1__pO (this : jl, p_gameMidlet : jl) : jl =
+fun DemoSetup__m_init_1__pO__xGameMidlet (this : jl, p_gameMidlet : jl) : jl =
   let
     val this = ref this
     val p_gameMidlet = ref p_gameMidlet

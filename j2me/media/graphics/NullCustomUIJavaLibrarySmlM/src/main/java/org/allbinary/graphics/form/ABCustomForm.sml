@@ -130,7 +130,7 @@ fun ABCustomForm__m_delete_1__pI (this : jl, p_itemNum : jl) : jl =
       end
     )
   end
-fun ABCustomForm__m_append_1__pO (this : jl, p_item : jl) : jl =
+fun ABCustomForm__m_append_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -141,7 +141,7 @@ fun ABCustomForm__m_append_1__pO (this : jl, p_item : jl) : jl =
       end
     )
   end
-fun ABCustomForm__m_insert_2__pIO (this : jl, p_itemNum : jl, p_item : jl) : jl =
+fun ABCustomForm__m_insert_2__pIO__xint_ABCustomItem (this : jl, p_itemNum : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_itemNum = ref p_itemNum
@@ -154,7 +154,7 @@ fun ABCustomForm__m_insert_2__pIO (this : jl, p_itemNum : jl, p_item : jl) : jl 
       end end
     )
   end
-fun ABCustomForm__m_set_2__pIO (this : jl, p_itemNum : jl, p_item : jl) : jl =
+fun ABCustomForm__m_set_2__pIO__xint_ABCustomItem (this : jl, p_itemNum : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_itemNum = ref p_itemNum
@@ -191,7 +191,7 @@ fun ABCustomForm__m_getWidth_0 (this : jl) : jl =
       )
     )
   end
-fun ABCustomForm__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun ABCustomForm__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

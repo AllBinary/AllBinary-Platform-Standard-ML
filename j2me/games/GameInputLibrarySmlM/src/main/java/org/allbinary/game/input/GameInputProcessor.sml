@@ -94,7 +94,7 @@ fun GameInputProcessor__new_0 () : jl =
       end
     )
   end
-fun GameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -107,7 +107,7 @@ fun GameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManage
       end end
     )
   end
-fun GameInputProcessor__m_processReleasedEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -120,7 +120,7 @@ fun GameInputProcessor__m_processReleasedEvent_2__pOO (this : jl, p_allbinaryLay
       end end
     )
   end
-fun GameInputProcessor__m_processAnalog_3__pOOI (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl, p_analogValue : jl) : jl =
+fun GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl, p_analogValue : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -135,7 +135,7 @@ fun GameInputProcessor__m_processAnalog_3__pOOI (this : jl, p_allbinaryLayerMana
       end end end
     )
   end
-fun GameInputProcessor__m_process_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_keyAsInteger : jl) : jl =
+fun GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer (this : jl, p_allbinaryLayerManager : jl, p_keyAsInteger : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -148,7 +148,7 @@ fun GameInputProcessor__m_process_2__pOO (this : jl, p_allbinaryLayerManager : j
       end end
     )
   end
-fun GameInputProcessor__m_processReleased_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_keyAsInteger : jl) : jl =
+fun GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer (this : jl, p_allbinaryLayerManager : jl, p_keyAsInteger : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

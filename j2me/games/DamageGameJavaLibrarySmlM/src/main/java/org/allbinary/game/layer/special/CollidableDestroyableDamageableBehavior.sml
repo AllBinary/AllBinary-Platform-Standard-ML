@@ -76,7 +76,7 @@ fun CollidableDestroyableDamageableBehavior__new_1 (p_collidable : jl) : jl =
       end
     )
   end
-fun CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
+fun CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -86,14 +86,14 @@ fun CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO (this : jl, p_
       let val l_ownerLayer = ref (!p_ownerLayer) in
       let val l_collisionLayer = ref (!p_collisionLayer) in
       if ((jr_aget (jm_getGroupInterface_0 (!l_ownerLayer), 0w0)) <> (jr_aget (jm_getGroupInterface_0 (!l_collisionLayer), 0w0))) then (
-        (CollidableBaseBehavior__m_isCollision_2__hOO (!this, !l_ownerLayer, !l_collisionLayer))
+        (CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!this, !l_ownerLayer, !l_collisionLayer))
       ) else (
         0w0
       )
       end end
     )
   end
-fun CollidableDestroyableDamageableBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -113,7 +113,7 @@ fun CollidableDestroyableDamageableBehavior__m_collide_2__pOO (this : jl, p_owne
       end end end end
     )
   end
-fun CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -131,7 +131,7 @@ fun CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO (this
       end end
     )
   end
-fun CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer

@@ -156,7 +156,7 @@ fun GameKeyCompleteMotionGestureInputEvent__m_update_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -176,7 +176,7 @@ fun GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 (this : jl) : jl
       (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent (!this))
     )
   end
-fun GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO (this : jl, p_gameKey : jl) : jl =
+fun GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey (this : jl, p_gameKey : jl) : jl =
   let
     val this = ref this
     val p_gameKey = ref p_gameKey

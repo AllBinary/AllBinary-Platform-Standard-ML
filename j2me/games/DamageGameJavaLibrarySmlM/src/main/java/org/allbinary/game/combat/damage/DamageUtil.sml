@@ -105,7 +105,7 @@ fun DamageUtil__new_0 () : jl =
       end
     )
   end
-fun DamageUtil__m_process_2__pOO (this : jl, p_damageableInterface : jl, p_damageableInterface2 : jl) : jl =
+fun DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface (this : jl, p_damageableInterface : jl, p_damageableInterface2 : jl) : jl =
   let
     val this = ref this
     val p_damageableInterface = ref p_damageableInterface
@@ -123,7 +123,7 @@ fun DamageUtil__m_process_2__pOO (this : jl, p_damageableInterface : jl, p_damag
       end end
     )
   end
-fun DamageUtil__m_debugDamage_2__pOO (this : jl, p_collidableInterfaceCompositeInterface1 : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_collidableInterfaceCompositeInterface1 : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_collidableInterfaceCompositeInterface1 = ref p_collidableInterfaceCompositeInterface1
@@ -167,7 +167,7 @@ fun DamageUtil__m_debugDamage_2__pOO (this : jl, p_collidableInterfaceCompositeI
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_putF_3__hSOS (DamageUtil__uget_logUtil (!this), jm_toString_0 (!l_stringBuffer), !l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE (!this)));
+          ignore (jm_putF_3__hSOS__xString_CollidableCompositeLayer_String (DamageUtil__uget_logUtil (!this), jm_toString_0 (!l_stringBuffer), !l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE (!this)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())

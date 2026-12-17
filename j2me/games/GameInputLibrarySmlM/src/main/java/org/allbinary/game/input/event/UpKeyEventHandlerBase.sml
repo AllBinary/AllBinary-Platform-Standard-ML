@@ -112,7 +112,7 @@ fun UpKeyEventHandlerBase__new_0 () : jl =
       end
     )
   end
-fun UpKeyEventHandlerBase__m_addListener_1__pO (this : jl, p_playerGameInput : jl) : jl =
+fun UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput (this : jl, p_playerGameInput : jl) : jl =
   let
     val this = ref this
     val p_playerGameInput = ref p_playerGameInput
@@ -120,8 +120,8 @@ fun UpKeyEventHandlerBase__m_addListener_1__pO (this : jl, p_playerGameInput : j
   in
     (jres := (
       let val l_playerGameInput = ref (!p_playerGameInput) in
-      (if ((jm_contains_1__hO (UpKeyEventHandlerBase__uget_list (!this), !l_playerGameInput)) = 0w0) then (
-        ignore (jm_add_1__hO (UpKeyEventHandlerBase__uget_list (!this), !l_playerGameInput));
+      (if ((jm_contains_1__hO__xPlayerGameInput (UpKeyEventHandlerBase__uget_list (!this), !l_playerGameInput)) = 0w0) then (
+        ignore (jm_add_1__hO__xPlayerGameInput (UpKeyEventHandlerBase__uget_list (!this), !l_playerGameInput));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -149,18 +149,18 @@ fun UpKeyEventHandlerBase__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (UpKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (UpKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListenerSingleThreaded_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -170,18 +170,18 @@ fun UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (this : jl, p_ev
       end
     )
   end
-fun UpKeyEventHandlerBase__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (UpKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (UpKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -191,7 +191,7 @@ fun UpKeyEventHandlerBase__m_removeListener_1__pO (this : jl, p_eventListenerInt
       end
     )
   end
-fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this : jl, p_eventObject : jl) : jl =
+fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -213,7 +213,7 @@ fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this : jl, p_eventObject
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onUpKeyEvent_1__hO (!l_playerGameInput, !l_eventObject));
+                    ignore (jm_onUpKeyEvent_1__hO__xInteger (!l_playerGameInput, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -250,7 +250,7 @@ fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this : jl, p_eventObject
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_processForInteger_2__hOO (!this, !l_eventObject, !l_eventListenerInterface));
+                    ignore (jm_processForInteger_2__hOO__xInteger_EventListenerInterface (!this, !l_eventObject, !l_eventListenerInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -282,7 +282,7 @@ fun UpKeyEventHandlerBase__m_fireEventForInteger_1__pO (this : jl, p_eventObject
       end
     )
   end
-fun UpKeyEventHandlerBase__m_processForInteger_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -292,7 +292,7 @@ fun UpKeyEventHandlerBase__m_processForInteger_2__pOO (this : jl, p_eventObject 
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_upKeyEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onUpKeyEvent_1__hO (!l_upKeyEventListenerInterface, !l_eventObject));
+      ignore (jm_onUpKeyEvent_1__hO__xInteger (!l_upKeyEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

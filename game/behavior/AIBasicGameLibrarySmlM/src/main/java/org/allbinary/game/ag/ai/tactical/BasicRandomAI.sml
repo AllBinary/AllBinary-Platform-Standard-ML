@@ -97,7 +97,7 @@ fun BasicRandomAI__new_4 (p_ownerLayerInterface : jl, p_gameInput : jl, p_inputP
       end
     )
   end
-fun BasicRandomAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -131,13 +131,13 @@ fun BasicRandomAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) :
           let val l_likelyhoodIntegerKeyArray = ref 0w0 in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N78216 = ref true in
+            let val jfirst_N78309 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N78216) then (
+                  (if not (!jfirst_N78309) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N78216 := false;
+                  jfirst_N78309 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());

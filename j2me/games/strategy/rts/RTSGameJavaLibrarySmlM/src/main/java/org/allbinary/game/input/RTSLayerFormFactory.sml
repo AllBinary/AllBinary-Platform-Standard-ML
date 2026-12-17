@@ -65,7 +65,7 @@ fun RTSLayerFormFactory__new_0 () : jl =
       end
     )
   end
-fun RTSLayerFormFactory__m_getInstance_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer

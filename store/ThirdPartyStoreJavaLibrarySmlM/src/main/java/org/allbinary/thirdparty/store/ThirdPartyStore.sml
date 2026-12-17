@@ -72,7 +72,7 @@ fun ThirdPartyStore__new_1 (p_name : jl) : jl =
       end
     )
   end
-fun ThirdPartyStore__m_authorize_1__pO (this : jl, p_clientInformationInterface : jl) : jl =
+fun ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface (this : jl, p_clientInformationInterface : jl) : jl =
   let
     val this = ref this
     val p_clientInformationInterface = ref p_clientInformationInterface

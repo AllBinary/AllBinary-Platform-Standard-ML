@@ -92,14 +92,14 @@ fun MultiSelectPaintable__new_0 () : jl =
       end
     )
   end
-fun MultiSelectPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+      ignore (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -124,7 +124,7 @@ fun MultiSelectPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl)
       end
     )
   end
-fun MultiSelectPaintable__m_update_1__pO (this : jl, p_list : jl) : jl =
+fun MultiSelectPaintable__m_update_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -145,13 +145,13 @@ fun MultiSelectPaintable__m_update_1__pO (this : jl, p_list : jl) : jl =
           ) else (
             (
               let val l_index = ref (ji (((jm_size_0 (!l_list)) - 0w1))) in
-              let val jfirst_N77804 = ref true in
+              let val jfirst_N77819 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N77804) then (
+                    (if not (!jfirst_N77819) then (
                       l_index := (ji (((!l_index) - 0w1)))
                     ) else ());
-                    jfirst_N77804 := false;
+                    jfirst_N77819 := false;
                     (if not (jge (!l_index, 0w0)) then (
                       raise JBreak
                     ) else ());
@@ -183,13 +183,13 @@ fun MultiSelectPaintable__m_update_1__pO (this : jl, p_list : jl) : jl =
                 ) else (
                   (
                     let val l_index = ref (ji (((jm_size_0 (MultiSelectPaintable__uget_rootNameList (!this))) - 0w1))) in
-                    let val jfirst_N78161 = ref true in
+                    let val jfirst_N78176 = ref true in
                     ((while true do (
                         (
-                          (if not (!jfirst_N78161) then (
+                          (if not (!jfirst_N78176) then (
                             l_index := (ji (((!l_index) - 0w1)))
                           ) else ());
-                          jfirst_N78161 := false;
+                          jfirst_N78176 := false;
                           (if not (jge (!l_index, 0w0)) then (
                             raise JBreak
                           ) else ());
@@ -247,7 +247,7 @@ fun MultiSelectPaintable__m_clear_0 (this : jl) : jl =
       )
     )
   end
-fun MultiSelectPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun MultiSelectPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

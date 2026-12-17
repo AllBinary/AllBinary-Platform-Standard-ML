@@ -110,7 +110,7 @@ fun GameNotificationHud__new_4 (p_location : jl, p_direction : jl, p_bufferZone 
       end
     )
   end
-fun GameNotificationHud__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -126,7 +126,7 @@ fun GameNotificationHud__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun GameNotificationHud__m_onGameNotificationEvent_1__pO (this : jl, p_gameNotificationEvent : jl) : jl =
+fun GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent (this : jl, p_gameNotificationEvent : jl) : jl =
   let
     val this = ref this
     val p_gameNotificationEvent = ref p_gameNotificationEvent
@@ -151,7 +151,7 @@ fun GameNotificationHud__m_onGameNotificationEvent_1__pO (this : jl, p_gameNotif
     )) handle JRet => ();
     !jres
   end
-fun GameNotificationHud__m_add_4__pSOOO (this : jl, p_string : jl, p_seconds : jl, p_basicColor : jl, p_permanent : jl) : jl =
+fun GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (this : jl, p_string : jl, p_seconds : jl, p_basicColor : jl, p_permanent : jl) : jl =
   let
     val this = ref this
     val p_string = ref p_string
@@ -176,7 +176,7 @@ fun GameNotificationHud__m_processTick_0 (this : jl) : jl =
       0w0
     )
   end
-fun GameNotificationHud__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun GameNotificationHud__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

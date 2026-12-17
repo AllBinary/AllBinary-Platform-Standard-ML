@@ -105,7 +105,7 @@ fun LogUtil__new_0 () : jl =
       end
     )
   end
-fun LogUtil__m_putL_1__pO (this : jl, p_log : jl) : jl =
+fun LogUtil__m_putL_1__pO__xLog (this : jl, p_log : jl) : jl =
   let
     val this = ref this
     val p_log = ref p_log
@@ -134,7 +134,7 @@ fun LogUtil__m_putL_1__pO (this : jl, p_log : jl) : jl =
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_put_4__hSOSO (!this, !l_specialMessage, !l_anyType, !l_functionName, !l_exception));
+                  ignore (jm_put_4__hSOSO__xString_Any_String_Any (!this, !l_specialMessage, !l_anyType, !l_functionName, !l_exception));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -153,7 +153,7 @@ fun LogUtil__m_putL_1__pO (this : jl, p_log : jl) : jl =
       end
     )
   end
-fun LogUtil__m_putF_3__pSOS (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl) : jl =
+fun LogUtil__m_putF_3__pSOS__xString_Any_String (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl) : jl =
   let
     val this = ref this
     val p_specialMessage = ref p_specialMessage
@@ -183,7 +183,7 @@ fun LogUtil__m_putFS_3__pSSS (this : jl, p_specialMessage : jl, p_className : jl
       end end end
     )
   end
-fun LogUtil__m_put_4__pSOSO (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl, p_exception : jl) : jl =
+fun LogUtil__m_put_4__pSOSO__xString_Any_String_Any (this : jl, p_specialMessage : jl, p_anyType : jl, p_functionName : jl, p_exception : jl) : jl =
   let
     val this = ref this
     val p_specialMessage = ref p_specialMessage
@@ -207,7 +207,7 @@ fun LogUtil__m_put_4__pSOSO (this : jl, p_specialMessage : jl, p_anyType : jl, p
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        let val l_message = ref (jm_get_4__hSSSO (LogUtil__uget_logFormatUtil (!this), !l_className, !l_functionName, !l_specialMessage, !l_exception)) in
+        let val l_message = ref (jm_get_4__hSSSO__xString_String_String_Any (LogUtil__uget_logFormatUtil (!this), !l_className, !l_functionName, !l_specialMessage, !l_exception)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

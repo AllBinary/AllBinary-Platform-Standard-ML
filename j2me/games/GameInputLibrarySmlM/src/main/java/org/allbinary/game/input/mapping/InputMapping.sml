@@ -129,7 +129,7 @@ fun InputMapping__m_removeAll_0 (this : jl) : jl =
       )
     )
   end
-fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
+fun InputMapping__m_remove_2__pOO__xInput_Input (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -151,7 +151,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (!l_stringUtil, !l_input)));
+            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xInput (!l_stringUtil, !l_input)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -159,7 +159,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (!l_stringUtil, !l_mappedToInput)));
+                ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xInput (!l_stringUtil, !l_mappedToInput)));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -167,16 +167,16 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    let val l_list = ref (jm_getMappedInput_1__hO (!this, !l_input)) in
+                    let val l_list = ref (jm_getMappedInput_1__hO__xInput (!this, !l_input)) in
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      (if (jm_contains_1__hO (!l_list, !l_mappedToInput) <> 0w0) then (
-                        ignore (jm_remove_1__hO (!l_list, !l_mappedToInput));
+                      (if (jm_contains_1__hO__xInput (!l_list, !l_mappedToInput) <> 0w0) then (
+                        ignore (jm_remove_1__hO__xInput (!l_list, !l_mappedToInput));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
-                        ignore (jm_remove_1__hO (InputMapping__uget_mappedList (!this), !l_mappedToInput));
+                        ignore (jm_remove_1__hO__xInput (InputMapping__uget_mappedList (!this), !l_mappedToInput));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
@@ -188,7 +188,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
-                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (!l_stringUtil, !l_input)));
+                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xInput (!l_stringUtil, !l_input)));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
@@ -196,7 +196,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
-                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (!l_stringUtil, !l_mappedToInput)));
+                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xInput (!l_stringUtil, !l_mappedToInput)));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
@@ -213,7 +213,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
-                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (!l_stringUtil, !l_input)));
+                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xInput (!l_stringUtil, !l_input)));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
@@ -221,7 +221,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
-                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (!l_stringUtil, !l_mappedToInput)));
+                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xInput (!l_stringUtil, !l_mappedToInput)));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
@@ -245,7 +245,7 @@ fun InputMapping__m_remove_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl
     )) handle JRet => ();
     !jres
   end
-fun InputMapping__m_addMapping_1__pO (this : jl, p_inputToGameKeyMapping : jl) : jl =
+fun InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping (this : jl, p_inputToGameKeyMapping : jl) : jl =
   let
     val this = ref this
     val p_inputToGameKeyMapping = ref p_inputToGameKeyMapping
@@ -261,7 +261,7 @@ fun InputMapping__m_addMapping_1__pO (this : jl, p_inputToGameKeyMapping : jl) :
       end
     )
   end
-fun InputMapping__m_add_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
+fun InputMapping__m_add_2__pOO__xInput_Input (this : jl, p_input : jl, p_mappedToInput : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -271,16 +271,16 @@ fun InputMapping__m_add_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) :
     (jres := (
       let val l_input = ref (!p_input) in
       let val l_mappedToInput = ref (!p_mappedToInput) in
-      let val l_list = ref (jm_getMappedInput_1__hO (!this, !l_input)) in
+      let val l_list = ref (jm_getMappedInput_1__hO__xInput (!this, !l_input)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (if ((jm_contains_1__hO (!l_list, !l_mappedToInput)) = 0w0) then (
-          ignore (jm_add_1__hO (!l_list, !l_mappedToInput));
+        (if ((jm_contains_1__hO__xInput (!l_list, !l_mappedToInput)) = 0w0) then (
+          ignore (jm_add_1__hO__xInput (!l_list, !l_mappedToInput));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_add_1__hO (InputMapping__uget_mappedList (!this), !l_mappedToInput));
+          ignore (jm_add_1__hO__xInput (InputMapping__uget_mappedList (!this), !l_mappedToInput));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -291,25 +291,25 @@ fun InputMapping__m_add_2__pOO (this : jl, p_input : jl, p_mappedToInput : jl) :
     )) handle JRet => ();
     !jres
   end
-fun InputMapping__m_isMapped_1__pO (this : jl, p_input : jl) : jl =
+fun InputMapping__m_isMapped_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_contains_1__hO (InputMapping__uget_mappedList (!this), !l_input))
+      (jm_contains_1__hO__xInput (InputMapping__uget_mappedList (!this), !l_input))
       end
     )
   end
-fun InputMapping__m_getMappedInput_1__pO (this : jl, p_id : jl) : jl =
+fun InputMapping__m_getMappedInput_1__pO__xInput (this : jl, p_id : jl) : jl =
   let
     val this = ref this
     val p_id = ref p_id
   in
     (
       let val l_id = ref (!p_id) in
-      let val l_mappingInputCanBeNullList = ref (jm_get_1__hO (InputMapping__uget_hashtable (!this), !l_id)) in
+      let val l_mappingInputCanBeNullList = ref (jm_get_1__hO__xInput (InputMapping__uget_hashtable (!this), !l_id)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -318,7 +318,7 @@ fun InputMapping__m_getMappedInput_1__pO (this : jl, p_id : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_put_2__hOO (InputMapping__uget_hashtable (!this), !l_id, !l_list));
+            ignore (jm_put_2__hOO__xInput_BasicArrayList (InputMapping__uget_hashtable (!this), !l_id, !l_list));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

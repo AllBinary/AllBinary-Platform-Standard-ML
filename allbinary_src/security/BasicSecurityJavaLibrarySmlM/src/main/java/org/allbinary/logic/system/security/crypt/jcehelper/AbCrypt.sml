@@ -98,7 +98,7 @@ fun AbCrypt__m_init_1__pS (this : jl, p_keyAsString : jl) : jl =
             (
               ((while true do (
                   (
-                    ignore (Security__s_addProvider_1__hO (BouncyCastleProvider__new_0 ()));
+                    ignore (Security__s_addProvider_1__hO__xBouncyCastleProvider (BouncyCastleProvider__new_0 ()));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -121,7 +121,7 @@ fun AbCrypt__m_init_1__pS (this : jl, p_keyAsString : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              let val l_keySpec = ref (jm_getInstance_2__hSA (KeySpecFactory__s_getInstance_0 (), AbCrypt__uget_algorithm (!this), !l_key)) in
+              let val l_keySpec = ref (jm_getInstance_2__hSA__xString_byteA (KeySpecFactory__s_getInstance_0 (), AbCrypt__uget_algorithm (!this), !l_key)) in
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -129,7 +129,7 @@ fun AbCrypt__m_init_1__pS (this : jl, p_keyAsString : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              let val l_secretKey = ref (jm_generateSecret_1__hO (!l_keyFactory, !l_keySpec)) in
+              let val l_secretKey = ref (jm_generateSecret_1__hO__xKeySpec (!l_keyFactory, !l_keySpec)) in
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -164,7 +164,7 @@ fun AbCrypt__m_init_1__pS (this : jl, p_keyAsString : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun AbCrypt__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
+fun AbCrypt__m_encrypt_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -174,7 +174,7 @@ fun AbCrypt__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
       let val l_array = ref (!p_array) in
       ((while true do (
           (
-            (jres := (jm_encrypt_1__hA (AbCrypt__uget_secretComposite (!this), !l_array)); raise JRet)
+            (jres := (jm_encrypt_1__hA__xbyteA (AbCrypt__uget_secretComposite (!this), !l_array)); raise JRet)
           )
         )) handle JBreak => ());
       if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (
@@ -198,7 +198,7 @@ fun AbCrypt__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun AbCrypt__m_decrypt_1__pA (this : jl, p_array : jl) : jl =
+fun AbCrypt__m_decrypt_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -208,7 +208,7 @@ fun AbCrypt__m_decrypt_1__pA (this : jl, p_array : jl) : jl =
       let val l_array = ref (!p_array) in
       ((while true do (
           (
-            (jres := (jm_decrypt_1__hA (AbCrypt__uget_secretComposite (!this), !l_array)); raise JRet)
+            (jres := (jm_decrypt_1__hA__xbyteA (AbCrypt__uget_secretComposite (!this), !l_array)); raise JRet)
           )
         )) handle JBreak => ());
       if (((!jexc) <> 0w0) andalso jr_catch (jcid_Exception)) then (

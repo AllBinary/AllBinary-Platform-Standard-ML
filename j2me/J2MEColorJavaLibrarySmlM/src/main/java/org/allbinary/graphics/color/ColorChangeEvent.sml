@@ -76,7 +76,7 @@ fun ColorChangeEvent__new_1 (p_anyType : jl) : jl =
       end
     )
   end
-fun ColorChangeEvent__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor

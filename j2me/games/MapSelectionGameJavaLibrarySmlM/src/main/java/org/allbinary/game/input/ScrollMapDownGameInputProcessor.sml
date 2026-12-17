@@ -70,7 +70,7 @@ fun ScrollMapDownGameInputProcessor__new_1 (p_scrollMapPlayerGameInput : jl) : j
       end
     )
   end
-fun ScrollMapDownGameInputProcessor__m_processEvent_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
+fun ScrollMapDownGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

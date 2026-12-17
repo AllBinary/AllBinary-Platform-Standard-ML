@@ -85,7 +85,7 @@ fun ThreadObjectUtil__s_getInstance_0 () : jl =
       (ThreadObjectUtil__sget_instance ())
     )
   end
-fun ThreadObjectUtil__m_notifyObject_1__pO (this : jl, p_anyType : jl) : jl =
+fun ThreadObjectUtil__m_notifyObject_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -101,7 +101,7 @@ fun ThreadObjectUtil__m_notifyObject_1__pO (this : jl, p_anyType : jl) : jl =
       end
     )
   end
-fun ThreadObjectUtil__m_waitObject_1__pO (this : jl, p_anyType : jl) : jl =
+fun ThreadObjectUtil__m_waitObject_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -117,7 +117,7 @@ fun ThreadObjectUtil__m_waitObject_1__pO (this : jl, p_anyType : jl) : jl =
       end
     )
   end
-fun ThreadObjectUtil__m_waitObjectFor_2__pOL (this : jl, p_anyType : jl, p_delay : jl) : jl =
+fun ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long (this : jl, p_anyType : jl, p_delay : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -126,7 +126,7 @@ fun ThreadObjectUtil__m_waitObjectFor_2__pOL (this : jl, p_anyType : jl, p_delay
     (
       let val l_anyType = ref (!p_anyType) in
       let val l_delay = ref (!p_delay) in
-      ignore (jm_waitFor_2__hOL (TsUtil__s_getInstance_0 (), !l_anyType, !l_delay));
+      ignore (jm_waitFor_2__hOL__xAny_long (TsUtil__s_getInstance_0 (), !l_anyType, !l_delay));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -135,7 +135,7 @@ fun ThreadObjectUtil__m_waitObjectFor_2__pOL (this : jl, p_anyType : jl, p_delay
       end end
     )
   end
-fun ThreadObjectUtil__m_processThread_1__pO (this : jl, p_runnable : jl) : jl =
+fun ThreadObjectUtil__m_processThread_1__pO__xRunnable (this : jl, p_runnable : jl) : jl =
   let
     val this = ref this
     val p_runnable = ref p_runnable

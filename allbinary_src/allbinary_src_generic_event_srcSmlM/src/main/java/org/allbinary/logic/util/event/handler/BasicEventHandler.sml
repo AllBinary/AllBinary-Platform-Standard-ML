@@ -129,7 +129,7 @@ fun BasicEventHandler__m_toString_0 (this : jl) : jl =
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
-                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_eventListenerInterface)));
+                        ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xEventListenerInterface (StringUtil__s_getInstance_0 (), !l_eventListenerInterface)));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
@@ -181,7 +181,7 @@ fun BasicEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun BasicEventHandler__m_addListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -189,8 +189,8 @@ fun BasicEventHandler__m_addListenerSingleThreaded_1__pO (this : jl, p_eventList
   in
     (jres := (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      (if ((jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      (if ((jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -200,7 +200,7 @@ fun BasicEventHandler__m_addListenerSingleThreaded_1__pO (this : jl, p_eventList
     )) handle JRet => ();
     !jres
   end
-fun BasicEventHandler__m_addListenerInterface_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
@@ -208,8 +208,8 @@ fun BasicEventHandler__m_addListenerInterface_1__pO (this : jl, p_eventListenerI
   in
     (jres := (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      (if ((jm_contains_1__hO (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      (if ((jm_contains_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -219,14 +219,14 @@ fun BasicEventHandler__m_addListenerInterface_1__pO (this : jl, p_eventListenerI
     )) handle JRet => ();
     !jres
   end
-fun BasicEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -235,14 +235,14 @@ fun BasicEventHandler__m_removeListenerSingleThreaded_1__pO (this : jl, p_eventL
       end
     )
   end
-fun BasicEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (BasicEventHandler__uget_eventListenerInterfaceList (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -251,7 +251,7 @@ fun BasicEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterfa
       end
     )
   end
-fun BasicEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -268,7 +268,7 @@ fun BasicEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_process_2__hOO (!this, !l_eventObject, !l_eventListenerInterface));
+                  ignore (jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface (!this, !l_eventObject, !l_eventListenerInterface));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -302,7 +302,7 @@ fun BasicEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end end end
     )
   end
-fun BasicEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -311,7 +311,7 @@ fun BasicEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventL
     (
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_onEvent_1__hO (!l_eventListenerInterface, !l_eventObject));
+      ignore (jm_onEvent_1__hO__xAllBinaryEventObject (!l_eventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

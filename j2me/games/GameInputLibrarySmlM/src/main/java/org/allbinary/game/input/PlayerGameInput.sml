@@ -83,18 +83,18 @@ fun PlayerGameInput__new_3 (p_gameKeyEventList : jl, p_removalGameKeyEventList :
       end
     )
   end
-fun PlayerGameInput__m_onPressGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_add_1__hO (!this, !l_gameKeyEvent));
+      ignore (jm_add_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addForRemoval_1__hO (!this, !l_gameKeyEvent));
+        ignore (jm_addForRemoval_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -104,14 +104,14 @@ fun PlayerGameInput__m_onPressGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl
       end
     )
   end
-fun PlayerGameInput__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_add_1__hO (!this, !l_gameKeyEvent));
+      ignore (jm_add_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -120,18 +120,18 @@ fun PlayerGameInput__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl)
       end
     )
   end
-fun PlayerGameInput__m_onDownKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_add_1__hO (!this, !l_gameKeyEvent));
+      ignore (jm_add_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addForRemoval_1__hO (!this, !l_gameKeyEvent));
+        ignore (jm_addForRemoval_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -141,7 +141,7 @@ fun PlayerGameInput__m_onDownKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : j
       end
     )
   end
-fun PlayerGameInput__m_onDownKey_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun PlayerGameInput__m_onDownKey_1__pO__xInteger (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -157,14 +157,14 @@ fun PlayerGameInput__m_onDownKey_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
       end
     )
   end
-fun PlayerGameInput__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
   in
     (
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
-      ignore (jm_addForRemoval_1__hO (!this, !l_gameKeyEvent));
+      ignore (jm_addForRemoval_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -173,7 +173,7 @@ fun PlayerGameInput__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) :
       end
     )
   end
-fun PlayerGameInput__m_onUpKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -184,7 +184,7 @@ fun PlayerGameInput__m_onUpKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl 
       end
     )
   end
-fun PlayerGameInput__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject

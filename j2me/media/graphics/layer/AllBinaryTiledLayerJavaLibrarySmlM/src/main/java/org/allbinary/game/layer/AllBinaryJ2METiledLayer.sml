@@ -63,7 +63,7 @@ fun AllBinaryJ2METiledLayer__init_4 (this : jl, p_dataId : jl, p_tiledLayer : jl
         ignore (AllBinaryJ2METiledLayer__initFields (!this));
         ignore (AllBinaryJ2METiledLayer__uset_tiledLayerP (!this, !l_tiledLayer));
         ignore (AllBinaryJ2METiledLayer__uset_debugColor (!this, !l_debugColor));
-        ignore (jm_setCells_1__hA (!this, !l_mapTwoDArray));
+        ignore (jm_setCells_1__hA__xintAA (!this, !l_mapTwoDArray));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -92,14 +92,14 @@ fun AllBinaryJ2METiledLayer__new_4 (p_dataId : jl, p_tiledLayer : jl, p_mapTwoDA
       end
     )
   end
-fun AllBinaryJ2METiledLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (AllBinaryJ2METiledLayer__uget_tiledLayerP (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (AllBinaryJ2METiledLayer__uget_tiledLayerP (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -108,7 +108,7 @@ fun AllBinaryJ2METiledLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryJ2METiledLayer__m_paintDebug_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -226,7 +226,7 @@ fun AllBinaryJ2METiledLayer__m_paintDebug_1__pO (this : jl, p_graphics : jl) : j
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (
-                              ignore (jm_setFont_1__hO (!l_graphics, !l_font));
+                              ignore (jm_setFont_1__hO__xFont (!l_graphics, !l_font));
                               if ((!jexc) <> 0w0) then (
                                 0w0
                               ) else (

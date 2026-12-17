@@ -194,7 +194,7 @@ fun GameConfigurationCentral__new_0 () : jl =
       end
     )
   end
-fun GameConfigurationCentral__m_load_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -220,7 +220,7 @@ fun GameConfigurationCentral__m_load_1__pO (this : jl, p_abeClientInformation : 
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_loadAll_1__hO (!l_keyValuePersistance, !l_abeClientInformation));
+              ignore (jm_loadAll_1__hO__xAbeClientInformationInterface (!l_keyValuePersistance, !l_abeClientInformation));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -237,7 +237,7 @@ fun GameConfigurationCentral__m_load_1__pO (this : jl, p_abeClientInformation : 
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                let val l_value = ref (jm_get_1__hO (!l_hashtable, !l_anyType)) in
+                let val l_value = ref (jm_get_1__hO__xAny (!l_hashtable, !l_anyType)) in
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());

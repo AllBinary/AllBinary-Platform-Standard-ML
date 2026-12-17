@@ -99,7 +99,7 @@ fun EndLevelTouchButtonsBuilder__m_getList_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_addList_1__hO (!this, !l_list));
+            ignore (jm_addList_1__hO__xBasicArrayList (!this, !l_list));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

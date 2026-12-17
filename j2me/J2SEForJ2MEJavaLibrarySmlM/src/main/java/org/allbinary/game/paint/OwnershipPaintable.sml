@@ -110,7 +110,7 @@ fun OwnershipPaintable__new_0 () : jl =
       end
     )
   end
-fun OwnershipPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -141,7 +141,7 @@ fun OwnershipPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) :
       end end
     )
   end
-fun OwnershipPaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -166,14 +166,14 @@ fun OwnershipPaintable__m_getBasicColorP_0 (this : jl) : jl =
       (OwnershipPaintable__uget_basicColor (!this))
     )
   end
-fun OwnershipPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun OwnershipPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_process_1__hO (OwnershipPaintable__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (OwnershipPaintable__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

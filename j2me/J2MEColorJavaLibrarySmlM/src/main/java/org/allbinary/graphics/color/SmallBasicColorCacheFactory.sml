@@ -115,7 +115,7 @@ fun SmallBasicColorCacheFactory__new_0 () : jl =
       end
     )
   end
-fun SmallBasicColorCacheFactory__m_add_1__pO (this : jl, p_basicDefaultColor : jl) : jl =
+fun SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor (this : jl, p_basicDefaultColor : jl) : jl =
   let
     val this = ref this
     val p_basicDefaultColor = ref p_basicDefaultColor
@@ -170,7 +170,7 @@ fun SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI (this : jl, p_colorAsInt
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_add_1__hO (!this, !l_basicColor));
+          ignore (jm_add_1__hO__xBasicColor (!this, !l_basicColor));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

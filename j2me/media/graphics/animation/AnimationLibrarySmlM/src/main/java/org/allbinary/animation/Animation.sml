@@ -102,7 +102,7 @@ fun Animation__m_nextFrame_0 (this : jl) : jl =
       0w0
     )
   end
-fun Animation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun Animation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -122,7 +122,7 @@ fun Animation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl
       end end end
     )
   end
-fun Animation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -155,7 +155,7 @@ fun Animation__m_getBasicColorP_0 (this : jl) : jl =
       (Animation__uget_basicColor (!this))
     )
   end
-fun Animation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun Animation__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -172,7 +172,7 @@ fun Animation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
       end
     )
   end
-fun Animation__m_setBackgroundBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -191,7 +191,7 @@ fun Animation__m_getChangeBasicColor_0 (this : jl) : jl =
       (Animation__uget_changeBasicColorP (!this))
     )
   end
-fun Animation__m_changeBasicColor_1__pO (this : jl, p_basicColor : jl) : jl =
+fun Animation__m_changeBasicColor_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -250,7 +250,7 @@ fun Animation__m_setMaxScale_2__pDD (this : jl, p_maxScaleX : jl, p_maxScaleY : 
       end end
     )
   end
-fun Animation__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun Animation__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

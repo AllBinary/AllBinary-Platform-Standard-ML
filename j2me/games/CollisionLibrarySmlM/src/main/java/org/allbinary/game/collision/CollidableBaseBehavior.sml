@@ -120,7 +120,7 @@ fun CollidableBaseBehavior__m_setCollidable_1__pZ (this : jl, p_collidable : jl)
       end
     )
   end
-fun CollidableBaseBehavior__m_isCollidable_1__pO (this : jl, p_ownerLayer : jl) : jl =
+fun CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer (this : jl, p_ownerLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -131,7 +131,7 @@ fun CollidableBaseBehavior__m_isCollidable_1__pO (this : jl, p_ownerLayer : jl) 
       end
     )
   end
-fun CollidableBaseBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_allbinaryCollidableLayer : jl) : jl =
+fun CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_allbinaryCollidableLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -149,7 +149,7 @@ fun CollidableBaseBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_al
       end end
     )
   end
-fun CollidableBaseBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
+fun CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collisionLayer : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -158,11 +158,11 @@ fun CollidableBaseBehavior__m_isCollision_2__pOO (this : jl, p_ownerLayer : jl, 
     (
       let val l_ownerLayer = ref (!p_ownerLayer) in
       let val l_collisionLayer = ref (!p_collisionLayer) in
-      (jm_isCollision_2__hOO (CollidableBaseBehavior__uget_layerCollisionUtil (!this), !l_ownerLayer, !l_collisionLayer))
+      (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (CollidableBaseBehavior__uget_layerCollisionUtil (!this), !l_ownerLayer, !l_collisionLayer))
       end end
     )
   end
-fun CollidableBaseBehavior__m_isCollisionInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -171,11 +171,11 @@ fun CollidableBaseBehavior__m_isCollisionInterface_2__pOO (this : jl, p_ownerLay
     (
       let val l_ownerLayer = ref (!p_ownerLayer) in
       let val l_collidableInterfaceCompositeInterface = ref (!p_collidableInterfaceCompositeInterface) in
-      (jm_isCollision_2__hOO (CollidableBaseBehavior__uget_layerCollisionUtil (!this), !l_ownerLayer, !l_collidableInterfaceCompositeInterface))
+      (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (CollidableBaseBehavior__uget_layerCollisionUtil (!this), !l_ownerLayer, !l_collidableInterfaceCompositeInterface))
       end end
     )
   end
-fun CollidableBaseBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -193,7 +193,7 @@ fun CollidableBaseBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLayer :
       end end
     )
   end
-fun CollidableBaseBehavior__m_paint_2__pOO (this : jl, p_ownerLayer : jl, p_graphics : jl) : jl =
+fun CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics (this : jl, p_ownerLayer : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -206,7 +206,7 @@ fun CollidableBaseBehavior__m_paint_2__pOO (this : jl, p_ownerLayer : jl, p_grap
       end end
     )
   end
-fun CollidableBaseBehavior__m_getCollisionTypeWith_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

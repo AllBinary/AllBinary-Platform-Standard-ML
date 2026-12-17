@@ -93,7 +93,7 @@ fun EnumerationUtil__s_getInstance_0 () : jl =
       (EnumerationUtil__sget_instance ())
     )
   end
-fun EnumerationUtil__m_hasMoreElements_1__pO (this : jl, p_enumeration : jl) : jl =
+fun EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration (this : jl, p_enumeration : jl) : jl =
   let
     val this = ref this
     val p_enumeration = ref p_enumeration
@@ -104,7 +104,7 @@ fun EnumerationUtil__m_hasMoreElements_1__pO (this : jl, p_enumeration : jl) : j
       end
     )
   end
-fun EnumerationUtil__m_nextElement_1__pO (this : jl, p_enumeration : jl) : jl =
+fun EnumerationUtil__m_nextElement_1__pO__xEnumeration (this : jl, p_enumeration : jl) : jl =
   let
     val this = ref this
     val p_enumeration = ref p_enumeration
@@ -115,7 +115,7 @@ fun EnumerationUtil__m_nextElement_1__pO (this : jl, p_enumeration : jl) : jl =
       end
     )
   end
-fun EnumerationUtil__m_getAsArray_1__pO (this : jl, p_enumeration : jl) : jl =
+fun EnumerationUtil__m_getAsArray_1__pO__xEnumeration (this : jl, p_enumeration : jl) : jl =
   let
     val this = ref this
     val p_enumeration = ref p_enumeration
@@ -126,9 +126,9 @@ fun EnumerationUtil__m_getAsArray_1__pO (this : jl, p_enumeration : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ((while (jm_hasMoreElements_1__hO (!this, !l_enumeration) <> 0w0) do (
+        ((while (jm_hasMoreElements_1__hO__xEnumeration (!this, !l_enumeration) <> 0w0) do (
             (
-              ignore (jm_add_1__hO (!l_basicArrayList, jm_nextElement_1__hO (!this, !l_enumeration)));
+              ignore (jm_add_1__hO (!l_basicArrayList, jm_nextElement_1__hO__xEnumeration (!this, !l_enumeration)));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

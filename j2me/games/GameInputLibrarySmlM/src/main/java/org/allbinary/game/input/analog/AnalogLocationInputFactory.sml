@@ -106,7 +106,7 @@ fun AnalogLocationInputFactory__m_addPlayer_1__pI (this : jl, p_playerInputId : 
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_add_1__hO (AnalogLocationInputFactory__uget_list (!this), !l_analogLocationInput));
+        ignore (jm_add_1__hO__xAnalogLocationInput (AnalogLocationInputFactory__uget_list (!this), !l_analogLocationInput));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

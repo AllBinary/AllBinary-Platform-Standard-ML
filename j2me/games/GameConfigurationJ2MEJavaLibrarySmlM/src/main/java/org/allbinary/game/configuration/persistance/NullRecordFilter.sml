@@ -85,7 +85,7 @@ fun NullRecordFilter__new_0 () : jl =
       end
     )
   end
-fun NullRecordFilter__m_matches_1__pA (this : jl, p_candidate : jl) : jl =
+fun NullRecordFilter__m_matches_1__pA__xbyteA (this : jl, p_candidate : jl) : jl =
   let
     val this = ref this
     val p_candidate = ref p_candidate

@@ -70,7 +70,7 @@ fun ImageArrayBaseRotationAnimation__init_3 (this : jl, p_originalImageArray : j
       ) else (
         ignore (ImageArrayBaseRotationAnimation__initFields (!this));
         ignore (ImageArrayBaseRotationAnimation__uset_originalImageArray (!this, !l_originalImageArray));
-        ignore (jm_setImageArray_1__hU (!this, jm_getImageArray_1__hA (ImageArrayBaseRotationAnimation__uget_imageModifierUtil (!this), !l_originalImageArray)));
+        ignore (jm_setImageArray_1__hU (!this, jm_getImageArray_1__hA__xImageA (ImageArrayBaseRotationAnimation__uget_imageModifierUtil (!this), !l_originalImageArray)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -233,7 +233,7 @@ fun ImageArrayBaseRotationAnimation__m_setFrame_1__pI (this : jl, p_index2 : jl)
       end
     )
   end
-fun ImageArrayBaseRotationAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -252,7 +252,7 @@ fun ImageArrayBaseRotationAnimation__m_getSequence_0 (this : jl) : jl =
       (PrimitiveIntUtil__s_getArrayInstance_0 ())
     )
   end
-fun ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (this : jl, p_imageArray : jl) : jl =
+fun ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA (this : jl, p_imageArray : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray
@@ -270,7 +270,7 @@ fun ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (this : jl, p_imageAr
       end
     )
   end
-fun ImageArrayBaseRotationAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -302,13 +302,13 @@ fun ImageArrayBaseRotationAnimation__m_close_0 (this : jl) : jl =
         let val l_size2 = ref (jr_alen (ImageArrayBaseRotationAnimation__uget_imageArray (!this))) in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N75155 = ref true in
+          let val jfirst_N75182 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N75155) then (
+                (if not (!jfirst_N75182) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N75155 := false;
+                jfirst_N75182 := false;
                 (if not (jlt (!l_index, !l_size2)) then (
                   raise JBreak
                 ) else ());
@@ -326,13 +326,13 @@ fun ImageArrayBaseRotationAnimation__m_close_0 (this : jl) : jl =
           let val l_size = ref (jr_alen (ImageArrayBaseRotationAnimation__uget_originalImageArray (!this))) in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N75324 = ref true in
+            let val jfirst_N75351 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N75324) then (
+                  (if not (!jfirst_N75351) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N75324 := false;
+                  jfirst_N75351 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -373,13 +373,13 @@ fun ImageArrayBaseRotationAnimation__m_finalize_0 (this : jl) : jl =
         let val l_size2 = ref (jr_alen (ImageArrayBaseRotationAnimation__uget_imageArray (!this))) in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N75613 = ref true in
+          let val jfirst_N75640 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N75613) then (
+                (if not (!jfirst_N75640) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N75613 := false;
+                jfirst_N75640 := false;
                 (if not (jlt (!l_index, !l_size2)) then (
                   raise JBreak
                 ) else ());
@@ -397,13 +397,13 @@ fun ImageArrayBaseRotationAnimation__m_finalize_0 (this : jl) : jl =
           let val l_size = ref (jr_alen (ImageArrayBaseRotationAnimation__uget_originalImageArray (!this))) in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N75782 = ref true in
+            let val jfirst_N75809 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N75782) then (
+                  (if not (!jfirst_N75809) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N75782 := false;
+                  jfirst_N75809 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());

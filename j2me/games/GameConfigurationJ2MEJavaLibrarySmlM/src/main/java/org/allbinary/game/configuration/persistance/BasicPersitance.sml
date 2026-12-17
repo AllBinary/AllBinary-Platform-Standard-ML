@@ -102,14 +102,14 @@ fun BasicPersitance__new_1 (p_recordId : jl) : jl =
       end
     )
   end
-fun BasicPersitance__m_deleteRecoreStore_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
   in
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
-      ignore (RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO (!this, !l_abeClientInformation)));
+      ignore (RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -118,7 +118,7 @@ fun BasicPersitance__m_deleteRecoreStore_1__pO (this : jl, p_abeClientInformatio
       end
     )
   end
-fun BasicPersitance__m_deleteAll_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -145,7 +145,7 @@ fun BasicPersitance__m_deleteAll_1__pO (this : jl, p_abeClientInformation : jl) 
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_delete_2__hOI (!this, !l_abeClientInformation, jm_intValue_0 (!l_integer)));
+                ignore (jm_delete_2__hOI__xAbeClientInformationInterface_int (!this, !l_abeClientInformation, jm_intValue_0 (!l_integer)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -168,7 +168,7 @@ fun BasicPersitance__m_deleteAll_1__pO (this : jl, p_abeClientInformation : jl) 
       end end
     )
   end
-fun BasicPersitance__m_delete_2__pOI (this : jl, p_abeClientInformation : jl, p_deleteId : jl) : jl =
+fun BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int (this : jl, p_abeClientInformation : jl, p_deleteId : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -185,7 +185,7 @@ fun BasicPersitance__m_delete_2__pOI (this : jl, p_abeClientInformation : jl, p_
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            l_recordStore := (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO (!this, !l_abeClientInformation), 0w1));
+            l_recordStore := (RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation), 0w1));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -230,14 +230,14 @@ fun BasicPersitance__m_delete_2__pOI (this : jl, p_abeClientInformation : jl, p_
     )) handle JRet => ();
     !jres
   end
-fun BasicPersitance__m_getRecordId_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
   in
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
-      (jm_getRecordId_2__hOS (BasicPersitance__uget_platformRecordIdUtil (!this), !l_abeClientInformation, BasicPersitance__uget_recordId (!this)))
+      (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (BasicPersitance__uget_platformRecordIdUtil (!this), !l_abeClientInformation, BasicPersitance__uget_recordId (!this)))
       end
     )
   end

@@ -70,7 +70,7 @@ fun SpecialAnalogDownGameInputProcessor__new_1 (p_collidableDestroyableDamageabl
       end
     )
   end
-fun SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl, p_yAnalogValue : jl) : jl =
+fun SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this : jl, p_allbinaryLayerManager : jl, p_gameKeyEvent : jl, p_yAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager

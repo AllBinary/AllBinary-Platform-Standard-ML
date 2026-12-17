@@ -93,7 +93,7 @@ fun GameInputProcessorComposite__m_update_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_onInput_1__hO (GameInputProcessorComposite__uget_gameInputProcessorInterface (!this), !l_list));
+            ignore (jm_onInput_1__hO__xBasicArrayList (GameInputProcessorComposite__uget_gameInputProcessorInterface (!this), !l_list));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

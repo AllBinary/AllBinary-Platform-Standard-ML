@@ -88,7 +88,7 @@ fun BasicArrayList__new_1 (p_objectArray : jl) : jl =
       end
     )
   end
-fun BasicArrayList__m_addAt_2__pIO (this : jl, p_index : jl, p_element : jl) : jl =
+fun BasicArrayList__m_addAt_2__pIO__xint_Any (this : jl, p_index : jl, p_element : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -146,7 +146,7 @@ fun BasicArrayList__m_addAt_2__pIO (this : jl, p_index : jl, p_element : jl) : j
     )) handle JRet => ();
     !jres
   end
-fun BasicArrayList__m_add_1__pO (this : jl, p_anyType : jl) : jl =
+fun BasicArrayList__m_add_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -225,7 +225,7 @@ fun BasicArrayList__m_removeAt_1__pI (this : jl, p_index : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicArrayList__m_remove_1__pO (this : jl, p_anyType : jl) : jl =
+fun BasicArrayList__m_remove_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -309,7 +309,7 @@ fun BasicArrayList__m_remove_1__pO (this : jl, p_anyType : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicArrayList__m_removeAll2_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayList__m_removeAll2_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -351,7 +351,7 @@ fun BasicArrayList__m_removeAll2_1__pO (this : jl, p_list : jl) : jl =
       end end end
     )
   end
-fun BasicArrayList__m_addAll2_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayList__m_addAll2_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -393,7 +393,7 @@ fun BasicArrayList__m_addAll2_1__pO (this : jl, p_list : jl) : jl =
       end
     )
   end
-fun BasicArrayList__m_addAllList_1__pO (this : jl, p_list : jl) : jl =
+fun BasicArrayList__m_addAllList_1__pO__xBasicArrayList (this : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -404,12 +404,12 @@ fun BasicArrayList__m_addAllList_1__pO (this : jl, p_list : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_addAll_1__hA (!this, !l_newObjectArray))
+        (jm_addAll_1__hA__xAnyA (!this, !l_newObjectArray))
       )
       end end
     )
   end
-fun BasicArrayList__m_addAll_1__pA (this : jl, p_newObjectArray : jl) : jl =
+fun BasicArrayList__m_addAll_1__pA__xAnyA (this : jl, p_newObjectArray : jl) : jl =
   let
     val this = ref this
     val p_newObjectArray = ref p_newObjectArray
@@ -475,7 +475,7 @@ fun BasicArrayList__m_trimToSize_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicArrayList__m_indexOf_1__pO (this : jl, p_anyType : jl) : jl =
+fun BasicArrayList__m_indexOf_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -535,7 +535,7 @@ fun BasicArrayList__m_indexOf_1__pO (this : jl, p_anyType : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicArrayList__m_lastIndexOf_1__pO (this : jl, p_anyType : jl) : jl =
+fun BasicArrayList__m_lastIndexOf_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -635,7 +635,7 @@ fun BasicArrayList__m_get_1__pI (this : jl, p_index : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun BasicArrayList__m_set_2__pIO (this : jl, p_index : jl, p_element : jl) : jl =
+fun BasicArrayList__m_set_2__pIO__xint_Any (this : jl, p_index : jl, p_element : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -736,14 +736,14 @@ fun BasicArrayList__m_isEmpty_0 (this : jl) : jl =
       (if ((BasicArrayList__uget_currentIndex (!this)) = 0w0) then 0w1 else 0w0)
     )
   end
-fun BasicArrayList__m_contains_1__pO (this : jl, p_anyType : jl) : jl =
+fun BasicArrayList__m_contains_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
   in
     (
       let val l_anyType = ref (!p_anyType) in
-      (if jge (jm_indexOf_1__hO (!this, !l_anyType), 0w0) then 0w1 else 0w0)
+      (if jge (jm_indexOf_1__hO__xAny (!this, !l_anyType), 0w0) then 0w1 else 0w0)
       end
     )
   end
@@ -755,7 +755,7 @@ fun BasicArrayList__m_toArray_0 (this : jl) : jl =
       (jm_copyOf_2__hAI (BasicArrayList__uget_arrayUtil (!this), BasicArrayList__uget_objectArray (!this), BasicArrayList__uget_currentIndex (!this)))
     )
   end
-fun BasicArrayList__m_toArrayType_1__pA (this : jl, p_objectArray : jl) : jl =
+fun BasicArrayList__m_toArrayType_1__pA__xAnyA (this : jl, p_objectArray : jl) : jl =
   let
     val this = ref this
     val p_objectArray = ref p_objectArray
@@ -813,7 +813,7 @@ fun BasicArrayList__m_clone_0 (this : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_add_1__hO (!l_list, !l_anyType));
+                  ignore (jm_add_1__hO__xAny (!l_list, !l_anyType));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

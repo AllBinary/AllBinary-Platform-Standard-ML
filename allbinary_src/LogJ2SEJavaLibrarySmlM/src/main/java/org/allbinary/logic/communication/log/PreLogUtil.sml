@@ -130,7 +130,7 @@ fun PreLogUtil__s_putOE_4__pSOSO (p_specialMessage : jl, p_anyType : jl, p_funct
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        let val l_message = ref (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0 (), !l_className, !l_functionName, !l_specialMessage, !l_exception)) in
+        let val l_message = ref (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0 (), !l_className, !l_functionName, !l_specialMessage, !l_exception)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -185,7 +185,7 @@ fun PreLogUtil__s_putSE_4__pSSSO (p_specialMessage : jl, p_className : jl, p_fun
       let val l_className = ref (!p_className) in
       let val l_functionName = ref (!p_functionName) in
       let val l_exception = ref (!p_exception) in
-      let val l_message = ref (jm_get_4__hSSSO (LogFormatUtil__s_getInstance_0 (), !l_className, !l_functionName, !l_specialMessage, !l_exception)) in
+      let val l_message = ref (jm_get_4__hSSSO__xString_String_String_Any (LogFormatUtil__s_getInstance_0 (), !l_className, !l_functionName, !l_specialMessage, !l_exception)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

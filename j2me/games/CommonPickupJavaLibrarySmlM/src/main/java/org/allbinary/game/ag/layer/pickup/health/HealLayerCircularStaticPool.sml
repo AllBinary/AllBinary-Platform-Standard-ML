@@ -51,7 +51,7 @@ fun HealLayerCircularStaticPool__init_2 (this : jl, p_allbinaryLayerFactoryInter
         0w0
       ) else (
         ignore (HealLayerCircularStaticPool__initFields (!this));
-        ignore (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI (!this, !l_allbinaryLayerFactoryInterface, !l_total));
+        ignore (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int (!this, !l_allbinaryLayerFactoryInterface, !l_total));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -78,7 +78,7 @@ fun HealLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface : jl, p
       end
     )
   end
-fun HealLayerCircularStaticPool__m_visit_1__pO (this : jl, p_sourceLayerInterface : jl) : jl =
+fun HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this : jl, p_sourceLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
@@ -94,7 +94,7 @@ fun HealLayerCircularStaticPool__m_visit_1__pO (this : jl, p_sourceLayerInterfac
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_visit_1__hO (!l_healLayer, !l_healthInterface));
+          ignore (jm_visit_1__hO__xHealthInterface (!l_healLayer, !l_healthInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

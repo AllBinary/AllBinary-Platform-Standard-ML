@@ -124,7 +124,7 @@ fun PooledImageArrayRotationAnimationFactory__init_7 (this : jl, p_image : jl, p
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_imageArray = ref (jm_generate_3__hOII (ImageToRotationImageArrayUtil__s_getInstance_0 (), !l_image, !l_angleIncrement, !l_totalAngle)) in
+          let val l_imageArray = ref (jm_generate_3__hOII__xImage_int_int (ImageToRotationImageArrayUtil__s_getInstance_0 (), !l_image, !l_angleIncrement, !l_totalAngle)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -175,7 +175,7 @@ fun PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI (this : jl, p_
       end
     )
   end
-fun PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

@@ -76,14 +76,14 @@ fun InputPersistance__new_1 (p_name : jl) : jl =
       end
     )
   end
-fun InputPersistance__m_loadAll_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
   in
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
-      let val l_recordStore = ref (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO (!this, !l_abeClientInformation), 0w1)) in
+      let val l_recordStore = ref (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation), 0w1)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -119,7 +119,7 @@ fun InputPersistance__m_loadAll_1__pO (this : jl, p_abeClientInformation : jl) :
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_add_1__hO (InputPersistance__uget_valueList (!this), !l_hashtable));
+                    ignore (jm_add_1__hO__xABHashtable (InputPersistance__uget_valueList (!this), !l_hashtable));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -150,7 +150,7 @@ fun InputPersistance__m_loadAll_1__pO (this : jl, p_abeClientInformation : jl) :
       end end
     )
   end
-fun InputPersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, p_hashtable : jl) : jl =
+fun InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (this : jl, p_abeClientInformation : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -159,31 +159,31 @@ fun InputPersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, p_h
     (
       let val l_abeClientInformation = ref (!p_abeClientInformation) in
       let val l_hashtable = ref (!p_hashtable) in
-      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_NOT_SAVING (InputPersistance__uget_persistanceStrings (!this))), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jgetf_SAVE (InputPersistance__uget_commonStrings (!this))));
+      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_NOT_SAVING (InputPersistance__uget_persistanceStrings (!this))), jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jgetf_SAVE (InputPersistance__uget_commonStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_recordStore = ref (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO (!this, !l_abeClientInformation), 0w1)) in
+        let val l_recordStore = ref (RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation), 0w1)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
           let val l_gameActionInput = ref 0w0 in
           let val l_list = ref 0w0 in
           let val l_input = ref 0w0 in
-          let val l_inputObjectArray = ref (jm_getKeysAsArray_1__hO (InputPersistance__uget_hashtableUtil (!this), !l_hashtable)) in
+          let val l_inputObjectArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (InputPersistance__uget_hashtableUtil (!this), !l_hashtable)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
             let val l_size = ref (jr_alen (!l_inputObjectArray)) in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N71295 = ref true in
+              let val jfirst_N71338 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N71295) then (
+                    (if not (!jfirst_N71338) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N71295 := false;
+                    jfirst_N71338 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -197,13 +197,13 @@ fun InputPersistance__m_save_2__pOO (this : jl, p_abeClientInformation : jl, p_h
                     ) else ());
                     (
                       let val l_index2 = ref 0w0 in
-                      let val jfirst_N71420 = ref true in
+                      let val jfirst_N71463 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N71420) then (
+                            (if not (!jfirst_N71463) then (
                               l_index2 := (ji (((!l_index2) + 0w1)))
                             ) else ());
-                            jfirst_N71420 := false;
+                            jfirst_N71463 := false;
                             (if not (jlt (!l_index2, jm_size_0 (!l_list))) then (
                               raise JBreak
                             ) else ());

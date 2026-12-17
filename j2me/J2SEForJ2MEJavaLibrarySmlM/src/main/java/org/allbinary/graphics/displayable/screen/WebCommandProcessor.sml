@@ -109,7 +109,7 @@ fun WebCommandProcessor__s_getInstance_0 () : jl =
       (WebCommandProcessor__sget_instance ())
     )
   end
-fun WebCommandProcessor__m_process_3__pOOO (this : jl, p_midletCommandListener : jl, p_command : jl, p_canvas : jl) : jl =
+fun WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this : jl, p_midletCommandListener : jl, p_command : jl, p_canvas : jl) : jl =
   let
     val this = ref this
     val p_midletCommandListener = ref p_midletCommandListener
@@ -124,7 +124,7 @@ fun WebCommandProcessor__m_process_3__pOOO (this : jl, p_midletCommandListener :
       ((while true do (
           (
             (if ((Desktop__s_isDesktopSupported_0 () <> 0w0) andalso (jm_isSupported_1__hU (Desktop__s_getDesktop_0 (), jgetf_BROWSE (Desktop__sget_Action ())) <> 0w0)) then (
-              ignore (jm_browse_1__hO (Desktop__s_getDesktop_0 (), URI__new_1 (jm_removeAt_1__hI (WebCommandProcessor__uget_list (!this), 0w0))));
+              ignore (jm_browse_1__hO__xURI (Desktop__s_getDesktop_0 (), URI__new_1 (jm_removeAt_1__hI (WebCommandProcessor__uget_list (!this), 0w0))));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

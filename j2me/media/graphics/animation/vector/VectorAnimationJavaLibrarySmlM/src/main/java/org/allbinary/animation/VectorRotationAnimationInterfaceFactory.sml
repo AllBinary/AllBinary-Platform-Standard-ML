@@ -65,7 +65,7 @@ fun VectorRotationAnimationInterfaceFactory__init_3 (this : jl, p_currentPoints 
       ) else (
         ignore (VectorRotationAnimationInterfaceFactory__initFields (!this));
         ignore (VectorRotationAnimationInterfaceFactory__uset_currentPoints (!this, !l_currentPoints));
-        ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -105,7 +105,7 @@ fun VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI (this : jl, p_i
       end
     )
   end
-fun VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -125,7 +125,7 @@ fun VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0 (this : jl) : jl
       (VectorRotationAnimationInterfaceFactory__uget_basicColor (!this))
     )
   end
-fun VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

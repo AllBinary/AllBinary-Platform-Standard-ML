@@ -91,7 +91,7 @@ fun CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO (p_title : jl
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_init_2__hOO (!l_scrollSelectionForm, !l_rectangle, !l_formType));
+          ignore (jm_init_2__hOO__xRectangle_FormType (!l_scrollSelectionForm, !l_rectangle, !l_formType));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

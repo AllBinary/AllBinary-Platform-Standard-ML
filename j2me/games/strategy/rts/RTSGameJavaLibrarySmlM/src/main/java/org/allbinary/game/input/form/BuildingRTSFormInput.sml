@@ -137,14 +137,14 @@ fun BuildingRTSFormInput__new_2 (p_groupInterface : jl, p_isUnitProducer : jl) :
       end
     )
   end
-fun BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
   in
     (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -205,7 +205,7 @@ fun BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_all
       end
     )
   end
-fun BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
+fun BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this : jl, p_associatedRtsLayer : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_associatedRtsLayer = ref p_associatedRtsLayer
@@ -220,11 +220,11 @@ fun BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI (this : jl, p_associat
       let val l_layerManager = ref (!p_layerManager) in
       let val l_item = ref (!p_item) in
       let val l_itemIndex = ref (!p_itemIndex) in
-      ignore (RTSFormInput__m_process_1__hO (!this, !l_layerManager));
+      ignore (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager (!this, !l_layerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_buildFromMotionInput_4__hOOOI (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_item, !l_itemIndex));
+        ignore (jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_item, !l_itemIndex));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -242,7 +242,7 @@ fun BuildingRTSFormInput__m_isPositionBlocked_0 (this : jl) : jl =
       (jm_isCellPositionWithDrop_1__hU (BuildingRTSFormInput__uget_dropCellPositionHistory (!this), jm_getSelectedGeographicCellPosition_0 (!this)))
     )
   end
-fun BuildingRTSFormInput__m_isDemoLocked_1__pO (this : jl, p_item : jl) : jl =
+fun BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -263,7 +263,7 @@ fun BuildingRTSFormInput__m_isDemoLocked_1__pO (this : jl, p_item : jl) : jl =
       end end end
     )
   end
-fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
+fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_item : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -296,7 +296,7 @@ fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlaye
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            if (jm_isDemoLocked_1__hO (!this, !l_item) <> 0w0) then (
+            if (jm_isDemoLocked_1__hO__xABCustomItem (!this, !l_item) <> 0w0) then (
               ignore (jm_add_1__hU (!l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0 ()));
               if ((!jexc) <> 0w0) then (
                 0w0
@@ -315,7 +315,7 @@ fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlaye
               ) else (
                 (if ((!l_geographicMapCellPosition) <> (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
                   (if ((jm_isPositionBlocked_0 (!this)) = 0w0) then (
-                    let val l_geographicMapCellType = ref (jm_getCellTypeAt_1__hO (!l_geographicMapInterface, !l_geographicMapCellPosition)) in
+                    let val l_geographicMapCellType = ref (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (!l_geographicMapInterface, !l_geographicMapCellPosition)) in
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
@@ -323,9 +323,9 @@ fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlaye
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    (if ((jm_isPath_1__hO (!l_raceTrackGeographicMapCellTypeFactory, !l_geographicMapCellType)) = 0w0) then (
+                    (if ((jm_isPath_1__hO__xGeographicMapCellType (!l_raceTrackGeographicMapCellTypeFactory, !l_geographicMapCellType)) = 0w0) then (
                       (if ((jr_aget (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex)) = (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) then (
-                        ignore (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex, jm_getInstance_3__hOOO (!this, !l_layerManager, !l_item, !l_geographicMapCellPosition)));
+                        ignore (jr_aset (BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray (!this), !l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition (!this, !l_layerManager, !l_item, !l_geographicMapCellPosition)));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ())
@@ -342,7 +342,7 @@ fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlaye
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ());
-                        ignore (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase (!l_positionedLayer), !l_geographicMapInterface));
+                        ignore (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase (!l_positionedLayer), !l_geographicMapInterface));
                         (if ((!jexc) <> 0w0) then (
                           (jres := 0w0; raise JRet)
                         ) else ())
@@ -352,7 +352,7 @@ fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlaye
                       (if ((!jexc) <> 0w0) then (
                         (jres := 0w0; raise JRet)
                       ) else ());
-                      ignore (jm_attemptBuild_4__hOOOI (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_rtsLayer, !l_itemIndex));
+                      ignore (jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_rtsLayer, !l_itemIndex));
                       (if ((!jexc) <> 0w0) then (
                         (jres := 0w0; raise JRet)
                       ) else ())
@@ -406,7 +406,7 @@ fun BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI (this : jl, p_rtsPlaye
     )) handle JRet => ();
     !jres
   end
-fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl, p_itemIndex : jl) : jl =
+fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl, p_itemIndex : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -420,7 +420,7 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
       let val l_layerManager = ref (!p_layerManager) in
       let val l_layerInterface = ref (!p_layerInterface) in
       let val l_itemIndex = ref (!p_itemIndex) in
-      ignore (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Layer: ")), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_layerInterface))), !this, jr_str ("attemptBuild")));
+      ignore (jm_putF_3__hSOS (BuildingRTSFormInput__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Layer: ")), jm_toString_1__hO__xRTSLayer (StringUtil__s_getInstance_0 (), !l_layerInterface))), !this, jr_str ("attemptBuild")));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -429,18 +429,18 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          if ((jm_isBuildAttemptValid_2__hOO (!this, !l_rtsPlayerLayerInterface, !l_layerInterface)) = 0w0) then (
+          if ((jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer (!this, !l_rtsPlayerLayerInterface, !l_layerInterface)) = 0w0) then (
             0w0
           ) else (
             let val l_geographicMapCellType = ref 0w0 in
             let val l_index = ref (ji (((jm_size_0 (!l_occupyList)) - 0w1))) in
-            let val jfirst_N92558 = ref true in
+            let val jfirst_N93322 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N92558) then (
+                  (if not (!jfirst_N93322) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N92558 := false;
+                  jfirst_N93322 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -449,7 +449,7 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  l_geographicMapCellType := (jm_getCellTypeAt_1__hO (!l_geographicMapInterface, jm_get_1__hI (!l_occupyList, !l_index)));
+                  l_geographicMapCellType := (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (!l_geographicMapInterface, jm_get_1__hI (!l_occupyList, !l_index)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -457,7 +457,7 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  (if (jm_isPath_1__hO (!l_raceTrackGeographicMapCellTypeFactory, !l_geographicMapCellType) <> 0w0) then (
+                  (if (jm_isPath_1__hO__xGeographicMapCellType (!l_raceTrackGeographicMapCellTypeFactory, !l_geographicMapCellType) <> 0w0) then (
                     ignore (jm_add_1__hU (!l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0 ()));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
@@ -517,7 +517,7 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                                   0w0
                                 ) else (
                                   if jle (!l_cost, jm_getTotalMoney_0 (!l_capital)) then (
-                                    ignore (jm_construct_1__hO (!l_layerInterface, !l_rtsPlayerLayerInterface));
+                                    ignore (jm_construct_1__hO__xRTSPlayerLayerInterface (!l_layerInterface, !l_rtsPlayerLayerInterface));
                                     if ((!jexc) <> 0w0) then (
                                       0w0
                                     ) else (
@@ -529,7 +529,7 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
                                         if ((!jexc) <> 0w0) then (
                                           0w0
                                         ) else (
-                                          ignore (jm_add_3__hOOO (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_layerInterface));
+                                          ignore (jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (!this, !l_rtsPlayerLayerInterface, !l_layerManager, !l_layerInterface));
                                           if ((!jexc) <> 0w0) then (
                                             0w0
                                           ) else (
@@ -576,7 +576,7 @@ fun BuildingRTSFormInput__m_attemptBuild_4__pOOOI (this : jl, p_rtsPlayerLayerIn
     )) handle JRet => ();
     !jres
   end
-fun BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rtsPlayerLayerInterface : jl, p_layerInterface : jl) : jl =
+fun BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (this : jl, p_rtsPlayerLayerInterface : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -591,7 +591,7 @@ fun BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rtsPlayerLa
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        if (jm_anyCellPositionWithDrop_1__hO (BuildingRTSFormInput__uget_dropCellPositionHistory (!this), !l_occupyList) <> 0w0) then (
+        if (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList (BuildingRTSFormInput__uget_dropCellPositionHistory (!this), !l_occupyList) <> 0w0) then (
           ignore (jm_add_1__hU (!l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0 ()));
           if ((!jexc) <> 0w0) then (
             0w0
@@ -619,7 +619,7 @@ fun BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rtsPlayerLa
               0w0
             )
           ) else (
-            if (jm_isSurroundingCellsOffMap_1__hO (!this, !l_layerInterface) <> 0w0) then (
+            if (jm_isSurroundingCellsOffMap_1__hO__xRTSLayer (!this, !l_layerInterface) <> 0w0) then (
               ignore (jm_add_1__hU (!l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0 ()));
               if ((!jexc) <> 0w0) then (
                 0w0
@@ -642,7 +642,7 @@ fun BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO (this : jl, p_rtsPlayerLa
     )) handle JRet => ();
     !jres
   end
-fun BuildingRTSFormInput__m_add_3__pOOO (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl) : jl =
+fun BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (this : jl, p_rtsPlayerLayerInterface : jl, p_layerManager : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_rtsPlayerLayerInterface = ref p_rtsPlayerLayerInterface
@@ -659,7 +659,7 @@ fun BuildingRTSFormInput__m_add_3__pOOO (this : jl, p_rtsPlayerLayerInterface : 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_addAll_2__hOO (BuildingRTSFormInput__uget_dropCellPositionHistory (!this), !l_occupyList, !l_layerInterface));
+        ignore (jm_addAll_2__hOO__xBasicArrayList_RTSLayer (BuildingRTSFormInput__uget_dropCellPositionHistory (!this), !l_occupyList, !l_layerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -697,7 +697,7 @@ fun BuildingRTSFormInput__m_add_3__pOOO (this : jl, p_rtsPlayerLayerInterface : 
     )) handle JRet => ();
     !jres
   end
-fun BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -745,7 +745,7 @@ fun BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO (this : jl, p_layerIn
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
-                          ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_surroundList)));
+                          ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0 (), !l_surroundList)));
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (

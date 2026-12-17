@@ -87,7 +87,7 @@ fun TileLayerItem__new_6 (p_label : jl, p_tiledLayer : jl, p_layout : jl, p_altT
       end
     )
   end
-fun TileLayerItem__m_setOwner_1__pO (this : jl, p_owner : jl) : jl =
+fun TileLayerItem__m_setOwner_1__pO__xScreen (this : jl, p_owner : jl) : jl =
   let
     val this = ref this
     val p_owner = ref p_owner
@@ -152,7 +152,7 @@ fun TileLayerItem__m_getPrefContentWidth_1__pI (this : jl, p_height : jl) : jl =
       end
     )
   end
-fun TileLayerItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -167,7 +167,7 @@ fun TileLayerItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (TileLayerItem__uget_tiledLayer (!this), !l_graphics));
+        ignore (jm_paint_1__hO__xGraphics (TileLayerItem__uget_tiledLayer (!this), !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -177,7 +177,7 @@ fun TileLayerItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y 
       end end end
     )
   end
-fun TileLayerItem__m_paintUnselected_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

@@ -93,7 +93,7 @@ fun AnalogInputBuilder__s_getInstance_0 () : jl =
       (AnalogInputBuilder__sget_instance ())
     )
   end
-fun AnalogInputBuilder__m_disable_2__pAO (this : jl, p_inputProcessorArray : jl, p_collidableDestroyableDamageableLayer : jl) : jl =
+fun AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (this : jl, p_inputProcessorArray : jl, p_collidableDestroyableDamageableLayer : jl) : jl =
   let
     val this = ref this
     val p_inputProcessorArray = ref p_inputProcessorArray
@@ -136,7 +136,7 @@ fun AnalogInputBuilder__m_disable_2__pAO (this : jl, p_inputProcessorArray : jl,
       end end
     )
   end
-fun AnalogInputBuilder__m_enable_2__pAO (this : jl, p_inputProcessorArray : jl, p_collidableDestroyableDamageableLayer : jl) : jl =
+fun AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (this : jl, p_inputProcessorArray : jl, p_collidableDestroyableDamageableLayer : jl) : jl =
   let
     val this = ref this
     val p_inputProcessorArray = ref p_inputProcessorArray

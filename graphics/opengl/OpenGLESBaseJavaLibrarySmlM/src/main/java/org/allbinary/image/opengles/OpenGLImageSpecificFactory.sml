@@ -104,7 +104,7 @@ fun OpenGLImageSpecificFactory__s_getInstance_0 () : jl =
       (OpenGLImageSpecificFactory__sget_instance ())
     )
   end
-fun OpenGLImageSpecificFactory__m_setImageFactory_1__pO (this : jl, p_imageFactory : jl) : jl =
+fun OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory (this : jl, p_imageFactory : jl) : jl =
   let
     val this = ref this
     val p_imageFactory = ref p_imageFactory

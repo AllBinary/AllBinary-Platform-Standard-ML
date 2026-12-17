@@ -105,7 +105,7 @@ fun ImageRotationUtil__new_0 () : jl =
       end
     )
   end
-fun ImageRotationUtil__m_rotateImage_3__pOOI (this : jl, p_originalImage : jl, p_image : jl, p_totalAngle : jl) : jl =
+fun ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int (this : jl, p_originalImage : jl, p_image : jl, p_totalAngle : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -120,7 +120,7 @@ fun ImageRotationUtil__m_rotateImage_3__pOOI (this : jl, p_originalImage : jl, p
       let val l_originalImage2 = ref (!l_originalImage) in
       (if (jm_isFeature_1__hU (ImageRotationUtil__uget_features (!this), jgetf_OPENGL (OpenGLFeatureFactory__s_getInstance_0 ())) <> 0w0) then (
         (if jge (jm_getType_0 (!l_image), OpenGLESImage__sget_TYPE ()) then (
-          let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO (!l_image)) in
+          let val l_openGLESImage = ref (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage (!l_image)) in
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
@@ -150,7 +150,7 @@ fun ImageRotationUtil__m_rotateImage_3__pOOI (this : jl, p_originalImage : jl, p
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_rotateImage_4__hOOOI (ImageRotationUtil__uget_imageSwtRotationUtil (!this), !l_originalSwtImage, !l_copySwtImage, !l_gc, !l_totalAngle));
+          ignore (jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (ImageRotationUtil__uget_imageSwtRotationUtil (!this), !l_originalSwtImage, !l_copySwtImage, !l_gc, !l_totalAngle));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -168,7 +168,7 @@ fun ImageRotationUtil__m_rotateImage_3__pOOI (this : jl, p_originalImage : jl, p
     )) handle JRet => ();
     !jres
   end
-fun ImageRotationUtil__m_createRotatedImage_2__pOI (this : jl, p_originalImage : jl, p_rotationInDegrees : jl) : jl =
+fun ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (this : jl, p_originalImage : jl, p_rotationInDegrees : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage

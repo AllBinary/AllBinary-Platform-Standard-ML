@@ -96,7 +96,7 @@ fun PopupMenuInputProcessor__new_4 (p_gameKeyEventList : jl, p_playerInputId : j
       end
     )
   end
-fun PopupMenuInputProcessor__m_init_1__pO (this : jl, p_rectangle : jl) : jl =
+fun PopupMenuInputProcessor__m_init_1__pO__xRectangle (this : jl, p_rectangle : jl) : jl =
   let
     val this = ref this
     val p_rectangle = ref p_rectangle
@@ -158,13 +158,13 @@ fun PopupMenuInputProcessor__m_processInputList_0 (this : jl) : jl =
             let val l_gameKeyEvent = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N82819 = ref true in
+              let val jfirst_N82909 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N82819) then (
+                    (if not (!jfirst_N82909) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N82819 := false;
+                    jfirst_N82909 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -236,7 +236,7 @@ fun PopupMenuInputProcessor__m_processMotionInputs_0 (this : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_processMotionInput_1__hO (!this, !l_motionGestureEvent));
+          ignore (jm_processMotionInput_1__hO__xMotionGestureEvent (!this, !l_motionGestureEvent));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -253,7 +253,7 @@ fun PopupMenuInputProcessor__m_processMotionInputs_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun PopupMenuInputProcessor__m_processMotionInput_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent

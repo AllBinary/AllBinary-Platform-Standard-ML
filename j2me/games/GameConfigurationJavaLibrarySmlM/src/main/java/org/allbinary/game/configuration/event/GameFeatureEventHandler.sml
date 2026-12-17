@@ -94,7 +94,7 @@ fun GameFeatureEventHandler__s_getInstance_0 () : jl =
       (GameFeatureEventHandler__sget_gameKeyEventHandler ())
     )
   end
-fun GameFeatureEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun GameFeatureEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -104,7 +104,7 @@ fun GameFeatureEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_gameFeatureListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onGameFeatureChange_1__hO (!l_gameFeatureListenerInterface, !l_eventObject));
+      ignore (jm_onGameFeatureChange_1__hO__xGameFeatureEvent (!l_gameFeatureListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

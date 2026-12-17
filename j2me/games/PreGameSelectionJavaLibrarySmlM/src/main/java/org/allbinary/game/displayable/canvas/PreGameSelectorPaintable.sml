@@ -106,7 +106,7 @@ fun PreGameSelectorPaintable__m_update_0 (this : jl) : jl =
       end
     )
   end
-fun PreGameSelectorPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PreGameSelectorPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -117,11 +117,11 @@ fun PreGameSelectorPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_3__hOSI (PreGameSelectorPaintable__uget_canvasDrawLineString (!this), !l_graphics, PreGameSelectorPaintable__uget_title (!this), 0w0));
+        ignore (jm_paint_3__hOSI__xGraphics_String_int (PreGameSelectorPaintable__uget_canvasDrawLineString (!this), !l_graphics, PreGameSelectorPaintable__uget_title (!this), 0w0));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paint_1__hO (jm_getPreGameSelectionForm_0 (!this), !l_graphics));
+          ignore (jm_paint_1__hO__xGraphics (jm_getPreGameSelectionForm_0 (!this), !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

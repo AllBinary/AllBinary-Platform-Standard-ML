@@ -65,7 +65,7 @@ fun NoCrypt__new_0 () : jl =
       end
     )
   end
-fun NoCrypt__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
+fun NoCrypt__m_encrypt_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array
@@ -76,7 +76,7 @@ fun NoCrypt__m_encrypt_1__pA (this : jl, p_array : jl) : jl =
       end
     )
   end
-fun NoCrypt__m_decrypt_1__pA (this : jl, p_array : jl) : jl =
+fun NoCrypt__m_decrypt_1__pA__xbyteA (this : jl, p_array : jl) : jl =
   let
     val this = ref this
     val p_array = ref p_array

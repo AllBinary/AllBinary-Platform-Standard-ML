@@ -77,7 +77,7 @@ fun GameAdStateBase__new_1 (p_adConfiguration : jl) : jl =
       end
     )
   end
-fun GameAdStateBase__m_initViewArray_1__pA (this : jl, p_viewArray : jl) : jl =
+fun GameAdStateBase__m_initViewArray_1__pA__xAnyA (this : jl, p_viewArray : jl) : jl =
   let
     val this = ref this
     val p_viewArray = ref p_viewArray
@@ -88,7 +88,7 @@ fun GameAdStateBase__m_initViewArray_1__pA (this : jl, p_viewArray : jl) : jl =
       end
     )
   end
-fun GameAdStateBase__m_onStart_1__pO (this : jl, p_anyType : jl) : jl =
+fun GameAdStateBase__m_onStart_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -147,7 +147,7 @@ fun GameAdStateBase__m_hide_0 (this : jl) : jl =
       0w0
     )
   end
-fun GameAdStateBase__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -163,7 +163,7 @@ fun GameAdStateBase__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun GameAdStateBase__m_processAdState_2__pOO (this : jl, p_gameState : jl, p_gameType : jl) : jl =
+fun GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType (this : jl, p_gameState : jl, p_gameType : jl) : jl =
   let
     val this = ref this
     val p_gameState = ref p_gameState

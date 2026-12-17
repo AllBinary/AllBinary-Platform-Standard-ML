@@ -134,7 +134,7 @@ fun OpenGLESImage__init_3 (this : jl, p_image : jl, p_bitmapFactory : jl, p_text
         0w0
       ) else (
         ignore (OpenGLESImage__initFields (!this));
-        ignore (OpenGLESImage__uset_openGLBitmap (!this, jm_createBitmap_1__hO (!l_bitmapFactory, !l_image)));
+        ignore (OpenGLESImage__uset_openGLBitmap (!this, jm_createBitmap_1__hO__xImage (!l_bitmapFactory, !l_image)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -163,7 +163,7 @@ fun OpenGLESImage__new_3 (p_image : jl, p_bitmapFactory : jl, p_textureFactory :
       end
     )
   end
-fun OpenGLESImage__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLESImage__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -179,7 +179,7 @@ fun OpenGLESImage__m_set_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun OpenGLESImage__m_initTexture_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLESImage__m_initTexture_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -190,7 +190,7 @@ fun OpenGLESImage__m_initTexture_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun OpenGLESImage__m_drawRegion_9__pOIDDDDIII (this : jl, p_gl : jl, p_viewHeight : jl, p_x_src : jl, p_y_src : jl, p_width : jl, p_height : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this : jl, p_gl : jl, p_viewHeight : jl, p_x_src : jl, p_y_src : jl, p_width : jl, p_height : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -217,7 +217,7 @@ fun OpenGLESImage__m_drawRegion_9__pOIDDDDIII (this : jl, p_gl : jl, p_viewHeigh
       end end end end end end end end end
     )
   end
-fun OpenGLESImage__m_draw_4__pOIII (this : jl, p_gl : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int (this : jl, p_gl : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

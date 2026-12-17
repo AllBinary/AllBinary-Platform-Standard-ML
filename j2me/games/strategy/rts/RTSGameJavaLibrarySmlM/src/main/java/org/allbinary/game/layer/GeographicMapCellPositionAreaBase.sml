@@ -124,7 +124,7 @@ fun GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPosition
       )
     )
   end
-fun GeographicMapCellPositionAreaBase__m_update_1__pO (this : jl, p_geographicMapInterface : jl) : jl =
+fun GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap (this : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface

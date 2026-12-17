@@ -87,7 +87,7 @@ fun BoundBounceAI__new_4 (p_ownerLayerInterface : jl, p_gameInput : jl, p_layerB
       end
     )
   end
-fun BoundBounceAI__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun BoundBounceAI__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -108,7 +108,7 @@ fun BoundBounceAI__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end end
     )
   end
-fun BoundBounceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

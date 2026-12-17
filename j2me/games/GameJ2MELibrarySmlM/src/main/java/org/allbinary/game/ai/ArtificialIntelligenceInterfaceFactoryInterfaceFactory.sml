@@ -112,14 +112,14 @@ fun ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0 () :
       (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON ())
     )
   end
-fun ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO (this : jl, p_hashtable : jl) : jl =
+fun ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
   in
     (
       let val l_hashtable = ref (!p_hashtable) in
-      let val l_typeInteger = ref (jm_get_1__hO (!l_hashtable, BasicAI__sget_ID ())) in
+      let val l_typeInteger = ref (jm_get_1__hO__xAny (!l_hashtable, BasicAI__sget_ID ())) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -140,14 +140,14 @@ fun ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCol
       end end
     )
   end
-fun ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO (this : jl, p_artificialIntelligenceInterfaceFactoryInterface : jl) : jl =
+fun ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface (this : jl, p_artificialIntelligenceInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_artificialIntelligenceInterfaceFactoryInterface = ref p_artificialIntelligenceInterfaceFactoryInterface
   in
     (
       let val l_artificialIntelligenceInterfaceFactoryInterface = ref (!p_artificialIntelligenceInterfaceFactoryInterface) in
-      ignore (jm_add_1__hO (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list (!this), !l_artificialIntelligenceInterfaceFactoryInterface));
+      ignore (jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list (!this), !l_artificialIntelligenceInterfaceFactoryInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

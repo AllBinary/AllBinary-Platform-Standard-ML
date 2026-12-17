@@ -124,13 +124,13 @@ fun CheatGameInputProcessor__m_update_0 (this : jl) : jl =
             ) else ());
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N83136 = ref true in
+              let val jfirst_N83214 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N83136) then (
+                    (if not (!jfirst_N83214) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N83136 := false;
+                    jfirst_N83214 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -138,7 +138,7 @@ fun CheatGameInputProcessor__m_update_0 (this : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO (!l_anyType)) in
+                    let val l_key = ref (GameKeyEventUtil__s_getKey_1__hO__xAny (!l_anyType)) in
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());

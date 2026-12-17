@@ -139,7 +139,7 @@ fun GLUtil__m_makeFloatBuffer3_3__pDDD (this : jl, p_p_a : jl, p_p_b : jl, p_p_c
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_position_2__hOI (!this, !l_buffer, 0w0));
+                  ignore (jm_position_2__hOI__xFloatBuffer_int (!this, !l_buffer, 0w0));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -196,7 +196,7 @@ fun GLUtil__m_makeFloatBuffer4_4__pDDDD (this : jl, p_p_a : jl, p_p_b : jl, p_p_
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_position_2__hOI (!this, !l_buffer, 0w0));
+                    ignore (jm_position_2__hOI__xFloatBuffer_int (!this, !l_buffer, 0w0));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -213,7 +213,7 @@ fun GLUtil__m_makeFloatBuffer4_4__pDDDD (this : jl, p_p_a : jl, p_p_b : jl, p_p_
       end end end end end
     )
   end
-fun GLUtil__m_makeFloatBuffer_1__pO (this : jl, p_byteBuffer : jl) : jl =
+fun GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer (this : jl, p_byteBuffer : jl) : jl =
   let
     val this = ref this
     val p_byteBuffer = ref p_byteBuffer
@@ -250,7 +250,7 @@ fun GLUtil__m_makeFloatBuffer_1__pO (this : jl, p_byteBuffer : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_position_2__hOI (!this, !l_buffer, 0w0));
+              ignore (jm_position_2__hOI__xFloatBuffer_int (!this, !l_buffer, 0w0));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -265,7 +265,7 @@ fun GLUtil__m_makeFloatBuffer_1__pO (this : jl, p_byteBuffer : jl) : jl =
       end end
     )
   end
-fun GLUtil__m_position_2__pOI (this : jl, p_buffer : jl, p_newPosition : jl) : jl =
+fun GLUtil__m_position_2__pOI__xBuffer_int (this : jl, p_buffer : jl, p_newPosition : jl) : jl =
   let
     val this = ref this
     val p_buffer = ref p_buffer
@@ -278,7 +278,7 @@ fun GLUtil__m_position_2__pOI (this : jl, p_buffer : jl, p_newPosition : jl) : j
       end end
     )
   end
-fun GLUtil__m_rotateUVs_4__pADDD (this : jl, p_uvs : jl, p_angleDegrees : jl, p_pivotU : jl, p_pivotV : jl) : jl =
+fun GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float (this : jl, p_uvs : jl, p_angleDegrees : jl, p_pivotU : jl, p_pivotV : jl) : jl =
   let
     val this = ref this
     val p_uvs = ref p_uvs

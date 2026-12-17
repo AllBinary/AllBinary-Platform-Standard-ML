@@ -93,7 +93,7 @@ fun LinePathRelativeAnimation__s_getInstance_0 () : jl =
       (LinePathRelativeAnimation__sget_instanceC ())
     )
   end
-fun LinePathRelativeAnimation__m_paint_4__pOOOO (this : jl, p_graphics : jl, p_point : jl, p_nextPoint : jl, p_tiledLayer : jl) : jl =
+fun LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer (this : jl, p_graphics : jl, p_point : jl, p_nextPoint : jl, p_tiledLayer : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

@@ -122,7 +122,7 @@ fun LayerInterfaceFactory__m_init_0 (this : jl) : jl =
       )
     )
   end
-fun LayerInterfaceFactory__m_getNexInstance_4__pOIII (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int (this : jl, p_hashtable : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -139,11 +139,11 @@ fun LayerInterfaceFactory__m_getNexInstance_4__pOIII (this : jl, p_hashtable : j
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_putF_3__hSOS (LayerInterfaceFactory__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), LayerInterfaceFactory__uget_HASHTABLE_LABEL (!this)), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jgetf_GET_INSTANCE (!l_commonStrings)));
+        ignore (jm_putF_3__hSOS (LayerInterfaceFactory__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), LayerInterfaceFactory__uget_HASHTABLE_LABEL (!this)), jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jgetf_GET_INSTANCE (!l_commonStrings)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_typeInteger = ref (jm_get_1__hO (!l_hashtable, Layer__sget_ID ())) in
+          let val l_typeInteger = ref (jm_get_1__hO__xAny (!l_hashtable, Layer__sget_ID ())) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -151,7 +151,7 @@ fun LayerInterfaceFactory__m_getNexInstance_4__pOIII (this : jl, p_hashtable : j
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              (jm_getNextInstance_4__hOIII (!l_layerInterfaceFactoryInterface, !l_hashtable, !l_x, !l_y, !l_z))
+              (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (!l_layerInterfaceFactoryInterface, !l_hashtable, !l_x, !l_y, !l_z))
             )
             end
           )
@@ -161,14 +161,14 @@ fun LayerInterfaceFactory__m_getNexInstance_4__pOIII (this : jl, p_hashtable : j
       end end end end end
     )
   end
-fun LayerInterfaceFactory__m_add_1__pO (this : jl, p_layerInterfaceFactoryInterface : jl) : jl =
+fun LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface (this : jl, p_layerInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterfaceFactoryInterface = ref p_layerInterfaceFactoryInterface
   in
     (
       let val l_layerInterfaceFactoryInterface = ref (!p_layerInterfaceFactoryInterface) in
-      ignore (jm_add_1__hO (LayerInterfaceFactory__uget_list (!this), !l_layerInterfaceFactoryInterface));
+      ignore (jm_add_1__hO__xLayerInterfaceFactoryInterface (LayerInterfaceFactory__uget_list (!this), !l_layerInterfaceFactoryInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

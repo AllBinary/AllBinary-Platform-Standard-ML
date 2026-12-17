@@ -104,7 +104,7 @@ fun MakeCountedPartsSingletonArrayFactory__s_getInstance_0 () : jl =
       (MakeCountedPartsSingletonArrayFactory__sget_instance ())
     )
   end
-fun MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this : jl, p_partInterfaceArray : jl) : jl =
+fun MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA (this : jl, p_partInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_partInterfaceArray = ref p_partInterfaceArray
@@ -163,7 +163,7 @@ fun MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this : jl, p_part
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_add_1__hO (MakeCountedPartsSingletonArrayFactory__uget_list (!this), CountedLayerInterfaceFactoryPart__new_2 (0w0, !l_layerInterfaceFactoryInterface)));
+                      ignore (jm_add_1__hO__xCountedLayerInterfaceFactoryPart (MakeCountedPartsSingletonArrayFactory__uget_list (!this), CountedLayerInterfaceFactoryPart__new_2 (0w0, !l_layerInterfaceFactoryInterface)));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ())

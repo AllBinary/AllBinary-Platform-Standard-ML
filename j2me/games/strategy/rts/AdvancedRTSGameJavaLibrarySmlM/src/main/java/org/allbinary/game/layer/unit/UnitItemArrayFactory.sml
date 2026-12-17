@@ -102,7 +102,7 @@ fun UnitItemArrayFactory__new_1 (p_resources : jl) : jl =
       end
     )
   end
-fun UnitItemArrayFactory__m_createFlagItem_2__pOO (this : jl, p_flagResources : jl, p_layerInterfaceFactoryInterface : jl) : jl =
+fun UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface (this : jl, p_flagResources : jl, p_layerInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_flagResources = ref p_flagResources
@@ -123,13 +123,13 @@ fun UnitItemArrayFactory__m_createFlagItem_2__pOO (this : jl, p_flagResources : 
             (jres := 0w0; raise JRet)
           ) else ())
         ) else ());
-        (jm_createNamedFlagItem_3__hOSO (!this, !l_flagResources, !l_name, !l_layerInterfaceFactoryInterface))
+        (jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface (!this, !l_flagResources, !l_name, !l_layerInterfaceFactoryInterface))
       )
       end end end end
     )) handle JRet => ();
     !jres
   end
-fun UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO (this : jl, p_flagResources : jl, p_name : jl, p_layerInterfaceFactoryInterface : jl) : jl =
+fun UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface (this : jl, p_flagResources : jl, p_name : jl, p_layerInterfaceFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_flagResources = ref p_flagResources
@@ -177,7 +177,7 @@ fun UnitItemArrayFactory__m_getResources_0 (this : jl) : jl =
       (UnitItemArrayFactory__uget_resources (!this))
     )
   end
-fun UnitItemArrayFactory__m_indexOf_1__pO (this : jl, p_basicGameResources : jl) : jl =
+fun UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources (this : jl, p_basicGameResources : jl) : jl =
   let
     val this = ref this
     val p_basicGameResources = ref p_basicGameResources
@@ -186,13 +186,13 @@ fun UnitItemArrayFactory__m_indexOf_1__pO (this : jl, p_basicGameResources : jl)
     (jres := (
       let val l_basicGameResources = ref (!p_basicGameResources) in
       let val l_index = ref (ji (((jr_alen (UnitItemArrayFactory__uget_resources (!this))) - 0w1))) in
-      let val jfirst_N78789 = ref true in
+      let val jfirst_N79033 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N78789) then (
+            (if not (!jfirst_N79033) then (
               l_index := (ji (((!l_index) - 0w1)))
             ) else ());
-            jfirst_N78789 := false;
+            jfirst_N79033 := false;
             (if not (jge (!l_index, 0w0)) then (
               raise JBreak
             ) else ());

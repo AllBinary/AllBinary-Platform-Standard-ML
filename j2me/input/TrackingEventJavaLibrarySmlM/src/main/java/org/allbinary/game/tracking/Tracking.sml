@@ -66,7 +66,7 @@ fun Tracking__new_0 () : jl =
       end
     )
   end
-fun Tracking__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun Tracking__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

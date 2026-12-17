@@ -84,7 +84,7 @@ fun BasePathFinderGraphVisitor__new_4 (p_geographicMapInterface : jl, p_edgeMini
       end
     )
   end
-fun BasePathFinderGraphVisitor__m_visit_3__pOOO (this : jl, p_graph : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl) : jl =
+fun BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (this : jl, p_graph : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl) : jl =
   let
     val this = ref this
     val p_graph = ref p_graph
@@ -99,7 +99,7 @@ fun BasePathFinderGraphVisitor__m_visit_3__pOOO (this : jl, p_graph : jl, p_star
       end end end
     )
   end
-fun BasePathFinderGraphVisitor__m_fixPath_3__pOOO (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_pathList : jl) : jl =
+fun BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this : jl, p_startPathFindingNodeList : jl, p_endPathFindingNodeList : jl, p_pathList : jl) : jl =
   let
     val this = ref this
     val p_startPathFindingNodeList = ref p_startPathFindingNodeList
@@ -147,7 +147,7 @@ fun BasePathFinderGraphVisitor__m_fixPath_3__pOOO (this : jl, p_startPathFinding
       end end end end
     )
   end
-fun BasePathFinderGraphVisitor__m_isValid_1__pO (this : jl, p_graphPath : jl) : jl =
+fun BasePathFinderGraphVisitor__m_isValid_1__pO__xAny (this : jl, p_graphPath : jl) : jl =
   let
     val this = ref this
     val p_graphPath = ref p_graphPath
@@ -158,7 +158,7 @@ fun BasePathFinderGraphVisitor__m_isValid_1__pO (this : jl, p_graphPath : jl) : 
       end
     )
   end
-fun BasePathFinderGraphVisitor__m_getInvalidReason_1__pO (this : jl, p_graphPath : jl) : jl =
+fun BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny (this : jl, p_graphPath : jl) : jl =
   let
     val this = ref this
     val p_graphPath = ref p_graphPath

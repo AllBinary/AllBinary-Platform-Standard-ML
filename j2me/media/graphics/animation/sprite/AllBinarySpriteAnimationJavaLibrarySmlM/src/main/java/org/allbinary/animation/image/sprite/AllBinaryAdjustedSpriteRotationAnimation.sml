@@ -85,7 +85,7 @@ fun AllBinaryAdjustedSpriteRotationAnimation__new_5 (p_sprite : jl, p_image : jl
       end
     )
   end
-fun AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
+fun AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_g : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_g = ref p_g
@@ -100,7 +100,7 @@ fun AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (this : jl, p_g 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paint_1__hO (!this, !l_g));
+        ignore (jm_paint_1__hO__xGraphics (!this, !l_g));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

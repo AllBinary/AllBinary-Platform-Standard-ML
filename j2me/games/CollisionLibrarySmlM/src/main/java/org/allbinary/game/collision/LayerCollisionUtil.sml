@@ -120,7 +120,7 @@ fun LayerCollisionUtil__new_0 () : jl =
       end
     )
   end
-fun LayerCollisionUtil__m_isCollision_2__pOO (this : jl, p_myLayer : jl, p_myLayer2 : jl) : jl =
+fun LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (this : jl, p_myLayer : jl, p_myLayer2 : jl) : jl =
   let
     val this = ref this
     val p_myLayer = ref p_myLayer
@@ -129,7 +129,7 @@ fun LayerCollisionUtil__m_isCollision_2__pOO (this : jl, p_myLayer : jl, p_myLay
     (
       let val l_myLayer = ref (!p_myLayer) in
       let val l_myLayer2 = ref (!p_myLayer2) in
-      (jm_isCollision_2__hOO (LayerCollisionUtil__uget_collisionProcessor (!this), !l_myLayer, !l_myLayer2))
+      (jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer (LayerCollisionUtil__uget_collisionProcessor (!this), !l_myLayer, !l_myLayer2))
       end end
     )
   end

@@ -100,7 +100,7 @@ fun ViewPositionEventHandler__new_0 () : jl =
       end
     )
   end
-fun ViewPositionEventHandler__m_addListener_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -108,8 +108,8 @@ fun ViewPositionEventHandler__m_addListener_1__pO (this : jl, p_layerInterface :
   in
     (jres := (
       let val l_layerInterface = ref (!p_layerInterface) in
-      (if ((jm_contains_1__hO (ViewPositionEventHandler__uget_list (!this), !l_layerInterface)) = 0w0) then (
-        ignore (jm_add_1__hO (ViewPositionEventHandler__uget_list (!this), !l_layerInterface));
+      (if ((jm_contains_1__hO__xAllBinaryLayer (ViewPositionEventHandler__uget_list (!this), !l_layerInterface)) = 0w0) then (
+        ignore (jm_add_1__hO__xAllBinaryLayer (ViewPositionEventHandler__uget_list (!this), !l_layerInterface));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -137,18 +137,18 @@ fun ViewPositionEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun ViewPositionEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (ViewPositionEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (ViewPositionEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -158,7 +158,7 @@ fun ViewPositionEventHandler__m_removeListener_1__pO (this : jl, p_eventListener
       end
     )
   end
-fun ViewPositionEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -167,10 +167,10 @@ fun ViewPositionEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
       let val l_eventObject = ref (!p_eventObject) in
       (
         let val l_index = ref (jm_size_0 (ViewPositionEventHandler__uget_list (!this))) in
-        let val jfirst_N69686 = ref true in
+        let val jfirst_N69701 = ref true in
         ((while true do (
             (
-              jfirst_N69686 := false;
+              jfirst_N69701 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -180,7 +180,7 @@ fun ViewPositionEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onChangeEvent_1__hO (!l_layerInterface, !l_eventObject));
+                    ignore (jm_onChangeEvent_1__hO__xViewPositionEvent (!l_layerInterface, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -207,7 +207,7 @@ fun ViewPositionEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -217,7 +217,7 @@ fun ViewPositionEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) 
       end
     )
   end
-fun ViewPositionEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -227,7 +227,7 @@ fun ViewPositionEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_viewPositionEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onChangeEvent_1__hO (!l_viewPositionEventListenerInterface, !l_eventObject));
+      ignore (jm_onChangeEvent_1__hO__xViewPositionEvent (!l_viewPositionEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

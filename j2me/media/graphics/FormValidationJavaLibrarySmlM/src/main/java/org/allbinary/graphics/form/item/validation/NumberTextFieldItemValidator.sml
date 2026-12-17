@@ -84,7 +84,7 @@ fun NumberTextFieldItemValidator__new_4 (p_textFieldItem : jl, p_maxChars : jl, 
       end
     )
   end
-fun NumberTextFieldItemValidator__m_isNumberValid_1__pO (this : jl, p_value : jl) : jl =
+fun NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger (this : jl, p_value : jl) : jl =
   let
     val this = ref this
     val p_value = ref p_value
@@ -95,7 +95,7 @@ fun NumberTextFieldItemValidator__m_isNumberValid_1__pO (this : jl, p_value : jl
       end
     )
   end
-fun NumberTextFieldItemValidator__m_toNumberVector_1__pO (this : jl, p_value : jl) : jl =
+fun NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger (this : jl, p_value : jl) : jl =
   let
     val this = ref this
     val p_value = ref p_value

@@ -76,7 +76,7 @@ fun SingleSensorGameUpdateProcessor__new_0 () : jl =
       end
     )
   end
-fun SingleSensorGameUpdateProcessor__m_process_1__pO (this : jl, p_anyType : jl) : jl =
+fun SingleSensorGameUpdateProcessor__m_process_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -92,7 +92,7 @@ fun SingleSensorGameUpdateProcessor__m_process_1__pO (this : jl, p_anyType : jl)
       end
     )
   end
-fun SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO (this : jl, p_anyType : jl) : jl =
+fun SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType

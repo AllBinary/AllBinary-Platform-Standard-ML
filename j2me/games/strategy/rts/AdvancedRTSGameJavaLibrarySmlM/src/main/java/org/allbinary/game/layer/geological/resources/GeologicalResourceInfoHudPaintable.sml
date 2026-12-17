@@ -97,14 +97,14 @@ fun GeologicalResourceInfoHudPaintable__new_0 () : jl =
       end
     )
   end
-fun GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (WaypointInfoHudPaintable__m_updateMeasurement_1__hO (!this, !l_graphics));
+      ignore (WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -141,10 +141,10 @@ fun GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (this : jl) : jl
           let val l_total = ref 0w0 in
           (
             let val l_index = ref (jm_size_0 (!l_list)) in
-            let val jfirst_N77123 = ref true in
+            let val jfirst_N77138 = ref true in
             ((while true do (
                 (
-                  jfirst_N77123 := false;
+                  jfirst_N77138 := false;
                   (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -177,14 +177,14 @@ fun GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (this : jl) : jl
       )
     )
   end
-fun GeologicalResourceInfoHudPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (WaypointInfoHudPaintable__m_paint_1__hO (!this, !l_graphics));
+      ignore (WaypointInfoHudPaintable__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

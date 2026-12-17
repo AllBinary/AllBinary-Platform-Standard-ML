@@ -120,7 +120,7 @@ fun LicenseUtil__m_setRunning_1__pZ (this : jl, p_running : jl) : jl =
       end
     )
   end
-fun LicenseUtil__m_shouldWait_1__pO (this : jl, p_commandListener : jl) : jl =
+fun LicenseUtil__m_shouldWait_1__pO__xCommandListener (this : jl, p_commandListener : jl) : jl =
   let
     val this = ref this
     val p_commandListener = ref p_commandListener

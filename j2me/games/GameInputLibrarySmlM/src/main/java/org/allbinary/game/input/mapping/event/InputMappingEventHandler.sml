@@ -94,7 +94,7 @@ fun InputMappingEventHandler__s_getInstance_0 () : jl =
       (InputMappingEventHandler__sget_gameKeyEventHandler ())
     )
   end
-fun InputMappingEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun InputMappingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -104,7 +104,7 @@ fun InputMappingEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_inputMappingEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onInputMappingEvent_1__hO (!l_inputMappingEventListenerInterface, !l_eventObject));
+      ignore (jm_onInputMappingEvent_1__hO__xInputMappingEvent (!l_inputMappingEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

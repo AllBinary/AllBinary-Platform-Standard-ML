@@ -113,7 +113,7 @@ fun PathCacheFactory__m_getSize_0 (this : jl) : jl =
       (jm_size_0 (PathCacheFactory__uget_hashtable (!this)))
     )
   end
-fun PathCacheFactory__m_add_2__pOO (this : jl, p_pathId : jl, p_list : jl) : jl =
+fun PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList (this : jl, p_pathId : jl, p_list : jl) : jl =
   let
     val this = ref this
     val p_pathId = ref p_pathId
@@ -122,7 +122,7 @@ fun PathCacheFactory__m_add_2__pOO (this : jl, p_pathId : jl, p_list : jl) : jl 
     (
       let val l_pathId = ref (!p_pathId) in
       let val l_list = ref (!p_list) in
-      ignore (jm_put_2__hOO (PathCacheFactory__uget_hashtable (!this), !l_pathId, !l_list));
+      ignore (jm_put_2__hOO__xInteger_BasicArrayList (PathCacheFactory__uget_hashtable (!this), !l_pathId, !l_list));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -131,14 +131,14 @@ fun PathCacheFactory__m_add_2__pOO (this : jl, p_pathId : jl, p_list : jl) : jl 
       end end
     )
   end
-fun PathCacheFactory__m_remove_1__pO (this : jl, p_pathId : jl) : jl =
+fun PathCacheFactory__m_remove_1__pO__xInteger (this : jl, p_pathId : jl) : jl =
   let
     val this = ref this
     val p_pathId = ref p_pathId
   in
     (
       let val l_pathId = ref (!p_pathId) in
-      ignore (jm_remove_1__hO (PathCacheFactory__uget_hashtable (!this), !l_pathId));
+      ignore (jm_remove_1__hO__xInteger (PathCacheFactory__uget_hashtable (!this), !l_pathId));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -168,7 +168,7 @@ fun PathCacheFactory__m_removeAll_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun PathCacheFactory__m_getOrCreate_1__pO (this : jl, p_pathIdInteger : jl) : jl =
+fun PathCacheFactory__m_getOrCreate_1__pO__xInteger (this : jl, p_pathIdInteger : jl) : jl =
   let
     val this = ref this
     val p_pathIdInteger = ref p_pathIdInteger
@@ -176,7 +176,7 @@ fun PathCacheFactory__m_getOrCreate_1__pO (this : jl, p_pathIdInteger : jl) : jl
   in
     (jres := (
       let val l_pathIdInteger = ref (!p_pathIdInteger) in
-      let val l_listCanBeNull = ref (jm_get_1__hO (PathCacheFactory__uget_hashtable (!this), !l_pathIdInteger)) in
+      let val l_listCanBeNull = ref (jm_get_1__hO__xInteger (PathCacheFactory__uget_hashtable (!this), !l_pathIdInteger)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

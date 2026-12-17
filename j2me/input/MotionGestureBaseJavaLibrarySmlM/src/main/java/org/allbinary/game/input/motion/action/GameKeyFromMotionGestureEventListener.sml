@@ -76,7 +76,7 @@ fun GameKeyFromMotionGestureEventListener__new_0 () : jl =
       end
     )
   end
-fun GameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -92,7 +92,7 @@ fun GameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this : jl, p_eventOb
       end
     )
   end
-fun GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
+fun GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this : jl, p_completeMotionGestureInputEvent : jl) : jl =
   let
     val this = ref this
     val p_completeMotionGestureInputEvent = ref p_completeMotionGestureInputEvent
@@ -116,7 +116,7 @@ fun GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1
               ) else ());
               ignore (GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent (!this, !l_gameKeyEvent));
               (if (((!l_gameKeyEvent) <> 0w0) andalso ((!l_gameKeyEvent) <> (GameKeyEvent__sget_NONE ()))) then (
-                ignore (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
+                ignore (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

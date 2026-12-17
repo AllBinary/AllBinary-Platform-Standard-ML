@@ -84,7 +84,7 @@ fun TerrainEventHandler__s_getInstance_1__pO (p_anyType : jl) : jl =
     (jres := (
       ignore (TerrainEventHandler__clinit ());
       let val l_anyType = ref (!p_anyType) in
-      let val l_eventHandlerCanBeNull = ref (jm_get_1__hO (TerrainEventHandler__sget_hashtable (), !l_anyType)) in
+      let val l_eventHandlerCanBeNull = ref (jm_get_1__hO__xAny (TerrainEventHandler__sget_hashtable (), !l_anyType)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -93,7 +93,7 @@ fun TerrainEventHandler__s_getInstance_1__pO (p_anyType : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_put_2__hOO (TerrainEventHandler__sget_hashtable (), !l_anyType, !l_eventHandlerCanBeNull));
+          ignore (jm_put_2__hOO__xAny_Any (TerrainEventHandler__sget_hashtable (), !l_anyType, !l_eventHandlerCanBeNull));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -133,7 +133,7 @@ fun TerrainEventHandler__new_0 () : jl =
       end
     )
   end
-fun TerrainEventHandler__m_addListener_1__pO (this : jl, p_terrainEventListener : jl) : jl =
+fun TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener (this : jl, p_terrainEventListener : jl) : jl =
   let
     val this = ref this
     val p_terrainEventListener = ref p_terrainEventListener
@@ -141,8 +141,8 @@ fun TerrainEventHandler__m_addListener_1__pO (this : jl, p_terrainEventListener 
   in
     (jres := (
       let val l_terrainEventListener = ref (!p_terrainEventListener) in
-      (if ((jm_contains_1__hO (TerrainEventHandler__uget_list (!this), !l_terrainEventListener)) = 0w0) then (
-        ignore (jm_add_1__hO (TerrainEventHandler__uget_list (!this), !l_terrainEventListener));
+      (if ((jm_contains_1__hO__xTerrainEventListener (TerrainEventHandler__uget_list (!this), !l_terrainEventListener)) = 0w0) then (
+        ignore (jm_add_1__hO__xTerrainEventListener (TerrainEventHandler__uget_list (!this), !l_terrainEventListener));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -170,18 +170,18 @@ fun TerrainEventHandler__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun TerrainEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (TerrainEventHandler__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (TerrainEventHandler__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -191,7 +191,7 @@ fun TerrainEventHandler__m_removeListener_1__pO (this : jl, p_eventListenerInter
       end
     )
   end
-fun TerrainEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -200,10 +200,10 @@ fun TerrainEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl 
       let val l_eventObject = ref (!p_eventObject) in
       (
         let val l_index = ref (jm_size_0 (TerrainEventHandler__uget_list (!this))) in
-        let val jfirst_N69420 = ref true in
+        let val jfirst_N69463 = ref true in
         ((while true do (
             (
-              jfirst_N69420 := false;
+              jfirst_N69463 := false;
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
@@ -213,7 +213,7 @@ fun TerrainEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onTerrainEvent_1__hO (!l_terrainEventListener, !l_eventObject));
+                    ignore (jm_onTerrainEvent_1__hO__xTerrainEvent (!l_terrainEventListener, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -240,7 +240,7 @@ fun TerrainEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl 
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_fireEvent_1__hO (!this, !l_eventObject));
+        ignore (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -250,7 +250,7 @@ fun TerrainEventHandler__m_fireEvent_1__pO (this : jl, p_eventObject : jl) : jl 
       end
     )
   end
-fun TerrainEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -260,7 +260,7 @@ fun TerrainEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_even
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_terrainEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onTerrainEvent_1__hO (!l_terrainEventListenerInterface, !l_eventObject));
+      ignore (jm_onTerrainEvent_1__hO__xTerrainEvent (!l_terrainEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

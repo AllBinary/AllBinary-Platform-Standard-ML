@@ -65,7 +65,7 @@ fun AllAnimationsEverywhereTileMapPlacementVisitor__new_0 () : jl =
       end
     )
   end
-fun AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (this : jl, p_lastMap : jl, p_mapData : jl) : jl =
+fun AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this : jl, p_lastMap : jl, p_mapData : jl) : jl =
   let
     val this = ref this
     val p_lastMap = ref p_lastMap
@@ -81,25 +81,25 @@ fun AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (this : jl, p
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N67621 = ref true in
+          let val jfirst_N67648 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N67621) then (
+                (if not (!jfirst_N67648) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N67621 := false;
+                jfirst_N67648 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
                 (
                   let val l_index2 = ref 0w0 in
-                  let val jfirst_N67629 = ref true in
+                  let val jfirst_N67656 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N67629) then (
+                        (if not (!jfirst_N67656) then (
                           l_index2 := (ji (((!l_index2) + 0w7)))
                         ) else ());
-                        jfirst_N67629 := false;
+                        jfirst_N67656 := false;
                         (if not (jlt (!l_index2, !l_size2)) then (
                           raise JBreak
                         ) else ());

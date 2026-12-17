@@ -64,7 +64,7 @@ fun PathFindingNode__init_2 (this : jl, p_parent : jl, p_geographicMapCellPositi
       ) else (
         ignore (PathFindingNode__initFields (!this));
         ignore (PathFindingNode__uset_parent (!this, !l_parent));
-        ignore (jm_setGeographicMapCellPositionP_1__hO (!this, !l_geographicMapCellPosition));
+        ignore (jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition (!this, !l_geographicMapCellPosition));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -106,7 +106,7 @@ fun PathFindingNode__m_getParentP_0 (this : jl) : jl =
       (PathFindingNode__uget_parent (!this))
     )
   end
-fun PathFindingNode__m_setGeographicMapCellPositionP_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition

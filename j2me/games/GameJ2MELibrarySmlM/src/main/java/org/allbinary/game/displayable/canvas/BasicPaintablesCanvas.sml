@@ -86,14 +86,14 @@ fun BasicPaintablesCanvas__new_4 (p_cmdListener : jl, p_name : jl, p_allBinaryGa
       end
     )
   end
-fun BasicPaintablesCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun BasicPaintablesCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (BasicPaintablesCanvas__uget_colorFillPaintable (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (BasicPaintablesCanvas__uget_colorFillPaintable (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -103,17 +103,17 @@ fun BasicPaintablesCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
         ) else (
           (
             let val l_index = ref (ji (((jr_alen (BasicPaintablesCanvas__uget_paintableArray (!this))) - 0w1))) in
-            let val jfirst_N78999 = ref true in
+            let val jfirst_N79104 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N78999) then (
+                  (if not (!jfirst_N79104) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N78999 := false;
+                  jfirst_N79104 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_paint_1__hO (jr_aget (BasicPaintablesCanvas__uget_paintableArray (!this), !l_index), !l_graphics));
+                  ignore (jm_paint_1__hO__xGraphics (jr_aget (BasicPaintablesCanvas__uget_paintableArray (!this), !l_index), !l_graphics));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -124,7 +124,7 @@ fun BasicPaintablesCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (GameCommandCanvas__m_paint_1__hO (!this, !l_graphics));
+            ignore (GameCommandCanvas__m_paint_1__hO__xGraphics (!this, !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

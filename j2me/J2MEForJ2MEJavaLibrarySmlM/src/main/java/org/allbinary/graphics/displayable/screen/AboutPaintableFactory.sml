@@ -86,7 +86,7 @@ fun AboutPaintableFactory__init_0 (this : jl) : jl =
           0w0
         ) else (
           let val l_DEVELOPERS = ref (jr_arrayOf [jr_str ("Developed By:"), jr_str ("Travis Berthelot")]) in
-          ignore (AboutPaintableFactory__uset_paintableArray (!this, jm_getPaintableArrayInstance_0 (AboutPaintable__s_getInstance_2__hAA (!l_INFO, !l_DEVELOPERS))));
+          ignore (AboutPaintableFactory__uset_paintableArray (!this, jm_getPaintableArrayInstance_0 (AboutPaintable__s_getInstance_2__hAA__xStringA_StringA (!l_INFO, !l_DEVELOPERS))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

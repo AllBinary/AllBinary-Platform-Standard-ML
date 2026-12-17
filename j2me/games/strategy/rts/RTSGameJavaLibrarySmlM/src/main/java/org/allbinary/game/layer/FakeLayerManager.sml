@@ -88,7 +88,7 @@ fun FakeLayerManager__m_getGeographicMapInterface_0 (this : jl) : jl =
       (FakeLayerManager__uget_geographicMapInterfaceArray (!this))
     )
   end
-fun FakeLayerManager__m_setGeographicMapInterface_1__pA (this : jl, p_geographicMapInterfaceArray : jl) : jl =
+fun FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA (this : jl, p_geographicMapInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray

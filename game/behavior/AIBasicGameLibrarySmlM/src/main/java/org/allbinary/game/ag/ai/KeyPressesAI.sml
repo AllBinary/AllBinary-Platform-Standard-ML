@@ -63,24 +63,24 @@ fun KeyPressesAI__init_3 (this : jl, p_hashtable : jl, p_ownerLayerInterface : j
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          let val l_objectArray = ref (jm_getKeysAsArray_1__hO (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
+          let val l_objectArray = ref (jm_getKeysAsArray_1__hO__xABHashtable (HashtableUtil__s_getInstance_0 (), !l_hashtable)) in
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
             let val l_size = ref (jr_alen (!l_objectArray)) in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N71134 = ref true in
+              let val jfirst_N71192 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N71134) then (
+                    (if not (!jfirst_N71192) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N71134 := false;
+                    jfirst_N71192 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
-                    ignore (jr_aset (KeyPressesAI__uget_keys (!this), !l_index, jm_get_1__hO (!l_hashtable, jr_aget (!l_objectArray, !l_index))));
+                    ignore (jr_aset (KeyPressesAI__uget_keys (!this), !l_index, jm_get_1__hO__xAny (!l_hashtable, jr_aget (!l_objectArray, !l_index))));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -119,7 +119,7 @@ fun KeyPressesAI__new_3 (p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInp
       end
     )
   end
-fun KeyPressesAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -130,13 +130,13 @@ fun KeyPressesAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : 
       (if (KeyPressesAI__uget_on (!this) <> 0w0) then (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N71417 = ref true in
+          let val jfirst_N71475 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N71417) then (
+                (if not (!jfirst_N71475) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N71417 := false;
+                jfirst_N71475 := false;
                 (if not (jlt (!l_index, jr_alen (KeyPressesAI__uget_keys (!this)))) then (
                   raise JBreak
                 ) else ());

@@ -90,7 +90,7 @@ fun Unit1DecalGameResources__init_0 (this : jl) : jl =
         let val l_SIZE_FIVE = ref (!l_SMALL) in
         let val l_SIZE_SIX = ref (!l_SMALL) in
         let val l_SIZE = ref (jr_arrayOf [!l_SMALL, !l_MEDIUM, !l_SIZE_FOUR, !l_SIZE_FIVE, !l_SIZE_SIX]) in
-        ignore (BasicGameResources__m_init_2__hSA (!this, !l_ROOT, !l_SIZE));
+        ignore (BasicGameResources__m_init_2__hSA__xString_StringA (!this, !l_ROOT, !l_SIZE));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

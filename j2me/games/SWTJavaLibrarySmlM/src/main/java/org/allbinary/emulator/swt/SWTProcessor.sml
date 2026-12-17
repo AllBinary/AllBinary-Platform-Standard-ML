@@ -100,7 +100,7 @@ fun SWTProcessor__new_0 () : jl =
       end
     )
   end
-fun SWTProcessor__m_process_1__pO (this : jl, p_display : jl) : jl =
+fun SWTProcessor__m_process_1__pO__xEclipseDisplay (this : jl, p_display : jl) : jl =
   let
     val this = ref this
     val p_display = ref p_display

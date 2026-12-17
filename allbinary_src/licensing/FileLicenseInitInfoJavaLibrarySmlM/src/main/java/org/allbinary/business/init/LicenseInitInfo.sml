@@ -171,7 +171,7 @@ fun LicenseInitInfo__m_getServerList_0 (this : jl) : jl =
       (LicenseInitInfo__uget_serverVector (!this))
     )
   end
-fun LicenseInitInfo__m_setServerList_1__pO (this : jl, p_servers : jl) : jl =
+fun LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList (this : jl, p_servers : jl) : jl =
   let
     val this = ref this
     val p_servers = ref p_servers

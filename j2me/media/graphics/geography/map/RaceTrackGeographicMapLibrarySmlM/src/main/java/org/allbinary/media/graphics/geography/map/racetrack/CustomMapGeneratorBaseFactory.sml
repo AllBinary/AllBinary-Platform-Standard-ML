@@ -94,7 +94,7 @@ fun CustomMapGeneratorBaseFactory__new_0 () : jl =
       end
     )
   end
-fun CustomMapGeneratorBaseFactory__m_create_1__pO (this : jl, p_raceTrackGeographicMap : jl) : jl =
+fun CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap (this : jl, p_raceTrackGeographicMap : jl) : jl =
   let
     val this = ref this
     val p_raceTrackGeographicMap = ref p_raceTrackGeographicMap

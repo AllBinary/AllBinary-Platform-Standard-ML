@@ -143,7 +143,7 @@ fun AllBinaryMidlet__new_0 () : jl =
       end
     )
   end
-fun AllBinaryMidlet__m_setDisplay_1__pO (this : jl, p_newDisplay : jl) : jl =
+fun AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable (this : jl, p_newDisplay : jl) : jl =
   let
     val this = ref this
     val p_newDisplay = ref p_newDisplay
@@ -160,7 +160,7 @@ fun AllBinaryMidlet__m_setDisplay_1__pO (this : jl, p_newDisplay : jl) : jl =
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), AllBinaryMidlet__uget_SETTING_ (!this)), !l_title), AllBinaryMidlet__uget__DISPLAY_ (!this)), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_newDisplay))), !this, AllBinaryMidlet__uget_SET_DISPLAY (!this)));
+          ignore (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), AllBinaryMidlet__uget_SETTING_ (!this)), !l_title), AllBinaryMidlet__uget__DISPLAY_ (!this)), jm_toString_1__hO__xDisplayable (StringUtil__s_getInstance_0 (), !l_newDisplay))), !this, AllBinaryMidlet__uget_SET_DISPLAY (!this)));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -169,7 +169,7 @@ fun AllBinaryMidlet__m_setDisplay_1__pO (this : jl, p_newDisplay : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCurrent_1__hO (!l_display, !l_newDisplay));
+          ignore (jm_setCurrent_1__hO__xDisplayable (!l_display, !l_newDisplay));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -301,14 +301,14 @@ fun AllBinaryMidlet__m_destroyApp_1__pZ (this : jl, p_unconditional : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun AllBinaryMidlet__m_setStartStateHashtable_1__pO (this : jl, p_hashtable : jl) : jl =
+fun AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
   in
     (
       let val l_hashtable = ref (!p_hashtable) in
-      ignore (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jr_str ("setStartStateHashtable")));
+      ignore (jm_putF_3__hSOS (AllBinaryMidlet__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jgetf_START_LABEL (CommonLabels__s_getInstance_0 ())), jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0 (), !l_hashtable))), !this, jr_str ("setStartStateHashtable")));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -344,7 +344,7 @@ fun AllBinaryMidlet__m_getCurrentStateHashtable_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinaryMidlet__m_commandAction_2__pOO (this : jl, p_command : jl, p_displayable : jl) : jl =
+fun AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable (this : jl, p_command : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_command = ref p_command

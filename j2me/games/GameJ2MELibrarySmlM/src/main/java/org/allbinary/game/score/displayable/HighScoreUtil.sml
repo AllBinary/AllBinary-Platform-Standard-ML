@@ -134,7 +134,7 @@ fun HighScoreUtil__new_7 (p_highScoresFactoryInterface : jl, p_highScoresHelper 
       end
     )
   end
-fun HighScoreUtil__m_setHighScoresArray_1__pA (this : jl, p_highScoresArray : jl) : jl =
+fun HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA (this : jl, p_highScoresArray : jl) : jl =
   let
     val this = ref this
     val p_highScoresArray = ref p_highScoresArray
@@ -200,13 +200,13 @@ fun HighScoreUtil__m_saveHighScore_0 (this : jl) : jl =
           let val l_highScoresAsString = ref 0w0 in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N80081 = ref true in
+            let val jfirst_N80167 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N80081) then (
+                  (if not (!jfirst_N80167) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N80081 := false;
+                  jfirst_N80167 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -246,7 +246,7 @@ fun HighScoreUtil__m_saveHighScore_0 (this : jl) : jl =
       )
     )
   end
-fun HighScoreUtil__m_submit_1__pO (this : jl, p_myCanvas : jl) : jl =
+fun HighScoreUtil__m_submit_1__pO__xMyCanvas (this : jl, p_myCanvas : jl) : jl =
   let
     val this = ref this
     val p_myCanvas = ref p_myCanvas

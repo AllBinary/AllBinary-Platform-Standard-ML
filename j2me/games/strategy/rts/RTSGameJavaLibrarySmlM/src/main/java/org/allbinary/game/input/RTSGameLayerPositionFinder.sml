@@ -94,14 +94,14 @@ fun RTSGameLayerPositionFinder__new_0 () : jl =
       end
     )
   end
-fun RTSGameLayerPositionFinder__m_getLayerInterface_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
   in
     (
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      (jm_getLayerInterface_1__hO (DropCellPositionHistory__s_getInstance_0 (), !l_geographicMapCellPosition))
+      (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (DropCellPositionHistory__s_getInstance_0 (), !l_geographicMapCellPosition))
       end
     )
   end

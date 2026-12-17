@@ -171,7 +171,7 @@ fun NullShaderComposite_1__new_9 (p_jouter : jl, a1 : jl, a2 : jl, a3 : jl, a4 :
       end
     )
   end
-fun NullShaderComposite_1__m_init_1__pO (this : jl, p_gl : jl) : jl =
+fun NullShaderComposite_1__m_init_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

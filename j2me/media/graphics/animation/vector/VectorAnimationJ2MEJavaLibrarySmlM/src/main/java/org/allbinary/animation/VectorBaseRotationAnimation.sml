@@ -61,11 +61,11 @@ fun VectorBaseRotationAnimation__init_4 (this : jl, p_angleInfo : jl, p_currentP
         0w0
       ) else (
         ignore (VectorBaseRotationAnimation__initFields (!this));
-        ignore (jm_setPoints_1__hA (!this, !l_currentPoints));
+        ignore (jm_setPoints_1__hA__xintAAA (!this, !l_currentPoints));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+          ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -161,7 +161,7 @@ fun VectorBaseRotationAnimation__m_getSize_0 (this : jl) : jl =
       (jr_alen (VectorBaseRotationAnimation__uget_currentPoints (!this)))
     )
   end
-fun VectorBaseRotationAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun VectorBaseRotationAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -180,7 +180,7 @@ fun VectorBaseRotationAnimation__m_getSequence_0 (this : jl) : jl =
       (PrimitiveIntUtil__s_getArrayInstance_0 ())
     )
   end
-fun VectorBaseRotationAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -273,7 +273,7 @@ fun VectorBaseRotationAnimation__m_getPoints_1__pI (this : jl, p_frame : jl) : j
       end
     )
   end
-fun VectorBaseRotationAnimation__m_setPoints_1__pA (this : jl, p_currentPoints : jl) : jl =
+fun VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA (this : jl, p_currentPoints : jl) : jl =
   let
     val this = ref this
     val p_currentPoints = ref p_currentPoints
@@ -298,14 +298,14 @@ fun VectorBaseRotationAnimation__m_getBasicColorP_0 (this : jl) : jl =
       (RotationAnimation__m_getBasicColorP_0 (!this))
     )
   end
-fun VectorBaseRotationAnimation__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
   in
     (
       let val l_basicColor = ref (!p_basicColor) in
-      ignore (RotationAnimation__m_setBasicColorP_1__hO (!this, !l_basicColor));
+      ignore (RotationAnimation__m_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

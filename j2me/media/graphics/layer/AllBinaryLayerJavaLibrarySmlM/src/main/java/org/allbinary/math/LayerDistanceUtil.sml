@@ -99,7 +99,7 @@ fun LayerDistanceUtil__s_getInstance_0 () : jl =
       (LayerDistanceUtil__sget_instance ())
     )
   end
-fun LayerDistanceUtil__m_getDistance_2__pOO (this : jl, p_layerInterface : jl, p_layerInterface2 : jl) : jl =
+fun LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer (this : jl, p_layerInterface : jl, p_layerInterface2 : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -123,7 +123,7 @@ fun LayerDistanceUtil__m_getDistance_2__pOO (this : jl, p_layerInterface : jl, p
       end end end
     )
   end
-fun LayerDistanceUtil__m_getDistance3D_2__pOO (this : jl, p_layerInterface : jl, p_layerInterface2 : jl) : jl =
+fun LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer (this : jl, p_layerInterface : jl, p_layerInterface2 : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -153,7 +153,7 @@ fun LayerDistanceUtil__m_getDistance3D_2__pOO (this : jl, p_layerInterface : jl,
       end end end
     )
   end
-fun LayerDistanceUtil__m_getDistanceAt_2__pOO (this : jl, p_layerInterface : jl, p_point : jl) : jl =
+fun LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint (this : jl, p_layerInterface : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

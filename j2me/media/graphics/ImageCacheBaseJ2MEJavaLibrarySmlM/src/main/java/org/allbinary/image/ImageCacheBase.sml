@@ -100,13 +100,13 @@ fun ImageCacheBase__init_0 (this : jl) : jl =
         ignore (ImageCacheBase__initFields (!this));
         (
           let val l_index = ref (ji (((jr_alen (ImageCacheBase__uget_listOfList (!this))) - 0w1))) in
-          let val jfirst_N74824 = ref true in
+          let val jfirst_N74894 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N74824) then (
+                (if not (!jfirst_N74894) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N74824 := false;
+                jfirst_N74894 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -123,13 +123,13 @@ fun ImageCacheBase__init_0 (this : jl) : jl =
         ) else (
           (
             let val l_index = ref (ji (((jr_alen (ImageCacheBase__uget_availableListOfList (!this))) - 0w1))) in
-            let val jfirst_N74966 = ref true in
+            let val jfirst_N75036 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N74966) then (
+                  (if not (!jfirst_N75036) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N74966 := false;
+                  jfirst_N75036 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -165,14 +165,14 @@ fun ImageCacheBase__new_0 () : jl =
       end
     )
   end
-fun ImageCacheBase__m_getImage_1__pO (this : jl, p_resourceId : jl) : jl =
+fun ImageCacheBase__m_getImage_1__pO__xAny (this : jl, p_resourceId : jl) : jl =
   let
     val this = ref this
     val p_resourceId = ref p_resourceId
   in
     (
       let val l_resourceId = ref (!p_resourceId) in
-      let val l_imageCanBeNull = ref (jm_get_1__hO (ImageCacheBase__uget_hashtable (!this), !l_resourceId)) in
+      let val l_imageCanBeNull = ref (jm_get_1__hO__xAny (ImageCacheBase__uget_hashtable (!this), !l_resourceId)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -192,13 +192,13 @@ fun ImageCacheBase__m_releaseAll_0 (this : jl) : jl =
     (
       (
         let val l_index = ref (ji (((jr_alen (ImageCacheBase__uget_listOfList (!this))) - 0w1))) in
-        let val jfirst_N75322 = ref true in
+        let val jfirst_N75392 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N75322) then (
+              (if not (!jfirst_N75392) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N75322 := false;
+              jfirst_N75392 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());
@@ -239,13 +239,13 @@ fun ImageCacheBase__m_getIndexWH_2__pII (this : jl, p_width : jl, p_height : jl)
       let val l_foundIndex = ref 0wxFFFFFFFFFFFFFFFF in
       let val l_size = ref (jr_alen (ImageCacheBase__uget_widths (!this))) in
       let val l_index = ref 0w0 in
-      let val jfirst_N75701 = ref true in
+      let val jfirst_N75771 = ref true in
       ((while true do (
           (
-            (if not (!jfirst_N75701) then (
+            (if not (!jfirst_N75771) then (
               l_index := (ji (((!l_index) + 0w1)))
             ) else ());
-            jfirst_N75701 := false;
+            jfirst_N75771 := false;
             (if not (jlt (!l_index, !l_size)) then (
               raise JBreak
             ) else ());
@@ -312,7 +312,7 @@ fun ImageCacheBase__m_get_3__pSII (this : jl, p_caller : jl, p_width : jl, p_hei
       end end end
     )
   end
-fun ImageCacheBase__m_getWithKey_1__pO (this : jl, p_key : jl) : jl =
+fun ImageCacheBase__m_getWithKey_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -343,7 +343,7 @@ fun ImageCacheBase__m_createImage_3__pSII (this : jl, p_caller : jl, p_width : j
       end end end
     )
   end
-fun ImageCacheBase__m_createImageFromInputStream_2__pOO (this : jl, p_key : jl, p_inputStream : jl) : jl =
+fun ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream (this : jl, p_key : jl, p_inputStream : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -352,7 +352,7 @@ fun ImageCacheBase__m_createImageFromInputStream_2__pOO (this : jl, p_key : jl, 
     (
       let val l_key = ref (!p_key) in
       let val l_inputStream = ref (!p_inputStream) in
-      (jm_createImageFromInputStream_2__hOO (ImageCacheBase__uget_imageFactory (!this), !l_key, !l_inputStream))
+      (jm_createImageFromInputStream_2__hOO__xAny_InputStream (ImageCacheBase__uget_imageFactory (!this), !l_key, !l_inputStream))
       end end
     )
   end
@@ -367,13 +367,13 @@ fun ImageCacheBase__m_toString_0 (this : jl) : jl =
       ) else (
         (
           let val l_index = ref (ji (((ImageCacheBase__uget_nextIndex (!this)) - 0w1))) in
-          let val jfirst_N76842 = ref true in
+          let val jfirst_N76912 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N76842) then (
+                (if not (!jfirst_N76912) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N76842 := false;
+                jfirst_N76912 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -451,7 +451,7 @@ fun ImageCacheBase__m_getHashtableP_0 (this : jl) : jl =
       (ImageCacheBase__uget_hashtable (!this))
     )
   end
-fun ImageCacheBase__m_init_1__pO (this : jl, p_image : jl) : jl =
+fun ImageCacheBase__m_init_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image

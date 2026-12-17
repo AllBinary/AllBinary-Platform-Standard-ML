@@ -79,7 +79,7 @@ fun OpenGLGLUUtils__s_getInstance_0 () : jl =
       (OpenGLGLUUtils__sget_instance ())
     )
   end
-fun OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (this : jl, p_bmp : jl, p_flip : jl) : jl =
+fun OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean (this : jl, p_bmp : jl, p_flip : jl) : jl =
   let
     val this = ref this
     val p_bmp = ref p_bmp
@@ -97,7 +97,7 @@ fun OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (this : jl, p_bmp : jl, p_flip : jl)
       end end
     )
   end
-fun OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this : jl, p_gl : jl, p_glVersion : jl, p_target : jl, p_level : jl, p_generateMipMap : jl, p_openGLESImage : jl, p_border : jl, p_flip : jl) : jl =
+fun OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean (this : jl, p_gl : jl, p_glVersion : jl, p_target : jl, p_level : jl, p_generateMipMap : jl, p_openGLESImage : jl, p_border : jl, p_flip : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -127,7 +127,7 @@ fun OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this : jl, p_gl : jl, p_glVersion
       end end end end end end end end
     )
   end
-fun OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this : jl, p_gl : jl, p_glVersion : jl, p_target : jl, p_level : jl, p_generateMipMap : jl, p_bitmap : jl, p_border : jl, p_flip : jl) : jl =
+fun OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean (this : jl, p_gl : jl, p_glVersion : jl, p_target : jl, p_level : jl, p_generateMipMap : jl, p_bitmap : jl, p_border : jl, p_flip : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

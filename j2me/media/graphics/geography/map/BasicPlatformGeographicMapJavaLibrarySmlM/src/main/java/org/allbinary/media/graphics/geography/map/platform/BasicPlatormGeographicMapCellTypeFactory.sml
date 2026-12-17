@@ -86,9 +86,9 @@ fun BasicPlatormGeographicMapCellTypeFactory__init_2 (this : jl, p_tileTypeToTil
                   let val l_idsWithTypeList = ref 0w0 in
                   let val l_key = ref 0w0 in
                   let val l_basicPlatormGeographicMapCellType = ref 0w0 in
-                  ((while (jm_hasMoreElements_1__hO (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
+                  ((while (jm_hasMoreElements_1__hO__xEnumeration (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (!this), !l_enumeration) <> 0w0) do (
                       (
-                        l_key := (jm_nextElement_1__hO (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (!this), !l_enumeration));
+                        l_key := (jm_nextElement_1__hO__xEnumeration (BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil (!this), !l_enumeration));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ());
@@ -187,7 +187,7 @@ fun BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 (this : jl) : jl 
       0w0
     )
   end
-fun BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO (this : jl, p_cellType : jl) : jl =
+fun BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this : jl, p_cellType : jl) : jl =
   let
     val this = ref this
     val p_cellType = ref p_cellType

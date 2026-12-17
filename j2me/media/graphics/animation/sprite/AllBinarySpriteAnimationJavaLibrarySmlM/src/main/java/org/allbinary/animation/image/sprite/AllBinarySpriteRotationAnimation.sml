@@ -117,18 +117,18 @@ fun AllBinarySpriteRotationAnimation__m_previousRotation_0 (this : jl) : jl =
       )
     )
   end
-fun AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO (this : jl, p_direction : jl) : jl =
+fun AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection (this : jl, p_direction : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
   in
     (
       let val l_direction = ref (!p_direction) in
-      let val l_angle = ref (jm_getFrameAngle_1__hO (AllBinarySpriteRotationAnimation__uget_directionUtil (!this), !l_direction)) in
+      let val l_angle = ref (jm_getFrameAngle_1__hO__xDirection (AllBinarySpriteRotationAnimation__uget_directionUtil (!this), !l_direction)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_adjustFrameToAngle_1__hO (!this, !l_angle));
+        ignore (jm_adjustFrameToAngle_1__hO__xAngle (!this, !l_angle));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -138,14 +138,14 @@ fun AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO (this : jl, p_
       end end
     )
   end
-fun AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO (this : jl, p_angle : jl) : jl =
+fun AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle (this : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_angle = ref p_angle
   in
     (
       let val l_angle = ref (!p_angle) in
-      ignore (jm_adjustFrameToAngle_1__hO (!this, !l_angle));
+      ignore (jm_adjustFrameToAngle_1__hO__xAngle (!this, !l_angle));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -175,7 +175,7 @@ fun AllBinarySpriteRotationAnimation__m_setFrame_1__pI (this : jl, p_index : jl)
       end
     )
   end
-fun AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO (this : jl, p_angle : jl) : jl =
+fun AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (this : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_angle = ref p_angle

@@ -136,7 +136,7 @@ fun LicenseInitInfoUtil__m_setFilePath_1__pS (this : jl, p_filePath : jl) : jl =
       end
     )
   end
-fun LicenseInitInfoUtil__m_write_1__pO (this : jl, p_initData : jl) : jl =
+fun LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (this : jl, p_initData : jl) : jl =
   let
     val this = ref this
     val p_initData = ref p_initData
@@ -164,7 +164,7 @@ fun LicenseInitInfoUtil__m_write_1__pO (this : jl, p_initData : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_writeUTF_1__hS (!l_dataOutputStream, DatabaseEncoder__s_encode_1__hA (!l_licenseIdCrypted)));
+            ignore (jm_writeUTF_1__hS (!l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA (!l_licenseIdCrypted)));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -179,13 +179,13 @@ fun LicenseInitInfoUtil__m_write_1__pO (this : jl, p_initData : jl) : jl =
             let val l_licenseServerCrypted = ref 0w0 in
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N71528 = ref true in
+              let val jfirst_N71648 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N71528) then (
+                    (if not (!jfirst_N71648) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N71528 := false;
+                    jfirst_N71648 := false;
                     (if not (jlt (!l_index, !l_numberOfLicenseServers)) then (
                       raise JBreak
                     ) else ());
@@ -193,7 +193,7 @@ fun LicenseInitInfoUtil__m_write_1__pO (this : jl, p_initData : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_writeUTF_1__hS (!l_dataOutputStream, DatabaseEncoder__s_encode_1__hA (!l_licenseServerCrypted)));
+                    ignore (jm_writeUTF_1__hS (!l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA (!l_licenseServerCrypted)));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -303,13 +303,13 @@ fun LicenseInitInfoUtil__m_readAgain_1__pI (this : jl, p_initializeCounter : jl)
               let val l_licenseServerDecoded = ref 0w0 in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N72911 = ref true in
+                let val jfirst_N73031 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N72911) then (
+                      (if not (!jfirst_N73031) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N72911 := false;
+                      jfirst_N73031 := false;
                       (if not (jlt (!l_index, !l_numberOfLicenseServers)) then (
                         raise JBreak
                       ) else ());

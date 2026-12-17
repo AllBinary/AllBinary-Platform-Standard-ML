@@ -113,7 +113,7 @@ fun TimeUtil__s_getInstance_0 () : jl =
       (TimeUtil__sget_instance ())
     )
   end
-fun TimeUtil__m_setCalendar_5__pOSSSS (this : jl, p_calendar : jl, p_yearString : jl, p_monthString : jl, p_dayString : jl, p_hourString : jl) : jl =
+fun TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String (this : jl, p_calendar : jl, p_yearString : jl, p_monthString : jl, p_dayString : jl, p_hourString : jl) : jl =
   let
     val this = ref this
     val p_calendar = ref p_calendar
@@ -160,7 +160,7 @@ fun TimeUtil__m_setCalendar_5__pOSSSS (this : jl, p_calendar : jl, p_yearString 
       end end end end end end
     )
   end
-fun TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (this : jl, p_calendar : jl, p_yearString : jl, p_monthString : jl, p_dayString : jl, p_hourString : jl, p_minuteString : jl, p_secondString : jl) : jl =
+fun TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (this : jl, p_calendar : jl, p_yearString : jl, p_monthString : jl, p_dayString : jl, p_hourString : jl, p_minuteString : jl, p_secondString : jl) : jl =
   let
     val this = ref this
     val p_calendar = ref p_calendar
@@ -223,7 +223,7 @@ fun TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (this : jl, p_calendar : jl, p_y
       end end end end end end end end
     )
   end
-fun TimeUtil__m_setExpirationCalendar_7__pOSSSSSS (this : jl, p_calendar : jl, p_yearsString : jl, p_monthsString : jl, p_daysString : jl, p_hoursString : jl, p_minutesString : jl, p_secondsString : jl) : jl =
+fun TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (this : jl, p_calendar : jl, p_yearsString : jl, p_monthsString : jl, p_daysString : jl, p_hoursString : jl, p_minutesString : jl, p_secondsString : jl) : jl =
   let
     val this = ref this
     val p_calendar = ref p_calendar

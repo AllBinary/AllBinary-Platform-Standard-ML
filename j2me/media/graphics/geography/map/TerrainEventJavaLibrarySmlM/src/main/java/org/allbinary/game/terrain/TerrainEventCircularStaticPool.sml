@@ -104,7 +104,7 @@ fun TerrainEventCircularStaticPool__m_init_0 (this : jl) : jl =
     val this = ref this
   in
     (
-      ignore (jm_initAllBinaryEventCircularPool_1__hO (TerrainEventCircularStaticPool__uget_EVENT_POOL (!this), TerrainEventFactory__new_0 ()));
+      ignore (jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory (TerrainEventCircularStaticPool__uget_EVENT_POOL (!this), TerrainEventFactory__new_0 ()));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -112,7 +112,7 @@ fun TerrainEventCircularStaticPool__m_init_0 (this : jl) : jl =
       )
     )
   end
-fun TerrainEventCircularStaticPool__m_getNext_1__pO (this : jl, p_basicTerrainInfo : jl) : jl =
+fun TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo (this : jl, p_basicTerrainInfo : jl) : jl =
   let
     val this = ref this
     val p_basicTerrainInfo = ref p_basicTerrainInfo
@@ -123,7 +123,7 @@ fun TerrainEventCircularStaticPool__m_getNext_1__pO (this : jl, p_basicTerrainIn
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setBasicTerrainInfoForCircularStaticPool_1__hO (!l_trackingEvent, !l_basicTerrainInfo));
+        ignore (jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo (!l_trackingEvent, !l_basicTerrainInfo));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

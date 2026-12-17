@@ -66,7 +66,7 @@ fun PCGameInputMapping__new_0 () : jl =
       end
     )
   end
-fun PCGameInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl) : jl =
+fun PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface (this : jl, p_abeClientInformation : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -94,7 +94,7 @@ fun PCGameInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl) : 
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (PersistentInputMapping__m_init_1__hO (!this, !l_abeClientInformation));
+                ignore (PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -103,7 +103,7 @@ fun PCGameInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl) : 
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    ignore (jm_save_1__hO (!this, !l_abeClientInformation));
+                    ignore (jm_save_1__hO__xAbeClientInformationInterface (!this, !l_abeClientInformation));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ())
@@ -119,7 +119,7 @@ fun PCGameInputMapping__m_init_1__pO (this : jl, p_abeClientInformation : jl) : 
     )) handle JRet => ();
     !jres
   end
-fun PCGameInputMapping__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
+fun PCGameInputMapping__m_isDelete_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -134,7 +134,7 @@ fun PCGameInputMapping__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun PCGameInputMapping__m_isSystemInput_1__pO (this : jl, p_input : jl) : jl =
+fun PCGameInputMapping__m_isSystemInput_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input

@@ -247,7 +247,7 @@ fun SimultaneousCompoundRotationAnimation__m_nextRotation_0 (this : jl) : jl =
       )
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -266,7 +266,7 @@ fun SimultaneousCompoundRotationAnimation__m_getSequence_0 (this : jl) : jl =
       (PrimitiveIntUtil__s_getArrayInstance_0 ())
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -286,7 +286,7 @@ fun SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (this : jl, p_graph
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_paintXY_3__hOII (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y));
+              ignore (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -302,7 +302,7 @@ fun SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (this : jl, p_graph
       end end end
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -324,7 +324,7 @@ fun SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this : jl,
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_paintThreedXYZ_4__hOIII (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y, !l_z));
+              ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y, !l_z));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -340,7 +340,7 @@ fun SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this : jl,
       end end end end
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (this : jl, p_direction : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection (this : jl, p_direction : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
@@ -356,7 +356,7 @@ fun SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (this : j
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_setFrameByDirection_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_direction));
+              ignore (jm_setFrameByDirection_1__hO__xDirection (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_direction));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -372,7 +372,7 @@ fun SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (this : j
       end
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (this : jl, p_angle : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle (this : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_angle = ref p_angle
@@ -388,7 +388,7 @@ fun SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (this : jl, p
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_setFrameToAngle_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_angle));
+              ignore (jm_setFrameToAngle_1__hO__xAngle (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_angle));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -404,7 +404,7 @@ fun SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (this : jl, p
       end
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO (this : jl, p_newAngle : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (this : jl, p_newAngle : jl) : jl =
   let
     val this = ref this
     val p_newAngle = ref p_newAngle
@@ -468,7 +468,7 @@ fun SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0 (this 
       (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this))
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA (this : jl, p_animationInterfaceArray : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA (this : jl, p_animationInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_animationInterfaceArray = ref p_animationInterfaceArray
@@ -480,7 +480,7 @@ fun SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA (t
       end
     )
   end
-fun SimultaneousCompoundRotationAnimation__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -496,7 +496,7 @@ fun SimultaneousCompoundRotationAnimation__m_set_1__pO (this : jl, p_gl : jl) : 
               (if not (jge ((let val jt1 = ji (!l_index - 0w1) in l_index := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_set_1__hO (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_gl));
+              ignore (jm_set_1__hO__xGL (jr_aget (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray (!this), !l_index), !l_gl));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

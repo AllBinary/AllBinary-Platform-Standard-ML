@@ -70,7 +70,7 @@ fun ImageArrayRotationAnimation__init_4 (this : jl, p_imageArray : jl, p_angleIn
         0w0
       ) else (
         ignore (ImageArrayRotationAnimation__initFields (!this));
-        ignore (jm_initImageArray_3__hAOI (!this, !l_imageArray, !l_angleInfo, !l_totalAngle));
+        ignore (jm_initImageArray_3__hAOI__xImageA_AngleInfo_int (!this, !l_imageArray, !l_angleInfo, !l_totalAngle));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -99,7 +99,7 @@ fun ImageArrayRotationAnimation__new_4 (p_imageArray : jl, p_angleInfo : jl, p_t
       end
     )
   end
-fun ImageArrayRotationAnimation__m_initImageArray_3__pAOI (this : jl, p_imageArray : jl, p_angleInfo : jl, p_totalAngle : jl) : jl =
+fun ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int (this : jl, p_imageArray : jl, p_angleInfo : jl, p_totalAngle : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray
@@ -132,14 +132,14 @@ fun ImageArrayRotationAnimation__m_initImageArray_3__pAOI (this : jl, p_imageArr
     )) handle JRet => ();
     !jres
   end
-fun ImageArrayRotationAnimation__m_setImageArray_1__pA (this : jl, p_imageArray : jl) : jl =
+fun ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA (this : jl, p_imageArray : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray
   in
     (
       let val l_imageArray = ref (!p_imageArray) in
-      ignore (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA (!this, !l_imageArray));
+      ignore (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA (!this, !l_imageArray));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

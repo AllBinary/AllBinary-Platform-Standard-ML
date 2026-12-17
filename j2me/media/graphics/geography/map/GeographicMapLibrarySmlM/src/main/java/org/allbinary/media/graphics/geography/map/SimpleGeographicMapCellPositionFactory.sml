@@ -85,7 +85,7 @@ fun SimpleGeographicMapCellPositionFactory__new_0 () : jl =
       end
     )
   end
-fun SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII (this : jl, p_geographicMapInterface : jl, p_i_column : jl, p_i_row : jl, p_columns : jl, p_rows : jl, p_width : jl, p_height : jl) : jl =
+fun SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int (this : jl, p_geographicMapInterface : jl, p_i_column : jl, p_i_row : jl, p_columns : jl, p_rows : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface

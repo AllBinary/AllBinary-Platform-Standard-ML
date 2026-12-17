@@ -94,7 +94,7 @@ fun ScrolledMotionGesturesHandler__new_0 () : jl =
       end
     )
   end
-fun ScrolledMotionGesturesHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun ScrolledMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -104,7 +104,7 @@ fun ScrolledMotionGesturesHandler__m_process_2__pOO (this : jl, p_eventObject : 
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_baseMotionGestureEventListener = ref (!l_eventListenerInterface) in
-      ignore (jm_onScrolledMotionGestureEvent_1__hO (!l_baseMotionGestureEventListener, !l_eventObject));
+      ignore (jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent (!l_baseMotionGestureEventListener, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

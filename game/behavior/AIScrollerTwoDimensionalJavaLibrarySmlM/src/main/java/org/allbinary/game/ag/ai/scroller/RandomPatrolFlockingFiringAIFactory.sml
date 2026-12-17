@@ -65,7 +65,7 @@ fun RandomPatrolFlockingFiringAIFactory__new_0 () : jl =
       end
     )
   end
-fun RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO (this : jl, p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
+fun RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this : jl, p_hashtable : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable

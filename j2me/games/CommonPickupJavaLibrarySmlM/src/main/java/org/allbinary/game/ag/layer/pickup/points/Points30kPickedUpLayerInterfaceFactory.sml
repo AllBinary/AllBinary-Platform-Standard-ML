@@ -121,14 +121,14 @@ fun Points30kPickedUpLayerInterfaceFactory__s_getInstance_0 () : jl =
       (Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface ())
     )
   end
-fun Points30kPickedUpLayerInterfaceFactory__m_process_1__pO (this : jl, p_sourceLayerInterface : jl) : jl =
+fun Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer (this : jl, p_sourceLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
   in
     (
       let val l_sourceLayerInterface = ref (!p_sourceLayerInterface) in
-      ignore (jm_visit_1__hO (Points30kPickedUpLayerInterfaceFactory__uget_pool (!this), !l_sourceLayerInterface));
+      ignore (jm_visit_1__hO__xAllBinaryLayer (Points30kPickedUpLayerInterfaceFactory__uget_pool (!this), !l_sourceLayerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

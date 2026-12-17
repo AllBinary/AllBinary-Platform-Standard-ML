@@ -151,8 +151,8 @@ fun GameFeatureItemStateListener__s_add_1__pO (p_gameFeature : jl) : jl =
     (jres := (
       ignore (GameFeatureItemStateListener__clinit ());
       let val l_gameFeature = ref (!p_gameFeature) in
-      (if ((jm_contains_1__hO (GameFeatureItemStateListener__sget_toggleList (), !l_gameFeature)) = 0w0) then (
-        ignore (jm_add_1__hO (GameFeatureItemStateListener__sget_toggleList (), !l_gameFeature));
+      (if ((jm_contains_1__hO__xGameFeature (GameFeatureItemStateListener__sget_toggleList (), !l_gameFeature)) = 0w0) then (
+        ignore (jm_add_1__hO__xGameFeature (GameFeatureItemStateListener__sget_toggleList (), !l_gameFeature));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -162,7 +162,7 @@ fun GameFeatureItemStateListener__s_add_1__pO (p_gameFeature : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameFeatureItemStateListener__m_itemStateChanged_1__pO (this : jl, p_item : jl) : jl =
+fun GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -192,12 +192,12 @@ fun GameFeatureItemStateListener__m_itemStateChanged_1__pO (this : jl, p_item : 
                   raise JBreak
                 ) else ());
                 (if (jm_isExclusive_1__hS (!l_gameFeatureUtil, !l_itemLabel) <> 0w0) then (
-                  ignore (jm_updateExclusiveForChoiceGroup_1__hO (!l_gameFeatureUtil, !l_item));
+                  ignore (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup (!l_gameFeatureUtil, !l_item));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
                 ) else (
-                  ignore (jm_updateMultiple_1__hO (!l_gameFeatureUtil, !l_item));
+                  ignore (jm_updateMultiple_1__hO__xChoiceGroup (!l_gameFeatureUtil, !l_item));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

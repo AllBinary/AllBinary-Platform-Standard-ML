@@ -76,7 +76,7 @@ fun CollidableVehicleBehavior__new_1 (p_collidable : jl) : jl =
       end
     )
   end
-fun CollidableVehicleBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -90,25 +90,25 @@ fun CollidableVehicleBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        let val l_collisionType = ref (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_ownerLayer)) in
+        let val l_collisionType = ref (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 (!l_collidableInterfaceCompositeInterface), !l_ownerLayer)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
           (if ((!l_collisionType) = (jgetf_PICKUP (!l_collisionTypeFactory))) then (
             let val l_collidableDestroyableDamageableLayer = ref (!l_ownerLayer) in
-            ignore (jm_doPickupLayer_1__hO (jm_getPickupBehavior_0 (!l_collidableDestroyableDamageableLayer), !l_collidableInterfaceCompositeInterface));
+            ignore (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 (!l_collidableDestroyableDamageableLayer), !l_collidableInterfaceCompositeInterface));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ())
             end
           ) else (
             (if ((!l_collisionType) = (jgetf_COLLISION (!l_collisionTypeFactory))) then (
-              ignore (CollidableDestroyableDamageableBehavior__m_collide_2__hOO (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
+              ignore (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
             ) else (
-              ignore (jm_collideVehicle_2__hOO (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
+              ignore (jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface (!this, !l_ownerLayer, !l_collidableInterfaceCompositeInterface));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -122,7 +122,7 @@ fun CollidableVehicleBehavior__m_collide_2__pOO (this : jl, p_ownerLayer : jl, p
     )) handle JRet => ();
     !jres
   end
-fun CollidableVehicleBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
+fun CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this : jl, p_ownerLayer : jl, p_collidableInterfaceCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -140,7 +140,7 @@ fun CollidableVehicleBehavior__m_collideInterface_2__pOO (this : jl, p_ownerLaye
       end end
     )
   end
-fun CollidableVehicleBehavior__m_collideVehicle_2__pOO (this : jl, p_ownerLayer : jl, p_vehiclePropertiesCompositeInterface : jl) : jl =
+fun CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface (this : jl, p_ownerLayer : jl, p_vehiclePropertiesCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayer = ref p_ownerLayer
@@ -193,11 +193,11 @@ fun CollidableVehicleBehavior__m_collideVehicle_2__pOO (this : jl, p_ownerLayer 
               ) else (
                 ()
               ));
-              ignore (jm_collideFriction_1__hO (!this, !l_ownerVehicleLayerInterface));
+              ignore (jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface (!this, !l_ownerVehicleLayerInterface));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_collideFriction_1__hO (!this, !l_vehiclePropertiesCompositeInterface));
+                ignore (jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface (!this, !l_vehiclePropertiesCompositeInterface));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -216,7 +216,7 @@ fun CollidableVehicleBehavior__m_collideVehicle_2__pOO (this : jl, p_ownerLayer 
     )) handle JRet => ();
     !jres
   end
-fun CollidableVehicleBehavior__m_collideFriction_1__pO (this : jl, p_vehiclePropertiesCompositeInterface : jl) : jl =
+fun CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface (this : jl, p_vehiclePropertiesCompositeInterface : jl) : jl =
   let
     val this = ref this
     val p_vehiclePropertiesCompositeInterface = ref p_vehiclePropertiesCompositeInterface

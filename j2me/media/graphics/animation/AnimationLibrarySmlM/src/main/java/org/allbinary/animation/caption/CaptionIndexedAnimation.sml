@@ -203,7 +203,7 @@ fun CaptionIndexedAnimation__m_getSize_0 (this : jl) : jl =
       (jm_getSize_0 (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface (!this)))
     )
   end
-fun CaptionIndexedAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun CaptionIndexedAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -222,7 +222,7 @@ fun CaptionIndexedAnimation__m_getSequence_0 (this : jl) : jl =
       (PrimitiveIntUtil__s_getArrayInstance_0 ())
     )
   end
-fun CaptionIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -233,11 +233,11 @@ fun CaptionIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x 
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (CaptionIndexedAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this))))));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (CaptionIndexedAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this))))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintXY_3__hOII (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this))))) + (CaptionIndexedAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this))))) + (CaptionIndexedAnimation__uget_dy (!this))))));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this))))) + (CaptionIndexedAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this))))) + (CaptionIndexedAnimation__uget_dy (!this))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -247,7 +247,7 @@ fun CaptionIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x 
       end end end
     )
   end
-fun CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -260,11 +260,11 @@ fun CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : 
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
       let val l_z = ref (!p_z) in
-      ignore (jm_paintThreedXYZ_4__hOIII (CaptionIndexedAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this)))), !l_z));
+      ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (CaptionIndexedAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this)))), !l_z));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintThreedXYZ_4__hOIII (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this))))) + (CaptionIndexedAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this))))) + (CaptionIndexedAnimation__uget_dy (!this)))), !l_z));
+        ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (CaptionIndexedAnimation__uget_movieIndexedAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionIndexedAnimation__uget_captionDx (!this))))) + (CaptionIndexedAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionIndexedAnimation__uget_captionDy (!this))))) + (CaptionIndexedAnimation__uget_dy (!this)))), !l_z));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

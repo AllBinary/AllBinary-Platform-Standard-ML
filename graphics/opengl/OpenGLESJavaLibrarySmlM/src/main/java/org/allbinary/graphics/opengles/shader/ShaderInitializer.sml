@@ -99,7 +99,7 @@ fun ShaderInitializer__s_getInstance_0 () : jl =
       (ShaderInitializer__sget_instance ())
     )
   end
-fun ShaderInitializer__m_init_3__pOAA (this : jl, p_gl : jl, p_shader : jl, p_attributeArray : jl) : jl =
+fun ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA (this : jl, p_gl : jl, p_shader : jl, p_attributeArray : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

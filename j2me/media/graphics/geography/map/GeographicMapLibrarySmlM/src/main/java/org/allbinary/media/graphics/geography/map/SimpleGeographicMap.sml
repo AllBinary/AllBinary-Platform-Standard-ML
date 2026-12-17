@@ -84,11 +84,11 @@ fun SimpleGeographicMap__init_6 (this : jl, p_id : jl, p_name : jl, p_cellTypeId
         ignore (SimpleGeographicMap__uset_name (!this, !l_name));
         ignore (SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType (!this, !l_cellTypeIdToGeographicMapCellType));
         ignore (SimpleGeographicMap__uset_tiledLayer (!this, !l_tiledLayer));
-        ignore (jm_setBackgroundBasicColor_1__hO (!this, !l_backgroundBasicColor));
+        ignore (jm_setBackgroundBasicColor_1__hO__xBasicColor (!this, !l_backgroundBasicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setForegroundBasicColor_1__hO (!this, !l_foregroundBasicColor));
+          ignore (jm_setForegroundBasicColor_1__hO__xBasicColor (!this, !l_foregroundBasicColor));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -152,7 +152,7 @@ fun SimpleGeographicMap__m_getAllBinaryTiledLayer_0 (this : jl) : jl =
       (SimpleGeographicMap__uget_tiledLayer (!this))
     )
   end
-fun SimpleGeographicMap__m_getCellTypeAt_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
@@ -207,7 +207,7 @@ fun SimpleGeographicMap__m_getForegroundBasicColor_0 (this : jl) : jl =
       (SimpleGeographicMap__uget_foregroundBasicColor (!this))
     )
   end
-fun SimpleGeographicMap__m_setForegroundBasicColor_1__pO (this : jl, p_foregroundBasicColor : jl) : jl =
+fun SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor (this : jl, p_foregroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_foregroundBasicColor = ref p_foregroundBasicColor
@@ -227,7 +227,7 @@ fun SimpleGeographicMap__m_getBackgroundBasicColor_0 (this : jl) : jl =
       (SimpleGeographicMap__uget_backgroundBasicColor (!this))
     )
   end
-fun SimpleGeographicMap__m_setBackgroundBasicColor_1__pO (this : jl, p_backgroundBasicColor : jl) : jl =
+fun SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor (this : jl, p_backgroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_backgroundBasicColor = ref p_backgroundBasicColor

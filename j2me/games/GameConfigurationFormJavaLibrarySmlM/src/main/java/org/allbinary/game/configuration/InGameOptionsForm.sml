@@ -131,7 +131,7 @@ fun InGameOptionsForm__init_4 (this : jl, p_commandListener : jl, p_title : jl, 
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_initCommands_1__hO (!this, !l_commandListener));
+                ignore (jm_initCommands_1__hO__xCommandListener (!this, !l_commandListener));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -165,7 +165,7 @@ fun InGameOptionsForm__new_4 (p_commandListener : jl, p_title : jl, p_backgrounB
       end
     )
   end
-fun InGameOptionsForm__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun InGameOptionsForm__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -184,7 +184,7 @@ fun InGameOptionsForm__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+            ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

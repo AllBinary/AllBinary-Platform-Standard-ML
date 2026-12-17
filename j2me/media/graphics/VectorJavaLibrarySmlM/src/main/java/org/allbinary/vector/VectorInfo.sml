@@ -132,7 +132,7 @@ fun VectorInfo__m_getPoints_0 (this : jl) : jl =
       (VectorInfo__uget_points (!this))
     )
   end
-fun VectorInfo__m_setPoints_1__pA (this : jl, p_points : jl) : jl =
+fun VectorInfo__m_setPoints_1__pA__xintAA (this : jl, p_points : jl) : jl =
   let
     val this = ref this
     val p_points = ref p_points

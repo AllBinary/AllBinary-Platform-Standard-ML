@@ -173,7 +173,7 @@ fun BufferedWriterUtil__m_overwrite_2__pSS (this : jl, p_path : jl, p_data : jl)
           ))
           end end
         ));
-        ignore (jm_write_2__hOS (!this, !l_abFile, !l_data));
+        ignore (jm_write_2__hOS__xAbFile_String (!this, !l_abFile, !l_data));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -184,7 +184,7 @@ fun BufferedWriterUtil__m_overwrite_2__pSS (this : jl, p_path : jl, p_data : jl)
     )) handle JRet => ();
     !jres
   end
-fun BufferedWriterUtil__m_overwrite_2__pOS (this : jl, p_abFile : jl, p_data : jl) : jl =
+fun BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String (this : jl, p_abFile : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_abFile = ref p_abFile
@@ -239,7 +239,7 @@ fun BufferedWriterUtil__m_overwrite_2__pOS (this : jl, p_abFile : jl, p_data : j
         ))
         end end
       ));
-      ignore (jm_write_2__hOS (!this, !l_abFile, !l_data));
+      ignore (jm_write_2__hOS__xAbFile_String (!this, !l_abFile, !l_data));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -249,7 +249,7 @@ fun BufferedWriterUtil__m_overwrite_2__pOS (this : jl, p_abFile : jl, p_data : j
     )) handle JRet => ();
     !jres
   end
-fun BufferedWriterUtil__m_write_2__pOS (this : jl, p_abFile : jl, p_data : jl) : jl =
+fun BufferedWriterUtil__m_write_2__pOS__xAbFile_String (this : jl, p_abFile : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_abFile = ref p_abFile
@@ -258,7 +258,7 @@ fun BufferedWriterUtil__m_write_2__pOS (this : jl, p_abFile : jl, p_data : jl) :
     (
       let val l_abFile = ref (!p_abFile) in
       let val l_data = ref (!p_data) in
-      let val l_fileOut = ref (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO (!l_abFile)))) in
+      let val l_fileOut = ref (BufferedWriter__new_1 (FileWriter__new_1 (AbFileNativeUtil__s_get_1__hO__xAbFile (!l_abFile)))) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -79,7 +79,7 @@ fun OpenGLThreadUtil__s_getInstance_0 () : jl =
       (OpenGLThreadUtil__sget_instance ())
     )
   end
-fun OpenGLThreadUtil__m_set_1__pO (this : jl, p_glSurfaceView : jl) : jl =
+fun OpenGLThreadUtil__m_set_1__pO__xAny (this : jl, p_glSurfaceView : jl) : jl =
   let
     val this = ref this
     val p_glSurfaceView = ref p_glSurfaceView

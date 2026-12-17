@@ -555,7 +555,7 @@ fun DisplayInfoSingleton__m_add_1__pS (this : jl, p_reason : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_putF_3__hOOS (DisplayInfoSingleton__uget_logUtil (!this), jm_toStringAppend_1__hO (!this, !l_stringMaker), !this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME (!this)));
+            ignore (jm_putF_3__hOOS (DisplayInfoSingleton__uget_logUtil (!this), jm_toStringAppend_1__hO__xStringMaker (!this, !l_stringMaker), !this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME (!this)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -659,7 +659,7 @@ fun DisplayInfoSingleton__m_processForced_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun DisplayInfoSingleton__m_update_2__pOS (this : jl, p_displayable : jl, p_reason : jl) : jl =
+fun DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String (this : jl, p_displayable : jl, p_reason : jl) : jl =
   let
     val this = ref this
     val p_displayable = ref p_displayable
@@ -846,12 +846,12 @@ fun DisplayInfoSingleton__m_toString_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_toStringAppend_1__hO (!this, !l_stringBuffer))
+        (jm_toStringAppend_1__hO__xStringMaker (!this, !l_stringBuffer))
       )
       end
     )
   end
-fun DisplayInfoSingleton__m_toStringAppend_1__pO__jchunk1 (this : jl ref, p_stringBuffer : jl ref, l_stringBuffer : jl ref, jres : jl ref) : unit =
+fun DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker__jchunk1 (this : jl ref, p_stringBuffer : jl ref, l_stringBuffer : jl ref, jres : jl ref) : unit =
   (
     l_stringBuffer := (!p_stringBuffer);
     ignore (jm_append_1__hS (!l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO (!this)));
@@ -948,7 +948,7 @@ fun DisplayInfoSingleton__m_toStringAppend_1__pO__jchunk1 (this : jl ref, p_stri
     ) else ());
     ignore (jm_appendint_1__hI (!l_stringBuffer, jr_aget (DisplayInfoSingleton__uget_lastHalf (!this), DisplayInfoSingleton__uget_HEIGHT (!this))))
   )
-fun DisplayInfoSingleton__m_toStringAppend_1__pO__jchunk2 (this : jl ref, p_stringBuffer : jl ref, l_stringBuffer : jl ref, jres : jl ref) : unit =
+fun DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker__jchunk2 (this : jl ref, p_stringBuffer : jl ref, l_stringBuffer : jl ref, jres : jl ref) : unit =
   (
     (if ((!jexc) <> 0w0) then (
       (jres := 0w0; raise JRet)
@@ -963,7 +963,7 @@ fun DisplayInfoSingleton__m_toStringAppend_1__pO__jchunk2 (this : jl ref, p_stri
     ) else ());
     (jres := (jm_toString_0 (!l_stringBuffer)); raise JRet)
   )
-fun DisplayInfoSingleton__m_toStringAppend_1__pO (this : jl, p_stringBuffer : jl) : jl =
+fun DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker (this : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_stringBuffer = ref p_stringBuffer
@@ -971,8 +971,8 @@ fun DisplayInfoSingleton__m_toStringAppend_1__pO (this : jl, p_stringBuffer : jl
     val jres = ref 0w0
   in
     ((
-      DisplayInfoSingleton__m_toStringAppend_1__pO__jchunk1 (this, p_stringBuffer, l_stringBuffer, jres);
-      DisplayInfoSingleton__m_toStringAppend_1__pO__jchunk2 (this, p_stringBuffer, l_stringBuffer, jres);
+      DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker__jchunk1 (this, p_stringBuffer, l_stringBuffer, jres);
+      DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker__jchunk2 (this, p_stringBuffer, l_stringBuffer, jres);
       ()
     ) handle JRet => ());
     !jres
@@ -1090,7 +1090,7 @@ fun DisplayInfoSingleton__m_setCustom_2__pII (this : jl, p_width : jl, p_height 
       end end
     )
   end
-fun DisplayInfoSingleton__m_setScalableListener_1__pO (this : jl, p_scalableListener : jl) : jl =
+fun DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable (this : jl, p_scalableListener : jl) : jl =
   let
     val this = ref this
     val p_scalableListener = ref p_scalableListener

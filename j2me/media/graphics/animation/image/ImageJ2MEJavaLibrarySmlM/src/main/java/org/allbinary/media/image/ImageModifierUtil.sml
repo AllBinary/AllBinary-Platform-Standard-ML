@@ -93,7 +93,7 @@ fun ImageModifierUtil__s_getInstanceOrCreate_0 () : jl =
       (ImageModifierUtil__sget_instance ())
     )
   end
-fun ImageModifierUtil__m_setColor_4__pOOIO (this : jl, p_unusedOriginalImage : jl, p_image : jl, p_imageIndex : jl, p_basicColor : jl) : jl =
+fun ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this : jl, p_unusedOriginalImage : jl, p_image : jl, p_imageIndex : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_unusedOriginalImage = ref p_unusedOriginalImage
@@ -110,7 +110,7 @@ fun ImageModifierUtil__m_setColor_4__pOOIO (this : jl, p_unusedOriginalImage : j
       end end end end
     )
   end
-fun ImageModifierUtil__m_changeColor_4__pOOIO (this : jl, p_unusedOriginalImage : jl, p_image : jl, p_imageIndex : jl, p_basicColor : jl) : jl =
+fun ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this : jl, p_unusedOriginalImage : jl, p_image : jl, p_imageIndex : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_unusedOriginalImage = ref p_unusedOriginalImage
@@ -127,7 +127,7 @@ fun ImageModifierUtil__m_changeColor_4__pOOIO (this : jl, p_unusedOriginalImage 
       end end end end
     )
   end
-fun ImageModifierUtil__m_setAlpha_4__pOOII (this : jl, p_originalImage : jl, p_image : jl, p_imageIndex : jl, p_alphaInt : jl) : jl =
+fun ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this : jl, p_originalImage : jl, p_image : jl, p_imageIndex : jl, p_alphaInt : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -144,7 +144,7 @@ fun ImageModifierUtil__m_setAlpha_4__pOOII (this : jl, p_originalImage : jl, p_i
       end end end end
     )
   end
-fun ImageModifierUtil__m_getImageArray_1__pA (this : jl, p_originalImageArray : jl) : jl =
+fun ImageModifierUtil__m_getImageArray_1__pA__xImageA (this : jl, p_originalImageArray : jl) : jl =
   let
     val this = ref this
     val p_originalImageArray = ref p_originalImageArray
@@ -155,7 +155,7 @@ fun ImageModifierUtil__m_getImageArray_1__pA (this : jl, p_originalImageArray : 
       end
     )
   end
-fun ImageModifierUtil__m_handleImage_3__pAIO (this : jl, p_imageArray : jl, p_index : jl, p_image : jl) : jl =
+fun ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this : jl, p_imageArray : jl, p_index : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_imageArray = ref p_imageArray

@@ -145,7 +145,7 @@ fun HorizontalScreenPatrolAI__new_3 (p_hashtable : jl, p_ownerLayerInterface : j
       end
     )
   end
-fun HorizontalScreenPatrolAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

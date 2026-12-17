@@ -136,7 +136,7 @@ fun J2MEKeyFactory__m_init_0 (this : jl) : jl =
       end end
     )
   end
-fun J2MEKeyFactory__m_isSubmission_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isSubmission_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -151,7 +151,7 @@ fun J2MEKeyFactory__m_isSubmission_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isDelete_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -166,7 +166,7 @@ fun J2MEKeyFactory__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isBackSpace_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isBackSpace_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -177,7 +177,7 @@ fun J2MEKeyFactory__m_isBackSpace_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isUp_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isUp_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -192,7 +192,7 @@ fun J2MEKeyFactory__m_isUp_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isDown_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isDown_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -207,7 +207,7 @@ fun J2MEKeyFactory__m_isDown_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isLeft_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isLeft_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -222,7 +222,7 @@ fun J2MEKeyFactory__m_isLeft_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isRight_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isRight_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
@@ -237,7 +237,7 @@ fun J2MEKeyFactory__m_isRight_1__pO (this : jl, p_input : jl) : jl =
       end
     )
   end
-fun J2MEKeyFactory__m_isEnter_1__pO (this : jl, p_input : jl) : jl =
+fun J2MEKeyFactory__m_isEnter_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input

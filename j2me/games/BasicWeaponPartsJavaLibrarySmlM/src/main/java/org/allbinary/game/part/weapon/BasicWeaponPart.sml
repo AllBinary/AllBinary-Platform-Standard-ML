@@ -114,11 +114,11 @@ fun BasicWeaponPart__init_5 (this : jl, p_animationInterface : jl, p_sourceLayer
         0w0
       ) else (
         ignore (BasicWeaponPart__initFields (!this));
-        ignore (jm_init_4__hOOOO (!this, !l_sourceLayerInterface, !l_weaponProperties, !l_scoreableInterface, !l_relativeRelationship));
+        ignore (jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (!this, !l_sourceLayerInterface, !l_weaponProperties, !l_scoreableInterface, !l_relativeRelationship));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setAnimationInterface_1__hO (!this, !l_animationInterface));
+          ignore (jm_setAnimationInterface_1__hO__xAnimation (!this, !l_animationInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -149,7 +149,7 @@ fun BasicWeaponPart__new_5 (p_animationInterface : jl, p_sourceLayerInterface : 
       end
     )
   end
-fun BasicWeaponPart__m_init_4__pOOOO (this : jl, p_sourceLayerInterface : jl, p_weaponProperties : jl, p_scoreableInterface : jl, p_relativeRelationship : jl) : jl =
+fun BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (this : jl, p_sourceLayerInterface : jl, p_weaponProperties : jl, p_scoreableInterface : jl, p_relativeRelationship : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
@@ -162,11 +162,11 @@ fun BasicWeaponPart__m_init_4__pOOOO (this : jl, p_sourceLayerInterface : jl, p_
       let val l_weaponProperties = ref (!p_weaponProperties) in
       let val l_scoreableInterface = ref (!p_scoreableInterface) in
       let val l_relativeRelationship = ref (!p_relativeRelationship) in
-      ignore (jm_setOwnerLayerInterface_1__hO (!this, !l_sourceLayerInterface));
+      ignore (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer (!this, !l_sourceLayerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_setWeaponProperties_1__hO (!this, !l_weaponProperties));
+        ignore (jm_setWeaponProperties_1__hO__xWeaponProperties (!this, !l_weaponProperties));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -178,7 +178,7 @@ fun BasicWeaponPart__m_init_4__pOOOO (this : jl, p_sourceLayerInterface : jl, p_
       end end end end
     )
   end
-fun BasicWeaponPart__m_process_3__pOII (this : jl, p_allbinaryLayerManager : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short (this : jl, p_allbinaryLayerManager : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -198,7 +198,7 @@ fun BasicWeaponPart__m_process_3__pOII (this : jl, p_allbinaryLayerManager : jl,
       end end end
     )
   end
-fun BasicWeaponPart__m_processScore_5__pOIIOO (this : jl, p_allbinaryLayerManager : jl, p_angle : jl, p_otherAngle : jl, p_weaponProperties : jl, p_scoreableInterface : jl) : jl =
+fun BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this : jl, p_allbinaryLayerManager : jl, p_angle : jl, p_otherAngle : jl, p_weaponProperties : jl, p_scoreableInterface : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -230,7 +230,7 @@ fun BasicWeaponPart__m_getOwnerLayerInterface_0 (this : jl) : jl =
       (BasicWeaponPart__uget_ownerLayerInterface (!this))
     )
   end
-fun BasicWeaponPart__m_setOwnerLayerInterface_1__pO (this : jl, p_ownerLayerInterface : jl) : jl =
+fun BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this : jl, p_ownerLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_ownerLayerInterface = ref p_ownerLayerInterface
@@ -250,7 +250,7 @@ fun BasicWeaponPart__m_getAnimationInterface_0 (this : jl) : jl =
       (BasicWeaponPart__uget_animationInterface (!this))
     )
   end
-fun BasicWeaponPart__m_setAnimationInterface_1__pO (this : jl, p_animationInterface : jl) : jl =
+fun BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation (this : jl, p_animationInterface : jl) : jl =
   let
     val this = ref this
     val p_animationInterface = ref p_animationInterface
@@ -262,7 +262,7 @@ fun BasicWeaponPart__m_setAnimationInterface_1__pO (this : jl, p_animationInterf
       end
     )
   end
-fun BasicWeaponPart__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun BasicWeaponPart__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -281,7 +281,7 @@ fun BasicWeaponPart__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paintXY_3__hOII (BasicWeaponPart__uget_animationInterface (!this), !l_graphics, !l_viewX, !l_viewY));
+            ignore (jm_paintXY_3__hOII__xGraphics_int_int (BasicWeaponPart__uget_animationInterface (!this), !l_graphics, !l_viewX, !l_viewY));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -295,7 +295,7 @@ fun BasicWeaponPart__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end end
     )
   end
-fun BasicWeaponPart__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun BasicWeaponPart__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -314,7 +314,7 @@ fun BasicWeaponPart__m_getWeaponProperties_0 (this : jl) : jl =
       (BasicWeaponPart__uget_weaponProperties (!this))
     )
   end
-fun BasicWeaponPart__m_setWeaponProperties_1__pO (this : jl, p_weaponProperties : jl) : jl =
+fun BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties (this : jl, p_weaponProperties : jl) : jl =
   let
     val this = ref this
     val p_weaponProperties = ref p_weaponProperties

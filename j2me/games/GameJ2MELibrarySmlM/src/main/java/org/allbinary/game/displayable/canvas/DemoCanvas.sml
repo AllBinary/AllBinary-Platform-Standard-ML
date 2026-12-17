@@ -286,7 +286,7 @@ fun DemoCanvas__init_7 (this : jl, p_abeClientInformation : jl, p_commandListene
             ) else (
               ignore (DemoCanvas__uset_overlayPaintable (!this, !l_overlayPaintable));
               ignore (DemoCanvas__uset_highScoresFactoryInterface (!this, !l_highScoresFactoryInterface));
-              ignore (jm_setDefaultPaintableInterface_1__hO (!this, !l_paintable));
+              ignore (jm_setDefaultPaintableInterface_1__hO__xPaintable (!this, !l_paintable));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -349,7 +349,7 @@ fun DemoCanvas__new_7 (p_abeClientInformation : jl, p_commandListener : jl, p_hi
       end
     )
   end
-fun DemoCanvas__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -365,7 +365,7 @@ fun DemoCanvas__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun DemoCanvas__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChangeEvent : jl) : jl =
+fun DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_displayChangeEvent = ref p_displayChangeEvent
@@ -392,7 +392,7 @@ fun DemoCanvas__m_onDisplayChangeEvent_1__pO (this : jl, p_displayChangeEvent : 
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_init_2__hOO (!l_scrollSelectionForm, !l_rectangle, !l_formType));
+              ignore (jm_init_2__hOO__xRectangle_FormType (!l_scrollSelectionForm, !l_rectangle, !l_formType));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -460,7 +460,7 @@ fun DemoCanvas__m_getCustomCommands_0 (this : jl) : jl =
                   (if ((!jexc) <> 0w0) then (
                     (jres := 0w0; raise JRet)
                   ) else ());
-                  (if (jgt (jm_size_0 (!l_list), 0w0) andalso ((jm_isPurchased_1__hO (!l_inApplicationPurchaseFactory, jm_get_1__hI (!l_list, 0w0))) = 0w0)) then (
+                  (if (jgt (jm_size_0 (!l_list), 0w0) andalso ((jm_isPurchased_1__hO__xLockableFeature (!l_inApplicationPurchaseFactory, jm_get_1__hI (!l_list, 0w0))) = 0w0)) then (
                     ignore (jm_add_1__hU (!l_commandList, jgetf_BUY_COMMAND (!l_gameCommandsFactory)));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
@@ -536,7 +536,7 @@ fun DemoCanvas__m_getCustomCommands_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun DemoCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
+fun DemoCanvas__m_initCommands_1__pO__xCommandListener (this : jl, p_cmdListener : jl) : jl =
   let
     val this = ref this
     val p_cmdListener = ref p_cmdListener
@@ -554,17 +554,17 @@ fun DemoCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
           let val l_size = ref (jr_alen (!l_commandArray)) in
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N106225 = ref true in
+            let val jfirst_N106765 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N106225) then (
+                  (if not (!jfirst_N106765) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N106225 := false;
+                  jfirst_N106765 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_addCommand_1__hO (!this, jr_aget (!l_commandArray, !l_index)));
+                  ignore (jm_addCommand_1__hO__xCommand (!this, jr_aget (!l_commandArray, !l_index)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -579,7 +579,7 @@ fun DemoCanvas__m_initCommands_1__pO (this : jl, p_cmdListener : jl) : jl =
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_setCommandListener_1__hO (!this, !l_cmdListener));
+              ignore (jm_setCommandListener_1__hO__xCommandListener (!this, !l_cmdListener));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
@@ -615,7 +615,7 @@ fun DemoCanvas__m_mediaInit_0 (this : jl) : jl =
       )
     )
   end
-fun DemoCanvas__m_itemStateChanged_1__pO (this : jl, p_item : jl) : jl =
+fun DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem (this : jl, p_item : jl) : jl =
   let
     val this = ref this
     val p_item = ref p_item
@@ -665,7 +665,7 @@ fun DemoCanvas__m_initMenu_0 (this : jl) : jl =
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
-                    ignore (jm_setMenuForm_1__hO (!this, !l_scrollSelectionForm));
+                    ignore (jm_setMenuForm_1__hO__xScrollSelectionForm (!this, !l_scrollSelectionForm));
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
@@ -677,12 +677,12 @@ fun DemoCanvas__m_initMenu_0 (this : jl) : jl =
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
-                          ignore (jm_init_2__hOO (!l_scrollSelectionForm, !l_rectangle2, !l_formType2));
+                          ignore (jm_init_2__hOO__xRectangle_FormType (!l_scrollSelectionForm, !l_rectangle2, !l_formType2));
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
                             (if ((jm_getMenuForm_0 (!this)) <> (ScrollSelectionFormNoneFactory__s_getInstance_0 ())) then (
-                              ignore (jm_setMenuInputProcessor_1__hO (!this, CommandFormInputProcessor__new_4 (BasicArrayListD__new_0 (), 0wxFFFFFFFFFFFFFFFF, !this, jm_getMenuForm_0 (!this))));
+                              ignore (jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor (!this, CommandFormInputProcessor__new_4 (BasicArrayListD__new_0 (), 0wxFFFFFFFFFFFFFFFF, !this, jm_getMenuForm_0 (!this))));
                               (if ((!jexc) <> 0w0) then (
                                 (jres := 0w0; raise JRet)
                               ) else ())
@@ -884,7 +884,7 @@ fun DemoCanvas__m_addGameKeyEvent_2__pIZ (this : jl, p_keyCode : jl, p_repeated 
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (DownGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (DownGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -941,7 +941,7 @@ fun DemoCanvas__m_removeGameKeyEvent_2__pIZ (this : jl, p_keyCode : jl, p_repeat
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (UpGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (UpGameKeyEventHandler__s_getInstance_0 (), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -1051,7 +1051,7 @@ fun DemoCanvas__m_isGameOver_0 (this : jl) : jl =
       )
     )
   end
-fun DemoCanvas__m_setLoadStateHashtable_1__pO (this : jl, p_hashtable : jl) : jl =
+fun DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (this : jl, p_hashtable : jl) : jl =
   let
     val this = ref this
     val p_hashtable = ref p_hashtable
@@ -1104,38 +1104,38 @@ fun DemoCanvas__m_setHighScoreSubmitted_1__pZ (this : jl, p_isNotUsed : jl) : jl
       end
     )
   end
-fun DemoCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun DemoCanvas__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (DemoCanvas__uget_paintableInterface (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (DemoCanvas__uget_paintableInterface (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintXY_3__hOII (DemoCanvas__uget_paintedSpecialAnimationInterface (!this), !l_graphics, 0w0, 0w0));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (DemoCanvas__uget_paintedSpecialAnimationInterface (!this), !l_graphics, 0w0, 0w0));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_paint_1__hO (DemoCanvas__uget_highScoresPaintable (!this), !l_graphics));
+          ignore (jm_paint_1__hO__xGraphics (DemoCanvas__uget_highScoresPaintable (!this), !l_graphics));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_paint_1__hO (jm_getBasicGameDemoPaintable_0 (!this), !l_graphics));
+            ignore (jm_paint_1__hO__xGraphics (jm_getBasicGameDemoPaintable_0 (!this), !l_graphics));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_paint_1__hO (DemoCanvas__uget_overlayPaintable (!this), !l_graphics));
+              ignore (jm_paint_1__hO__xGraphics (DemoCanvas__uget_overlayPaintable (!this), !l_graphics));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_paint_1__hO (DemoCanvas__uget_fullscreenPaintable (!this), !l_graphics));
+                ignore (jm_paint_1__hO__xGraphics (DemoCanvas__uget_fullscreenPaintable (!this), !l_graphics));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_paint_1__hO (DemoCanvas__uget_progressPaintable (!this), !l_graphics));
+                  ignore (jm_paint_1__hO__xGraphics (DemoCanvas__uget_progressPaintable (!this), !l_graphics));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -1150,18 +1150,18 @@ fun DemoCanvas__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun DemoCanvas__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun DemoCanvas__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paintThreed_1__hO (DemoCanvas__uget_paintableInterface (!this), !l_graphics));
+      ignore (jm_paintThreed_1__hO__xGraphics (DemoCanvas__uget_paintableInterface (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintThreedXYZ_4__hOIII (DemoCanvas__uget_paintedSpecialAnimationInterface (!this), !l_graphics, 0w0, 0w0, 0w0));
+        ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (DemoCanvas__uget_paintedSpecialAnimationInterface (!this), !l_graphics, 0w0, 0w0, 0w0));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -1205,7 +1205,7 @@ fun DemoCanvas__m_demoStateChange_0 (this : jl) : jl =
             (if ((!l_highScores) = (NullHighScoresSingletonFactory__s_getInstance_0 ())) then (
               l_newState := 0w0
             ) else (
-              ignore (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 (!this), !l_highScores));
+              ignore (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 (!this), !l_highScores));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -1397,11 +1397,11 @@ fun DemoCanvas__m_start_0 (this : jl) : jl =
   in
     (jres := (
       let val l_gameCanvas = ref (DemoCanvas__uget_gameCanvas (!this)) in
-      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Game Thread in DemoCanvas: ")), jm_toString_1__hO (DemoCanvas__uget_stringUtil (!this), !l_gameCanvas))), !this, jgetf_START (DemoCanvas__uget_commonStrings (!this))));
+      ignore (PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jr_str ("Game Thread in DemoCanvas: ")), jm_toString_1__hO__xAllBinaryGameCanvas (DemoCanvas__uget_stringUtil (!this), !l_gameCanvas))), !this, jgetf_START (DemoCanvas__uget_commonStrings (!this))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (DemoCanvas__uset_canvasThread (!this, jm_getInstanceGameCanvasRunnable_1__hO (DemoCanvas__uget_threadFactoryUtil (!this), !l_gameCanvas)));
+        ignore (DemoCanvas__uset_canvasThread (!this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas (DemoCanvas__uget_threadFactoryUtil (!this), !l_gameCanvas)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -1527,11 +1527,11 @@ fun DemoCanvas__m_process_0 (this : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    ignore (jm_setThread_1__hO (DemoCanvas__uget_demoGameRunnable (!this), !l_thread));
+                    ignore (jm_setThread_1__hO__xThread (DemoCanvas__uget_demoGameRunnable (!this), !l_thread));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ());
-                    ignore (jm_start_1__hO (DemoCanvas__uget_threadFactoryUtil (!this), !l_thread));
+                    ignore (jm_start_1__hO__xThread (DemoCanvas__uget_threadFactoryUtil (!this), !l_thread));
                     (if ((!jexc) <> 0w0) then (
                       (jres := 0w0; raise JRet)
                     ) else ())
@@ -1764,7 +1764,7 @@ fun DemoCanvas__m_run_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_setRunnable_1__hO (!l_currentDisplayableFactory, !l_demoGameRunnable));
+                ignore (jm_setRunnable_1__hO__xDemoGameRunnable (!l_currentDisplayableFactory, !l_demoGameRunnable));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -1787,7 +1787,7 @@ fun DemoCanvas__m_run_0 (this : jl) : jl =
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (jm_setRunnable_1__hO (!l_currentDisplayableFactory, !l_demoGameRunnable));
+                ignore (jm_setRunnable_1__hO__xDemoGameRunnable (!l_currentDisplayableFactory, !l_demoGameRunnable));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
@@ -1797,18 +1797,7 @@ fun DemoCanvas__m_run_0 (this : jl) : jl =
                 ) else ())
                 end end
               ) else (
-                ((while (jm_isRunning_0 (!this) <> 0w0) do (
-                    (
-                      ignore (jm_run3_0 (!this));
-                      (if ((!jexc) <> 0w0) then (
-                        raise JBreak
-                      ) else ())
-                    )
-                  )) handle JBreak => ());
-                (if ((!jexc) <> 0w0) then (
-                  raise JBreak
-                ) else ());
-                ignore (jm_end_0 (!this));
+                ignore (jm_runCanvasLoop_0 (!this));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -1839,6 +1828,31 @@ fun DemoCanvas__m_run_0 (this : jl) : jl =
       )
     )) handle JRet => ();
     !jres
+  end
+fun DemoCanvas__m_runCanvasLoop_0 (this : jl) : jl =
+  let
+    val this = ref this
+  in
+    (
+      ((while (jm_isRunning_0 (!this) <> 0w0) do (
+          (
+            ignore (jm_run3_0 (!this));
+            (if ((!jexc) <> 0w0) then (
+              raise JBreak
+            ) else ())
+          )
+        )) handle JBreak => ());
+      if ((!jexc) <> 0w0) then (
+        0w0
+      ) else (
+        ignore (jm_end_0 (!this));
+        if ((!jexc) <> 0w0) then (
+          0w0
+        ) else (
+          0w0
+        )
+      )
+    )
   end
 fun DemoCanvas__m_run3_0 (this : jl) : jl =
   let
@@ -1985,7 +1999,7 @@ fun DemoCanvas__m_end_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun DemoCanvas__m_setGameState_1__pO (this : jl, p_gameState : jl) : jl =
+fun DemoCanvas__m_setGameState_1__pO__xGameState (this : jl, p_gameState : jl) : jl =
   let
     val this = ref this
     val p_gameState = ref p_gameState
@@ -2071,7 +2085,7 @@ fun DemoCanvas__m_getRealHighScoresPaintable_0 (this : jl) : jl =
       (DemoCanvas__uget_realHighScoresPaintable (!this))
     )
   end
-fun DemoCanvas__m_setSpecialAnimationInterface_1__pO (this : jl, p_specialAnimationInterface : jl) : jl =
+fun DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation (this : jl, p_specialAnimationInterface : jl) : jl =
   let
     val this = ref this
     val p_specialAnimationInterface = ref p_specialAnimationInterface
@@ -2096,7 +2110,7 @@ fun DemoCanvas__m_getSpecialAnimationInterface_0 (this : jl) : jl =
       (DemoCanvas__uget_specialAnimationInterface (!this))
     )
   end
-fun DemoCanvas__m_setPaintableInterface_1__pO (this : jl, p_paintableInterface : jl) : jl =
+fun DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface (this : jl, p_paintableInterface : jl) : jl =
   let
     val this = ref this
     val p_paintableInterface = ref p_paintableInterface
@@ -2116,7 +2130,7 @@ fun DemoCanvas__m_getPaintableInterface_0 (this : jl) : jl =
       (DemoCanvas__uget_paintableInterface (!this))
     )
   end
-fun DemoCanvas__m_setDefaultPaintableInterface_1__pO (this : jl, p_defaultPaintableInterface : jl) : jl =
+fun DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable (this : jl, p_defaultPaintableInterface : jl) : jl =
   let
     val this = ref this
     val p_defaultPaintableInterface = ref p_defaultPaintableInterface
@@ -2144,7 +2158,7 @@ fun DemoCanvas__m_getHighScoresFactoryInterface_0 (this : jl) : jl =
       (DemoCanvas__uget_highScoresFactoryInterface (!this))
     )
   end
-fun DemoCanvas__m_setMenuInputProcessor_1__pO (this : jl, p_menuInputProcessor : jl) : jl =
+fun DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this : jl, p_menuInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_menuInputProcessor = ref p_menuInputProcessor
@@ -2172,7 +2186,7 @@ fun DemoCanvas__m_getMenuForm_0 (this : jl) : jl =
       (DemoCanvas__uget_menuForm (!this))
     )
   end
-fun DemoCanvas__m_setMenuForm_1__pO (this : jl, p_menuForm : jl) : jl =
+fun DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (this : jl, p_menuForm : jl) : jl =
   let
     val this = ref this
     val p_menuForm = ref p_menuForm
@@ -2200,7 +2214,7 @@ fun DemoCanvas__m_getOverlayPaintable_0 (this : jl) : jl =
       (DemoCanvas__uget_overlayPaintable (!this))
     )
   end
-fun DemoCanvas__m_setBasicGameDemoPaintable_1__pO (this : jl, p_basicGameDemoPaintable : jl) : jl =
+fun DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable (this : jl, p_basicGameDemoPaintable : jl) : jl =
   let
     val this = ref this
     val p_basicGameDemoPaintable = ref p_basicGameDemoPaintable

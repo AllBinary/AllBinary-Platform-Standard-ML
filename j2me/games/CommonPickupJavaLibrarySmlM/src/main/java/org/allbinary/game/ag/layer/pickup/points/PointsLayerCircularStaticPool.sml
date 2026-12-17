@@ -51,7 +51,7 @@ fun PointsLayerCircularStaticPool__init_2 (this : jl, p_allbinaryLayerFactoryInt
         0w0
       ) else (
         ignore (PointsLayerCircularStaticPool__initFields (!this));
-        ignore (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI (!this, !l_allbinaryLayerFactoryInterface, !l_total));
+        ignore (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int (!this, !l_allbinaryLayerFactoryInterface, !l_total));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -78,7 +78,7 @@ fun PointsLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface : jl,
       end
     )
   end
-fun PointsLayerCircularStaticPool__m_visit_1__pO (this : jl, p_sourceLayerInterface : jl) : jl =
+fun PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this : jl, p_sourceLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
@@ -90,7 +90,7 @@ fun PointsLayerCircularStaticPool__m_visit_1__pO (this : jl, p_sourceLayerInterf
         0w0
       ) else (
         let val l_scoreableInterface = ref (!l_sourceLayerInterface) in
-        ignore (jm_visit_1__hO (!l_pointsLayer, !l_scoreableInterface));
+        ignore (jm_visit_1__hO__xScoreableInterface (!l_pointsLayer, !l_scoreableInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

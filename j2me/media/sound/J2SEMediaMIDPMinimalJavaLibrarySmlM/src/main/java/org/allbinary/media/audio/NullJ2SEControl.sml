@@ -14,7 +14,7 @@
 (*  *)
 (* Generated Code Do Not Modify *)
 (* jpackage org.allbinary.media.audio *)
-(* jclass NullJ2SEControl extends Control *)
+(* jclass NullJ2SEControl extends SoundControl *)
 val NullJ2SEControl__sinit : jl ref = ref 0w0
 fun NullJ2SEControl__clinit () : jl =
   let
@@ -24,7 +24,7 @@ fun NullJ2SEControl__clinit () : jl =
         0w0
       ) else (
         NullJ2SEControl__sinit := 0w1;
-        ignore (Control__clinit ());
+        ignore (SoundControl__clinit ());
         0w0
       )
     )
@@ -44,7 +44,7 @@ fun NullJ2SEControl__init_1 (this : jl, p_type : jl) : jl =
   in
     (
       let val l_type = ref (!p_type) in
-      ignore (Control__init_1 (!this, !l_type));
+      ignore (SoundControl__init_1 (!this, !l_type));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

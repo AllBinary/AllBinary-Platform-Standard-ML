@@ -112,7 +112,7 @@ fun DownKeyEventHandlerBase__new_0 () : jl =
       end
     )
   end
-fun DownKeyEventHandlerBase__m_addListener_1__pO (this : jl, p_playerGameInput : jl) : jl =
+fun DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput (this : jl, p_playerGameInput : jl) : jl =
   let
     val this = ref this
     val p_playerGameInput = ref p_playerGameInput
@@ -120,8 +120,8 @@ fun DownKeyEventHandlerBase__m_addListener_1__pO (this : jl, p_playerGameInput :
   in
     (jres := (
       let val l_playerGameInput = ref (!p_playerGameInput) in
-      (if ((jm_contains_1__hO (DownKeyEventHandlerBase__uget_list (!this), !l_playerGameInput)) = 0w0) then (
-        ignore (jm_add_1__hO (DownKeyEventHandlerBase__uget_list (!this), !l_playerGameInput));
+      (if ((jm_contains_1__hO__xPlayerGameInput (DownKeyEventHandlerBase__uget_list (!this), !l_playerGameInput)) = 0w0) then (
+        ignore (jm_add_1__hO__xPlayerGameInput (DownKeyEventHandlerBase__uget_list (!this), !l_playerGameInput));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -149,18 +149,18 @@ fun DownKeyEventHandlerBase__m_removeAllListeners_0 (this : jl) : jl =
       )
     )
   end
-fun DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (DownKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (DownKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListenerSingleThreaded_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -170,18 +170,18 @@ fun DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (this : jl, p_
       end
     )
   end
-fun DownKeyEventHandlerBase__m_removeListener_1__pO (this : jl, p_eventListenerInterface : jl) : jl =
+fun DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface (this : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventListenerInterface = ref p_eventListenerInterface
   in
     (
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
-      ignore (jm_remove_1__hO (DownKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
+      ignore (jm_remove_1__hO__xEventListenerInterface (DownKeyEventHandlerBase__uget_list (!this), !l_eventListenerInterface));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (BasicEventHandler__m_removeListener_1__hO (!this, !l_eventListenerInterface));
+        ignore (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface (!this, !l_eventListenerInterface));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -191,7 +191,7 @@ fun DownKeyEventHandlerBase__m_removeListener_1__pO (this : jl, p_eventListenerI
       end
     )
   end
-fun DownKeyEventHandlerBase__m_fireEventI_1__pO (this : jl, p_eventObject : jl) : jl =
+fun DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -213,7 +213,7 @@ fun DownKeyEventHandlerBase__m_fireEventI_1__pO (this : jl, p_eventObject : jl) 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_onDownKey_1__hO (!l_playerGameInput, !l_eventObject));
+                    ignore (jm_onDownKey_1__hO__xInteger (!l_playerGameInput, !l_eventObject));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -250,7 +250,7 @@ fun DownKeyEventHandlerBase__m_fireEventI_1__pO (this : jl, p_eventObject : jl) 
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_processI_2__hOO (!this, !l_eventObject, !l_eventListenerInterface));
+                    ignore (jm_processI_2__hOO__xInteger_EventListenerInterface (!this, !l_eventObject, !l_eventListenerInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -282,7 +282,7 @@ fun DownKeyEventHandlerBase__m_fireEventI_1__pO (this : jl, p_eventObject : jl) 
       end
     )
   end
-fun DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -308,7 +308,7 @@ fun DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO (this : jl, p_even
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_onDownKeyEvent_1__hO (!l_playerGameInput, !l_eventObject));
+                      ignore (jm_onDownKeyEvent_1__hO__xGameKeyEvent (!l_playerGameInput, !l_eventObject));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
@@ -345,7 +345,7 @@ fun DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO (this : jl, p_even
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_processEvent_2__hOO (!this, !l_eventObject, !l_eventListenerInterface));
+                      ignore (jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface (!this, !l_eventObject, !l_eventListenerInterface));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
@@ -378,7 +378,7 @@ fun DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO (this : jl, p_even
       end end
     )
   end
-fun DownKeyEventHandlerBase__m_processI_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -388,7 +388,7 @@ fun DownKeyEventHandlerBase__m_processI_2__pOO (this : jl, p_eventObject : jl, p
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_downKeyEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onDownKey_1__hO (!l_downKeyEventListenerInterface, !l_eventObject));
+      ignore (jm_onDownKey_1__hO__xInteger (!l_downKeyEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -397,7 +397,7 @@ fun DownKeyEventHandlerBase__m_processI_2__pOO (this : jl, p_eventObject : jl, p
       end end end
     )
   end
-fun DownKeyEventHandlerBase__m_processEvent_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -407,7 +407,7 @@ fun DownKeyEventHandlerBase__m_processEvent_2__pOO (this : jl, p_eventObject : j
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_downKeyEventListenerInterface = ref (!l_eventListenerInterface) in
-      ignore (jm_onDownKeyEvent_1__hO (!l_downKeyEventListenerInterface, !l_eventObject));
+      ignore (jm_onDownKeyEvent_1__hO__xGameKeyEvent (!l_downKeyEventListenerInterface, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

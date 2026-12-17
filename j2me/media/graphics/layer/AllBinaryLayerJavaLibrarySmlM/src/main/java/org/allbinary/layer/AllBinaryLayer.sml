@@ -266,14 +266,14 @@ fun AllBinaryLayer__m_isVisible_0 (this : jl) : jl =
       (Layer__m_isVisible_0 (!this))
     )
   end
-fun AllBinaryLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (Layer__m_paint_1__hO (!this, !l_graphics));
+      ignore (Layer__m_paint_1__hO__xGraphics (!this, !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -282,7 +282,7 @@ fun AllBinaryLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun AllBinaryLayer__m_onChangeEvent_1__pO (this : jl, p_layerManagerEvent : jl) : jl =
+fun AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent (this : jl, p_layerManagerEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEvent = ref p_layerManagerEvent
@@ -293,7 +293,7 @@ fun AllBinaryLayer__m_onChangeEvent_1__pO (this : jl, p_layerManagerEvent : jl) 
       end
     )
   end
-fun AllBinaryLayer__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryLayer__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -392,7 +392,7 @@ fun AllBinaryLayer__m_getViewPosition_0 (this : jl) : jl =
       (AllBinaryLayer__uget_viewPosition (!this))
     )
   end
-fun AllBinaryLayer__m_setViewPosition_1__pO (this : jl, p_viewPosition : jl) : jl =
+fun AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase (this : jl, p_viewPosition : jl) : jl =
   let
     val this = ref this
     val p_viewPosition = ref p_viewPosition
@@ -468,7 +468,7 @@ fun AllBinaryLayer__m_getMultiPlayerType_0 (this : jl) : jl =
       0wxFFFFFFFFFFFFFFFF
     )
   end
-fun AllBinaryLayer__m_toStringAppend_1__pO (this : jl, p_stringBuffer : jl) : jl =
+fun AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker (this : jl, p_stringBuffer : jl) : jl =
   let
     val this = ref this
     val p_stringBuffer = ref p_stringBuffer
@@ -601,7 +601,7 @@ fun AllBinaryLayer__m_toString_0 (this : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_toStringAppend_1__hO (!this, !l_stringBuffer));
+        ignore (jm_toStringAppend_1__hO__xStringMaker (!this, !l_stringBuffer));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

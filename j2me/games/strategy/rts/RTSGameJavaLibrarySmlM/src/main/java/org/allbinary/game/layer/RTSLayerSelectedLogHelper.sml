@@ -114,7 +114,7 @@ fun RTSLayerSelectedLogHelper__s_getInstance_0 () : jl =
       (RTSLayerSelectedLogHelper__sget_instanceC ())
     )
   end
-fun RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_pathsList : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_pathsList : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -147,7 +147,7 @@ fun RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
-                  ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_pathsList)));
+                  ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xBasicArrayList (StringUtil__s_getInstance_0 (), !l_pathsList)));
                   if ((!jexc) <> 0w0) then (
                     0w0
                   ) else (
@@ -167,7 +167,7 @@ fun RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this
       end end end
     )
   end
-fun RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_nextUnvisitedPathGeographicMapCellPosition : jl, p_dx : jl, p_dy : jl, p_reason : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_nextUnvisitedPathGeographicMapCellPosition : jl, p_dx : jl, p_dy : jl, p_reason : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -194,7 +194,7 @@ fun RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this : jl, p_associatedAdvan
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_nextUnvisitedPathGeographicMapCellPosition)));
+            ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition (StringUtil__s_getInstance_0 (), !l_nextUnvisitedPathGeographicMapCellPosition)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -246,7 +246,7 @@ fun RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this : jl, p_associatedAdvan
       end end end end end end
     )
   end
-fun RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_dx : jl, p_dy : jl, p_angleInfo : jl, p_angle : jl, p_movementAngle : jl, p_evading : jl, p_targetAngle : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_dx : jl, p_dy : jl, p_angleInfo : jl, p_angle : jl, p_movementAngle : jl, p_evading : jl, p_targetAngle : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -373,7 +373,7 @@ fun RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI (this : jl, p_associatedAdv
     )) handle JRet => ();
     !jres
   end
-fun RTSLayerSelectedLogHelper__m_doneMoving_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -389,7 +389,7 @@ fun RTSLayerSelectedLogHelper__m_doneMoving_1__pO (this : jl, p_associatedAdvanc
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_closeEnough_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -405,7 +405,7 @@ fun RTSLayerSelectedLogHelper__m_closeEnough_1__pO (this : jl, p_associatedAdvan
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_movingLeft_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -421,7 +421,7 @@ fun RTSLayerSelectedLogHelper__m_movingLeft_1__pO (this : jl, p_associatedAdvanc
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_movingRight_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -437,7 +437,7 @@ fun RTSLayerSelectedLogHelper__m_movingRight_1__pO (this : jl, p_associatedAdvan
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_movingUp_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -453,7 +453,7 @@ fun RTSLayerSelectedLogHelper__m_movingUp_1__pO (this : jl, p_associatedAdvanced
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_movingDown_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -469,7 +469,7 @@ fun RTSLayerSelectedLogHelper__m_movingDown_1__pO (this : jl, p_associatedAdvanc
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -485,7 +485,7 @@ fun RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO (this : jl, p_associated
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_evade_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -501,7 +501,7 @@ fun RTSLayerSelectedLogHelper__m_evade_1__pO (this : jl, p_associatedAdvancedRTS
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_rotateLeft_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -517,7 +517,7 @@ fun RTSLayerSelectedLogHelper__m_rotateLeft_1__pO (this : jl, p_associatedAdvanc
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_rotateRight_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -533,7 +533,7 @@ fun RTSLayerSelectedLogHelper__m_rotateRight_1__pO (this : jl, p_associatedAdvan
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_handle_2__pOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_movementAngle : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_movementAngle : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -551,7 +551,7 @@ fun RTSLayerSelectedLogHelper__m_handle_2__pOO (this : jl, p_associatedAdvancedR
       end end
     )
   end
-fun RTSLayerSelectedLogHelper__m_noRotation_1__pO (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface (this : jl, p_associatedAdvancedRTSGameLayer : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -567,7 +567,7 @@ fun RTSLayerSelectedLogHelper__m_noRotation_1__pO (this : jl, p_associatedAdvanc
       end
     )
   end
-fun RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_geographicMapCellHistory : jl, p_currentGeographicMapCellPosition : jl, p_pathList : jl) : jl =
+fun RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList (this : jl, p_associatedAdvancedRTSGameLayer : jl, p_geographicMapCellHistory : jl, p_currentGeographicMapCellPosition : jl, p_pathList : jl) : jl =
   let
     val this = ref this
     val p_associatedAdvancedRTSGameLayer = ref p_associatedAdvancedRTSGameLayer
@@ -584,7 +584,7 @@ fun RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO (this : jl, p_associatedAdva
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_getName_0 (!l_associatedAdvancedRTSGameLayer)), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jm_getTotalVisited_0 (!l_geographicMapCellHistory)), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jm_toString_1__hO (!l_stringUtil, !l_currentGeographicMapCellPosition)), jr_str (" - trying to move but not on path: ")), jm_toString_1__hO (!l_stringUtil, !l_pathList))), !this, jr_str ("turnTo")));
+        ignore (jm_putF_3__hSOS (RTSLayerSelectedLogHelper__uget_logUtil (!this), jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (StringMaker__new_0 (), jm_getName_0 (!l_associatedAdvancedRTSGameLayer)), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jm_getTotalVisited_0 (!l_geographicMapCellHistory)), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jm_toString_1__hO__xGeographicMapCellPosition (!l_stringUtil, !l_currentGeographicMapCellPosition)), jr_str (" - trying to move but not on path: ")), jm_toString_1__hO__xBasicArrayList (!l_stringUtil, !l_pathList))), !this, jr_str ("turnTo")));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

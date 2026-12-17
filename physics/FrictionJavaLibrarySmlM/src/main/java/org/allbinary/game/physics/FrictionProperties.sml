@@ -66,7 +66,7 @@ fun FrictionProperties__new_0 () : jl =
       end
     )
   end
-fun FrictionProperties__m_friction_2__pOI (this : jl, p_velocityProperties : jl, p_nominator : jl) : jl =
+fun FrictionProperties__m_friction_2__pOI__xVelocityProperties_int (this : jl, p_velocityProperties : jl, p_nominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -75,7 +75,7 @@ fun FrictionProperties__m_friction_2__pOI (this : jl, p_velocityProperties : jl,
     (
       let val l_velocityProperties = ref (!p_velocityProperties) in
       let val l_nominator = ref (!p_nominator) in
-      ignore (jm_reduce_3__hOII (DragVelocityBehavior__sget_instance (), !l_velocityProperties, !l_nominator, FrictionData__s_getFrictionDenominator_0 ()));
+      ignore (jm_reduce_3__hOII__xVelocityProperties_int_int (DragVelocityBehavior__sget_instance (), !l_velocityProperties, !l_nominator, FrictionData__s_getFrictionDenominator_0 ()));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

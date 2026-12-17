@@ -69,7 +69,7 @@ fun TerrainPatrolAI__init_3 (this : jl, p_hashtable : jl, p_ownerLayerInterface 
         0w0
       ) else (
         ignore (TerrainPatrolAI__initFields (!this));
-        ignore (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO (!l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener (!this)));
+        ignore (jm_addListener_1__hO (TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer (!l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener (!this)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -135,13 +135,13 @@ fun TerrainPatrolAI__m_changeDirectionIfCliffReached_0 (this : jl) : jl =
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N71593 = ref true in
+            let val jfirst_N71651 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N71593) then (
+                  (if not (!jfirst_N71651) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N71593 := false;
+                  jfirst_N71651 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());

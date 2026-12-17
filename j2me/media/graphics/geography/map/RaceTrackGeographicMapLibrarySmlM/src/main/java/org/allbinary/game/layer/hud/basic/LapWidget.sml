@@ -94,7 +94,7 @@ fun LapWidget__new_3 (p_location : jl, p_direction : jl, p_basicColor : jl) : jl
       end
     )
   end
-fun LapWidget__m_update_1__pO (this : jl, p_lapInfo : jl) : jl =
+fun LapWidget__m_update_1__pO__xLapInfo (this : jl, p_lapInfo : jl) : jl =
   let
     val this = ref this
     val p_lapInfo = ref p_lapInfo
@@ -140,14 +140,14 @@ fun LapWidget__m_update_1__pO (this : jl, p_lapInfo : jl) : jl =
       end end
     )
   end
-fun LapWidget__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun LapWidget__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (BasicHud__m_paintString_2__hOS (!this, !l_graphics, LapWidget__uget_string (!this)));
+      ignore (BasicHud__m_paintString_2__hOS__xGraphics_String (!this, !l_graphics, LapWidget__uget_string (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

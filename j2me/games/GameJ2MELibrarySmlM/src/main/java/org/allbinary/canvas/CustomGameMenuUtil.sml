@@ -77,7 +77,7 @@ fun CustomGameMenuUtil__s_add_1__pO (p_canvas : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (if (AppletUtil__s_isAppletLoader_1__hO (!l_canvas) <> 0w0) then (
+        (if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas (!l_canvas) <> 0w0) then (
           ()
         ) else (
           (if (J2MEUtil__s_isHTML_0 () <> 0w0) then (

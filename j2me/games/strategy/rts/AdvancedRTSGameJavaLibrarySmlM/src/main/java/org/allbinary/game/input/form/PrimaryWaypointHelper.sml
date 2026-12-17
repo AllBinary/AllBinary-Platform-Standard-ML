@@ -108,7 +108,7 @@ fun PrimaryWaypointHelper__m_getWaypointLayer_0 (this : jl) : jl =
       (PrimaryWaypointHelper__uget_waypointLayer (!this))
     )
   end
-fun PrimaryWaypointHelper__m_setWaypointLayer_1__pO (this : jl, p_waypointLayer : jl) : jl =
+fun PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer (this : jl, p_waypointLayer : jl) : jl =
   let
     val this = ref this
     val p_waypointLayer = ref p_waypointLayer

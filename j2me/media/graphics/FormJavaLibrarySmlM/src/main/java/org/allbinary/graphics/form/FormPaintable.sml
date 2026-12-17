@@ -72,14 +72,14 @@ fun FormPaintable__new_1 (p_form : jl) : jl =
       end
     )
   end
-fun FormPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun FormPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paint_1__hO (FormPaintable__uget_form (!this), !l_graphics));
+      ignore (jm_paint_1__hO__xGraphics (FormPaintable__uget_form (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

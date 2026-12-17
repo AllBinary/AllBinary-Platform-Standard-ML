@@ -94,7 +94,7 @@ fun InApplicationPurchaseFactory__new_0 () : jl =
       end
     )
   end
-fun InApplicationPurchaseFactory__m_init_2__pOO (this : jl, p_anyType : jl, p_stateObject : jl) : jl =
+fun InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any (this : jl, p_anyType : jl, p_stateObject : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -107,7 +107,7 @@ fun InApplicationPurchaseFactory__m_init_2__pOO (this : jl, p_anyType : jl, p_st
       end end
     )
   end
-fun InApplicationPurchaseFactory__m_onCreate_2__pOO (this : jl, p_anyType : jl, p_stateObject : jl) : jl =
+fun InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any (this : jl, p_anyType : jl, p_stateObject : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -128,7 +128,7 @@ fun InApplicationPurchaseFactory__m_onStart_0 (this : jl) : jl =
       0w0
     )
   end
-fun InApplicationPurchaseFactory__m_onResult_3__pIIO (this : jl, p_requestCode : jl, p_resultCode : jl, p_data : jl) : jl =
+fun InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any (this : jl, p_requestCode : jl, p_resultCode : jl, p_data : jl) : jl =
   let
     val this = ref this
     val p_requestCode = ref p_requestCode
@@ -143,7 +143,7 @@ fun InApplicationPurchaseFactory__m_onResult_3__pIIO (this : jl, p_requestCode :
       end end end
     )
   end
-fun InApplicationPurchaseFactory__m_onSaveState_1__pO (this : jl, p_anyType : jl) : jl =
+fun InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny (this : jl, p_anyType : jl) : jl =
   let
     val this = ref this
     val p_anyType = ref p_anyType
@@ -170,7 +170,7 @@ fun InApplicationPurchaseFactory__m_onDestroy_0 (this : jl) : jl =
       0w0
     )
   end
-fun InApplicationPurchaseFactory__m_purchase_1__pO (this : jl, p_lockableFeature : jl) : jl =
+fun InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature (this : jl, p_lockableFeature : jl) : jl =
   let
     val this = ref this
     val p_lockableFeature = ref p_lockableFeature
@@ -181,7 +181,7 @@ fun InApplicationPurchaseFactory__m_purchase_1__pO (this : jl, p_lockableFeature
       end
     )
   end
-fun InApplicationPurchaseFactory__m_isPurchased_1__pO (this : jl, p_lockableFeature : jl) : jl =
+fun InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature (this : jl, p_lockableFeature : jl) : jl =
   let
     val this = ref this
     val p_lockableFeature = ref p_lockableFeature
@@ -192,7 +192,7 @@ fun InApplicationPurchaseFactory__m_isPurchased_1__pO (this : jl, p_lockableFeat
       end
     )
   end
-fun InApplicationPurchaseFactory__m_add_1__pO (this : jl, p_lockableFeature : jl) : jl =
+fun InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature (this : jl, p_lockableFeature : jl) : jl =
   let
     val this = ref this
     val p_lockableFeature = ref p_lockableFeature

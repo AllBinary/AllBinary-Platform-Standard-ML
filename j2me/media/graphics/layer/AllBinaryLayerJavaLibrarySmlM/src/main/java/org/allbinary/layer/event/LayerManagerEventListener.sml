@@ -65,7 +65,7 @@ fun LayerManagerEventListener__new_0 () : jl =
       end
     )
   end
-fun LayerManagerEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -76,7 +76,7 @@ fun LayerManagerEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) :
       end
     )
   end
-fun LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO (this : jl, p_layerManagerEvent : jl) : jl =
+fun LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (this : jl, p_layerManagerEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEvent = ref p_layerManagerEvent
@@ -87,7 +87,7 @@ fun LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO (this : jl, p_l
       end
     )
   end
-fun LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO (this : jl, p_layerManagerEvent : jl) : jl =
+fun LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (this : jl, p_layerManagerEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManagerEvent = ref p_layerManagerEvent

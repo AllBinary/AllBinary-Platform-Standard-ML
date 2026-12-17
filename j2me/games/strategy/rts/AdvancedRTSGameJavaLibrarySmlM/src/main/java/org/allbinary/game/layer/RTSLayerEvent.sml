@@ -112,7 +112,7 @@ fun RTSLayerEvent__m_getRtsLayer_0 (this : jl) : jl =
       (RTSLayerEvent__uget_rtsLayer (!this))
     )
   end
-fun RTSLayerEvent__m_setRtsLayer_1__pO (this : jl, p_rtsLayer : jl) : jl =
+fun RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface (this : jl, p_rtsLayer : jl) : jl =
   let
     val this = ref this
     val p_rtsLayer = ref p_rtsLayer

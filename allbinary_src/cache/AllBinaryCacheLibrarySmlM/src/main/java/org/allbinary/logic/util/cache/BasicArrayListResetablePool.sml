@@ -78,7 +78,7 @@ fun BasicArrayListResetablePool__m_clear_0 (this : jl) : jl =
       0w0
     )
   end
-fun BasicArrayListResetablePool__m_remove_1__pO (this : jl, p_key : jl) : jl =
+fun BasicArrayListResetablePool__m_remove_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key
@@ -92,7 +92,7 @@ fun BasicArrayListResetablePool__m_remove_1__pO (this : jl, p_key : jl) : jl =
         if jgt (!l_size, 0w0) then (
           (jm_removeAt_1__hI (BasicArrayListResetablePool__uget_buffers (!this), ji (((!l_size) - 0w1))))
         ) else (
-          (jm_getInstance_1__hO (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface (!this), !l_key))
+          (jm_getInstance_1__hO__xAny (BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface (!this), !l_key))
         )
       )
       end end

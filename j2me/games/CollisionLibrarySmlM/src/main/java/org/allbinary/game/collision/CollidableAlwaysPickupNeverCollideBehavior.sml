@@ -66,7 +66,7 @@ fun CollidableAlwaysPickupNeverCollideBehavior__new_0 () : jl =
       end
     )
   end
-fun CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

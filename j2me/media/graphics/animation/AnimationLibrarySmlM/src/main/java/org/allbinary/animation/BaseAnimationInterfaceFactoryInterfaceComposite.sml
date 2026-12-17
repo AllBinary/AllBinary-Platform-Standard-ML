@@ -91,7 +91,7 @@ fun BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfac
       (BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray (!this))
     )
   end
-fun BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA (this : jl, p_basicAnimationInterfaceFactoryInterfaceArray : jl) : jl =
+fun BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA (this : jl, p_basicAnimationInterfaceFactoryInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_basicAnimationInterfaceFactoryInterfaceArray = ref p_basicAnimationInterfaceFactoryInterfaceArray
@@ -103,7 +103,7 @@ fun BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfac
       end
     )
   end
-fun BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO (this : jl, p_scaleProperties : jl) : jl =
+fun BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties (this : jl, p_scaleProperties : jl) : jl =
   let
     val this = ref this
     val p_scaleProperties = ref p_scaleProperties

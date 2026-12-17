@@ -104,7 +104,7 @@ fun DrawStringUtil__s_getInstance_0 () : jl =
       (DrawStringUtil__sget_instance ())
     )
   end
-fun DrawStringUtil__m_drawCenterString_6__pOSIIII (this : jl, p_graphics : jl, p_string : jl, p_offset : jl, p_length : jl, p_x : jl, p_y : jl) : jl =
+fun DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int (this : jl, p_graphics : jl, p_string : jl, p_offset : jl, p_length : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -154,7 +154,7 @@ fun DrawStringUtil__m_drawCenterString_6__pOSIIII (this : jl, p_graphics : jl, p
     )) handle JRet => ();
     !jres
   end
-fun DrawStringUtil__m_drawCenterStrings_6__pOAIIII (this : jl, p_graphics : jl, p_stringArray : jl, p_maxWidth : jl, p_charHeight : jl, p_x : jl, p_y : jl) : jl =
+fun DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int (this : jl, p_graphics : jl, p_stringArray : jl, p_maxWidth : jl, p_charHeight : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -225,7 +225,7 @@ fun DrawStringUtil__m_drawCenterStrings_6__pOAIIII (this : jl, p_graphics : jl, 
                           l_currentLength := (!l_linePortion)
                         ) else ())
                       ) else ());
-                      ignore (jm_drawCenterString_6__hOSIIII (!this, !l_graphics, !l_string, !l_offset, !l_currentLength, !l_x, ji (((!l_y) + (ji (((ji (((!l_index) + (let val jt1 = !l_extraLines in l_extraLines := ji (jt1 + 0w1); jt1 end)))) * (!l_charHeight))))))));
+                      ignore (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int (!this, !l_graphics, !l_string, !l_offset, !l_currentLength, !l_x, ji (((!l_y) + (ji (((ji (((!l_index) + (let val jt1 = !l_extraLines in l_extraLines := ji (jt1 + 0w1); jt1 end)))) * (!l_charHeight))))))));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());

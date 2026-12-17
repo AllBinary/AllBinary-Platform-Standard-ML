@@ -109,7 +109,7 @@ fun MyFormUtil__s_getInstance_0 () : jl =
       (MyFormUtil__sget_instance ())
     )
   end
-fun MyFormUtil__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun MyFormUtil__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -137,7 +137,7 @@ fun MyFormUtil__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                let val l_width = ref (MyFontProcessor__s_defaultStringWidth_2__hOI (!l_font, !l_TOTAL_CHAR_WIDTH)) in
+                let val l_width = ref (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int (!l_font, !l_TOTAL_CHAR_WIDTH)) in
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (

@@ -151,7 +151,7 @@ fun PathFindingNodeCostInfo__m_addCostFromStart_1__pL (this : jl, p_cost : jl) :
       end
     )
   end
-fun PathFindingNodeCostInfo__m_compareTo_1__pO (this : jl, p_pathFindingNodeCostInfo : jl) : jl =
+fun PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo (this : jl, p_pathFindingNodeCostInfo : jl) : jl =
   let
     val this = ref this
     val p_pathFindingNodeCostInfo = ref p_pathFindingNodeCostInfo

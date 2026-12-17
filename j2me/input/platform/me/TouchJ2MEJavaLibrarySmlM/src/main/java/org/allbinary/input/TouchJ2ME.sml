@@ -67,7 +67,7 @@ fun TouchJ2ME__init_0 (this : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_addListenerInterface_1__hO (!l_motionGesturesHandler, GameMotionGestureListener__new_1 (MotionGestureReceiveInterfaceFactory__s_getInstance_0 ())));
+          ignore (jm_addListenerInterface_1__hO__xGameMotionGestureListener (!l_motionGesturesHandler, GameMotionGestureListener__new_1 (MotionGestureReceiveInterfaceFactory__s_getInstance_0 ())));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

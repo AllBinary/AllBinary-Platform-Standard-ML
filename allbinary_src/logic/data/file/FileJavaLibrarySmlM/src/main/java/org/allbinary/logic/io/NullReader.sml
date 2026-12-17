@@ -93,7 +93,7 @@ fun NullReader__m_read_0 (this : jl) : jl =
       0wxFFFFFFFFFFFFFFFF
     )
   end
-fun NullReader__m_read_3__pAII (this : jl, p_cbuf : jl, p_off : jl, p_len : jl) : jl =
+fun NullReader__m_read_3__pAII__xcharA_int_int (this : jl, p_cbuf : jl, p_off : jl, p_len : jl) : jl =
   let
     val this = ref this
     val p_cbuf = ref p_cbuf

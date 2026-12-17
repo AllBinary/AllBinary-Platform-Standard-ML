@@ -127,7 +127,7 @@ fun TechnologyRTSInterfaceImageItem__new_6 (p_label : jl, p_img : jl, p_layout :
       end
     )
   end
-fun TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -208,7 +208,7 @@ fun TechnologyRTSInterfaceImageItem__m_update_0 (this : jl) : jl =
       )
     )
   end
-fun TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -219,11 +219,11 @@ fun TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII (this : jl, p_graphics : 
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_process_1__hO (TechnologyRTSInterfaceImageItem__uget_myFontProcessor (!this), !l_graphics));
+      ignore (jm_process_1__hO__xGraphics (TechnologyRTSInterfaceImageItem__uget_myFontProcessor (!this), !l_graphics));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (ABCustomImageItem__m_paintXY_3__hOII (!this, !l_graphics, !l_x, !l_y));
+        ignore (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, !l_x, !l_y));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

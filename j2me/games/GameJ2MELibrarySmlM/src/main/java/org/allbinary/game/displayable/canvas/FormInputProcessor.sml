@@ -119,7 +119,7 @@ fun FormInputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode : jl, 
       let val l_deviceId = ref (!p_deviceId) in
       ((while true do (
           (
-            ignore (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_keyCode), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_deviceId)), !this, jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings (!this))));
+            ignore (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_keyCode), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_deviceId)), !this, jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings (!this))));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -131,7 +131,7 @@ fun FormInputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode : jl, 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            ignore (jm_fireEventForGameKeyEvent_1__hO (FormInputProcessor__uget_downKeyEventHandler (!this), !l_gameKeyEvent));
+            ignore (jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent (FormInputProcessor__uget_downKeyEventHandler (!this), !l_gameKeyEvent));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -157,7 +157,7 @@ fun FormInputProcessor__m_keyPressedByDevice_2__pII (this : jl, p_keyCode : jl, 
     )) handle JRet => ();
     !jres
   end
-fun FormInputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl) : jl =
+fun FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this : jl, p_canvas : jl, p_keyCode : jl, p_deviceId : jl) : jl =
   let
     val this = ref this
     val p_canvas = ref p_canvas
@@ -175,8 +175,8 @@ fun FormInputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas : jl,
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            (if (jm_isEnter_1__hO (FormInputProcessor__uget_platformKeyFactory (!this), !l_input) <> 0w0) then (
-              ignore (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_keyCode), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_deviceId)), !this, jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings (!this))));
+            (if (jm_isEnter_1__hO__xInput (FormInputProcessor__uget_platformKeyFactory (!this), !l_input) <> 0w0) then (
+              ignore (PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0 (), jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_keyCode), jgetf_SPACE (CommonSeps__s_getInstance_0 ())), jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory (!this))), !l_deviceId)), !this, jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings (!this))));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
@@ -185,15 +185,15 @@ fun FormInputProcessor__m_keyReleasedByDevice_3__pOII (this : jl, p_canvas : jl,
                 raise JBreak
               ) else ());
               let val l_gameKeyEventSourceInterface = ref (!l_canvas) in
-              let val l_gameKeyEvent = ref (jm_getInstanceForInput_2__hOO (FormInputProcessor__uget_gameKeyEventFactory (!this), !l_gameKeyEventSourceInterface, !l_gameKey)) in
+              let val l_gameKeyEvent = ref (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (FormInputProcessor__uget_gameKeyEventFactory (!this), !l_gameKeyEventSourceInterface, !l_gameKey)) in
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (FormInputProcessor__uget_upGameKeyEventHandler (!this), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (FormInputProcessor__uget_upGameKeyEventHandler (!this), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (FormInputProcessor__uget_upGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (FormInputProcessor__uget_upGameKeyEventHandler (!this), !l_deviceId), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

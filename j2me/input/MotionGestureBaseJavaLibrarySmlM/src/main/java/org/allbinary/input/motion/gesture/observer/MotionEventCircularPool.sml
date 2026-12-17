@@ -71,7 +71,7 @@ fun MotionEventCircularPool__init_1 (this : jl, p_id : jl) : jl =
         0w0
       ) else (
         ignore (MotionEventCircularPool__initFields (!this));
-        ignore (jm_initAllBinaryEventCircularPool_1__hO (MotionEventCircularPool__uget_eventPool (!this), MotionEventFactory__new_2 (MotionEventCircularPool__uget_eventPool (!this), !l_id)));
+        ignore (jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory (MotionEventCircularPool__uget_eventPool (!this), MotionEventFactory__new_2 (MotionEventCircularPool__uget_eventPool (!this), !l_id)));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -97,7 +97,7 @@ fun MotionEventCircularPool__new_1 (p_id : jl) : jl =
       end
     )
   end
-fun MotionEventCircularPool__m_getInstance_1__pO (this : jl, p_motionGestureInput : jl) : jl =
+fun MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput (this : jl, p_motionGestureInput : jl) : jl =
   let
     val this = ref this
     val p_motionGestureInput = ref p_motionGestureInput

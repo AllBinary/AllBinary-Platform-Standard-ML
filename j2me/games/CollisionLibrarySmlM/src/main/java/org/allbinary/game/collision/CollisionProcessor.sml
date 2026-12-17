@@ -51,7 +51,7 @@ fun CollisionProcessor__new_0 () : jl =
       end
     )
   end
-fun CollisionProcessor__m_isCollision_2__pOO (this : jl, p_myLayer : jl, p_myLayer2 : jl) : jl =
+fun CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (this : jl, p_myLayer : jl, p_myLayer2 : jl) : jl =
   let
     val this = ref this
     val p_myLayer = ref p_myLayer

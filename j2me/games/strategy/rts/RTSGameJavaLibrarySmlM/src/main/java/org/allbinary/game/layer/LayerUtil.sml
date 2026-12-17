@@ -114,7 +114,7 @@ fun LayerUtil__s_toString_4__pOIII (p_hashtable : jl, p_x : jl, p_y : jl, p_z : 
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_hashtable)));
+              ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xABHashtable (StringUtil__s_getInstance_0 (), !l_hashtable)));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (

@@ -97,7 +97,7 @@ fun GameMotionGestureListener__new_1 (p_signed : jl) : jl =
       end
     )
   end
-fun GameMotionGestureListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -113,14 +113,14 @@ fun GameMotionGestureListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) :
       end
     )
   end
-fun GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -129,14 +129,14 @@ fun GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO (this : jl, p_ev :
       end
     )
   end
-fun GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -145,14 +145,14 @@ fun GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO (this : jl, p_ev
       end
     )
   end
-fun GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -161,14 +161,14 @@ fun GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (this : jl, p_ev
       end
     )
   end
-fun GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -177,14 +177,14 @@ fun GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO (this : jl, p_e
       end
     )
   end
-fun GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -193,14 +193,14 @@ fun GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (th
       end
     )
   end
-fun GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -209,14 +209,14 @@ fun GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (thi
       end
     )
   end
-fun GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -225,14 +225,14 @@ fun GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (this
       end
     )
   end
-fun GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
   in
     (
       let val l_ev = ref (!p_ev) in
-      ignore (jm_onMotionGestureEvent_1__hO (!this, !l_ev));
+      ignore (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -241,7 +241,7 @@ fun GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (this 
       end
     )
   end
-fun GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
@@ -257,7 +257,7 @@ fun GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (this : jl, p
       end
     )
   end
-fun GameMotionGestureListener__m_released_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
@@ -312,7 +312,7 @@ fun GameMotionGestureListener__m_released_1__pO (this : jl, p_ev : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
@@ -323,7 +323,7 @@ fun GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO (this : jl, 
       end
     )
   end
-fun GameMotionGestureListener__m_onMotionGestureEvent_1__pO (this : jl, p_ev : jl) : jl =
+fun GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_ev : jl) : jl =
   let
     val this = ref this
     val p_ev = ref p_ev
@@ -338,18 +338,18 @@ fun GameMotionGestureListener__m_onMotionGestureEvent_1__pO (this : jl, p_ev : j
               raise JBreak
             ) else ());
             (if ((!l_motionGestureInput) = (jgetf_PRESSED (TouchMotionGestureFactory__s_getInstance_0 ()))) then (
-              ignore (jm_onPressedMotionGestureEvent_1__hO (!this, !l_ev));
+              ignore (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_ev));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
             ) else (
               (if ((!l_motionGestureInput) = (jgetf_RELEASED (TouchMotionGestureFactory__s_getInstance_0 ()))) then (
-                ignore (jm_released_1__hO (!this, !l_ev));
+                ignore (jm_released_1__hO__xMotionGestureEvent (!this, !l_ev));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
               ) else (
-                ignore (jm_add_1__hO (GameMotionGestureListener__uget_motionGestureCollection (!this), !l_motionGestureInput));
+                ignore (jm_add_1__hO__xMotionGestureInput (GameMotionGestureListener__uget_motionGestureCollection (!this), !l_motionGestureInput));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());

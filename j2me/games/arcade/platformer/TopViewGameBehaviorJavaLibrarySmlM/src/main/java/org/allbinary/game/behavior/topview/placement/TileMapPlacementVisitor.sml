@@ -65,7 +65,7 @@ fun TileMapPlacementVisitor__new_0 () : jl =
       end
     )
   end
-fun TileMapPlacementVisitor__m_visit_2__pOA (this : jl, p_lastMap : jl, p_mapData : jl) : jl =
+fun TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this : jl, p_lastMap : jl, p_mapData : jl) : jl =
   let
     val this = ref this
     val p_lastMap = ref p_lastMap

@@ -100,7 +100,7 @@ fun CaptionAnimation__m_nextFrame_0 (this : jl) : jl =
       0w0
     )
   end
-fun CaptionAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -111,11 +111,11 @@ fun CaptionAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p
       let val l_graphics = ref (!p_graphics) in
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
-      ignore (jm_paintXY_3__hOII (CaptionAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this))))));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (CaptionAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this))))));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintXY_3__hOII (CaptionAnimation__uget_overlayAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this))))) + (CaptionAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this))))) + (CaptionAnimation__uget_dy (!this))))));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (CaptionAnimation__uget_overlayAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this))))) + (CaptionAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this))))) + (CaptionAnimation__uget_dy (!this))))));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -125,7 +125,7 @@ fun CaptionAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p
       end end end
     )
   end
-fun CaptionAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -138,11 +138,11 @@ fun CaptionAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
       let val l_z = ref (!p_z) in
-      ignore (jm_paintThreedXYZ_4__hOIII (CaptionAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this)))), !l_z));
+      ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (CaptionAnimation__uget_animationInterface (!this), !l_graphics, ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this)))), ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this)))), !l_z));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintThreedXYZ_4__hOIII (CaptionAnimation__uget_overlayAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this))))) + (CaptionAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this))))) + (CaptionAnimation__uget_dy (!this)))), !l_z));
+        ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (CaptionAnimation__uget_overlayAnimationInterface (!this), !l_graphics, ji (((ji (((!l_x) + (CaptionAnimation__uget_captionDx (!this))))) + (CaptionAnimation__uget_dx (!this)))), ji (((ji (((!l_y) + (CaptionAnimation__uget_captionDy (!this))))) + (CaptionAnimation__uget_dy (!this)))), !l_z));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

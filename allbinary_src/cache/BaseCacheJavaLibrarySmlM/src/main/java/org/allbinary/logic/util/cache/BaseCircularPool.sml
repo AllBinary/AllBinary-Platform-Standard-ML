@@ -95,7 +95,7 @@ fun BaseCircularPool__m_getNextInstance_0 (this : jl) : jl =
       end
     )
   end
-fun BaseCircularPool__m_init_1__pO (this : jl, p_allBinaryObjectFactoryInterface : jl) : jl =
+fun BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface (this : jl, p_allBinaryObjectFactoryInterface : jl) : jl =
   let
     val this = ref this
     val p_allBinaryObjectFactoryInterface = ref p_allBinaryObjectFactoryInterface

@@ -94,7 +94,7 @@ fun NoMenuInputProcessor__new_0 () : jl =
       end
     )
   end
-fun NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -105,7 +105,7 @@ fun NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent 
       end
     )
   end
-fun NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -116,7 +116,7 @@ fun NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : 
       end
     )
   end
-fun NoMenuInputProcessor__m_onMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent

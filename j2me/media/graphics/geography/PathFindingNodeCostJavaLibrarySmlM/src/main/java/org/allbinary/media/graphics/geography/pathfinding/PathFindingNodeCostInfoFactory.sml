@@ -76,7 +76,7 @@ fun PathFindingNodeCostInfoFactory__new_1 (p_max : jl) : jl =
       end
     )
   end
-fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this : jl, p_geographicMapInterface : jl, p_goingToGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
+fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this : jl, p_geographicMapInterface : jl, p_goingToGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -91,7 +91,7 @@ fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this : jl, p_geographicM
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
       let val l_costFromStart = ref (!p_costFromStart) in
       let val l_costToEnd = ref (!p_costToEnd) in
-      ignore (jm_getInstance_4__hOOLL (!this, !l_goingToGeographicMapCellPosition, !l_geographicMapCellPosition, !l_costFromStart, !l_costToEnd));
+      ignore (jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long (!this, !l_goingToGeographicMapCellPosition, !l_geographicMapCellPosition, !l_costFromStart, !l_costToEnd));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -100,7 +100,7 @@ fun PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this : jl, p_geographicM
       end end end end end
     )
   end
-fun PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this : jl, p_goingToGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
+fun PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long (this : jl, p_goingToGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl, p_costFromStart : jl, p_costToEnd : jl) : jl =
   let
     val this = ref this
     val p_goingToGeographicMapCellPosition = ref p_goingToGeographicMapCellPosition
@@ -114,7 +114,7 @@ fun PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this : jl, p_goingTo
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
       let val l_costFromStart = ref (!p_costFromStart) in
       let val l_costToEnd = ref (!p_costToEnd) in
-      let val l_pathFindingNodeCostInfo = ref (jm_getInstance_2__hOO (!this, !l_goingToGeographicMapCellPosition, !l_geographicMapCellPosition)) in
+      let val l_pathFindingNodeCostInfo = ref (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (!this, !l_goingToGeographicMapCellPosition, !l_geographicMapCellPosition)) in
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -151,7 +151,7 @@ fun PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this : jl, p_goingTo
     )) handle JRet => ();
     !jres
   end
-fun PathFindingNodeCostInfoFactory__m_getInstance_2__pOO (this : jl, p_goingToFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
+fun PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_goingToFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_goingToFromGeographicMapCellPosition = ref p_goingToFromGeographicMapCellPosition
@@ -164,7 +164,7 @@ fun PathFindingNodeCostInfoFactory__m_getInstance_2__pOO (this : jl, p_goingToFr
       end end
     )
   end
-fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
+fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_geographicMapInterface : jl, p_comingFromGeographicMapCellPosition : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -175,7 +175,7 @@ fun PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this : jl, p_geograp
       let val l_geographicMapInterface = ref (!p_geographicMapInterface) in
       let val l_comingFromGeographicMapCellPosition = ref (!p_comingFromGeographicMapCellPosition) in
       let val l_geographicMapCellPosition = ref (!p_geographicMapCellPosition) in
-      (jgetf_totalCostP (jm_getInstance_2__hOO (!this, !l_comingFromGeographicMapCellPosition, !l_geographicMapCellPosition)))
+      (jgetf_totalCostP (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (!this, !l_comingFromGeographicMapCellPosition, !l_geographicMapCellPosition)))
       end end end
     )
   end

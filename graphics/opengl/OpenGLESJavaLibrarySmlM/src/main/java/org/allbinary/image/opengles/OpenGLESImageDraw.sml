@@ -93,7 +93,7 @@ fun OpenGLESImageDraw__s_getInstance_0 () : jl =
       (OpenGLESImageDraw__sget_instance ())
     )
   end
-fun OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII (this : jl, p_gl : jl, p_viewHeight : jl, p_x_src : jl, p_y_src : jl, p_width : jl, p_height : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this : jl, p_gl : jl, p_viewHeight : jl, p_x_src : jl, p_y_src : jl, p_width : jl, p_height : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -120,7 +120,7 @@ fun OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII (this : jl, p_gl : jl, p_viewH
       end end end end end end end end end
     )
   end
-fun OpenGLESImageDraw__m_draw_4__pOIII (this : jl, p_gl : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int (this : jl, p_gl : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl

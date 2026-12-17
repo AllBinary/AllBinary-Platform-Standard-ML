@@ -116,7 +116,7 @@ fun PressStartMenuPaintable__new_0 () : jl =
       end
     )
   end
-fun PressStartMenuPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -131,7 +131,7 @@ fun PressStartMenuPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : 
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (PressStartMenuPaintable__uset_line (!this, ji (((ji ((0w4 * (MyFontProcessor__s_defaultCharWidth_1__hO (!l_font))))) + (jishr (jm_getHeight_0 (!l_font), 0w1))))));
+          ignore (PressStartMenuPaintable__uset_line (!this, ji (((ji ((0w4 * (MyFontProcessor__s_defaultCharWidth_1__hO__xFont (!l_font))))) + (jishr (jm_getHeight_0 (!l_font), 0w1))))));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -147,7 +147,7 @@ fun PressStartMenuPaintable__m_updateMeasurement_1__pO (this : jl, p_graphics : 
       end end
     )
   end
-fun PressStartMenuPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PressStartMenuPaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -169,7 +169,7 @@ fun PressStartMenuPaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
         ))
       ) else ());
       (if (jm_isFlash_0 (!this) <> 0w0) then (
-        ignore (jm_process_1__hO (PressStartMenuPaintable__uget_myFontProcessor (!this), !l_graphics));
+        ignore (jm_process_1__hO__xGraphics (PressStartMenuPaintable__uget_myFontProcessor (!this), !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());

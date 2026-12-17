@@ -129,14 +129,14 @@ fun HealthIncludingLifeBar__m_onHealthChange_0 (this : jl) : jl =
       )
     )
   end
-fun HealthIncludingLifeBar__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun HealthIncludingLifeBar__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paintXY_3__hOII (HealthIncludingLifeBar__uget_animationInterface (!this), !l_graphics, 0w0, 0w0));
+      ignore (jm_paintXY_3__hOII__xGraphics_int_int (HealthIncludingLifeBar__uget_animationInterface (!this), !l_graphics, 0w0, 0w0));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -145,14 +145,14 @@ fun HealthIncludingLifeBar__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun HealthIncludingLifeBar__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
   in
     (
       let val l_graphics = ref (!p_graphics) in
-      ignore (jm_paintThreedXYZ_4__hOIII (HealthIncludingLifeBar__uget_animationInterface (!this), !l_graphics, 0w0, 0w0, 0w0));
+      ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (HealthIncludingLifeBar__uget_animationInterface (!this), !l_graphics, 0w0, 0w0, 0w0));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

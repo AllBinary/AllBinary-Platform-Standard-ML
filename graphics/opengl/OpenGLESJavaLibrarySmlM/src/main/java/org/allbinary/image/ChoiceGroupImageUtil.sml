@@ -119,13 +119,13 @@ fun ChoiceGroupImageUtil__m_init_0 (this : jl) : jl =
               let val l_size = ref (jr_alen (!l_imageArray)) in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N71876 = ref true in
+                let val jfirst_N71903 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N71876) then (
+                      (if not (!jfirst_N71903) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N71876 := false;
+                      jfirst_N71903 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -140,7 +140,7 @@ fun ChoiceGroupImageUtil__m_init_0 (this : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ());
-              ignore (jm_init_1__hA (!l_choiceGroupFactory, !l_imageArray));
+              ignore (jm_init_1__hA__xImageA (!l_choiceGroupFactory, !l_imageArray));
               (if ((!jexc) <> 0w0) then (
                 (jres := 0w0; raise JRet)
               ) else ())
@@ -156,7 +156,7 @@ fun ChoiceGroupImageUtil__m_init_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_gl : jl) : jl =
+fun ChoiceGroupImageUtil__m_update_1__pO__xGL (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -184,13 +184,13 @@ fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_gl : jl) : jl =
               let val l_size = ref (jr_alen (!l_imageArray)) in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N72379 = ref true in
+                let val jfirst_N72406 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N72379) then (
+                      (if not (!jfirst_N72406) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N72379 := false;
+                      jfirst_N72406 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -207,7 +207,7 @@ fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_gl : jl) : jl =
               ) else ())
               end end
             ) else ());
-            ignore (jm_init_1__hA (!l_choiceGroupFactory, !l_imageArray));
+            ignore (jm_init_1__hA__xImageA (!l_choiceGroupFactory, !l_imageArray));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -222,7 +222,7 @@ fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_gl : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_graphics : jl) : jl =
+fun ChoiceGroupImageUtil__m_update_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -250,13 +250,13 @@ fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_graphics : jl) : jl =
               let val l_size = ref (jr_alen (!l_imageArray)) in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N72885 = ref true in
+                let val jfirst_N72912 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N72885) then (
+                      (if not (!jfirst_N72912) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N72885 := false;
+                      jfirst_N72912 := false;
                       (if not (jlt (!l_index, !l_size)) then (
                         raise JBreak
                       ) else ());
@@ -273,7 +273,7 @@ fun ChoiceGroupImageUtil__m_update_1__pO (this : jl, p_graphics : jl) : jl =
               ) else ())
               end end
             ) else ());
-            ignore (jm_init_1__hA (!l_choiceGroupFactory, !l_imageArray));
+            ignore (jm_init_1__hA__xImageA (!l_choiceGroupFactory, !l_imageArray));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

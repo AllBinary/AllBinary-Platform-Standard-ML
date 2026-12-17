@@ -103,7 +103,7 @@ fun PlayerGameInputGameLayer__m_initInputProcessors_0 (this : jl) : jl =
       0w0
     )
   end
-fun PlayerGameInputGameLayer__m_processInput_1__pO (this : jl, p_myManager : jl) : jl =
+fun PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (this : jl, p_myManager : jl) : jl =
   let
     val this = ref this
     val p_myManager = ref p_myManager
@@ -114,7 +114,7 @@ fun PlayerGameInputGameLayer__m_processInput_1__pO (this : jl, p_myManager : jl)
       end
     )
   end
-fun PlayerGameInputGameLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun PlayerGameInputGameLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

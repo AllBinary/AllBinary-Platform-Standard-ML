@@ -73,7 +73,7 @@ fun BaseDropCellPositionGenerator__m_getName_0 (this : jl) : jl =
       (jr_classNameOf (!this))
     )
   end
-fun BaseDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryGameLayerManager : jl, p_geographicMapInterface : jl) : jl =
+fun BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this : jl, p_allBinaryGameLayerManager : jl, p_geographicMapInterface : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -86,7 +86,7 @@ fun BaseDropCellPositionGenerator__m_update_2__pOO (this : jl, p_allBinaryGameLa
       end end
     )
   end
-fun BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -97,7 +97,7 @@ fun BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this : jl, p_geograp
       end
     )
   end
-fun BaseDropCellPositionGenerator__m_processTick_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager

@@ -100,7 +100,7 @@ fun BasicTerrainInfo__m_getAngle_0 (this : jl) : jl =
       (BasicTerrainInfo__uget_angle (!this))
     )
   end
-fun BasicTerrainInfo__m_setAngle_1__pO (this : jl, p_angle : jl) : jl =
+fun BasicTerrainInfo__m_setAngle_1__pO__xAngle (this : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_angle = ref p_angle

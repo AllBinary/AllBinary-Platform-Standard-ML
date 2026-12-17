@@ -110,7 +110,7 @@ fun VectorRotationGenerator__new_0 () : jl =
       end
     )
   end
-fun VectorRotationGenerator__m_getInstance_1__pO (this : jl, p_vectorRotationInfo : jl) : jl =
+fun VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo (this : jl, p_vectorRotationInfo : jl) : jl =
   let
     val this = ref this
     val p_vectorRotationInfo = ref p_vectorRotationInfo
@@ -121,7 +121,7 @@ fun VectorRotationGenerator__m_getInstance_1__pO (this : jl, p_vectorRotationInf
       end
     )
   end
-fun VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this : jl, p_width : jl, p_height : jl, p_points : jl, p_frames : jl) : jl =
+fun VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int (this : jl, p_width : jl, p_height : jl, p_points : jl, p_frames : jl) : jl =
   let
     val this = ref this
     val p_width = ref p_width
@@ -188,7 +188,7 @@ fun VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this : jl, p_width : 
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_newPoints = ref (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (VectorRotationGenerator__uget_vectorAnimationUtil (!this), !l_pointsBasicArrayList, jm_size_0 (!l_pointBasicArrayList))) in
+            let val l_newPoints = ref (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (VectorRotationGenerator__uget_vectorAnimationUtil (!this), !l_pointsBasicArrayList, jm_size_0 (!l_pointBasicArrayList))) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -222,7 +222,7 @@ fun VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this : jl, p_width : 
     )) handle JRet => ();
     !jres
   end
-fun VectorRotationGenerator__m_getListAtAngle_4__pIIOO (this : jl, p_width : jl, p_height : jl, p_pointBasicArrayList : jl, p_angle : jl) : jl =
+fun VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle (this : jl, p_width : jl, p_height : jl, p_pointBasicArrayList : jl, p_angle : jl) : jl =
   let
     val this = ref this
     val p_width = ref p_width
@@ -247,7 +247,7 @@ fun VectorRotationGenerator__m_getListAtAngle_4__pIIOO (this : jl, p_width : jl,
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_rotateToAngle_1__hO (!l_graphicsPipe, !l_angle));
+            ignore (jm_rotateToAngle_1__hO__xAngle (!l_graphicsPipe, !l_angle));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (

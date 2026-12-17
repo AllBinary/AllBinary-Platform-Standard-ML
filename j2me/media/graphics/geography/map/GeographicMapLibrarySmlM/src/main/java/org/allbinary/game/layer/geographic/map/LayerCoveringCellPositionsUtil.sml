@@ -99,7 +99,7 @@ fun LayerCoveringCellPositionsUtil__s_getInstance_0 () : jl =
       (LayerCoveringCellPositionsUtil__sget_instance ())
     )
   end
-fun LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (this : jl, p_geographicMapInterface : jl, p_layerInterface : jl, p_x : jl, p_y : jl, p_reusableList : jl) : jl =
+fun LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_layerInterface : jl, p_x : jl, p_y : jl, p_reusableList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -118,12 +118,12 @@ fun LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (this : jl, p_geographi
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_getAll_4__hOOOO (!this, !l_geographicMapInterface, !l_topLeftGeographicMapCellPosition, !l_layerInterface, !l_reusableList))
+        (jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList (!this, !l_geographicMapInterface, !l_topLeftGeographicMapCellPosition, !l_layerInterface, !l_reusableList))
       )
       end end end end end end
     )
   end
-fun LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (this : jl, p_geographicMapInterface : jl, p_topLeftGeographicMapCellPosition : jl, p_layerInterface : jl, p_reusableList : jl) : jl =
+fun LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList (this : jl, p_geographicMapInterface : jl, p_topLeftGeographicMapCellPosition : jl, p_layerInterface : jl, p_reusableList : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterface = ref p_geographicMapInterface
@@ -154,7 +154,7 @@ fun LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (this : jl, p_geographicMa
             (if ((!l_rows) = 0w0) then (
               l_rows := 0w1
             ) else ());
-            (jm_getAll_5__hOOIIO (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil (!this), !l_geographicMapInterface, !l_topLeftGeographicMapCellPosition, !l_columns, !l_rows, !l_reusableList))
+            (jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (LayerCoveringCellPositionsUtil__uget_cellPositionsUtil (!this), !l_geographicMapInterface, !l_topLeftGeographicMapCellPosition, !l_columns, !l_rows, !l_reusableList))
           )
           end
         )

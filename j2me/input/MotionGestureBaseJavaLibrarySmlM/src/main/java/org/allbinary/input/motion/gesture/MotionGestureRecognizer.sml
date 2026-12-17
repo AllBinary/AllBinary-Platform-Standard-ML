@@ -154,7 +154,7 @@ fun MotionGestureRecognizer__new_1 (p_id : jl) : jl =
       end
     )
   end
-fun MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
+fun MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
   let
     val this = ref this
     val p_current = ref p_current
@@ -175,11 +175,11 @@ fun MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this : jl, p_c
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCurrentPoint_1__hO (!l_event, !l_current));
+          ignore (jm_setCurrentPoint_1__hO__xGPoint (!l_event, !l_current));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler (!this), !l_event));
+            ignore (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler (!this), !l_event));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -191,7 +191,7 @@ fun MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this : jl, p_c
       end end end end
     )
   end
-fun MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
+fun MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
   let
     val this = ref this
     val p_current = ref p_current
@@ -210,11 +210,11 @@ fun MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this : jl, p_
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCurrentPoint_1__hO (!l_event, !l_current));
+          ignore (jm_setCurrentPoint_1__hO__xGPoint (!l_event, !l_current));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler (!this), !l_event));
+            ignore (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler (!this), !l_event));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -226,7 +226,7 @@ fun MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this : jl, p_
       end end end end
     )
   end
-fun MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this : jl, p_current : jl, p_deviceId : jl, p_buttonMask : jl) : jl =
+fun MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int (this : jl, p_current : jl, p_deviceId : jl, p_buttonMask : jl) : jl =
   let
     val this = ref this
     val p_current = ref p_current
@@ -247,7 +247,7 @@ fun MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this : jl, p_c
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setP2_1__hO (MotionGestureRecognizer__uget_line (!this), !l_current));
+          ignore (jm_setP2_1__hO__xGPoint (MotionGestureRecognizer__uget_line (!this), !l_current));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -319,7 +319,7 @@ fun MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this : jl, p_c
                         ));
                         ignore (MotionGestureRecognizer__uset_previous (!this, !l_current));
                         ignore (MotionGestureRecognizer__uset_intermediate (!this, !l_current));
-                        let val l_event = ref (jm_getInstance_1__hO (MotionGestureRecognizer__uget_motionEventCircularPool (!this), !l_newMotionGesture)) in
+                        let val l_event = ref (jm_getInstance_1__hO__xMotionGestureInput (MotionGestureRecognizer__uget_motionEventCircularPool (!this), !l_newMotionGesture)) in
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
@@ -327,11 +327,11 @@ fun MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this : jl, p_c
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
-                            ignore (jm_setCurrentPoint_1__hO (!l_event, !l_current));
+                            ignore (jm_setCurrentPoint_1__hO__xGPoint (!l_event, !l_current));
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (
-                              ignore (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_motionGesturesHandler (!this), !l_event));
+                              ignore (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_motionGesturesHandler (!this), !l_event));
                               if ((!jexc) <> 0w0) then (
                                 0w0
                               ) else (
@@ -359,7 +359,7 @@ fun MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this : jl, p_c
     )) handle JRet => ();
     !jres
   end
-fun MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
+fun MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
   let
     val this = ref this
     val p_current = ref p_current
@@ -378,11 +378,11 @@ fun MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this : jl, p_cur
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_setCurrentPoint_1__hO (!l_event, !l_current));
+          ignore (jm_setCurrentPoint_1__hO__xGPoint (!l_event, !l_current));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_movedMotionGesturesHandler (!this), !l_event));
+            ignore (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_movedMotionGesturesHandler (!this), !l_event));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -394,7 +394,7 @@ fun MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this : jl, p_cur
       end end end end
     )
   end
-fun MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
+fun MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int (this : jl, p_current : jl, p_deviceId : jl, p_button : jl) : jl =
   let
     val this = ref this
     val p_current = ref p_current
@@ -417,7 +417,7 @@ fun MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this : jl, p_
             l_newMotionGesture := (jgetf_SCROLL_DOWN (!l_touchMotionGestureFactory))
           ) else ())
         ));
-        let val l_event = ref (jm_getInstance_1__hO (MotionGestureRecognizer__uget_motionEventCircularPool (!this), !l_newMotionGesture)) in
+        let val l_event = ref (jm_getInstance_1__hO__xMotionGestureInput (MotionGestureRecognizer__uget_motionEventCircularPool (!this), !l_newMotionGesture)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -425,11 +425,11 @@ fun MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this : jl, p_
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_setCurrentPoint_1__hO (!l_event, !l_current));
+            ignore (jm_setCurrentPoint_1__hO__xGPoint (!l_event, !l_current));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
-              ignore (jm_fireEvent_1__hO (MotionGestureRecognizer__uget_scrolledMotionGesturesHandler (!this), !l_event));
+              ignore (jm_fireEvent_1__hO__xMotionGestureEvent (MotionGestureRecognizer__uget_scrolledMotionGesturesHandler (!this), !l_event));
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (

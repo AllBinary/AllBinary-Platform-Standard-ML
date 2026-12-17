@@ -110,7 +110,7 @@ fun SystemHardwareFactory__new_0 () : jl =
       end
     )
   end
-fun SystemHardwareFactory__m_getInstance_1__pO (this : jl, p_operatingSystemInterface : jl) : jl =
+fun SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem (this : jl, p_operatingSystemInterface : jl) : jl =
   let
     val this = ref this
     val p_operatingSystemInterface = ref p_operatingSystemInterface
@@ -121,7 +121,7 @@ fun SystemHardwareFactory__m_getInstance_1__pO (this : jl, p_operatingSystemInte
       ((while true do (
           (
             (if ((SystemHardwareFactory__uget_hardwareInterface (!this)) = (NoHardware__s_getInstance_0 ())) then (
-              ignore (SystemHardwareFactory__uset_hardwareInterface (!this, jm_getInstance_1__hO (HardwareFactory__s_getInstance_0 (), !l_operatingSystemInterface)));
+              ignore (SystemHardwareFactory__uset_hardwareInterface (!this, jm_getInstance_1__hO__xGenericOperatingSystem (HardwareFactory__s_getInstance_0 (), !l_operatingSystemInterface)));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())

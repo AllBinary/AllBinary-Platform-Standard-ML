@@ -95,7 +95,7 @@ fun Waypoint__new_2 (p_ownerLayer : jl, p_sound : jl) : jl =
       end
     )
   end
-fun Waypoint__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLayerManager : jl) : jl =
+fun Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this : jl, p_allBinaryGameLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameLayerManager = ref p_allBinaryGameLayerManager
@@ -103,7 +103,7 @@ fun Waypoint__m_setAllBinaryGameLayerManager_1__pO (this : jl, p_allBinaryGameLa
   in
     (jres := (
       let val l_allBinaryGameLayerManager = ref (!p_allBinaryGameLayerManager) in
-      ignore (WaypointBase__m_setAllBinaryGameLayerManager_1__hO (!this, !l_allBinaryGameLayerManager));
+      ignore (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (!this, !l_allBinaryGameLayerManager));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -154,19 +154,19 @@ fun Waypoint__m_releaseCachedPaths_0 (this : jl) : jl =
     (
       (
         let val l_columnIndex = ref (jr_alen (Waypoint__uget_paths (!this))) in
-        let val jfirst_N80662 = ref true in
+        let val jfirst_N80677 = ref true in
         ((while true do (
             (
-              jfirst_N80662 := false;
+              jfirst_N80677 := false;
               (if not (jge ((let val jt1 = ji (!l_columnIndex - 0w1) in l_columnIndex := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
               (
                 let val l_rowIndex = ref (jr_alen (Waypoint__uget_paths (!this))) in
-                let val jfirst_N80670 = ref true in
+                let val jfirst_N80685 = ref true in
                 ((while true do (
                     (
-                      jfirst_N80670 := false;
+                      jfirst_N80685 := false;
                       (if not (jge ((let val jt2 = ji (!l_rowIndex - 0w1) in l_rowIndex := jt2; jt2 end), 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -175,7 +175,7 @@ fun Waypoint__m_releaseCachedPaths_0 (this : jl) : jl =
                         raise JBreak
                       ) else ());
                       (if ((!l_pathsList) <> (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil (!this)))) then (
-                        ignore (jm_release_1__hO (BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 (), !l_pathsList));
+                        ignore (jm_release_1__hO__xBasicArrayList (BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 (), !l_pathsList));
                         (if ((!jexc) <> 0w0) then (
                           raise JBreak
                         ) else ())
@@ -199,7 +199,7 @@ fun Waypoint__m_releaseCachedPaths_0 (this : jl) : jl =
       )
     )
   end
-fun Waypoint__m_getPathsListFromCacheOnly_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -210,7 +210,7 @@ fun Waypoint__m_getPathsListFromCacheOnly_1__pO (this : jl, p_geographicMapCellP
       end
     )
   end
-fun Waypoint__m_getPathsListRunnable_1__pO (this : jl, p_geographicMapCellPosition : jl) : jl =
+fun Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this : jl, p_geographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_geographicMapCellPosition = ref p_geographicMapCellPosition
@@ -223,7 +223,7 @@ fun Waypoint__m_getPathsListRunnable_1__pO (this : jl, p_geographicMapCellPositi
         0w0
       ) else (
         (if ((!l_pathsList) = (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil (!this)))) then (
-          l_pathsList := (jm_createPaths_1__hO (!this, !l_geographicMapCellPosition));
+          l_pathsList := (jm_createPaths_1__hO__xGeographicMapCellPosition (!this, !l_geographicMapCellPosition));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
@@ -238,7 +238,7 @@ fun Waypoint__m_getPathsListRunnable_1__pO (this : jl, p_geographicMapCellPositi
     )) handle JRet => ();
     !jres
   end
-fun Waypoint__m_getEndGeographicMapCellPosition_1__pO (this : jl, p_startGeographicMapCellPosition : jl) : jl =
+fun Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this : jl, p_startGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_startGeographicMapCellPosition = ref p_startGeographicMapCellPosition
@@ -253,13 +253,13 @@ fun Waypoint__m_getEndGeographicMapCellPosition_1__pO (this : jl, p_startGeograp
         (if ((!l_startGeographicMapCellPosition) = (!l_endGeographicMapCellPosition)) then (
           (
             let val l_index = ref (ji (((jm_size_0 (Waypoint__uget_endList (!this))) - 0w1))) in
-            let val jfirst_N81540 = ref true in
+            let val jfirst_N81555 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N81540) then (
+                  (if not (!jfirst_N81555) then (
                     l_index := (ji (((!l_index) - 0w1)))
                   ) else ());
-                  jfirst_N81540 := false;
+                  jfirst_N81555 := false;
                   (if not (jge (!l_index, 0w0)) then (
                     raise JBreak
                   ) else ());
@@ -284,7 +284,7 @@ fun Waypoint__m_getEndGeographicMapCellPosition_1__pO (this : jl, p_startGeograp
     )) handle JRet => ();
     !jres
   end
-fun Waypoint__m_createPaths_1__pO (this : jl, p_startGeographicMapCellPosition : jl) : jl =
+fun Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition (this : jl, p_startGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_startGeographicMapCellPosition = ref p_startGeographicMapCellPosition
@@ -295,7 +295,7 @@ fun Waypoint__m_createPaths_1__pO (this : jl, p_startGeographicMapCellPosition :
       if ((jm_size_0 (Waypoint__uget_endList (!this))) = 0w0) then (
         (jm_getImmutableInstance_0 (Waypoint__uget_basicArrayListUtil (!this)))
       ) else (
-        let val l_endGeographicMapCellPosition = ref (jm_getEndGeographicMapCellPosition_1__hO (!this, !l_startGeographicMapCellPosition)) in
+        let val l_endGeographicMapCellPosition = ref (jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition (!this, !l_startGeographicMapCellPosition)) in
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -342,11 +342,11 @@ fun Waypoint__m_createPaths_1__pO (this : jl, p_startGeographicMapCellPosition :
                         if ((!jexc) <> 0w0) then (
                           0w0
                         ) else (
-                          let val l_pathFindingInfo = ref (jm_getInstancePathFindingInfo_2__hOA (PathFindingInfoFactory__s_getInstance_0 (), !l_raceTrackGeographicMap, !l_customMapArray)) in
+                          let val l_pathFindingInfo = ref (jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA (PathFindingInfoFactory__s_getInstance_0 (), !l_raceTrackGeographicMap, !l_customMapArray)) in
                           if ((!jexc) <> 0w0) then (
                             0w0
                           ) else (
-                            let val l_list = ref (jm_getInstanceNoCache_3__hOOI (PathGenerator__s_getInstance_0 (), !l_geographicMapInterface, !l_pathFindingInfo, 0w2)) in
+                            let val l_list = ref (jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int (PathGenerator__s_getInstance_0 (), !l_geographicMapInterface, !l_pathFindingInfo, 0w2)) in
                             if ((!jexc) <> 0w0) then (
                               0w0
                             ) else (
@@ -380,7 +380,7 @@ fun Waypoint__m_createPaths_1__pO (this : jl, p_startGeographicMapCellPosition :
     )) handle JRet => ();
     !jres
   end
-fun Waypoint__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun Waypoint__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -396,7 +396,7 @@ fun Waypoint__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun Waypoint__m_onBuildingEvent_1__pO (this : jl, p_event : jl) : jl =
+fun Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -419,19 +419,19 @@ fun Waypoint__m_clearPaths_0 (this : jl) : jl =
     (
       (
         let val l_columnIndex = ref (jr_alen (Waypoint__uget_paths (!this))) in
-        let val jfirst_N83161 = ref true in
+        let val jfirst_N83176 = ref true in
         ((while true do (
             (
-              jfirst_N83161 := false;
+              jfirst_N83176 := false;
               (if not (jge ((let val jt1 = ji (!l_columnIndex - 0w1) in l_columnIndex := jt1; jt1 end), 0w0)) then (
                 raise JBreak
               ) else ());
               (
                 let val l_rowIndex = ref (jr_alen (Waypoint__uget_paths (!this))) in
-                let val jfirst_N83169 = ref true in
+                let val jfirst_N83184 = ref true in
                 ((while true do (
                     (
-                      jfirst_N83169 := false;
+                      jfirst_N83184 := false;
                       (if not (jge ((let val jt2 = ji (!l_rowIndex - 0w1) in l_rowIndex := jt2; jt2 end), 0w0)) then (
                         raise JBreak
                       ) else ());
@@ -475,7 +475,7 @@ fun Waypoint__m_reset_0 (this : jl) : jl =
       )
     )
   end
-fun Waypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
+fun Waypoint__m_visit_1__pO__xPathFindingLayerInterface (this : jl, p_unitLayer : jl) : jl =
   let
     val this = ref this
     val p_unitLayer = ref p_unitLayer
@@ -502,7 +502,7 @@ fun Waypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
                     raise JBreak
                   ) else ());
                   (if (jm_isDestroyed_0 (!l_rtsLayer) <> 0w0) then (
-                    ignore (jm_remove_1__hO (jm_getConnectedWaypointList_0 (!this), !l_rtsLayer));
+                    ignore (jm_remove_1__hO__xCollidableDestroyableDamageableLayer (jm_getConnectedWaypointList_0 (!this), !l_rtsLayer));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -511,7 +511,7 @@ fun Waypoint__m_visit_1__pO (this : jl, p_unitLayer : jl) : jl =
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_insertWaypoint_2__hIO (!l_unitWaypointBehavior, 0w0, !l_rtsLayer));
+                    ignore (jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer (!l_unitWaypointBehavior, 0w0, !l_rtsLayer));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());

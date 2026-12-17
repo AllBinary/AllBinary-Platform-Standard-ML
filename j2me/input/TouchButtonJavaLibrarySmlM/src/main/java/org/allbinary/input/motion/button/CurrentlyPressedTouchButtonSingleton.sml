@@ -119,14 +119,14 @@ fun CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI (this : jl, p_index :
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingleton__m_remove_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      (jm_remove_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list (!this), !l_touchButtonInput))
+      (jm_remove_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list (!this), !l_touchButtonInput))
       end
     )
   end
@@ -141,25 +141,25 @@ fun CurrentlyPressedTouchButtonSingleton__m_get_1__pI (this : jl, p_index : jl) 
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingleton__m_contains_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      (jm_contains_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list (!this), !l_touchButtonInput))
+      (jm_contains_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list (!this), !l_touchButtonInput))
       end
     )
   end
-fun CurrentlyPressedTouchButtonSingleton__m_add_1__pO (this : jl, p_touchButtonInput : jl) : jl =
+fun CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput (this : jl, p_touchButtonInput : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
   in
     (
       let val l_touchButtonInput = ref (!p_touchButtonInput) in
-      ignore (jm_add_1__hO (CurrentlyPressedTouchButtonSingleton__uget_list (!this), !l_touchButtonInput));
+      ignore (jm_add_1__hO__xTouchButtonInput (CurrentlyPressedTouchButtonSingleton__uget_list (!this), !l_touchButtonInput));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

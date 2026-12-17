@@ -76,7 +76,7 @@ fun ComboSequenceAI__new_3 (p_artificialIntelligenceInterface : jl, p_ownerLayer
       end
     )
   end
-fun ComboSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -90,13 +90,13 @@ fun ComboSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl)
         let val l_size = ref (jr_alen (!l_artificialIntelligenceInterfaceArray)) in
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N70244 = ref true in
+          let val jfirst_N70259 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N70244) then (
+                (if not (!jfirst_N70259) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N70244 := false;
+                jfirst_N70259 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());
@@ -104,7 +104,7 @@ fun ComboSequenceAI__m_processAI_1__pO (this : jl, p_allBinaryLayerManager : jl)
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (SequenceAI__m_processAI_1__hO (!this, !l_allBinaryLayerManager));
+                ignore (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager (!this, !l_allBinaryLayerManager));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())

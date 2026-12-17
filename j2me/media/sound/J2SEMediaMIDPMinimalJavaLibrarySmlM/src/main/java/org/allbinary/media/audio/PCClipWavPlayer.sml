@@ -66,11 +66,11 @@ fun PCClipWavPlayer__init_1 (this : jl, p_inputStream : jl) : jl =
           ) else (
             ((while true do (
                 (
-                  l_audioInputStream := (AudioSystem__s_getAudioInputStream_1__hO (!l_inputStream));
+                  l_audioInputStream := (AudioSystem__s_getAudioInputStream_1__hO__xInputStream (!l_inputStream));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  l_clip := (jm_create_1__hO (!this, !l_audioInputStream));
+                  l_clip := (jm_create_1__hO__xAudioInputStream (!this, !l_audioInputStream));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
@@ -133,7 +133,7 @@ fun PCClipWavPlayer__m_close_0 (this : jl) : jl =
     val this = ref this
   in
     (
-      ignore (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0 (), PCClipWavPlayer_1__new_1 (!this)));
+      ignore (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0 (), PCClipWavPlayer_1__new_1 (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -177,7 +177,7 @@ fun PCClipWavPlayer__m_start_0 (this : jl) : jl =
     val this = ref this
   in
     (
-      ignore (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0 (), PCClipWavPlayer_2__new_1 (!this)));
+      ignore (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0 (), PCClipWavPlayer_2__new_1 (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -213,7 +213,7 @@ fun PCClipWavPlayer__m_start2_0 (this : jl) : jl =
       )
     )
   end
-fun PCClipWavPlayer__m_create_1__pO (this : jl, p_audioInputStream : jl) : jl =
+fun PCClipWavPlayer__m_create_1__pO__xAudioInputStream (this : jl, p_audioInputStream : jl) : jl =
   let
     val this = ref this
     val p_audioInputStream = ref p_audioInputStream
@@ -228,7 +228,7 @@ fun PCClipWavPlayer__m_create_1__pO (this : jl, p_audioInputStream : jl) : jl =
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_open_1__hO (!l_clip, !l_audioInputStream));
+          ignore (jm_open_1__hO__xAudioInputStream (!l_clip, !l_audioInputStream));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
@@ -244,7 +244,7 @@ fun PCClipWavPlayer__m_stop_0 (this : jl) : jl =
     val this = ref this
   in
     (
-      ignore (jm_runTask_1__hO (MusicThreadPool__s_getInstance_0 (), PCClipWavPlayer_3__new_1 (!this)));
+      ignore (jm_runTask_1__hO__xARunnable (MusicThreadPool__s_getInstance_0 (), PCClipWavPlayer_3__new_1 (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -358,7 +358,7 @@ fun PCClipWavPlayer__m_getDuration_0 (this : jl) : jl =
       (jldiv (jm_getMicrosecondLength_0 (PCClipWavPlayer__uget_clip (!this)), 0w1000))
     )
   end
-fun PCClipWavPlayer__m_update_1__pO (this : jl, p_event : jl) : jl =
+fun PCClipWavPlayer__m_update_1__pO__xLineEvent (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -373,13 +373,13 @@ fun PCClipWavPlayer__m_update_1__pO (this : jl, p_event : jl) : jl =
         ) else ());
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N85687 = ref true in
+          let val jfirst_N85747 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N85687) then (
+                (if not (!jfirst_N85747) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N85687 := false;
+                jfirst_N85747 := false;
                 (if not (jlt (!l_index, !l_size)) then (
                   raise JBreak
                 ) else ());

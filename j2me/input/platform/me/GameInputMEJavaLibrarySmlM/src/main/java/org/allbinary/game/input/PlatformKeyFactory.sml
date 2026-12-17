@@ -112,91 +112,91 @@ fun PlatformKeyFactory__m_getString_1__pI (this : jl, p_keyCode : jl) : jl =
       end
     )
   end
-fun PlatformKeyFactory__m_isSubmission_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isSubmission_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isSubmission_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isSubmission_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isDelete_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isDelete_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isDelete_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isDelete_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isBackSpace_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isBackSpace_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isBackSpace_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isBackSpace_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isLeft_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isLeft_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isLeft_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isLeft_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isRight_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isRight_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isRight_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isRight_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isUp_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isUp_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isUp_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isUp_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isDown_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isDown_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isDown_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isDown_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end
-fun PlatformKeyFactory__m_isEnter_1__pO (this : jl, p_input : jl) : jl =
+fun PlatformKeyFactory__m_isEnter_1__pO__xInput (this : jl, p_input : jl) : jl =
   let
     val this = ref this
     val p_input = ref p_input
   in
     (
       let val l_input = ref (!p_input) in
-      (jm_isEnter_1__hO (J2MEKeyFactory__s_getInstance_0 (), !l_input))
+      (jm_isEnter_1__hO__xInput (J2MEKeyFactory__s_getInstance_0 (), !l_input))
       end
     )
   end

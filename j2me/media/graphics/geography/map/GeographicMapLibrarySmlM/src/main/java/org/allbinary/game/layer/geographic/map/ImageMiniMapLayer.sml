@@ -109,7 +109,7 @@ fun ImageMiniMapLayer__m_init_0 (this : jl) : jl =
       end
     )
   end
-fun ImageMiniMapLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun ImageMiniMapLayer__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -120,7 +120,7 @@ fun ImageMiniMapLayer__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_paintDots_1__hO (!this, !l_graphics));
+        ignore (jm_paintDots_1__hO__xGraphics (!this, !l_graphics));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

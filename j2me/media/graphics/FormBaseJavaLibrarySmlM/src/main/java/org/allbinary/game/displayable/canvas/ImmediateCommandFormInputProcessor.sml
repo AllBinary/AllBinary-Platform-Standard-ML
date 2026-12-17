@@ -86,7 +86,7 @@ fun ImmediateCommandFormInputProcessor__new_4 (p_gameKeyEventList : jl, p_player
       end
     )
   end
-fun ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -96,7 +96,7 @@ fun ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this : jl, 
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
       ((while true do (
           (
-            ignore (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO (!this, !l_gameKeyEvent));
+            ignore (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -131,7 +131,7 @@ fun ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this : jl, 
     )) handle JRet => ();
     !jres
   end
-fun ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -141,7 +141,7 @@ fun ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
       ((while true do (
           (
-            ignore (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO (!this, !l_gameKeyEvent));
+            ignore (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -176,7 +176,7 @@ fun ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this : jl, p
     )) handle JRet => ();
     !jres
   end
-fun ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_gameKeyEvent : jl) : jl =
+fun ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_gameKeyEvent = ref p_gameKeyEvent
@@ -186,7 +186,7 @@ fun ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_g
       let val l_gameKeyEvent = ref (!p_gameKeyEvent) in
       ((while true do (
           (
-            ignore (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO (!this, !l_gameKeyEvent));
+            ignore (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent (!this, !l_gameKeyEvent));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
@@ -221,7 +221,7 @@ fun ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this : jl, p_g
     )) handle JRet => ();
     !jres
   end
-fun ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
@@ -231,7 +231,7 @@ fun ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (this : jl,
       let val l_motionGestureEvent = ref (!p_motionGestureEvent) in
       ((while true do (
           (
-            ignore (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO (!this, !l_motionGestureEvent));
+            ignore (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent (!this, !l_motionGestureEvent));
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

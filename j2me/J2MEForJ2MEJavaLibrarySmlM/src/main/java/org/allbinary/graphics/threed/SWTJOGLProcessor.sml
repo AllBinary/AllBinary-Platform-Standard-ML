@@ -93,7 +93,7 @@ fun SWTJOGLProcessor__s_getInstance_0 () : jl =
       (SWTJOGLProcessor__sget_instance ())
     )
   end
-fun SWTJOGLProcessor__m_init_2__pOO (this : jl, p_display : jl, p_comp : jl) : jl =
+fun SWTJOGLProcessor__m_init_2__pOO__xAny_Any (this : jl, p_display : jl, p_comp : jl) : jl =
   let
     val this = ref this
     val p_display = ref p_display
@@ -114,7 +114,7 @@ fun SWTJOGLProcessor__m_isHolderCreated_0 (this : jl) : jl =
       0w1
     )
   end
-fun SWTJOGLProcessor__m_setRenderer_1__pO (this : jl, p_renderer : jl) : jl =
+fun SWTJOGLProcessor__m_setRenderer_1__pO__xAny (this : jl, p_renderer : jl) : jl =
   let
     val this = ref this
     val p_renderer = ref p_renderer
@@ -149,7 +149,7 @@ fun SWTJOGLProcessor__m_onSurfaceCreated_0 (this : jl) : jl =
       0w0
     )
   end
-fun SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO (this : jl, p_event : jl) : jl =
+fun SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny (this : jl, p_event : jl) : jl =
   let
     val this = ref this
     val p_event = ref p_event
@@ -189,7 +189,7 @@ fun SWTJOGLProcessor__m_addListener_0 (this : jl) : jl =
       0w0
     )
   end
-fun SWTJOGLProcessor__m_addListeners_1__pO (this : jl, p_midlet : jl) : jl =
+fun SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet (this : jl, p_midlet : jl) : jl =
   let
     val this = ref this
     val p_midlet = ref p_midlet
@@ -231,7 +231,7 @@ fun SWTJOGLProcessor__m_setCustom_3__pIID (this : jl, p_width : jl, p_height : j
       end end end
     )
   end
-fun SWTJOGLProcessor__m_setRatioProcessor_1__pO (this : jl, p_ratioProcessor : jl) : jl =
+fun SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor (this : jl, p_ratioProcessor : jl) : jl =
   let
     val this = ref this
     val p_ratioProcessor = ref p_ratioProcessor
@@ -250,7 +250,7 @@ fun SWTJOGLProcessor__m_isPortraitRatioProcessor_0 (this : jl) : jl =
       0w1
     )
   end
-fun SWTJOGLProcessor__m_charWidth_2__pOC (this : jl, p_font : jl, p_ch : jl) : jl =
+fun SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char (this : jl, p_font : jl, p_ch : jl) : jl =
   let
     val this = ref this
     val p_font = ref p_font
@@ -268,7 +268,7 @@ fun SWTJOGLProcessor__m_charWidth_2__pOC (this : jl, p_font : jl, p_ch : jl) : j
       end end
     )
   end
-fun SWTJOGLProcessor__m_charsWidth_4__pOAII (this : jl, p_font : jl, p_ch : jl, p_offset : jl, p_length : jl) : jl =
+fun SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int (this : jl, p_font : jl, p_ch : jl, p_offset : jl, p_length : jl) : jl =
   let
     val this = ref this
     val p_font = ref p_font
@@ -290,7 +290,7 @@ fun SWTJOGLProcessor__m_charsWidth_4__pOAII (this : jl, p_font : jl, p_ch : jl, 
       end end end end
     )
   end
-fun SWTJOGLProcessor__m_stringWidth_2__pOS (this : jl, p_font : jl, p_str : jl) : jl =
+fun SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String (this : jl, p_font : jl, p_str : jl) : jl =
   let
     val this = ref this
     val p_font = ref p_font
@@ -308,7 +308,7 @@ fun SWTJOGLProcessor__m_stringWidth_2__pOS (this : jl, p_font : jl, p_str : jl) 
       end end
     )
   end
-fun SWTJOGLProcessor__m_substringWidth_4__pOSII (this : jl, p_font : jl, p_str : jl, p_offset : jl, p_len : jl) : jl =
+fun SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int (this : jl, p_font : jl, p_str : jl, p_offset : jl, p_len : jl) : jl =
   let
     val this = ref this
     val p_font = ref p_font

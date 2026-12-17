@@ -91,7 +91,7 @@ fun AllBinaryVisualDebugVibration__new_0 () : jl =
       end
     )
   end
-fun AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -133,7 +133,7 @@ fun AllBinaryVisualDebugVibration__m_vibrate_3__pIII (this : jl, p_duration : jl
       end end end
     )
   end
-fun AllBinaryVisualDebugVibration__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -143,7 +143,7 @@ fun AllBinaryVisualDebugVibration__m_paint_1__pO (this : jl, p_graphics : jl) : 
       let val l_graphics = ref (!p_graphics) in
       (if (jm_isTimeTNT_0 (AllBinaryVisualDebugVibration__uget_timeDelayHelper (!this)) <> 0w0) then (
         ignore (jsetf_delay (AllBinaryVisualDebugVibration__uget_timeDelayHelper (!this), Integer__sget_MAX_VALUE ()));
-        ignore (jm_process_1__hO (AllBinaryVisualDebugVibration__uget_myFontProcessor (!this), !l_graphics));
+        ignore (jm_process_1__hO__xGraphics (AllBinaryVisualDebugVibration__uget_myFontProcessor (!this), !l_graphics));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());

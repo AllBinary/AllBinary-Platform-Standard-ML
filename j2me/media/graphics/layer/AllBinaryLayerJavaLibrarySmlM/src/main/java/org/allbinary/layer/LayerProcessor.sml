@@ -77,7 +77,7 @@ fun LayerProcessor__new_1 (p_layerManager : jl) : jl =
       end
     )
   end
-fun LayerProcessor__m_processAt_3__pOOI (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_index : jl) : jl =
+fun LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_index : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -97,7 +97,7 @@ fun LayerProcessor__m_processAt_3__pOOI (this : jl, p_allBinaryLayerManager : jl
       end end end
     )
   end
-fun LayerProcessor__m_isProcessorLayer_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface
@@ -121,7 +121,7 @@ fun LayerProcessor__m_getLayerManager_0 (this : jl) : jl =
       (LayerProcessor__uget_layerManager (!this))
     )
   end
-fun LayerProcessor__m_process_1__pO (this : jl, p_allBinaryLayerManager : jl) : jl =
+fun LayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this : jl, p_allBinaryLayerManager : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -138,17 +138,17 @@ fun LayerProcessor__m_process_1__pO (this : jl, p_allBinaryLayerManager : jl) : 
         ) else (
           (
             let val l_index = ref 0w0 in
-            let val jfirst_N69925 = ref true in
+            let val jfirst_N69940 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N69925) then (
+                  (if not (!jfirst_N69940) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N69925 := false;
+                  jfirst_N69940 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
-                  ignore (jm_processAt_3__hOOI (!this, !l_allBinaryLayerManager, jm_getLayerAt_1__hI (!l_layerManager, !l_index), !l_index));
+                  ignore (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int (!this, !l_allBinaryLayerManager, jm_getLayerAt_1__hI (!l_layerManager, !l_index), !l_index));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())

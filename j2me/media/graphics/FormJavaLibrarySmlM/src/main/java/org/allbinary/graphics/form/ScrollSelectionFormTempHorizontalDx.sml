@@ -72,7 +72,7 @@ fun ScrollSelectionFormTempHorizontalDx__new_1 (p_scrollSelectionForm : jl) : jl
       end
     )
   end
-fun ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
+fun ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (this : jl, p_index : jl, p_item : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_index = ref p_index
@@ -85,7 +85,7 @@ fun ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII (this : jl, p_index : 
       let val l_item = ref (!p_item) in
       let val l_dx = ref (!p_dx) in
       let val l_dy = ref (!p_dy) in
-      (jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII (ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm (!this), !l_index, !l_item, !l_dx, !l_dy))
+      (jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII__xint_ABCustomItem_int_int (ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm (!this), !l_index, !l_item, !l_dx, !l_dy))
       end end end end
     )
   end

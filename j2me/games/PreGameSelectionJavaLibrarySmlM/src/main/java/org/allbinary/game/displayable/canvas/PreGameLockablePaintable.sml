@@ -80,7 +80,7 @@ fun PreGameLockablePaintable__new_2 (p_paintableForm : jl, p_lockedIndex : jl) :
       end
     )
   end
-fun PreGameLockablePaintable__m_paint_4__pOIII (this : jl, p_graphics : jl, p_currentIndex : jl, p_x : jl, p_y : jl) : jl =
+fun PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_currentIndex : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -95,7 +95,7 @@ fun PreGameLockablePaintable__m_paint_4__pOIII (this : jl, p_graphics : jl, p_cu
       let val l_x = ref (!p_x) in
       let val l_y = ref (!p_y) in
       (if ((jm_isLocked_0 (LockedUtil__s_getInstance_0 ()) <> 0w0) andalso jge (jm_getSelectedIndex_0 (jm_getPaintableForm_0 (!this)), jm_getLockedIndex_0 (!this))) then (
-        ignore (jm_paintXY_3__hOII (jm_getAnimation_0 (!this), !l_graphics, ji (((jm_getDx_0 (jm_getPaintableForm_0 (!this))) - (PreGameLockablePaintable__uget_halfWidth (!this)))), ji (((jm_getDy_0 (jm_getPaintableForm_0 (!this))) + 0w34))));
+        ignore (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 (!this), !l_graphics, ji (((jm_getDx_0 (jm_getPaintableForm_0 (!this))) - (PreGameLockablePaintable__uget_halfWidth (!this)))), ji (((jm_getDy_0 (jm_getPaintableForm_0 (!this))) + 0w34))));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())

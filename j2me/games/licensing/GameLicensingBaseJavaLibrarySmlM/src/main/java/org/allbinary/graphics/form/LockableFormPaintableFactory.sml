@@ -72,7 +72,7 @@ fun LockableFormPaintableFactory__new_1 (p_lockedIndex : jl) : jl =
       end
     )
   end
-fun LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO (this : jl, p_paintableForm : jl) : jl =
+fun LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (this : jl, p_paintableForm : jl) : jl =
   let
     val this = ref this
     val p_paintableForm = ref p_paintableForm

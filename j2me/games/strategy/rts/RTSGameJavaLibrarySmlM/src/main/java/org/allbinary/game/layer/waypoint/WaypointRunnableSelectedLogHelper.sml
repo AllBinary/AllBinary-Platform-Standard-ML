@@ -104,7 +104,7 @@ fun WaypointRunnableSelectedLogHelper__s_getInstance_0 () : jl =
       (WaypointRunnableSelectedLogHelper__sget_instanceC ())
     )
   end
-fun WaypointRunnableSelectedLogHelper__m_start_1__pO (this : jl, p_pathFindingLayerInterface : jl) : jl =
+fun WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface (this : jl, p_pathFindingLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface
@@ -120,7 +120,7 @@ fun WaypointRunnableSelectedLogHelper__m_start_1__pO (this : jl, p_pathFindingLa
       end
     )
   end
-fun WaypointRunnableSelectedLogHelper__m_end_1__pO (this : jl, p_pathFindingLayerInterface : jl) : jl =
+fun WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface (this : jl, p_pathFindingLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_pathFindingLayerInterface = ref p_pathFindingLayerInterface

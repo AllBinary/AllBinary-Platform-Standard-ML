@@ -90,7 +90,7 @@ fun HighScores__new_3 (p_name : jl, p_heading : jl, p_columnTwoHeading : jl) : j
       end
     )
   end
-fun HighScores__m_setList_1__pO (this : jl, p_orderedHighScoresList : jl) : jl =
+fun HighScores__m_setList_1__pO__xBasicArrayList (this : jl, p_orderedHighScoresList : jl) : jl =
   let
     val this = ref this
     val p_orderedHighScoresList = ref p_orderedHighScoresList
@@ -126,14 +126,14 @@ fun HighScores__m_getTotal_0 (this : jl) : jl =
       (jm_size_0 (jm_getList_0 (!this)))
     )
   end
-fun HighScores__m_addHighScore_1__pO (this : jl, p_newHighScore : jl) : jl =
+fun HighScores__m_addHighScore_1__pO__xHighScore (this : jl, p_newHighScore : jl) : jl =
   let
     val this = ref this
     val p_newHighScore = ref p_newHighScore
   in
     (
       let val l_newHighScore = ref (!p_newHighScore) in
-      ignore (jm_add_1__hO (HighScores__uget_orderedHighScoresList (!this), !l_newHighScore));
+      ignore (jm_add_1__hO__xHighScore (HighScores__uget_orderedHighScoresList (!this), !l_newHighScore));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -166,7 +166,7 @@ fun HighScores__m_getColumnTwoHeading_0 (this : jl) : jl =
       (HighScores__uget_columnTwoHeading (!this))
     )
   end
-fun HighScores__m_isBestScore_1__pO (this : jl, p_newHighScore : jl) : jl =
+fun HighScores__m_isBestScore_1__pO__xHighScore (this : jl, p_newHighScore : jl) : jl =
   let
     val this = ref this
     val p_newHighScore = ref p_newHighScore

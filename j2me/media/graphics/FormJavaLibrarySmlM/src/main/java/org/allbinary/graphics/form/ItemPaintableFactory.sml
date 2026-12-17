@@ -93,7 +93,7 @@ fun ItemPaintableFactory__s_getInstance_0 () : jl =
       (ItemPaintableFactory__sget_instance ())
     )
   end
-fun ItemPaintableFactory__m_getInstanceItemPaintable_1__pO (this : jl, p_paintableForm : jl) : jl =
+fun ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (this : jl, p_paintableForm : jl) : jl =
   let
     val this = ref this
     val p_paintableForm = ref p_paintableForm

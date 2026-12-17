@@ -57,7 +57,7 @@ fun TerrainEventListener__new_0 () : jl =
       end
     )
   end
-fun TerrainEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -73,7 +73,7 @@ fun TerrainEventListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
       end
     )
   end
-fun TerrainEventListener__m_onTerrainEvent_1__pO (this : jl, p_terrainEvent : jl) : jl =
+fun TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent (this : jl, p_terrainEvent : jl) : jl =
   let
     val this = ref this
     val p_terrainEvent = ref p_terrainEvent
@@ -84,7 +84,7 @@ fun TerrainEventListener__m_onTerrainEvent_1__pO (this : jl, p_terrainEvent : jl
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_add_1__hO (TerrainEventListener__uget_list (!this), !l_terrainEvent));
+        ignore (jm_add_1__hO__xTerrainEvent (TerrainEventListener__uget_list (!this), !l_terrainEvent));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

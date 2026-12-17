@@ -65,7 +65,7 @@ fun NumberLayersSequenceAIFactory__new_0 () : jl =
       end
     )
   end
-fun NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO (this : jl, p_numberOfEnemiesLeft : jl, p_artificialIntelligenceInterface : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
+fun NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (this : jl, p_numberOfEnemiesLeft : jl, p_artificialIntelligenceInterface : jl, p_ownerLayerInterface : jl, p_gameInput : jl) : jl =
   let
     val this = ref this
     val p_numberOfEnemiesLeft = ref p_numberOfEnemiesLeft

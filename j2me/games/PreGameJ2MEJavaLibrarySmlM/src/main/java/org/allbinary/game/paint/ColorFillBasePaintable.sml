@@ -55,7 +55,7 @@ fun ColorFillBasePaintable__init_1 (this : jl, p_basicColor : jl) : jl =
         0w0
       ) else (
         ignore (ColorFillBasePaintable__initFields (!this));
-        ignore (jm_setBasicColorP_1__hO (!this, !l_basicColor));
+        ignore (jm_setBasicColorP_1__hO__xBasicColor (!this, !l_basicColor));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -81,7 +81,7 @@ fun ColorFillBasePaintable__new_1 (p_basicColor : jl) : jl =
       end
     )
   end
-fun ColorFillBasePaintable__m_setBasicColorP_1__pO (this : jl, p_basicColor : jl) : jl =
+fun ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor (this : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_basicColor = ref p_basicColor
@@ -126,7 +126,7 @@ fun ColorFillBasePaintable__m_setColor_1__pI (this : jl, p_color : jl) : jl =
       end
     )
   end
-fun ColorFillBasePaintable__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun ColorFillBasePaintable__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

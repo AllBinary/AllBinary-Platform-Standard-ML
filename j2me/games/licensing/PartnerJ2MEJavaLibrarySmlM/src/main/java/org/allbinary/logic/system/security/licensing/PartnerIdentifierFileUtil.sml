@@ -128,7 +128,7 @@ fun PartnerIdentifierFileUtil__m_get_0 (this : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());
-            let val l_size = ref (jm_read_1__hA (!l_inputStreamReader, !l_chars)) in
+            let val l_size = ref (jm_read_1__hA__xcharA (!l_inputStreamReader, !l_chars)) in
             (if ((!jexc) <> 0w0) then (
               raise JBreak
             ) else ());

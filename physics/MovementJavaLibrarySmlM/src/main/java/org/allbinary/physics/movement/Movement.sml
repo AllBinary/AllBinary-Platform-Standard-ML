@@ -66,7 +66,7 @@ fun Movement__new_0 () : jl =
       end
     )
   end
-fun Movement__m_init_3__pOII (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
+fun Movement__m_init_3__pOII__xBasicDecimal_int_int (this : jl, p_speedBasicDecimal : jl, p_angle : jl, p_otherAngle : jl) : jl =
   let
     val this = ref this
     val p_speedBasicDecimal = ref p_speedBasicDecimal
@@ -81,7 +81,7 @@ fun Movement__m_init_3__pOII (this : jl, p_speedBasicDecimal : jl, p_angle : jl,
       end end end
     )
   end
-fun Movement__m_process_1__pO (this : jl, p_layer : jl) : jl =
+fun Movement__m_process_1__pO__xAllBinaryGameLayer (this : jl, p_layer : jl) : jl =
   let
     val this = ref this
     val p_layer = ref p_layer

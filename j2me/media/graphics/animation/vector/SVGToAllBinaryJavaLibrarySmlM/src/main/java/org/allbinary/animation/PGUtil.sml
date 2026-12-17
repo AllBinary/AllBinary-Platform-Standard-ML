@@ -79,7 +79,7 @@ fun PGUtil__s_getInstance_0 () : jl =
       (PGUtil__sget_instance ())
     )
   end
-fun PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI (this : jl, p_x0 : jl, p_y0 : jl, p_x1 : jl, p_y1 : jl, p_x2 : jl, p_y2 : jl, p_x3 : jl, p_y3 : jl, p_outX : jl, p_outY : jl, p_count : jl, p_maxPoints : jl) : jl =
+fun PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (this : jl, p_x0 : jl, p_y0 : jl, p_x1 : jl, p_y1 : jl, p_x2 : jl, p_y2 : jl, p_x3 : jl, p_y3 : jl, p_outX : jl, p_outY : jl, p_count : jl, p_maxPoints : jl) : jl =
   let
     val this = ref this
     val p_x0 = ref p_x0

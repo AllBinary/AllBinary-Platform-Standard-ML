@@ -95,7 +95,7 @@ fun OpenGLLogUtil__s_getInstance_0 () : jl =
       (OpenGLLogUtil__sget_instance ())
     )
   end
-fun OpenGLLogUtil__m_logError_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLLogUtil__m_logError_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -129,7 +129,7 @@ fun OpenGLLogUtil__m_logError_1__pO (this : jl, p_gl : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_glGetIntegerv_3__hIAI (!l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE (), !l_maxTextureSize, 0w0));
+            ignore (jm_glGetIntegerv_3__hIAI__xint_intA_int (!l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE (), !l_maxTextureSize, 0w0));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
@@ -158,7 +158,7 @@ fun OpenGLLogUtil__m_logError_1__pO (this : jl, p_gl : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun OpenGLLogUtil__m_logError_2__pOO (this : jl, p_gl : jl, p_image : jl) : jl =
+fun OpenGLLogUtil__m_logError_2__pOO__xGL10_Image (this : jl, p_gl : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -194,7 +194,7 @@ fun OpenGLLogUtil__m_logError_2__pOO (this : jl, p_gl : jl, p_image : jl) : jl =
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());
-            ignore (jm_glGetIntegerv_3__hIAI (!l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE (), !l_maxTextureSize, 0w0));
+            ignore (jm_glGetIntegerv_3__hIAI__xint_intA_int (!l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE (), !l_maxTextureSize, 0w0));
             (if ((!jexc) <> 0w0) then (
               (jres := 0w0; raise JRet)
             ) else ());

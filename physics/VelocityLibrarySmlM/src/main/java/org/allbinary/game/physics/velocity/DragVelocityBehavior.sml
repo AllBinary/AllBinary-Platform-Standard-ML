@@ -85,7 +85,7 @@ fun DragVelocityBehavior__new_0 () : jl =
       end
     )
   end
-fun DragVelocityBehavior__m_reduce_3__pOII (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
+fun DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -132,7 +132,7 @@ fun DragVelocityBehavior__m_reduce_3__pOII (this : jl, p_velocityProperties : jl
     )) handle JRet => ();
     !jres
   end
-fun DragVelocityBehavior__m_reduceX_3__pOII (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
+fun DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties
@@ -164,7 +164,7 @@ fun DragVelocityBehavior__m_reduceX_3__pOII (this : jl, p_velocityProperties : j
     )) handle JRet => ();
     !jres
   end
-fun DragVelocityBehavior__m_reduceY_3__pOII (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
+fun DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int (this : jl, p_velocityProperties : jl, p_nominator : jl, p_denominator : jl) : jl =
   let
     val this = ref this
     val p_velocityProperties = ref p_velocityProperties

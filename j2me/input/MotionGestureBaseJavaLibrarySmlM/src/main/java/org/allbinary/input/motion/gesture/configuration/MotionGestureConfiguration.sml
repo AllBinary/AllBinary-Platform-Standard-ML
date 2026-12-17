@@ -107,7 +107,7 @@ fun MotionGestureConfiguration__new_0 () : jl =
       end
     )
   end
-fun MotionGestureConfiguration__m_addMotionGestureAction_2__pOO (this : jl, p_list : jl, p_commandAction : jl) : jl =
+fun MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent (this : jl, p_list : jl, p_commandAction : jl) : jl =
   let
     val this = ref this
     val p_list = ref p_list
@@ -116,7 +116,7 @@ fun MotionGestureConfiguration__m_addMotionGestureAction_2__pOO (this : jl, p_li
     (
       let val l_list = ref (!p_list) in
       let val l_commandAction = ref (!p_commandAction) in
-      ignore (jm_add_1__hO (MotionGestureConfiguration__uget_activeCommands (!this), MotionGestureToMotionGestureActionAssociation__new_2 (!l_list, !l_commandAction)));
+      ignore (jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation (MotionGestureConfiguration__uget_activeCommands (!this), MotionGestureToMotionGestureActionAssociation__new_2 (!l_list, !l_commandAction)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
@@ -254,7 +254,7 @@ fun MotionGestureConfiguration__m_getColor_0 (this : jl) : jl =
       (MotionGestureConfiguration__uget_color (!this))
     )
   end
-fun MotionGestureConfiguration__m_setColor_1__pO (this : jl, p_color : jl) : jl =
+fun MotionGestureConfiguration__m_setColor_1__pO__xBasicColor (this : jl, p_color : jl) : jl =
   let
     val this = ref this
     val p_color = ref p_color

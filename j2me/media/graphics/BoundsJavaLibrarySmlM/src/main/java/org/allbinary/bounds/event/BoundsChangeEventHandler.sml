@@ -94,7 +94,7 @@ fun BoundsChangeEventHandler__s_getInstance_0 () : jl =
       (BoundsChangeEventHandler__sget_SINGLETON ())
     )
   end
-fun BoundsChangeEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
+fun BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this : jl, p_eventObject : jl, p_eventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -104,7 +104,7 @@ fun BoundsChangeEventHandler__m_process_2__pOO (this : jl, p_eventObject : jl, p
       let val l_eventObject = ref (!p_eventObject) in
       let val l_eventListenerInterface = ref (!p_eventListenerInterface) in
       let val l_boundsChangeEventListener = ref (!l_eventListenerInterface) in
-      ignore (jm_onBoundsChangeEvent_1__hO (!l_boundsChangeEventListener, !l_eventObject));
+      ignore (jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent (!l_boundsChangeEventListener, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

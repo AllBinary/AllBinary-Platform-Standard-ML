@@ -47,13 +47,13 @@ fun CapitalEventHandlerFactory__clinit () : jl =
         CapitalEventHandlerFactory__sv_capitalEventHandlerArray := (jr_newArray (0w10));
         (
           let val l_index = ref (ji (((jr_alen (CapitalEventHandlerFactory__sget_capitalEventHandlerArray ())) - 0w1))) in
-          let val jfirst_N67645 = ref true in
+          let val jfirst_N68855 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N67645) then (
+                (if not (!jfirst_N68855) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N67645 := false;
+                jfirst_N68855 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -132,13 +132,13 @@ fun CapitalEventHandlerFactory__s_removeAll_0 () : jl =
       ignore (CapitalEventHandlerFactory__clinit ());
       (
         let val l_index = ref (ji (((jr_alen (CapitalEventHandlerFactory__sget_capitalEventHandlerArray ())) - 0w1))) in
-        let val jfirst_N67944 = ref true in
+        let val jfirst_N69154 = ref true in
         ((while true do (
             (
-              (if not (!jfirst_N67944) then (
+              (if not (!jfirst_N69154) then (
                 l_index := (ji (((!l_index) - 0w1)))
               ) else ());
-              jfirst_N67944 := false;
+              jfirst_N69154 := false;
               (if not (jge (!l_index, 0w0)) then (
                 raise JBreak
               ) else ());

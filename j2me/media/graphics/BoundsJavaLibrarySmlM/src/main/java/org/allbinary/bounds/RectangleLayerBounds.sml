@@ -70,7 +70,7 @@ fun RectangleLayerBounds__new_1 (p_rectangle : jl) : jl =
       end
     )
   end
-fun RectangleLayerBounds__m_visit_1__pO (this : jl, p_boundsVisitorInterface : jl) : jl =
+fun RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface (this : jl, p_boundsVisitorInterface : jl) : jl =
   let
     val this = ref this
     val p_boundsVisitorInterface = ref p_boundsVisitorInterface

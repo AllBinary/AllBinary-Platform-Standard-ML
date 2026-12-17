@@ -64,13 +64,13 @@ fun AnimationDamageFloaters__init_4 (this : jl, p_layerInterface : jl, p_animati
         ignore (AnimationDamageFloaters__uset_animationInterfaceArray (!this, !l_animationInterfaceArray));
         (
           let val l_index = ref (ji (((jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray (!this))) - 0w1))) in
-          let val jfirst_N71420 = ref true in
+          let val jfirst_N71435 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N71420) then (
+                (if not (!jfirst_N71435) then (
                   l_index := (ji (((!l_index) - 0w1)))
                 ) else ());
-                jfirst_N71420 := false;
+                jfirst_N71435 := false;
                 (if not (jge (!l_index, 0w0)) then (
                   raise JBreak
                 ) else ());
@@ -144,7 +144,7 @@ fun AnimationDamageFloaters__m_add_1__pI (this : jl, p_damage : jl) : jl =
       end end
     )
   end
-fun AnimationDamageFloaters__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun AnimationDamageFloaters__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -168,13 +168,13 @@ fun AnimationDamageFloaters__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
             ) else ());
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N72148 = ref true in
+              let val jfirst_N72163 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N72148) then (
+                    (if not (!jfirst_N72163) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N72148 := false;
+                    jfirst_N72163 := false;
                     (if not (jlt (!l_index, jr_alen (AnimationDamageFloaters__uget_animationInterfaceArray (!this)))) then (
                       raise JBreak
                     ) else ());
@@ -187,7 +187,7 @@ fun AnimationDamageFloaters__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());
-                      ignore (jm_paintXY_3__hOII (!l_animationInterface, !l_graphics, ji (((!l_x) + (AnimationDamageFloaters__uget_dx (!this)))), ji (((ji (((!l_y) - (!l_delta)))) + (AnimationDamageFloaters__uget_dy (!this))))));
+                      ignore (jm_paintXY_3__hOII__xGraphics_int_int (!l_animationInterface, !l_graphics, ji (((!l_x) + (AnimationDamageFloaters__uget_dx (!this)))), ji (((ji (((!l_y) - (!l_delta)))) + (AnimationDamageFloaters__uget_dy (!this))))));
                       (if ((!jexc) <> 0w0) then (
                         raise JBreak
                       ) else ());

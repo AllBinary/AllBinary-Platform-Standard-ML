@@ -71,7 +71,7 @@ fun DefaultGameInitializationListener__init_0 (this : jl) : jl =
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (
-            ignore (jm_addListenerInterface_1__hO (!l_gameInitializedEventHandler, !this));
+            ignore (jm_addListenerInterface_1__hO__xGameInitializedListenerInterface (!l_gameInitializedEventHandler, !this));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -98,7 +98,7 @@ fun DefaultGameInitializationListener__new_0 () : jl =
       end
     )
   end
-fun DefaultGameInitializationListener__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
@@ -114,7 +114,7 @@ fun DefaultGameInitializationListener__m_onEvent_1__pO (this : jl, p_eventObject
       end
     )
   end
-fun DefaultGameInitializationListener__m_onGameInitialized_1__pO (this : jl, p_gameInitializedEvent : jl) : jl =
+fun DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent (this : jl, p_gameInitializedEvent : jl) : jl =
   let
     val this = ref this
     val p_gameInitializedEvent = ref p_gameInitializedEvent

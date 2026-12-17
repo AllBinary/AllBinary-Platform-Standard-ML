@@ -92,7 +92,7 @@ fun SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI (
       end
     )
   end
-fun SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA (this : jl, p_animationInterfaceArray : jl) : jl =
+fun SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this : jl, p_animationInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_animationInterfaceArray = ref p_animationInterfaceArray

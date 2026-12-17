@@ -75,7 +75,7 @@ fun GameAdState__new_1 (p_adConfiguration : jl) : jl =
       end
     )
   end
-fun GameAdState__m_onVirtualKeyboardEvent_1__pO (this : jl, p_virtualKeyboardEvent : jl) : jl =
+fun GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent (this : jl, p_virtualKeyboardEvent : jl) : jl =
   let
     val this = ref this
     val p_virtualKeyboardEvent = ref p_virtualKeyboardEvent
@@ -86,14 +86,14 @@ fun GameAdState__m_onVirtualKeyboardEvent_1__pO (this : jl, p_virtualKeyboardEve
       end
     )
   end
-fun GameAdState__m_onEvent_1__pO (this : jl, p_eventObject : jl) : jl =
+fun GameAdState__m_onEvent_1__pO__xAllBinaryEventObject (this : jl, p_eventObject : jl) : jl =
   let
     val this = ref this
     val p_eventObject = ref p_eventObject
   in
     (
       let val l_eventObject = ref (!p_eventObject) in
-      ignore (GameAdStateBase__m_onEvent_1__hO (!this, !l_eventObject));
+      ignore (GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject (!this, !l_eventObject));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

@@ -218,7 +218,7 @@ fun ThreadPool__m_runAPriorityTask_0 (this : jl) : jl =
       )
     )
   end
-fun ThreadPool__m_runTaskWithPriority_1__pO (this : jl, p_task : jl) : jl =
+fun ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
@@ -267,16 +267,16 @@ fun ThreadPool__m_runTaskWithPriority_1__pO (this : jl, p_task : jl) : jl =
           (jres := 0w0; raise JRet)
         ) else ());
         (if ((!l_lowerPriorityRunnable) = (jgetf_NULL_PRIORITY_RUNNABLE (ThreadPool__uget_threadObjectUtil (!this)))) then (
-          ignore (jm_add_1__hO (ThreadPool__uget_taskQueue (!this), !l_task));
+          ignore (jm_add_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue (!this), !l_task));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
         ) else (
-          let val l_index = ref (jm_indexOf_1__hO (ThreadPool__uget_taskQueue (!this), !l_lowerPriorityRunnable)) in
+          let val l_index = ref (jm_indexOf_1__hO__xPriorityRunnable (ThreadPool__uget_taskQueue (!this), !l_lowerPriorityRunnable)) in
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ());
-          ignore (jm_addAt_2__hIO (ThreadPool__uget_taskQueue (!this), !l_index, !l_task));
+          ignore (jm_addAt_2__hIO__xint_PriorityRunnable (ThreadPool__uget_taskQueue (!this), !l_index, !l_task));
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
           ) else ())
@@ -293,7 +293,7 @@ fun ThreadPool__m_runTaskWithPriority_1__pO (this : jl, p_task : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ThreadPool__m_runTask_1__pO (this : jl, p_task : jl) : jl =
+fun ThreadPool__m_runTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
@@ -308,7 +308,7 @@ fun ThreadPool__m_runTask_1__pO (this : jl, p_task : jl) : jl =
         ) else ())
       ) else ());
       (if ((!l_task) <> 0w0) then (
-        ignore (jm_add_1__hO (ThreadPool__uget_taskQueue (!this), !l_task));
+        ignore (jm_add_1__hO__xRunnable (ThreadPool__uget_taskQueue (!this), !l_task));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
@@ -450,7 +450,7 @@ fun ThreadPool__m_threadStopped_0 (this : jl) : jl =
     )) handle JRet => ();
     !jres
   end
-fun ThreadPool__m_startTask_1__pO (this : jl, p_task : jl) : jl =
+fun ThreadPool__m_startTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task
@@ -461,7 +461,7 @@ fun ThreadPool__m_startTask_1__pO (this : jl, p_task : jl) : jl =
       end
     )
   end
-fun ThreadPool__m_completedTask_1__pO (this : jl, p_task : jl) : jl =
+fun ThreadPool__m_completedTask_1__pO__xRunnable (this : jl, p_task : jl) : jl =
   let
     val this = ref this
     val p_task = ref p_task

@@ -65,7 +65,7 @@ fun NoGeographicMapCellPositionFactoryInitVisitor__new_0 () : jl =
       end
     )
   end
-fun NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO (this : jl, p_tiledLayer : jl, p_cellPosition : jl) : jl =
+fun NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition (this : jl, p_tiledLayer : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_tiledLayer = ref p_tiledLayer

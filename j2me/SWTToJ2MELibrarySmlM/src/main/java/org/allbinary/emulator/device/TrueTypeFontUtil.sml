@@ -119,7 +119,7 @@ fun TrueTypeFontUtil__new_0 () : jl =
       end
     )
   end
-fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this : jl, p_gl : jl, p_filename : jl, p_cellSize : jl, p_basicColor : jl) : jl =
+fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (this : jl, p_gl : jl, p_filename : jl, p_cellSize : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -154,7 +154,7 @@ fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this : jl, p_gl : jl, p_filena
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ());
-                ignore (TrueTypeFontUtil__uset_fontImage (!this, jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil (!this), !l_image)));
+                ignore (TrueTypeFontUtil__uset_fontImage (!this, jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil (!this), !l_image)));
                 (if ((!jexc) <> 0w0) then (
                   raise JBreak
                 ) else ())
@@ -170,7 +170,7 @@ fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this : jl, p_gl : jl, p_filena
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (TrueTypeFontUtil__uset_fontImage (!this, jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil (!this), !l_image)));
+                  ignore (TrueTypeFontUtil__uset_fontImage (!this, jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil (!this), !l_image)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -185,7 +185,7 @@ fun TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this : jl, p_gl : jl, p_filena
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  ignore (TrueTypeFontUtil__uset_fontImage (!this, jm_encapsulate_1__hO (TrueTypeFontUtil__uget_preResourceImageUtil (!this), !l_image)));
+                  ignore (TrueTypeFontUtil__uset_fontImage (!this, jm_encapsulate_1__hO__xImage (TrueTypeFontUtil__uget_preResourceImageUtil (!this), !l_image)));
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ())
@@ -251,7 +251,7 @@ fun TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this : jl) : jl =
               if ((!jexc) <> 0w0) then (
                 0w0
               ) else (
-                ignore (jm_getRGB_7__hAIIIIII (!l_image, !l_pixels, 0w0, !l_width, 0w0, 0w0, !l_width, !l_height));
+                ignore (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int (!l_image, !l_pixels, 0w0, !l_width, 0w0, 0w0, !l_width, !l_height));
                 if ((!jexc) <> 0w0) then (
                   0w0
                 ) else (
@@ -261,13 +261,13 @@ fun TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this : jl) : jl =
                   ) else (
                     (
                       let val l_index = ref 0w0 in
-                      let val jfirst_N81788 = ref true in
+                      let val jfirst_N81920 = ref true in
                       ((while true do (
                           (
-                            (if not (!jfirst_N81788) then (
+                            (if not (!jfirst_N81920) then (
                               l_index := (ji (((!l_index) + 0w1)))
                             ) else ());
-                            jfirst_N81788 := false;
+                            jfirst_N81920 := false;
                             (if not (jlt (!l_index, jr_alen (!l_pixels))) then (
                               raise JBreak
                             ) else ());
@@ -284,17 +284,17 @@ fun TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this : jl) : jl =
                     ) else (
                       (
                         let val l_row = ref 0w0 in
-                        let val jfirst_N81903 = ref true in
+                        let val jfirst_N82035 = ref true in
                         ((while true do (
                             (
-                              (if not (!jfirst_N81903) then (
+                              (if not (!jfirst_N82035) then (
                                 l_row := (ji (((!l_row) + 0w1)))
                               ) else ());
-                              jfirst_N81903 := false;
+                              jfirst_N82035 := false;
                               (if not (jlt (!l_row, !l_height)) then (
                                 raise JBreak
                               ) else ());
-                              ignore (jm_setPixels_5__hIIIAI (!l_imageData, 0w0, !l_row, !l_width, !l_pixels, ji (((!l_row) * (!l_width)))));
+                              ignore (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (!l_imageData, 0w0, !l_row, !l_width, !l_pixels, ji (((!l_row) * (!l_width)))));
                               (if ((!jexc) <> 0w0) then (
                                 raise JBreak
                               ) else ())
@@ -338,7 +338,7 @@ fun TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this : jl) : jl =
       end
     )
   end
-fun TrueTypeFontUtil__m_getFontBitmap_3__pSIO (this : jl, p_filename : jl, p_cellSize : jl, p_basicColor : jl) : jl =
+fun TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor (this : jl, p_filename : jl, p_cellSize : jl, p_basicColor : jl) : jl =
   let
     val this = ref this
     val p_filename = ref p_filename
@@ -376,13 +376,13 @@ fun TrueTypeFontUtil__m_getFontBitmap_3__pSIO (this : jl, p_filename : jl, p_cel
               let val l_y = ref 0w0 in
               (
                 let val l_index = ref 0w0 in
-                let val jfirst_N82923 = ref true in
+                let val jfirst_N83055 = ref true in
                 ((while true do (
                     (
-                      (if not (!jfirst_N82923) then (
+                      (if not (!jfirst_N83055) then (
                         l_index := (ji (((!l_index) + 0w1)))
                       ) else ());
-                      jfirst_N82923 := false;
+                      jfirst_N83055 := false;
                       (if not (jlt (!l_index, TrueTypeFontUtil__uget_size (!this))) then (
                         raise JBreak
                       ) else ());
@@ -468,13 +468,13 @@ fun TrueTypeFontUtil__m_getFontWidths_2__pSI (this : jl, p_filename : jl, p_font
       ) else (
         (
           let val l_index = ref 0w0 in
-          let val jfirst_N84071 = ref true in
+          let val jfirst_N84203 = ref true in
           ((while true do (
               (
-                (if not (!jfirst_N84071) then (
+                (if not (!jfirst_N84203) then (
                   l_index := (ji (((!l_index) + 0w1)))
                 ) else ());
-                jfirst_N84071 := false;
+                jfirst_N84203 := false;
                 (if not (jlt (!l_index, TrueTypeFontUtil__uget_size (!this))) then (
                   raise JBreak
                 ) else ());

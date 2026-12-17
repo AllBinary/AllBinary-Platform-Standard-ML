@@ -134,13 +134,13 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII 
               0w0
             ) else (
               let val l_index = ref 0w0 in
-              let val jfirst_N69182 = ref true in
+              let val jfirst_N69194 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N69182) then (
+                    (if not (!jfirst_N69194) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N69182 := false;
+                    jfirst_N69194 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());
@@ -228,13 +228,13 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
             let val l_featureInterface = ref 0w0 in
             let val l_animationInterfaceFactoryInterface = ref 0w0 in
             let val l_index = ref 0w0 in
-            let val jfirst_N70174 = ref true in
+            let val jfirst_N70186 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N70174) then (
+                  (if not (!jfirst_N70186) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N70174 := false;
+                  jfirst_N70186 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -243,7 +243,7 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                     raise JBreak
                   ) else ());
                   (if (jm_isFeature_0 (!l_featureInterface) <> 0w0) then (
-                    ignore (jm_add_1__hO (!l_resourceTypeAvailableList, !l_featureInterface));
+                    ignore (jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (!l_resourceTypeAvailableList, !l_featureInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
@@ -296,13 +296,13 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 ) else ());
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N71419 = ref true in
+                  let val jfirst_N71431 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N71419) then (
+                        (if not (!jfirst_N71431) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N71419 := false;
+                        jfirst_N71431 := false;
                         (if not (jlt (!l_index, !l_size2)) then (
                           raise JBreak
                         ) else ());
@@ -331,13 +331,13 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 ) else ());
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N71660 = ref true in
+                  let val jfirst_N71672 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N71660) then (
+                        (if not (!jfirst_N71672) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N71660 := false;
+                        jfirst_N71672 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());
@@ -350,7 +350,7 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                           raise JBreak
                         ) else ());
                         (if (jm_isFeature_0 (!l_featureInterface) <> 0w0) then (
-                          ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO (StringUtil__s_getInstance_0 (), !l_featureInterface)));
+                          ignore (jm_append_1__hS (!l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (StringUtil__s_getInstance_0 (), !l_featureInterface)));
                           (if ((!jexc) <> 0w0) then (
                             raise JBreak
                           ) else ());
@@ -386,13 +386,13 @@ fun FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 ) else ());
                 (
                   let val l_index = ref 0w0 in
-                  let val jfirst_N70538 = ref true in
+                  let val jfirst_N70550 = ref true in
                   ((while true do (
                       (
-                        (if not (!jfirst_N70538) then (
+                        (if not (!jfirst_N70550) then (
                           l_index := (ji (((!l_index) + 0w1)))
                         ) else ());
-                        jfirst_N70538 := false;
+                        jfirst_N70550 := false;
                         (if not (jlt (!l_index, !l_size)) then (
                           raise JBreak
                         ) else ());

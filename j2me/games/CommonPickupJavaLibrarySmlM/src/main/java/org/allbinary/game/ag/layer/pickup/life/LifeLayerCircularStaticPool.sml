@@ -51,7 +51,7 @@ fun LifeLayerCircularStaticPool__init_2 (this : jl, p_allbinaryLayerFactoryInter
         0w0
       ) else (
         ignore (LifeLayerCircularStaticPool__initFields (!this));
-        ignore (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI (!this, !l_allbinaryLayerFactoryInterface, !l_total));
+        ignore (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int (!this, !l_allbinaryLayerFactoryInterface, !l_total));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
@@ -78,7 +78,7 @@ fun LifeLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface : jl, p
       end
     )
   end
-fun LifeLayerCircularStaticPool__m_visit_1__pO (this : jl, p_sourceLayerInterface : jl) : jl =
+fun LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this : jl, p_sourceLayerInterface : jl) : jl =
   let
     val this = ref this
     val p_sourceLayerInterface = ref p_sourceLayerInterface
@@ -94,7 +94,7 @@ fun LifeLayerCircularStaticPool__m_visit_1__pO (this : jl, p_sourceLayerInterfac
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (
-          ignore (jm_visit_1__hO (!l_lifeLayer, !l_lifeInterface));
+          ignore (jm_visit_1__hO__xLife (!l_lifeLayer, !l_lifeInterface));
           if ((!jexc) <> 0w0) then (
             0w0
           ) else (

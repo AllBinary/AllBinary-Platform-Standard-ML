@@ -95,7 +95,7 @@ fun ABStringComponent__m_getForegroundBasicColor_0 (this : jl) : jl =
       (jgetf_WHITE (BasicColorFactory__s_getInstance_0 ()))
     )
   end
-fun ABStringComponent__m_setForegroundBasicColor_1__pO (this : jl, p_foregroundBasicColor : jl) : jl =
+fun ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor (this : jl, p_foregroundBasicColor : jl) : jl =
   let
     val this = ref this
     val p_foregroundBasicColor = ref p_foregroundBasicColor

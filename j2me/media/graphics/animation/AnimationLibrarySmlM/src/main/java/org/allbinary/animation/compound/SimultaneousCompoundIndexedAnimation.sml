@@ -175,7 +175,7 @@ fun SimultaneousCompoundIndexedAnimation__m_previousFrame_0 (this : jl) : jl =
       end
     )
   end
-fun SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA (this : jl, p_sequence : jl) : jl =
+fun SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA (this : jl, p_sequence : jl) : jl =
   let
     val this = ref this
     val p_sequence = ref p_sequence
@@ -223,7 +223,7 @@ fun SimultaneousCompoundIndexedAnimation__m_nextFrame_0 (this : jl) : jl =
       )
     )
   end
-fun SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
+fun SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -247,7 +247,7 @@ fun SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphi
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_paintXY_3__hOII (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y));
+              ignore (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -263,7 +263,7 @@ fun SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII (this : jl, p_graphi
       end end end end
     )
   end
-fun SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
+fun SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this : jl, p_graphics : jl, p_x : jl, p_y : jl, p_z : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -289,7 +289,7 @@ fun SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this : jl, 
               (if not (jlt (!l_index, !l_size)) then (
                 raise JBreak
               ) else ());
-              ignore (jm_paintThreedXYZ_4__hOIII (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y, !l_z));
+              ignore (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray (!this), !l_index), !l_graphics, !l_x, !l_y, !l_z));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ())
@@ -313,7 +313,7 @@ fun SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0 (this :
       (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray (!this))
     )
   end
-fun SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA (this : jl, p_animationInterfaceArray : jl) : jl =
+fun SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA (this : jl, p_animationInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_animationInterfaceArray = ref p_animationInterfaceArray

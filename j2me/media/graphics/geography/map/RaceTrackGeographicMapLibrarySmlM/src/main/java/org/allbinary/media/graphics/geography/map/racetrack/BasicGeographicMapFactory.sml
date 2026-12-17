@@ -65,7 +65,7 @@ fun BasicGeographicMapFactory__new_0 () : jl =
       end
     )
   end
-fun BasicGeographicMapFactory__m_getInstance_5__pOOOOO (this : jl, p_raceTrackInfo : jl, p_raceTrackData : jl, p_tiledLayerFactoryInterface : jl, p_geographicMapCellPositionFactoryInterface : jl, p_geographicMapCellTypeFactory : jl) : jl =
+fun BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (this : jl, p_raceTrackInfo : jl, p_raceTrackData : jl, p_tiledLayerFactoryInterface : jl, p_geographicMapCellPositionFactoryInterface : jl, p_geographicMapCellTypeFactory : jl) : jl =
   let
     val this = ref this
     val p_raceTrackInfo = ref p_raceTrackInfo
@@ -80,7 +80,7 @@ fun BasicGeographicMapFactory__m_getInstance_5__pOOOOO (this : jl, p_raceTrackIn
       let val l_tiledLayerFactoryInterface = ref (!p_tiledLayerFactoryInterface) in
       let val l_geographicMapCellPositionFactoryInterface = ref (!p_geographicMapCellPositionFactoryInterface) in
       let val l_geographicMapCellTypeFactory = ref (!p_geographicMapCellTypeFactory) in
-      (BasicGeographicMap__new_9 (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0 (), ji (((ji (((jm_intValue_0 (jm_getId_0 (!l_raceTrackInfo))) + 0w100))) + 0w1))), jm_getName_0 (!l_raceTrackInfo), jm_getCellTypeIdToGeographicMapCellTypeArray_0 (!l_raceTrackData), jm_getMiniInstance_1__hO (!l_tiledLayerFactoryInterface, !l_raceTrackData), jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0 ()), jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0 ()), !l_geographicMapCellPositionFactoryInterface, GeographicMapCellPositionBaseFactory__new_0 (), !l_geographicMapCellTypeFactory))
+      (BasicGeographicMap__new_9 (jm_getAt_1__hI (SmallIntegerSingletonFactory__s_getInstance_0 (), ji (((ji (((jm_intValue_0 (jm_getId_0 (!l_raceTrackInfo))) + 0w100))) + 0w1))), jm_getName_0 (!l_raceTrackInfo), jm_getCellTypeIdToGeographicMapCellTypeArray_0 (!l_raceTrackData), jm_getMiniInstance_1__hO__xRaceTrackData (!l_tiledLayerFactoryInterface, !l_raceTrackData), jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0 ()), jgetf_CLEAR_COLOR (BasicColorFactory__s_getInstance_0 ()), !l_geographicMapCellPositionFactoryInterface, GeographicMapCellPositionBaseFactory__new_0 (), !l_geographicMapCellTypeFactory))
       end end end end end
     )
   end

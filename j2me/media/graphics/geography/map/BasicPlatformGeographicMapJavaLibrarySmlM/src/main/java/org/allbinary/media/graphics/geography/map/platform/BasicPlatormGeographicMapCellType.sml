@@ -150,7 +150,7 @@ fun BasicPlatormGeographicMapCellType__new_1 (p_types : jl) : jl =
       end
     )
   end
-fun BasicPlatormGeographicMapCellType__m_isType_1__pO (this : jl, p_type : jl) : jl =
+fun BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (this : jl, p_type : jl) : jl =
   let
     val this = ref this
     val p_type = ref p_type

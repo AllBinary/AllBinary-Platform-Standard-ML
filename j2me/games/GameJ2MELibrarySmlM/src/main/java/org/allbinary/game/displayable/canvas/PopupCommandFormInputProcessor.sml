@@ -93,14 +93,14 @@ fun PopupCommandFormInputProcessor__m_processInput_1__pI (this : jl, p_key : jl)
       end
     )
   end
-fun PopupCommandFormInputProcessor__m_processMotionInput_1__pO (this : jl, p_motionGestureEvent : jl) : jl =
+fun PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this : jl, p_motionGestureEvent : jl) : jl =
   let
     val this = ref this
     val p_motionGestureEvent = ref p_motionGestureEvent
   in
     (
       let val l_motionGestureEvent = ref (!p_motionGestureEvent) in
-      ignore (CommandFormInputProcessor__m_processMotionInput_1__hO (!this, !l_motionGestureEvent));
+      ignore (CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent (!this, !l_motionGestureEvent));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

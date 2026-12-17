@@ -63,7 +63,7 @@ fun AllBinaryOrientationSensor__initFields (this : jl) : jl =
       )
     )
   end
-fun AllBinaryOrientationSensor__m_setListener_1__pO (this : jl, p_completeMotionGestureInputEventListenerInterface : jl) : jl =
+fun AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface (this : jl, p_completeMotionGestureInputEventListenerInterface : jl) : jl =
   let
     val this = ref this
     val p_completeMotionGestureInputEventListenerInterface = ref p_completeMotionGestureInputEventListenerInterface

@@ -72,7 +72,7 @@ fun ReleaseHelper__new_1 (p_touchButtonRecognizer : jl) : jl =
       end
     )
   end
-fun ReleaseHelper__m_release_2__pOI (this : jl, p_touchButtonInput : jl, p_deviceId : jl) : jl =
+fun ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (this : jl, p_touchButtonInput : jl, p_deviceId : jl) : jl =
   let
     val this = ref this
     val p_touchButtonInput = ref p_touchButtonInput
@@ -103,11 +103,11 @@ fun ReleaseHelper__m_release_2__pOI (this : jl, p_touchButtonInput : jl, p_devic
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer (!this)), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer (!this)), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer (!this)), !l_deviceId), !l_gameKeyEvent));
+              ignore (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (ReleaseHelper__uget_touchButtonRecognizer (!this)), !l_deviceId), !l_gameKeyEvent));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());

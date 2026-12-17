@@ -66,7 +66,7 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0 () : jl =
       end
     )
   end
-fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_startIndex : jl) : jl =
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this : jl, p_allBinaryLayerManager : jl, p_layerInterface : jl, p_startIndex : jl) : jl =
   let
     val this = ref this
     val p_allBinaryLayerManager = ref p_allBinaryLayerManager
@@ -83,7 +83,7 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (if (jm_isCollidable_1__hO (!l_collidableBase, !l_collidableInterfaceCompositeInterface) <> 0w0) then (
+        (if (jm_isCollidable_1__hO__xCollidableCompositeLayer (!l_collidableBase, !l_collidableInterfaceCompositeInterface) <> 0w0) then (
           let val l_layerManager = ref (jm_getLayerManager_0 (!this)) in
           (if ((!jexc) <> 0w0) then (
             (jres := 0w0; raise JRet)
@@ -96,13 +96,13 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
           let val l_collidableBase2 = ref 0w0 in
           (
             let val l_index = ref (ji (((!l_startIndex) + 0w1))) in
-            let val jfirst_N70569 = ref true in
+            let val jfirst_N70584 = ref true in
             ((while true do (
                 (
-                  (if not (!jfirst_N70569) then (
+                  (if not (!jfirst_N70584) then (
                     l_index := (ji (((!l_index) + 0w1)))
                   ) else ());
-                  jfirst_N70569 := false;
+                  jfirst_N70584 := false;
                   (if not (jlt (!l_index, !l_size)) then (
                     raise JBreak
                   ) else ());
@@ -114,12 +114,12 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
                   (if ((!jexc) <> 0w0) then (
                     raise JBreak
                   ) else ());
-                  (if ((jm_isCollidable_1__hO (!l_collidableBase2, !l_collidableInterfaceCompositeInterface) <> 0w0) andalso (jm_isCollision_2__hOO (!l_collidableBase, !l_collidableInterfaceCompositeInterface, !l_collidableInterfaceCompositeInterface2) <> 0w0)) then (
-                    ignore (jm_collide_2__hOO (!l_collidableBase, !l_collidableInterfaceCompositeInterface, !l_collidableInterfaceCompositeInterface2));
+                  (if ((jm_isCollidable_1__hO__xCollidableCompositeLayer (!l_collidableBase2, !l_collidableInterfaceCompositeInterface) <> 0w0) andalso (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!l_collidableBase, !l_collidableInterfaceCompositeInterface, !l_collidableInterfaceCompositeInterface2) <> 0w0)) then (
+                    ignore (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!l_collidableBase, !l_collidableInterfaceCompositeInterface, !l_collidableInterfaceCompositeInterface2));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ());
-                    ignore (jm_collide_2__hOO (!l_collidableBase2, !l_collidableInterfaceCompositeInterface2, !l_collidableInterfaceCompositeInterface));
+                    ignore (jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (!l_collidableBase2, !l_collidableInterfaceCompositeInterface2, !l_collidableInterfaceCompositeInterface));
                     (if ((!jexc) <> 0w0) then (
                       raise JBreak
                     ) else ())
@@ -139,7 +139,7 @@ fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     )) handle JRet => ();
     !jres
   end
-fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO (this : jl, p_layerInterface : jl) : jl =
+fun OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer (this : jl, p_layerInterface : jl) : jl =
   let
     val this = ref this
     val p_layerInterface = ref p_layerInterface

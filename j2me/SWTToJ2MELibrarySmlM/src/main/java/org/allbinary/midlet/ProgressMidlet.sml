@@ -116,7 +116,7 @@ fun ProgressMidlet__m_exitProgress_1__pZ (this : jl, p_isProgress : jl) : jl =
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());
-              ignore (jm_runTask_1__hO (!l_primaryThreadPool, !l_runnable));
+              ignore (jm_runTask_1__hO__xRunnable (!l_primaryThreadPool, !l_runnable));
               (if ((!jexc) <> 0w0) then (
                 raise JBreak
               ) else ());

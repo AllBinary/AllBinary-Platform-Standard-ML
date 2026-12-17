@@ -165,7 +165,7 @@ fun Tokenizer__m_getInsideSep_1__pS (this : jl, p_string : jl) : jl =
       end end
     )
   end
-fun Tokenizer__m_getTokensFromString_2__pSO (this : jl, p_string : jl, p_tokenVector : jl) : jl =
+fun Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList (this : jl, p_string : jl, p_tokenVector : jl) : jl =
   let
     val this = ref this
     val p_string = ref p_string
@@ -208,7 +208,7 @@ fun Tokenizer__m_getTokensFromString_2__pSO (this : jl, p_string : jl, p_tokenVe
       end end end end
     )
   end
-fun Tokenizer__m_getTokens_1__pO (this : jl, p_stringVector : jl) : jl =
+fun Tokenizer__m_getTokens_1__pO__xBasicArrayList (this : jl, p_stringVector : jl) : jl =
   let
     val this = ref this
     val p_stringVector = ref p_stringVector
@@ -230,13 +230,13 @@ fun Tokenizer__m_getTokens_1__pO (this : jl, p_stringVector : jl) : jl =
           ) else (
             (
               let val l_index = ref 0w0 in
-              let val jfirst_N69647 = ref true in
+              let val jfirst_N70873 = ref true in
               ((while true do (
                   (
-                    (if not (!jfirst_N69647) then (
+                    (if not (!jfirst_N70873) then (
                       l_index := (ji (((!l_index) + 0w1)))
                     ) else ());
-                    jfirst_N69647 := false;
+                    jfirst_N70873 := false;
                     (if not (jlt (!l_index, !l_size)) then (
                       raise JBreak
                     ) else ());

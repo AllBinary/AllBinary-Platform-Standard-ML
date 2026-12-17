@@ -130,18 +130,18 @@ fun ImageCopyUtil__new_0 () : jl =
       end
     )
   end
-fun ImageCopyUtil__m_createImageForRotation_1__pO (this : jl, p_originalImage : jl) : jl =
+fun ImageCopyUtil__m_createImageForRotation_1__pO__xImage (this : jl, p_originalImage : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
   in
     (
       let val l_originalImage = ref (!p_originalImage) in
-      (jm_createImage_1__hO (!this, !l_originalImage))
+      (jm_createImage_1__hO__xImage (!this, !l_originalImage))
       end
     )
   end
-fun ImageCopyUtil__m_createImage_1__pO (this : jl, p_originalImage : jl) : jl =
+fun ImageCopyUtil__m_createImage_1__pO__xImage (this : jl, p_originalImage : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -161,7 +161,7 @@ fun ImageCopyUtil__m_createImage_1__pO (this : jl, p_originalImage : jl) : jl =
           0w0
         ) else (
           if (jm_isMutable_0 (!l_image) <> 0w0) then (
-            ignore (jm_drawImage_4__hOIII (jm_getGraphics_0 (!l_image), !l_originalImage, 0w0, 0w0, ImageCopyUtil__uget_anchor (!this)));
+            ignore (jm_drawImage_4__hOIII__xImage_int_int_int (jm_getGraphics_0 (!l_image), !l_originalImage, 0w0, 0w0, ImageCopyUtil__uget_anchor (!this)));
             if ((!jexc) <> 0w0) then (
               0w0
             ) else (
@@ -181,7 +181,7 @@ fun ImageCopyUtil__m_createImage_1__pO (this : jl, p_originalImage : jl) : jl =
       end
     )
   end
-fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, p_canvasScale : jl, p_resize : jl) : jl =
+fun ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (this : jl, p_originalImage : jl, p_canvasScale : jl, p_resize : jl) : jl =
   let
     val this = ref this
     val p_originalImage = ref p_originalImage
@@ -233,7 +233,7 @@ fun ImageCopyUtil__m_createImageScale_3__pODZ (this : jl, p_originalImage : jl, 
                     if ((!jexc) <> 0w0) then (
                       0w0
                     ) else (
-                      ignore (jm_drawImage_4__hOIII (!l_graphics, !l_originalImage, !l_halfWidthDelta, !l_halfHeightDelta, ImageCopyUtil__uget_anchor (!this)));
+                      ignore (jm_drawImage_4__hOIII__xImage_int_int_int (!l_graphics, !l_originalImage, !l_halfWidthDelta, !l_halfHeightDelta, ImageCopyUtil__uget_anchor (!this)));
                       if ((!jexc) <> 0w0) then (
                         0w0
                       ) else (

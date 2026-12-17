@@ -65,7 +65,7 @@ fun ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 () : jl =
       end
     )
   end
-fun ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO (this : jl, p_key : jl) : jl =
+fun ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny (this : jl, p_key : jl) : jl =
   let
     val this = ref this
     val p_key = ref p_key

@@ -113,7 +113,7 @@ fun SpecialGameInput__m_strafeRight_0 (this : jl) : jl =
       0w0
     )
   end
-fun SpecialGameInput__m_fire_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -126,7 +126,7 @@ fun SpecialGameInput__m_fire_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEv
       end end
     )
   end
-fun SpecialGameInput__m_special1_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -139,7 +139,7 @@ fun SpecialGameInput__m_special1_2__pOO (this : jl, p_layerManager : jl, p_gameK
       end end
     )
   end
-fun SpecialGameInput__m_special2_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -152,7 +152,7 @@ fun SpecialGameInput__m_special2_2__pOO (this : jl, p_layerManager : jl, p_gameK
       end end
     )
   end
-fun SpecialGameInput__m_special3_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -165,7 +165,7 @@ fun SpecialGameInput__m_special3_2__pOO (this : jl, p_layerManager : jl, p_gameK
       end end
     )
   end
-fun SpecialGameInput__m_special4_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -178,7 +178,7 @@ fun SpecialGameInput__m_special4_2__pOO (this : jl, p_layerManager : jl, p_gameK
       end end
     )
   end
-fun SpecialGameInput__m_special5_2__pOO (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
+fun SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this : jl, p_layerManager : jl, p_gameKeyEvent : jl) : jl =
   let
     val this = ref this
     val p_layerManager = ref p_layerManager
@@ -191,7 +191,7 @@ fun SpecialGameInput__m_special5_2__pOO (this : jl, p_layerManager : jl, p_gameK
       end end
     )
   end
-fun SpecialGameInput__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
+fun SpecialGameInput__m_paint_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -202,7 +202,7 @@ fun SpecialGameInput__m_paint_1__pO (this : jl, p_graphics : jl) : jl =
       end
     )
   end
-fun SpecialGameInput__m_paintThreed_1__pO (this : jl, p_graphics : jl) : jl =
+fun SpecialGameInput__m_paintThreed_1__pO__xGraphics (this : jl, p_graphics : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics

@@ -99,7 +99,7 @@ fun BasicGeographicMapUtil__s_getInstance_0 () : jl =
       (BasicGeographicMapUtil__sget_instance ())
     )
   end
-fun BasicGeographicMapUtil__m_getBorderingRow_2__pIO (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
@@ -147,7 +147,7 @@ fun BasicGeographicMapUtil__m_getBorderingRow_2__pIO (this : jl, p_direction : j
     )) handle JRet => ();
     !jres
   end
-fun BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition (this : jl, p_direction : jl, p_oldGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_direction = ref p_direction
@@ -195,7 +195,7 @@ fun BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (this : jl, p_direction 
     )) handle JRet => ();
     !jres
   end
-fun BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
+fun BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this : jl, p_fromGeographicMapCellPosition : jl, p_toGeographicMapCellPosition : jl) : jl =
   let
     val this = ref this
     val p_fromGeographicMapCellPosition = ref p_fromGeographicMapCellPosition
@@ -235,7 +235,7 @@ fun BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (this : jl, p_fromGeogra
       end end end
     )
   end
-fun BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (this : jl, p_geographicMapInterfaceArray : jl) : jl =
+fun BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA (this : jl, p_geographicMapInterfaceArray : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray
@@ -246,12 +246,12 @@ fun BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (this : jl, p
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        (jm_getAllBinaryTiledLayerArray_3__hAAI (!this, !l_geographicMapInterfaceArray, !l_tiledLayerArray, 0w0))
+        (jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int (!this, !l_geographicMapInterfaceArray, !l_tiledLayerArray, 0w0))
       )
       end end
     )
   end
-fun BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (this : jl, p_geographicMapInterfaceArray : jl, p_tiledLayerArray : jl, p_startIndex : jl) : jl =
+fun BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int (this : jl, p_geographicMapInterfaceArray : jl, p_tiledLayerArray : jl, p_startIndex : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray
@@ -294,7 +294,7 @@ fun BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (this : jl, p_
       end end end end end end
     )
   end
-fun BasicGeographicMapUtil__m_move_3__pAII (this : jl, p_geographicMapInterfaceArray : jl, p_dx : jl, p_dy : jl) : jl =
+fun BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int (this : jl, p_geographicMapInterfaceArray : jl, p_dx : jl, p_dy : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray
@@ -336,7 +336,7 @@ fun BasicGeographicMapUtil__m_move_3__pAII (this : jl, p_geographicMapInterfaceA
       end end end end end
     )
   end
-fun BasicGeographicMapUtil__m_setPosition_3__pAII (this : jl, p_geographicMapInterfaceArray : jl, p_x : jl, p_y : jl) : jl =
+fun BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int (this : jl, p_geographicMapInterfaceArray : jl, p_x : jl, p_y : jl) : jl =
   let
     val this = ref this
     val p_geographicMapInterfaceArray = ref p_geographicMapInterfaceArray

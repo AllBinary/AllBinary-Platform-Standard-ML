@@ -93,7 +93,7 @@ fun DisposalUtil__s_getInstance_0 () : jl =
       (DisposalUtil__sget_instance ())
     )
   end
-fun DisposalUtil__m_disposeImage_1__pO (this : jl, p_image : jl) : jl =
+fun DisposalUtil__m_disposeImage_1__pO__xImage (this : jl, p_image : jl) : jl =
   let
     val this = ref this
     val p_image = ref p_image
@@ -104,7 +104,7 @@ fun DisposalUtil__m_disposeImage_1__pO (this : jl, p_image : jl) : jl =
       end
     )
   end
-fun DisposalUtil__m_disposeResource_1__pO (this : jl, p_resource : jl) : jl =
+fun DisposalUtil__m_disposeResource_1__pO__xResource (this : jl, p_resource : jl) : jl =
   let
     val this = ref this
     val p_resource = ref p_resource

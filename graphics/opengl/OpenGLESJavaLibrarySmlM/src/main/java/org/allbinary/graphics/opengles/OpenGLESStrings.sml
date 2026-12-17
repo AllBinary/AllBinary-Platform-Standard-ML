@@ -65,7 +65,7 @@ fun OpenGLESStrings__new_0 () : jl =
       end
     )
   end
-fun OpenGLESStrings__m_set_1__pO (this : jl, p_gl : jl) : jl =
+fun OpenGLESStrings__m_set_1__pO__xGL10 (this : jl, p_gl : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -81,7 +81,7 @@ fun OpenGLESStrings__m_set_1__pO (this : jl, p_gl : jl) : jl =
       end
     )
   end
-fun OpenGLESStrings__m_initFont_3__pOII (this : jl, p_gl : jl, p_width : jl, p_height : jl) : jl =
+fun OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int (this : jl, p_gl : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -101,7 +101,7 @@ fun OpenGLESStrings__m_initFont_3__pOII (this : jl, p_gl : jl, p_width : jl, p_h
       end end end
     )
   end
-fun OpenGLESStrings__m_update_3__pOII (this : jl, p_gl : jl, p_width : jl, p_height : jl) : jl =
+fun OpenGLESStrings__m_update_3__pOII__xGL10_int_int (this : jl, p_gl : jl, p_width : jl, p_height : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -121,7 +121,7 @@ fun OpenGLESStrings__m_update_3__pOII (this : jl, p_gl : jl, p_width : jl, p_hei
       end end end
     )
   end
-fun OpenGLESStrings__m_drawChar_6__pOOCIII (this : jl, p_gl : jl, p_graphics : jl, p_character : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
+fun OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int (this : jl, p_gl : jl, p_graphics : jl, p_character : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -147,7 +147,7 @@ fun OpenGLESStrings__m_drawChar_6__pOOCIII (this : jl, p_gl : jl, p_graphics : j
       end end end end end end
     )
   end
-fun OpenGLESStrings__m_drawChars_8__pOOAIIIII (this : jl, p_gl : jl, p_graphics : jl, p_data : jl, p_offset : jl, p_length : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
+fun OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int (this : jl, p_gl : jl, p_graphics : jl, p_data : jl, p_offset : jl, p_length : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -177,7 +177,7 @@ fun OpenGLESStrings__m_drawChars_8__pOOAIIIII (this : jl, p_gl : jl, p_graphics 
       end end end end end end end end
     )
   end
-fun OpenGLESStrings__m_drawString_6__pOOSIII (this : jl, p_gl : jl, p_graphics : jl, p_string : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
+fun OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int (this : jl, p_gl : jl, p_graphics : jl, p_string : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -203,7 +203,7 @@ fun OpenGLESStrings__m_drawString_6__pOOSIII (this : jl, p_gl : jl, p_graphics :
       end end end end end end
     )
   end
-fun OpenGLESStrings__m_drawSubstring_8__pOOSIIIII (this : jl, p_gl : jl, p_graphics : jl, p_string : jl, p_offset : jl, p_len : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
+fun OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int (this : jl, p_gl : jl, p_graphics : jl, p_string : jl, p_offset : jl, p_len : jl, p_x : jl, p_y : jl, p_anchor : jl) : jl =
   let
     val this = ref this
     val p_gl = ref p_gl
@@ -249,7 +249,7 @@ fun OpenGLESStrings__m_charWidth_1__pC (this : jl, p_ch : jl) : jl =
       end
     )
   end
-fun OpenGLESStrings__m_charsWidth_3__pAII (this : jl, p_ch : jl, p_offset : jl, p_length : jl) : jl =
+fun OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int (this : jl, p_ch : jl, p_offset : jl, p_length : jl) : jl =
   let
     val this = ref this
     val p_ch = ref p_ch

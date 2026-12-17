@@ -97,7 +97,7 @@ fun AnalogControllerHelper__new_1 (p_reduceTimeFactor : jl) : jl =
       end
     )
   end
-fun AnalogControllerHelper__m_right_2__pOI (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
+fun AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_collidableDestroyableDamageableLayer = ref p_collidableDestroyableDamageableLayer
@@ -119,7 +119,7 @@ fun AnalogControllerHelper__m_right_2__pOI (this : jl, p_collidableDestroyableDa
     )) handle JRet => ();
     !jres
   end
-fun AnalogControllerHelper__m_left_2__pOI (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
+fun AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_collidableDestroyableDamageableLayer = ref p_collidableDestroyableDamageableLayer
@@ -141,7 +141,7 @@ fun AnalogControllerHelper__m_left_2__pOI (this : jl, p_collidableDestroyableDam
     )) handle JRet => ();
     !jres
   end
-fun AnalogControllerHelper__m_up_2__pOI (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
+fun AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_collidableDestroyableDamageableLayer = ref p_collidableDestroyableDamageableLayer
@@ -163,7 +163,7 @@ fun AnalogControllerHelper__m_up_2__pOI (this : jl, p_collidableDestroyableDamag
     )) handle JRet => ();
     !jres
   end
-fun AnalogControllerHelper__m_down_2__pOI (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
+fun AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int (this : jl, p_collidableDestroyableDamageableLayer : jl, p_xAnalogValue : jl) : jl =
   let
     val this = ref this
     val p_collidableDestroyableDamageableLayer = ref p_collidableDestroyableDamageableLayer

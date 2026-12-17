@@ -72,7 +72,7 @@ fun SingleAnalogControllerVisitor__new_1 (p_playerInputId : jl) : jl =
       end
     )
   end
-fun SingleAnalogControllerVisitor__m_process_2__pOO (this : jl, p_allbinaryLayerManager : jl, p_analogLocationInputProcessor : jl) : jl =
+fun SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this : jl, p_allbinaryLayerManager : jl, p_analogLocationInputProcessor : jl) : jl =
   let
     val this = ref this
     val p_allbinaryLayerManager = ref p_allbinaryLayerManager
@@ -85,7 +85,7 @@ fun SingleAnalogControllerVisitor__m_process_2__pOO (this : jl, p_allbinaryLayer
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (
-        ignore (jm_process_2__hOO (!l_analogLocationInputProcessor, !l_allbinaryLayerManager, !l_analogLocationInput));
+        ignore (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput (!l_analogLocationInputProcessor, !l_allbinaryLayerManager, !l_analogLocationInput));
         if ((!jexc) <> 0w0) then (
           0w0
         ) else (

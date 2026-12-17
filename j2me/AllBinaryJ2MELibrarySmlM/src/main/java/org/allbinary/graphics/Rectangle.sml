@@ -88,7 +88,7 @@ fun Rectangle__m_getPoint_0 (this : jl) : jl =
       (Rectangle__uget_point (!this))
     )
   end
-fun Rectangle__m_setPoint_1__pO (this : jl, p_point : jl) : jl =
+fun Rectangle__m_setPoint_1__pO__xGPoint (this : jl, p_point : jl) : jl =
   let
     val this = ref this
     val p_point = ref p_point

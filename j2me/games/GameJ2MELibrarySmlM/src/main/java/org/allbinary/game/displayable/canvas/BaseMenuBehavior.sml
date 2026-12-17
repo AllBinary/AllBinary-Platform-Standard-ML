@@ -93,7 +93,7 @@ fun BaseMenuBehavior__s_getInstance_0 () : jl =
       (BaseMenuBehavior__sget_instance ())
     )
   end
-fun BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO (this : jl, p_allBinaryGameCanvas : jl, p_displayChangeEvent : jl) : jl =
+fun BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent (this : jl, p_allBinaryGameCanvas : jl, p_displayChangeEvent : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -106,7 +106,7 @@ fun BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO (this : jl, p_allBinaryGameC
       end end
     )
   end
-fun BaseMenuBehavior__m_initSpecialPaint_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -122,7 +122,7 @@ fun BaseMenuBehavior__m_initSpecialPaint_1__pO (this : jl, p_allBinaryGameCanvas
       end
     )
   end
-fun BaseMenuBehavior__m_initMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -133,7 +133,7 @@ fun BaseMenuBehavior__m_initMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) :
       end
     )
   end
-fun BaseMenuBehavior__m_updateMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -144,7 +144,7 @@ fun BaseMenuBehavior__m_updateMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl)
       end
     )
   end
-fun BaseMenuBehavior__m_popupMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -155,7 +155,7 @@ fun BaseMenuBehavior__m_popupMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) 
       end
     )
   end
-fun BaseMenuBehavior__m_closeMenu_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas

@@ -61,7 +61,7 @@ fun ARectangleFilledAnimation__m_nextFrame_0 (this : jl) : jl =
       0w0
     )
   end
-fun ARectangleFilledAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_unusedX : jl, p_unusedY : jl) : jl =
+fun ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int (this : jl, p_graphics : jl, p_unusedX : jl, p_unusedY : jl) : jl =
   let
     val this = ref this
     val p_graphics = ref p_graphics
@@ -72,7 +72,7 @@ fun ARectangleFilledAnimation__m_paintXY_3__pOII (this : jl, p_graphics : jl, p_
       let val l_graphics = ref (!p_graphics) in
       let val l_unusedX = ref (!p_unusedX) in
       let val l_unusedY = ref (!p_unusedY) in
-      ignore (RectangleFilledAnimation__m_paintXY_3__hOII (!this, !l_graphics, ARectangleFilledAnimation__uget_x (!this), ARectangleFilledAnimation__uget_y (!this)));
+      ignore (RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int (!this, !l_graphics, ARectangleFilledAnimation__uget_x (!this), ARectangleFilledAnimation__uget_y (!this)));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

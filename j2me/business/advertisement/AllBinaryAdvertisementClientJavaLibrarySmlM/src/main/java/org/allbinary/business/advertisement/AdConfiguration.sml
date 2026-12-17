@@ -94,7 +94,7 @@ fun AdConfiguration__m_getValidAdSpots_0 (this : jl) : jl =
       (jr_newArray (0w0))
     )
   end
-fun AdConfiguration__m_process_1__pO (this : jl, p_gameState : jl) : jl =
+fun AdConfiguration__m_process_1__pO__xGameState (this : jl, p_gameState : jl) : jl =
   let
     val this = ref this
     val p_gameState = ref p_gameState

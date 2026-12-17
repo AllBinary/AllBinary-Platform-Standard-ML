@@ -85,7 +85,7 @@ fun NullEmulatorView__new_0 () : jl =
       end
     )
   end
-fun NullEmulatorView__m_setMidlet_1__pO (this : jl, p_midlet : jl) : jl =
+fun NullEmulatorView__m_setMidlet_1__pO__xMIDlet (this : jl, p_midlet : jl) : jl =
   let
     val this = ref this
     val p_midlet = ref p_midlet
@@ -96,7 +96,7 @@ fun NullEmulatorView__m_setMidlet_1__pO (this : jl, p_midlet : jl) : jl =
       end
     )
   end
-fun NullEmulatorView__m_onEmulatorInitComplete_1__pO (this : jl, p_midletActivity : jl) : jl =
+fun NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny (this : jl, p_midletActivity : jl) : jl =
   let
     val this = ref this
     val p_midletActivity = ref p_midletActivity
@@ -107,7 +107,7 @@ fun NullEmulatorView__m_onEmulatorInitComplete_1__pO (this : jl, p_midletActivit
       end
     )
   end
-fun NullEmulatorView__m_onSetDisplayable_1__pO (this : jl, p_displayable : jl) : jl =
+fun NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable (this : jl, p_displayable : jl) : jl =
   let
     val this = ref this
     val p_displayable = ref p_displayable

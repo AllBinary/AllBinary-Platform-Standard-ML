@@ -112,7 +112,7 @@ fun BaseGameBehavior__m_init_0 (this : jl) : jl =
       end
     )
   end
-fun BaseGameBehavior__m_pause_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -141,7 +141,7 @@ fun BaseGameBehavior__m_pause_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl
     )) handle JRet => ();
     !jres
   end
-fun BaseGameBehavior__m_unPause_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -158,7 +158,7 @@ fun BaseGameBehavior__m_unPause_1__pO (this : jl, p_allBinaryGameCanvas : jl) : 
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ());
-        ignore (jm_setDisplayable_1__hO (!l_currentDisplayableFactory, !l_allBinaryGameCanvas));
+        ignore (jm_setDisplayable_1__hO__xAllBinaryGameCanvas (!l_currentDisplayableFactory, !l_allBinaryGameCanvas));
         (if ((!jexc) <> 0w0) then (
           (jres := 0w0; raise JRet)
         ) else ())
@@ -169,7 +169,7 @@ fun BaseGameBehavior__m_unPause_1__pO (this : jl, p_allBinaryGameCanvas : jl) : 
     )) handle JRet => ();
     !jres
   end
-fun BaseGameBehavior__m_updateTouch_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -185,7 +185,7 @@ fun BaseGameBehavior__m_updateTouch_1__pO (this : jl, p_allBinaryGameCanvas : jl
       end
     )
   end
-fun BaseGameBehavior__m_updateScreenButtonPaintable_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -201,7 +201,7 @@ fun BaseGameBehavior__m_updateScreenButtonPaintable_1__pO (this : jl, p_allBinar
       end
     )
   end
-fun BaseGameBehavior__m_setGameState_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -217,7 +217,7 @@ fun BaseGameBehavior__m_setGameState_1__pO (this : jl, p_allBinaryGameCanvas : j
       end
     )
   end
-fun BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -233,7 +233,7 @@ fun BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO (this : jl, p_allBi
       end
     )
   end
-fun BaseGameBehavior__m_updateEndGameProcessor_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -249,7 +249,7 @@ fun BaseGameBehavior__m_updateEndGameProcessor_1__pO (this : jl, p_allBinaryGame
       end
     )
   end
-fun BaseGameBehavior__m_buildGame_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -265,7 +265,7 @@ fun BaseGameBehavior__m_buildGame_1__pO (this : jl, p_allBinaryGameCanvas : jl) 
       end
     )
   end
-fun BaseGameBehavior__m_run_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
+fun BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas (this : jl, p_allBinaryGameCanvas : jl) : jl =
   let
     val this = ref this
     val p_allBinaryGameCanvas = ref p_allBinaryGameCanvas
@@ -281,7 +281,7 @@ fun BaseGameBehavior__m_run_1__pO (this : jl, p_allBinaryGameCanvas : jl) : jl =
       end
     )
   end
-fun BaseGameBehavior__m_setHighScore_6__pOOSLZZ (this : jl, p_abeClientInformation : jl, p_allBinaryGameCanvas : jl, p_name : jl, p_score : jl, p_autoSubmit : jl, p_isLast : jl) : jl =
+fun BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean (this : jl, p_abeClientInformation : jl, p_allBinaryGameCanvas : jl, p_name : jl, p_score : jl, p_autoSubmit : jl, p_isLast : jl) : jl =
   let
     val this = ref this
     val p_abeClientInformation = ref p_abeClientInformation
@@ -298,7 +298,7 @@ fun BaseGameBehavior__m_setHighScore_6__pOOSLZZ (this : jl, p_abeClientInformati
       let val l_score = ref (!p_score) in
       let val l_autoSubmit = ref (!p_autoSubmit) in
       let val l_isLast = ref (!p_isLast) in
-      ignore (jm_setHighScore2_5__hOSLZZ (!l_allBinaryGameCanvas, !l_abeClientInformation, !l_name, !l_score, !l_autoSubmit, !l_isLast));
+      ignore (jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (!l_allBinaryGameCanvas, !l_abeClientInformation, !l_name, !l_score, !l_autoSubmit, !l_isLast));
       if ((!jexc) <> 0w0) then (
         0w0
       ) else (

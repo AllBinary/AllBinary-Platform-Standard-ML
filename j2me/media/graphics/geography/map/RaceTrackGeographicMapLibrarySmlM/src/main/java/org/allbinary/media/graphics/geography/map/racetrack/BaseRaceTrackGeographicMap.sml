@@ -148,7 +148,7 @@ fun BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0 (this : jl) : jl =
       (BaseRaceTrackGeographicMap__uget_raceTrackInfo (!this))
     )
   end
-fun BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this : jl, p_aRaceTrackInfo : jl) : jl =
+fun BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (this : jl, p_aRaceTrackInfo : jl) : jl =
   let
     val this = ref this
     val p_aRaceTrackInfo = ref p_aRaceTrackInfo
@@ -160,7 +160,7 @@ fun BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this : jl, p_aRaceTrac
       end
     )
   end
-fun BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO (this : jl, p_miniBasicGeographicMap : jl) : jl =
+fun BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap (this : jl, p_miniBasicGeographicMap : jl) : jl =
   let
     val this = ref this
     val p_miniBasicGeographicMap = ref p_miniBasicGeographicMap
@@ -188,7 +188,7 @@ fun BaseRaceTrackGeographicMap__m_getRaceTrackData_0 (this : jl) : jl =
       (BaseRaceTrackGeographicMap__uget_raceTrackData (!this))
     )
   end
-fun BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO (this : jl, p_raceTrackData : jl) : jl =
+fun BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (this : jl, p_raceTrackData : jl) : jl =
   let
     val this = ref this
     val p_raceTrackData = ref p_raceTrackData
@@ -248,14 +248,14 @@ fun BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this : jl
       end
     )
   end
-fun BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO (this : jl, p_cellPosition : jl) : jl =
+fun BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this : jl, p_cellPosition : jl) : jl =
   let
     val this = ref this
     val p_cellPosition = ref p_cellPosition
   in
     (
       let val l_cellPosition = ref (!p_cellPosition) in
-      (BasicGeographicMap__m_getCellTypeAt_1__hO (!this, !l_cellPosition))
+      (BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition (!this, !l_cellPosition))
       end
     )
   end

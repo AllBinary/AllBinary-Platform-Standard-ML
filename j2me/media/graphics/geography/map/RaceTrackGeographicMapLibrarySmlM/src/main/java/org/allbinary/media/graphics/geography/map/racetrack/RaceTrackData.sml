@@ -146,7 +146,7 @@ fun RaceTrackData__new_7 (p_id : jl, p_cellWidth : jl, p_cellHeight : jl, p_mini
       end
     )
   end
-fun RaceTrackData__m_setMapArray_1__pA (this : jl, p_mapArray : jl) : jl =
+fun RaceTrackData__m_setMapArray_1__pA__xintAA (this : jl, p_mapArray : jl) : jl =
   let
     val this = ref this
     val p_mapArray = ref p_mapArray
@@ -166,7 +166,7 @@ fun RaceTrackData__m_getMapArray_0 (this : jl) : jl =
       (RaceTrackData__uget_mapArray (!this))
     )
   end
-fun RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA (this : jl, p_cellTypeIdToGeographicMapCellTypeArray : jl) : jl =
+fun RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA (this : jl, p_cellTypeIdToGeographicMapCellTypeArray : jl) : jl =
   let
     val this = ref this
     val p_cellTypeIdToGeographicMapCellTypeArray = ref p_cellTypeIdToGeographicMapCellTypeArray
@@ -234,7 +234,7 @@ fun RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 (this : jl) : j
       (RaceTrackData__uget_overPassGeographicMapCellPositionArray (!this))
     )
   end
-fun RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA (this : jl, p_overPassGeographicMapCellPositionArray : jl) : jl =
+fun RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA (this : jl, p_overPassGeographicMapCellPositionArray : jl) : jl =
   let
     val this = ref this
     val p_overPassGeographicMapCellPositionArray = ref p_overPassGeographicMapCellPositionArray
@@ -254,7 +254,7 @@ fun RaceTrackData__m_getTileSetImage_0 (this : jl) : jl =
       (RaceTrackData__uget_tileSetImage (!this))
     )
   end
-fun RaceTrackData__m_setTileSetImage_1__pO (this : jl, p_tileSetImage : jl) : jl =
+fun RaceTrackData__m_setTileSetImage_1__pO__xImage (this : jl, p_tileSetImage : jl) : jl =
   let
     val this = ref this
     val p_tileSetImage = ref p_tileSetImage
@@ -274,7 +274,7 @@ fun RaceTrackData__m_getMiniTileSetImage_0 (this : jl) : jl =
       (RaceTrackData__uget_miniTileSetImage (!this))
     )
   end
-fun RaceTrackData__m_setMiniTileSetImage_1__pO (this : jl, p_miniTileSetImage : jl) : jl =
+fun RaceTrackData__m_setMiniTileSetImage_1__pO__xImage (this : jl, p_miniTileSetImage : jl) : jl =
   let
     val this = ref this
     val p_miniTileSetImage = ref p_miniTileSetImage
@@ -326,7 +326,7 @@ fun RaceTrackData__m_setMiniCellHeight_1__pI (this : jl, p_miniCellHeight : jl) 
       end
     )
   end
-fun RaceTrackData__m_setId_1__pO (this : jl, p_id : jl) : jl =
+fun RaceTrackData__m_setId_1__pO__xInteger (this : jl, p_id : jl) : jl =
   let
     val this = ref this
     val p_id = ref p_id
