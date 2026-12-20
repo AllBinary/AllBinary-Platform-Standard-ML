@@ -630,6 +630,13 @@
             <version>3.0.0-SNAPSHOT</version>
             <optional>true</optional>
         </dependency>
+        <!-- SML s2 12-20: ConnectorImpl of the midp ImplFactory is in microemu-javase-nullSml; Maven takes the optional (not transitive) path of microemu-midp-for-polyglotSml (declared first, same depth) over the compile path of microemu-jsr-135-no-javaxSml, so it must be a direct dependency -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-javase-nullSml</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
