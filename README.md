@@ -26,3 +26,12 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/RobinMilner_StandardML.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/RobinMilner_StandardML.png" width="310" alt="Robin Milner — Standard ML"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/MadsTofte_StandardML.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/MadsTofte_StandardML.png" width="310" alt="Mads Tofte — Standard ML"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/RobertHarper_StandardML.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/RobertHarper_StandardML.png" width="310" alt="Robert Harper — Standard ML"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/DavidMacQueen_StandardML.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/DavidMacQueen_StandardML.png" width="310" alt="David MacQueen — Standard ML"></a>
+<!-- /polyglot-cards -->
